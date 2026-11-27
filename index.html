@@ -77,14 +77,26 @@
         .replace(/"/g, '"');
     }
 
+    function normalize(s) {
+      if (!s) return '';
+      return String(s)
+        .toUpperCase()
+        .replace(/[АA]/g, 'A').replace(/[ВB]/g, 'B').replace(/[ЕE]/g, 'E')
+        .replace(/[КK]/g, 'K').replace(/[МM]/g, 'M').replace(/[НH]/g, 'H')
+        .replace(/[ОO]/g, 'O').replace(/[РP]/g, 'P').replace(/[СC]/g, 'C')
+        .replace(/[ТT]/g, 'T').replace(/[ХX]/g, 'X').replace(/[УY]/g, 'Y')
+        .replace(/[^A-Z0-9]/g, '');
+    }
+
     document.getElementById('search').addEventListener('input', function(e) {
-      var q = e.target.value.trim().toLowerCase();
-      if (!q) {
+      var raw = e.target.value.trim();
+      if (!raw) {
         render(allParts);
         return;
       }
+      var q = normalize(raw);
       var filtered = allParts.filter(function(p) {
-        return p.catalogNumber.toLowerCase().includes(q);
+        return normalize(p.catalogNumber).includes(q);
       });
       render(filtered);
     });
