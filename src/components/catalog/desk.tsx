@@ -102,12 +102,12 @@ export function CatalogDesk({
 
           <form className="flex flex-col gap-3" onSubmit={(event) => event.preventDefault()}>
             <label className="relative block">
-              <span className="sr-only">Поиск по номеру</span>
+              <span className="sr-only">Поиск по номеру, названию или описанию</span>
               <Search className="pointer-events-none absolute top-3.5 left-3 size-4 text-muted" aria-hidden="true" />
               <input
                 value={search.q}
                 onChange={(event) => go({ q: event.target.value })}
-                placeholder="Номер или название: тире и регистр не важны"
+                placeholder="Введите номер или описание, или название"
                 className="min-h-12 w-full rounded-card border border-line bg-bg py-3 pr-4 pl-10 font-mono text-sm text-fg outline-none placeholder:text-muted focus:border-terra"
               />
             </label>
