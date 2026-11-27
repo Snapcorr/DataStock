@@ -1,5 +1,4 @@
-/** Presentation revision. Part rows did not change in this edition. */
 export const catalogEdition = {
-  version: "1.1",
-  note: "Полки по номеру, сортировка и журнал стола. Состав карточек тот же.",
+  version: "1.2",
+  note: "Чтение для ассистента: /api/catalog.json, /api/parts/$id, /api/search. Слот отдаётся как хранится.",
 };

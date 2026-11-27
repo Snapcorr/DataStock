@@ -103,8 +103,7 @@ export function PartView({
           </div>
         ) : (
           <p className="text-pretty text-sm leading-6 text-muted">
-            Текстового описания ещё нет. Когда ассистент пришлёт ZIP, сюда ляжет тот же слот:
-            название, текст, фото и ссылки — без отдельной вёрстки на каждую позицию.
+            Текстового описания ещё нет. Содержимое приедет архивом в этот же слот.
           </p>
         )}
       </section>
@@ -124,7 +123,7 @@ export function PartView({
           </div>
         ) : (
           <p className="rounded-card border border-dashed border-line px-4 py-6 text-sm text-muted">
-            Фото ещё не приложены. В ZIP они кладутся рядом с карточкой и попадают в одно поле photos.
+            Фото ещё не приложены.
           </p>
         )}
       </section>

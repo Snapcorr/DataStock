@@ -10,33 +10,63 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ApiCatalogDotjsonRouteImport } from './routes/api/catalog[.]json'
+import { Route as ApiSearchRouteImport } from './routes/api/search'
+import { Route as ApiPartsIdRouteImport } from './routes/api/parts.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiCatalogDotjsonRoute = ApiCatalogDotjsonRouteImport.update({
+  id: '/api/catalog.json',
+  path: '/api/catalog.json',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiSearchRoute = ApiSearchRouteImport.update({
+  id: '/api/search',
+  path: '/api/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPartsIdRoute = ApiPartsIdRouteImport.update({
+  id: '/api/parts/$id',
+  path: '/api/parts/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/api/catalog.json': typeof ApiCatalogDotjsonRoute
+  '/api/search': typeof ApiSearchRoute
+  '/api/parts/$id': typeof ApiPartsIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/api/catalog.json': typeof ApiCatalogDotjsonRoute
+  '/api/search': typeof ApiSearchRoute
+  '/api/parts/$id': typeof ApiPartsIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/api/catalog.json': typeof ApiCatalogDotjsonRoute
+  '/api/search': typeof ApiSearchRoute
+  '/api/parts/$id': typeof ApiPartsIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/api/catalog.json' | '/api/search' | '/api/parts/$id'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/api/catalog.json' | '/api/search' | '/api/parts/$id'
+  id: '__root__' | '/' | '/api/catalog.json' | '/api/search' | '/api/parts/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApiCatalogDotjsonRoute: typeof ApiCatalogDotjsonRoute
+  ApiSearchRoute: typeof ApiSearchRoute
+  ApiPartsIdRoute: typeof ApiPartsIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +78,35 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/catalog.json': {
+      id: '/api/catalog.json'
+      path: '/api/catalog.json'
+      fullPath: '/api/catalog.json'
+      preLoaderRoute: typeof ApiCatalogDotjsonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/search': {
+      id: '/api/search'
+      path: '/api/search'
+      fullPath: '/api/search'
+      preLoaderRoute: typeof ApiSearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/parts/$id': {
+      id: '/api/parts/$id'
+      path: '/api/parts/$id'
+      fullPath: '/api/parts/$id'
+      preLoaderRoute: typeof ApiPartsIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApiCatalogDotjsonRoute: ApiCatalogDotjsonRoute,
+  ApiSearchRoute: ApiSearchRoute,
+  ApiPartsIdRoute: ApiPartsIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
