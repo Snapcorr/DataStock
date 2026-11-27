@@ -85,9 +85,6 @@ export function CatalogDesk({
             <div>
               <p className="text-xs tracking-widest text-ok uppercase">PairParts</p>
               <h1 className="text-2xl font-semibold text-balance">DataStock</h1>
-              <p className="max-w-xl text-sm text-pretty text-muted">
-                Опись карточек, не витрина магазина. Номер — лот. Название, фото и ссылки приезжают архивом в тот же слот.
-              </p>
             </div>
             <p className="font-mono text-sm text-ok">редакция {catalogEdition.version}</p>
           </div>
