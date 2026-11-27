@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataStock — Каталог запчастей</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>DataStock</h1>
+    <p class="subtitle">Портал каталожных номеров · PairParts</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="toolbar">
+    <input type="text" id="search" placeholder="Поиск по каталожному номеру..." autofocus>
+    <span id="count"></span>
+  </div>
+
+  <main id="list"></main>
+
+  <footer>
+    <p>DataStock · Каркас · Все данные в <code>public/data/parts.json</code> и <code>public/photos/</code></p>
+  </footer>
+
+  <script>
+    let allParts = [];
+
+    async function load() {
+      const res = await fetch('public/data/parts.json');
+      allParts = await res.json();
+      document.getElementById('stats').textContent = 'Всего позиций: ' + allParts.length;
+      render(allParts);
+    }
+
+    function render(parts) {
+      const list = document.getElementById('list');
+      const countEl = document.getElementById('count');
+      countEl.textContent = parts.length === allParts.length 
+        ? '' 
+        : 'Найдено: ' + parts.length;
+
+      if (parts.length === 0) {
+        list.innerHTML = '<p class="empty">Ничего не найдено</p>';
+        return;
+      }
+
+      list.innerHTML = parts.map(function(p) {
+        var desc = p.description 
+          ? '<div class="description">' + escapeHtml(p.description).replace(/\n/g, '<br>') + '</div>' 
+          : '<div class="no-desc">Описание будет загружено из ZIP</div>';
+        var photos = (p.photos && p.photos.length)
+          ? '<div class="photos">' + p.photos.map(function(src){ return '<img src="' + src + '" alt="" loading="lazy">'; }).join('') + '</div>'
+          : '';
+        return '<article class="card">' +
+          '<div class="card-header">' +
+            '<code class="number">' + escapeHtml(p.catalogNumber) + '</code>' +
+            '<span class="qty-badge">' + escapeHtml(p.quantityNote || (p.quantity + ' шт.')) + '</span>' +
+          '</div>' +
+          '<div class="card-body">' + desc + photos + '</div>' +
+        '</article>';
+      }).join('');
+
+      list.querySelectorAll('.card-header').forEach(function(h) {
+        h.addEventListener('click', function() {
+          h.parentElement.classList.toggle('open');
+        });
+      });
+    }
+
+    function escapeHtml(s) {
+      return String(s)
+        .replace(/&/g, '&')
+        .replace(/</g, '<')
+        .replace(/>/g, '>')
+        .replace(/"/g, '"');
+    }
+
+    document.getElementById('search').addEventListener('input', function(e) {
+      var q = e.target.value.trim().toLowerCase();
+      if (!q) {
+        render(allParts);
+        return;
+      }
+      var filtered = allParts.filter(function(p) {
+        return p.catalogNumber.toLowerCase().includes(q);
+      });
+      render(filtered);
+    });
+
+    load();
+  </script>
+</body>
+</html>
