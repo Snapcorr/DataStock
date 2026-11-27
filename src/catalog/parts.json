@@ -2333,28 +2333,71 @@
     "quantityNote": "1 шт.",
     "status": "dossier",
     "title": "Турбокомпрессор в сборе с электронным актуатором",
-    "summary": "NOMPARTS 282312F700N · OEM 28231-2F700 · Garrett 796017-5008S · Hyundai/Kia D4HA 2.0 CRDi.",
-    "body": "Турбокомпрессор в сборе с электронным актуатором. Бренд по карточке продавца: NOMPARTS / NOM PARTS. Артикул продавца: 282312F700N.\nОсновной OEM: 28231-2F700 (тот же номер без дефисов: 282312F700). Ключевая связка Garrett: 796017-5008S, модель GTB1752VKL.\nДвигатель: Hyundai/Kia D4HA 2.0 CRDi (R-engine). Тестовые направления применимости: Santa Fe DM, ix35, Tucson, Sportage SL, Sorento. Это не сертификат применимости — перед подбором обязательна сверка VIN и номера старой турбины.\nСоседний номер 28231-2F701 не считать прямой заменой без проверки EPC/VIN. Номера 28231-2F000 и 28231-2F001 в прямые кроссы не включать.\nСтатус пакета: PARTIAL_VERIFIED. Цены в досье не анализировались. Фото в исходном ZIP были только ссылками, бинарные файлы в архив не вложены.",
+    "summary": "NOMPARTS 282312F700N · OEM 28231-2F700 · Garrett 796017-5008S / GTB1752VKL · D4HA 2.0 CRDi.",
+    "body": "Разведкарточка № 001 от 27.11.2026. NOMPARTS / NOM PARTS, артикул продавца 282312F700N, страна по карточке DVS — Южная Корея. Это выхлопной турбокомпрессор с электронным актуатором для Hyundai/Kia D4HA 2.0 CRDi / R-engine, 1995 см³, дизель. Геометрия VGT / VNT / VTG. Управление электрическое. Комплектность по карточке продавца: турбина с актуатором. Прокладки и крепёж одной карточкой NOMPARTS не подтверждены. Цены не анализировались.\nНомерная связка. Основной OEM 28231-2F700 (запись без дефисов 282312F700). Связанный OEM-вариант 28231-2F701 — отдельное исполнение, не безусловная замена 2F700. В примере PartSouq для Santa Fe DM 2.0 R Euro 5: 2F700 — АКПП 6-speed, 2WD; 2F701 — АКПП 6-speed, 4WD. Основной Garrett 796017-5008S, модель GTB1752VKL. В каталогах семейства 796017 встречаются суффиксы 0002, 0003, 0007, 0008, 5002S, 5003S, 5007S, 5008S, 9008S. Это набор обозначений семейства, не заявление, что любые два суффикса взаимозаменяемы.\nAftermarket полных и восстановленных турбин, собранный из карточек K-Motorshop, Spareto и AUTODOC: BTS T917217 и T917217BL, BE TURBO 131308, SCHLÜTTER 172-03617 и 172-03617EOL, FEBI 186923, MOTAIR 337197, BMTS 40009631, TURBO-MOT 680313, JRONE 8G17-300-N56, NRF 90010348. Внутри группы есть новые, восстановленные и обменные позиции. Состояние и монтажный комплект проверять по конкретному артикулу.\nКомпоненты, не кроссы полной турбины: актуатор 28235-2F250, тяга 28213-2F700, стопорное кольцо 28216-2F700, маслоподающая трубка 28240-2F700, масляная трубка 28246-2F700, патрубки воды 25660-2F000 и 25670-2F700. Diesel-OK для описанной конфигурации указывает актуатор на 4 контакта, выпускной фланец 3+3, вход EGR с двухболтовым фланцем, масло и воду. Это описание той карточки, не осмотр данного экземпляра NOMPARTS. Суффикс актуатора 28235-2F250C на эту позицию автоматически не переносить.\nПодтверждённая применимость. Hyundai Santa Fe III DM/DMA 2.0 CRDi D4HA — OEM-каталог, Euro 5; у BTS для отдельных строк ограничение года постройки до 2015/04, его сохранять. Kia Sorento II XM 2.0 CRDi D4HA — OEM-запись 2013 и каталоги 2009–2015, 184 л.с. Hyundai Tucson III TL/TLE 2.0 CRDi D4HA — aftermarket-каталоги, 2015–2020, 136 и 185 л.с. Kia Sportage IV QL/QLE 2.0 CRDi D4HA — aftermarket-каталоги, 2015–2022, 136 и 185 л.с. Для всех четырёх обязательны VIN, дата, привод, коробка, рынок и номер старой турбины.\nНе заявлять без сверки старого номера. Hyundai ix35 LM: aftermarket включает модель, но отдельные EPC-записи PartSouq показывают 28231-2F001, а не 2F700. Kia Sportage III SL: PartSouq и JRONE связывают D4HA Euro 5 с 28231-2F001 и Garrett 784114, это другая семья. Сам двигатель D4HA недостаточен.\nНе включать в прямые кроссы: 28231-2F000 и 28231-2F001 (Garrett 784114, GTB1752VK, BTS T916582); 28231-2F770 (VGT Low Power Euro 6); 28231-2F750 (2.2 R / D4HB); 796027-5002 (у DVS как аналог, независимого подтверждения нет); GT17-095 — картридж CHRA, не турбина в сборе. Не смешивать с D4HB 2.2 CRDi и с бензиновыми моторами.\nЗаголовок для объявления: «Турбина NOMPARTS 28231-2F700 D4HA 2.0 CRDi Hyundai Santa Fe Kia Sorento». Tucson TL и Sportage QL — в тексте, не как безусловная шапка. ix35 и Sportage III в шапку не ставить.\nФото в архиве — прямые ссылки, файлов внутри ZIP нет. Снимки GEERIN, Garrett и EXIST — сравнительные референсы других брендов, не фотография этого экземпляра NOMPARTS. Превью автомобилей в карточку не клались: это кузов, не доказательство мотора.",
     "photos": [
       {
-        "src": "https://www.dvsavto.ru/upload/iblock/e7f/01lop18bycpoawgnuuyqp04pb0w5qzzd.jpeg",
-        "alt": "NOMPARTS 282312F700N, фото карточки DVS",
-        "role": "part"
+        "src": "https://img.waimaoniu.net/2446/2446-202403250802444578.jpg?x-oss-process=image%2Fformat%2Cwebp",
+        "alt": "GEERIN GTB1752V, референс к 28231-2F700, не экземпляр NOMPARTS",
+        "role": "reference"
       },
       {
-        "src": "https://diesel-ok.ru/d/d4ha_28231-2f700_4.jpg",
-        "alt": "Референс турбины 28231-2F700, Diesel-OK",
+        "src": "https://img.waimaoniu.net/2446/2446-202403250802433185.jpg?x-oss-process=image%2Fformat%2Cwebp",
+        "alt": "GEERIN GTB1752V, второй ракурс",
+        "role": "reference"
+      },
+      {
+        "src": "https://img.waimaoniu.net/2446/2446-202403250802431960.jpg?x-oss-process=image%2Fformat%2Cwebp",
+        "alt": "GEERIN GTB1752V, третий ракурс",
+        "role": "reference"
+      },
+      {
+        "src": "https://www.fgautomocion.com/images/productos/796017X5008SX12X.jpg",
+        "alt": "Garrett 796017, восстановленная турбина FG Automoción",
+        "role": "reference"
+      },
+      {
+        "src": "https://images2.exist.ua/media/images/products/2022/02/2022-01-02_20-33-07_11437061.jpg",
+        "alt": "Garrett 796017-5008S, карточка EXIST.UA",
         "role": "reference"
       }
     ],
     "links": [
       {
-        "label": "DVS / Глобал Авто — карточка NOMPARTS",
+        "label": "DVS — NOMPARTS 282312F700N",
         "href": "https://www.dvsavto.ru/catalog/turbiny_/turbiny_i_kartridzhi_nomparts/turbokompressory_nomparts/turbina_28231_2f700_sorento_santa_fe_tucson_ix35_sportage_d4ha_c_aktuatorom_nomparts_yu_koreya/"
       },
       {
-        "label": "Diesel-OK — страница 28231-2F700",
+        "label": "Diesel-OK — D4HA 28231-2F700",
         "href": "https://diesel-ok.ru/turbina-d4ha-r2.0l-28231-2f700-santa-fe"
+      },
+      {
+        "label": "K-Motorshop — BTS T917217",
+        "href": "https://www.kmotorshop.com/en/article-detail/view/395888/turbocharger-t917217-bts-turbo-282312f700-28231-2f700-282312f701"
+      },
+      {
+        "label": "PartSouq — Santa Fe 2013, VIN KMHSU81UBDU107549",
+        "href": "https://partsouq.com/en/catalog/genuine/unit?c=Hyundai&cid=895585271&q=KMHSU81UBDU107549&uid=2065971416&vid=1554041944"
+      },
+      {
+        "label": "K-Spare — 282312F700",
+        "href": "https://k-spare.com/hyundai-kia-turbocharger-282312f700.html"
+      },
+      {
+        "label": "AUTODOC — Garrett 796017-5008S",
+        "href": "https://www.autodoc.parts/garrett/13268725"
+      },
+      {
+        "label": "Geerin — GTB1752V / 2F700",
+        "href": "https://www.geerinturbo.com/product-gtb1752v-28231-2f700-28231-2f701-796017-5008s-796017-5003s-796017-5002s-electric-turbocharger-kit-for-kia-sorento-r.html"
+      },
+      {
+        "label": "Drom — выдача OEM 282312F700",
+        "href": "https://baza.drom.ru/oem/282312F700/"
+      },
+      {
+        "label": "FarPost — выдача OEM 282312F700",
+        "href": "https://www.farpost.ru/oem/282312F700/"
       }
     ],
     "updatedAt": "2026-11-27"
