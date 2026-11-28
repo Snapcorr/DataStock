@@ -1,0 +1,9 @@
+﻿input_number,related_number,manufacturer,relationship_type,application_or_description,source_ids
+81130-60D11,81130-60D10,Toyota,predecessor,LC200 RH headlamp; preceding article,src-001;src-002
+81130-60D11,81130-60D12,Toyota,successor,LC200 RH headlamp; effective 2010-01,src-001;src-014
+81130-60D11,81130-60A90,Toyota,same-position-family-not-cross,LC100 RH LHD 05/2005–07/2006,src-006;src-008;src-010
+81130-60D11,81130-60A91,Toyota,same-position-family-not-cross,LC100 RH LHD 08/2006,src-006;src-008;src-010
+81130-60D11,81130-60A92,Toyota,same-position-family-not-cross,LC100 RH LHD from 09/2006,src-005;src-006;src-008
+81130-60D11,81130-60B00/60B01,Toyota,same-position-family-not-cross,LC100 RH RHD variant,src-008
+81130-60D11,81130-60B10/60B11,Toyota,same-position-family-not-cross,LC100 RH leveling variants; market dependent,src-005;src-008;src-009
+81130-60D11,81145-60B30/B31/B40/B41,Toyota,different_technology_variant,LC100 HID/discharge headlamp RH variants; not a direct cross,src-005;src-007

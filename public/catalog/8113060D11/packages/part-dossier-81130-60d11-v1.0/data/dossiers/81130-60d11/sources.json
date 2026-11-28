@@ -1,0 +1,197 @@
+{
+  "sources": [
+    {
+      "source_id": "src-001",
+      "title": "Toyota EPC — 81130-60D11 Unit Assy, Headlamp, RH",
+      "publisher": "Toyota EPC data mirror / AftermarketCatalog",
+      "source_type": "Toyota_EPC_record",
+      "url": "https://toyota-epc.aftermarketcatalog.com/part/27014179",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Exact description: Unit Assy, Headlamp, RH",
+        "Fitting note: HEADLAMP LEVELING DEVICE-WITH(MANUAL)",
+        "Fitment codes UZJ200, VDJ200; LHD; VX; GEN",
+        "Valid 2008-01 to 2010-01",
+        "Interchangeability sequence 81130-60D10 → 81130-60D11 → 81130-60D12"
+      ],
+      "limitations": [
+        "Secondary interface to Toyota EPC data; not the Toyota corporate public portal."
+      ]
+    },
+    {
+      "source_id": "src-002",
+      "title": "Toyota Land Cruiser 2007 UZJ200R-GNAEKQ — HEADLAMP catalogue diagram",
+      "publisher": "PartSouq / Toyota genuine catalogue data",
+      "source_type": "OEM_catalogue_interface",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "81130-60D11 is Unit Assy, Headlamp, RH",
+        "Application code UZJ200, VDJ200 LHD VX GEN, manual headlamp leveling",
+        "Production 2007-09 to 2008-01 for parent number 81130-60D10; subsequent 60D11 appears in 2008-03 onward interchange chain"
+      ]
+    },
+    {
+      "source_id": "src-003",
+      "title": "Toyota Land Cruiser UZJ200L-GMAEKW — HEADLAMP catalogue",
+      "publisher": "PartSouq / Toyota genuine catalogue data",
+      "source_type": "OEM_catalogue_interface",
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=Toyota&gid=652&q=&ssd=%24HQwdckgWVlERDhZJUkADBgIFEB8UFAIRWwgTFmVzYXV7SUlZEF5XFwgTFn4xL0sCA3gYdX51cyAyWx4TFkNREQ4WSVFJB2QWGRIRUl8PR0MSAklLbXNfYwo1DQpwRk9rchU%24&vid=0",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Land Cruiser 200 model UZJ200L-GMAEKW production 09.2007–01.2012",
+        "HEADLAMP listing includes 81130-60D11 as UNIT ASSY, HEADLAMP, RH",
+        "Distinct right-side 81130-series and left-side 81170-series groups"
+      ]
+    },
+    {
+      "source_id": "src-004",
+      "title": "Toyota Land Cruiser 100 — 2004 Headlamp Diagram",
+      "publisher": "PartSouq / Toyota genuine catalogue data",
+      "source_type": "OEM_catalogue_interface",
+      "url": "https://partsouq.com/catalogs/toyota/diagram/vin/jtehc05j004025934/c6sn5/electrical-s2i9y9/headlamp-d2ia01/plain/",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "LC100 HDJ100/UZJ100 LHD 2003-08 to 2005-05 uses right headlamp unit 81019-60041 / replacement 81019-60042 for VX; and 81019-60061 / 81019-60062 for headlamp leveling device",
+        "Headlamp assembly RH 81010-60041/60042 and 81010-60061/60062 in corresponding configurations",
+        "These are not 81130-60D11"
+      ]
+    },
+    {
+      "source_id": "src-005",
+      "title": "Toyota Land Cruiser 100 2007 FZJ100L-GCMRKV — HEADLAMP",
+      "publisher": "PartSouq / Toyota genuine catalogue data",
+      "source_type": "OEM_catalogue_interface",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2006/LAND-CRUISER-100/FZJ100L-GCMRKV/category/4/diagram/8101/illustration/813266E/vin/JTGHJ01J373010296",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "LC100 right headlamp unit 81130-60B11 for FZJ100 STD / HZJ105 LHD SOB GEN with leveling, from 2006-08",
+        "LC100 right headlamp unit 81130-60A92 for FZJ10#, HDJ100, HZJ105, UZJ100 LHD GCC/GEN from 2006-09",
+        "Left-side corresponding units 81170-60B01 and 81170-60A82"
+      ]
+    },
+    {
+      "source_id": "src-006",
+      "title": "Toyota Land Cruiser 100 — 2007 HDJ100L-GNAEZ headlamp diagram",
+      "publisher": "Toyodiy",
+      "source_type": "Toyota_EPC_mirror",
+      "url": "https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "LC100 HDJ100L-GNAEZ VX GEN LHD 1HDFTE; RH unit 81130-60A90 05/2005–07/2006, 81130-60A91 08/2006, 81130-60A92 from 09/2006",
+        "Confirms LC100 2006 facelift RH unit is 60A92 family, not 60D11"
+      ]
+    },
+    {
+      "source_id": "src-007",
+      "title": "Toyota Land Cruiser 100 2007 FZJ100L-GNMNKV headlamp diagram",
+      "publisher": "Toyodiy",
+      "source_type": "Toyota_EPC_mirror",
+      "url": "https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_FZJ100L-GNMNKV_8101.html",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "LC100 RH halogen unit 81130-60A90/A91/A92 by production date",
+        "HID variants listed separately as 81145-60B30/B31/B40/B41"
+      ],
+      "limitations": [
+        "Market and trim dependent."
+      ]
+    },
+    {
+      "source_id": "src-008",
+      "title": "Toyota Land Cruiser 100 2007 Headlamp catalogue — ToyotaEPC",
+      "publisher": "ToyotaEPC catalogue interface",
+      "source_type": "OEM_catalogue_interface",
+      "url": "https://toyotaepc.com/toyota/land-cruiser/EU/headlamp?model_dir=791550",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "LC100 RHD RH headlamp family 81130-60B00 / 60B01; leveling 60B10 / 60B11",
+        "LC100 LHD family 81130-60A90 / 60A91 / 60A92",
+        "Explicitly distinguishes RHD/LHD variants and replacement dates"
+      ]
+    },
+    {
+      "source_id": "src-009",
+      "title": "Toyota Land Cruiser 100 2006 aftermarket headlamp catalogue",
+      "publisher": "FPI Auto Parts",
+      "source_type": "aftermarket_catalogue",
+      "url": "https://download.fpiautoparts.com/fpi_update/catalog-model/TOYOTA/TOYOTA%20LAND%20CRUISER%202006.pdf",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "LC100 2006–2008 RH headlamp aftermarket application references 81130-60A92",
+        "LC100 HID headlamp references are separate; catalogue also lists 81130-60B family variants"
+      ],
+      "limitations": [
+        "Aftermarket catalogue summary; not a primary fitment authority."
+      ]
+    },
+    {
+      "source_id": "src-010",
+      "title": "Toyota Land Cruiser 100 2005 headlamp diagram",
+      "publisher": "PartSouq / Toyota genuine catalogue data",
+      "source_type": "OEM_catalogue_interface",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2005/LAND-CRUISER-100/FZJ100L-GNPNKV/category/4/diagram/8101/illustration/813266E/vin/JTEHJ09JX65129138",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "LC100 RH 81130-60A91 for 2005–2006 LHD GEN/GCC applications; alternative HID and RHD variants exist separately"
+      ]
+    },
+    {
+      "source_id": "src-011",
+      "title": "Toyota Land Cruiser 100 1998–2007 EPC headlamp family",
+      "publisher": "PartSouq / Toyota genuine catalogue data",
+      "source_type": "OEM_catalogue_interface",
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=TOYOTA00&gid=686&q=JT111TJA008000881&ssd=%24%2AKwHM-OnitaunnJnSvpH4wpSAoKe5yMfKy9n2xY2LuK-7t7G56-z8urq2ra2rqrPp7suhj4uPvrWsy5aY4bS-yMnGz8jKn5GEgImRnb6E2pPTi4_cqbG33NPak9SLj9y1rMjPzqyw5pmFxs_IycbHydiLi9ad3cLbycbJz5KZl9LdlZrcxdqy4-OEzs-01Lmxtb_9_pfS3Z6Qmt3Cy9oAAAAAp3hPvA%3D%3D%24&vid=0",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "LC100 1998–2007 catalogue uses 81010/81050 and 81019/81059 families; separate configuration variants",
+        "No 81130-60D11 listed in the LC100 headlamp group."
+      ]
+    },
+    {
+      "source_id": "src-012",
+      "title": "Toyota Land Cruiser 2007 81-01 Headlamp — Toyota EPC reference",
+      "publisher": "Toyodiy",
+      "source_type": "Toyota_EPC_mirror",
+      "url": "https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Model code HDJ100L-GNAEZ identifies LC100, not 200",
+        "RH part numbers listed as 81130-60A90/A91/A92 depending production date"
+      ]
+    },
+    {
+      "source_id": "src-013",
+      "title": "Toyota Land Cruiser 2007 UZJ200R-GNAEKQ headlamp catalogue diagram",
+      "publisher": "PartSouq / Toyota genuine catalogue data",
+      "source_type": "OEM_catalogue_interface",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Land Cruiser 200 series model codes UZJ200/VDJ200, right headlamp 81130-60D11 for LHD VX GEN manual leveling variant; original predecessor 81130-60D10"
+      ]
+    },
+    {
+      "source_id": "src-014",
+      "title": "Toyota Land Cruiser 200 — 81130-60D12 supersession",
+      "publisher": "Toyota EPC data mirror / AftermarketCatalog",
+      "source_type": "Toyota_EPC_record",
+      "url": "https://toyota-epc.aftermarketcatalog.com/part/27014188",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "81130-60D12 succeeds 81130-60D11 effective 2010-01; same LHD VX GEN manual-leveling context"
+      ]
+    },
+    {
+      "source_id": "src-015",
+      "title": "Toyota Land Cruiser 200 headlamp listing",
+      "publisher": "PartSouq",
+      "source_type": "OEM_catalogue_interface",
+      "url": "https://partsouq.com/en/catalog/genuine/diagram?c=TOYOTA00&number=8113060D12&ssd=%24%2AKwEjFwYdPHdlengiL0IsE3tvT0hWJyglJDYZKmJkV1lUXWlKODUsUSgmJyIgISUMd2hvZn5yUWs1fDxkYDNAVkRQXTU5aiU5Myo1ISghJCN4ZHYzfXQ0KzJBUQJ0aiFcOlFfRFJPamp4d3lzNCsiJTlqMDkzKjUiISVANzUAAAAAddi5rQ%3D%3D%24&vid=0",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Catalog group identifies 81130-60D11/60D12 as RH headlamp assemblies for UZJ200/VDJ200 LHD VX GEN manual leveling"
+      ]
+    }
+  ]
+}

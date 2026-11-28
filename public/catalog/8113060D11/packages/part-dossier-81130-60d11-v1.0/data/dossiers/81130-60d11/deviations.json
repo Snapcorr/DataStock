@@ -1,0 +1,34 @@
+{
+  "deviations": [
+    {
+      "id": "dev-001",
+      "type": "critical_input_mismatch",
+      "detail": "User description says Land Cruiser 100; Toyota EPC evidence points to Land Cruiser 200.",
+      "status": "open"
+    },
+    {
+      "id": "dev-002",
+      "type": "research_incomplete",
+      "detail": "RU Community Frequency not completed.",
+      "status": "open"
+    },
+    {
+      "id": "dev-003",
+      "type": "search_volume_not_tested",
+      "detail": "No numeric Wordstat / Google Keyword Planner metrics obtained.",
+      "status": "open"
+    },
+    {
+      "id": "dev-004",
+      "type": "image_missing",
+      "detail": "No exact article image verified and saved locally.",
+      "status": "open"
+    },
+    {
+      "id": "dev-005",
+      "type": "technical_spec_incomplete",
+      "detail": "Lamp technology, bulb details, connector, pinout, homologation and levelling motor completeness not established.",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "claims": [
+    {
+      "claim_id": "claim-001",
+      "claim": "81130-60D11 is Toyota Unit Assy Headlamp RH",
+      "source_ids": [
+        "src-001",
+        "src-002",
+        "src-003"
+      ],
+      "destination": "data.json#/identity"
+    },
+    {
+      "claim_id": "claim-002",
+      "claim": "81130-60D11 application is LC200 UZJ200/VDJ200 LHD VX GEN manual leveling, not LC100",
+      "source_ids": [
+        "src-001",
+        "src-002",
+        "src-003",
+        "src-013"
+      ],
+      "destination": "data.json#/applications/0"
+    },
+    {
+      "claim_id": "claim-003",
+      "claim": "LC100 RH headlamp uses different 60A/60B and earlier 810xx number families",
+      "source_ids": [
+        "src-004",
+        "src-005",
+        "src-006",
+        "src-008",
+        "src-011"
+      ],
+      "destination": "compendium.md#3"
+    }
+  ]
+}

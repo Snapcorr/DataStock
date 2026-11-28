@@ -1,0 +1,2 @@
+﻿application_id,make,model,generation,platform_codes,years,steering,market,trim,position,notes,status,source_ids
+app-001,Toyota,Land Cruiser,200,UZJ200;VDJ200;GRJ200 family as listed,2008-01–2010-01,LHD,GEN,VX,Front RH,Manual headlamp leveling device; exact VIN check required,SUPPORTED,src-001;src-002;src-003;src-013

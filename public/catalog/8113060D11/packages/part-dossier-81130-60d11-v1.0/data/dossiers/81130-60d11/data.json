@@ -1,0 +1,164 @@
+{
+  "identity": {
+    "catalog_number_original": "81130-60D11",
+    "catalog_number_slug": "81130-60d11",
+    "brand": "Toyota",
+    "operator_supplied_name": "Блок-фара правая (RH, Land Cruiser 100)",
+    "catalogue_name": "UNIT ASSY, HEADLAMP, RH",
+    "part_type": "headlamp_assembly",
+    "position": "front_right",
+    "generation_conflict": true
+  },
+  "technical": {
+    "confirmed": [
+      "RH",
+      "Unit Assy, Headlamp",
+      "manual headlamp leveling device fitting note"
+    ],
+    "not_confirmed": [
+      "bulb type / light source",
+      "beam pattern and homologation",
+      "connector and pinout",
+      "whether leveling motor is included in assembly",
+      "aftermarket cross references"
+    ]
+  },
+  "applications": [
+    {
+      "application_id": "app-001",
+      "make": "Toyota",
+      "model": "Land Cruiser 200",
+      "generation": "200",
+      "platform_codes": [
+        "UZJ200",
+        "VDJ200",
+        "GRJ200 family as listed"
+      ],
+      "body_style": "SUV",
+      "years": "2008-01–2010-01 (specific catalogue record)",
+      "market": "GEN",
+      "steering": "LHD",
+      "trim": "VX",
+      "headlamp_leveling": "manual leveling device included",
+      "position": "front right (RH)",
+      "part_role": "Unit Assy, Headlamp",
+      "fitment_status": "supported_by_Toyota_EPC_interface_and_catalogue_mirrors",
+      "source_ids": [
+        "src-001",
+        "src-002",
+        "src-003",
+        "src-013"
+      ]
+    }
+  ],
+  "numbers": {
+    "predecessor": [
+      {
+        "number": "81130-60D10",
+        "source_ids": [
+          "src-001",
+          "src-002"
+        ]
+      }
+    ],
+    "successor": [
+      {
+        "number": "81130-60D12",
+        "effective": "2010-01",
+        "source_ids": [
+          "src-001",
+          "src-014"
+        ]
+      }
+    ],
+    "lc100_related_families": [
+      {
+        "number": "81130-60A90/A91/A92",
+        "relationship": "different_LC100_application_family_not_cross",
+        "source_ids": [
+          "src-005",
+          "src-006",
+          "src-008"
+        ]
+      },
+      {
+        "number": "81130-60B00/B01/B10/B11",
+        "relationship": "different_LC100_RHD_or_leveling_family_not_cross",
+        "source_ids": [
+          "src-005",
+          "src-008",
+          "src-009"
+        ]
+      },
+      {
+        "number": "81145-60B30/B31/B40/B41",
+        "relationship": "LC100_HID_variant_not_direct_cross",
+        "source_ids": [
+          "src-005",
+          "src-007"
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "conflict_id": "conflict-001",
+      "topic": "Input vehicle generation mismatch",
+      "status": "critical_open",
+      "detail": "Operator-supplied vehicle Land Cruiser 100 conflicts with Toyota catalogue evidence: 81130-60D11 is assigned to Land Cruiser 200 UZJ200/VDJ200, LHD VX GEN, manual leveling, production 2008-01 to 2010-01. Land Cruiser 100 uses different RH headlamp number families, chiefly 81130-60Axx / 60Bxx depending market, steering, trim and production date.",
+      "source_ids": [
+        "src-001",
+        "src-003",
+        "src-004",
+        "src-005",
+        "src-006",
+        "src-008",
+        "src-011",
+        "src-013"
+      ]
+    }
+  ],
+  "seo": {
+    "status": "provisional_only",
+    "candidate_terms": [
+      "81130-60D11",
+      "Toyota Land Cruiser 200 правая фара",
+      "блок-фара правая LC200 UZJ200",
+      "фара VDJ200 с ручным корректором"
+    ],
+    "search_volume": null
+  },
+  "assets": [
+    {
+      "asset_id": "img-001",
+      "status": "not_found",
+      "local_path": null
+    }
+  ],
+  "source_ids": [
+    "src-001",
+    "src-002",
+    "src-003",
+    "src-004",
+    "src-005",
+    "src-006",
+    "src-007",
+    "src-008",
+    "src-009",
+    "src-010",
+    "src-011",
+    "src-012",
+    "src-013",
+    "src-014",
+    "src-015"
+  ],
+  "metadata": {
+    "dossier_id": "b783a6eb-9c47-444e-a19c-9236b7799303",
+    "dossier_version": "1.0-draft",
+    "generated_at": "2026-11-28T23:15:38Z",
+    "research_status": "incomplete",
+    "operator_approval": "pending_conflict_resolution",
+    "package_status": "draft",
+    "schema_version": "1.0"
+  }
+}

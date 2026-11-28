@@ -6465,13 +6465,581 @@
     "catalogNumber": "81130-60D11",
     "quantity": 1,
     "quantityNote": "1 шт.",
-    "status": "skeleton",
-    "title": "",
-    "summary": "",
-    "body": "",
+    "status": "dossier",
+    "title": "Блок-фара правая (RH, Land Cruiser 100)",
+    "summary": "UNIT ASSY, HEADLAMP, RH",
+    "body": "# PART-DOSSIER — Toyota 81130-60D11\n\n**Исходный артикул:** `81130-60D11`  \n**Производитель:** Toyota  \n**Исходное описание оператора:** «Блок-фара правая (RH, Land Cruiser 100)»  \n**Каталожное наименование:** `UNIT ASSY, HEADLAMP, RH`  \n**Статус исследования:** `incomplete`  \n**Статус упаковки:** `draft`\n\n## 1. Критическое резюме\n\nОбнаружено существенное несоответствие исходной привязки автомобиля.\n\n**Toyota 81130-60D11 не подтверждается как блок-фара Land Cruiser 100.** Доступные записи Toyota EPC относят этот номер к **Land Cruiser 200 (UZJ200 / VDJ200)**, правой блок-фаре, для конфигурации LHD / VX / GEN с ручным корректором (manual headlamp leveling), ориентировочно 01.2008–01.2010. [src-001, src-002, src-003, src-013]\n\nДля Land Cruiser 100 (HDJ100 / UZJ100 / FZJ100 / HZJ105) каталоги показывают другую номенклатуру правой блок-фары: семейства `81130-60Axx` и `81130-60Bxx`, а также отдельные HID-варианты `81145-60Bxx`. [src-004–src-012]\n\nПоэтому нельзя формировать применимость `81130-60D11 → Land Cruiser 100`. Исходное описание сохранено как входная запись, а конфликт вынесен в отдельный раздел.\n\n## 2. Идентификация 81130-60D11\n\n| Поле | Установленное значение |\n|---|---|\n| Марка | Toyota |\n| Артикул | `81130-60D11` |\n| Каталожное имя | Unit Assy, Headlamp, RH |\n| Позиция | Передняя правая блок-фара |\n| Семейство автомобиля | Land Cruiser 200 |\n| Коды | UZJ200 / VDJ200 (каталожная запись также включает GRJ200 family) |\n| Рынок | GEN (general countries) |\n| Руль | LHD |\n| Комплектация | VX |\n| Корректор | Manual headlamp leveling device |\n| Период конкретной записи | 2008-01–2010-01 |\n| Предшественник | `81130-60D10` |\n| Следующий номер | `81130-60D12` с 2010-01 |\n\nТочное наименование и fitting note указаны в EPC-записи. [src-001] PartSouq также показывает этот номер в группе HEADLAMP Land Cruiser UZJ200. [src-002, src-003]\n\n## 3. Контрольное сравнение с Land Cruiser 100\n\n### 3.1. LC100, ранние и средние годы\n\nДля LC100 каталог 1998–2005 использует номера семейства `81010-xxxxx` для HEADLAMP ASSY и `81019-xxxxx` для UNIT ASSY, включая правую сторону. Например, каталог LC100 2004 года показывает `81019-60041/60042` и `81019-60061/60062` для разных вариантов. [src-004, src-011]\n\n### 3.2. LC100, поздние годы / рестайлинг\n\nДля LC100 2005–2007 встречаются:\n- `81130-60A90`, `81130-60A91`, `81130-60A92` — правая блок-фара для соответствующих дат производства и конфигураций LHD;\n- `81130-60B00`, `81130-60B01` — отдельные RHD-варианты;\n- `81130-60B10`, `81130-60B11` — вариант с корректором / отдельными спецификациями;\n- `81145-60B30`, `81145-60B31`, `81145-60B40`, `81145-60B41` — отдельные HID/discharge исполнения.\n\nКонкретная применимость зависит от VIN, рынка, LHD/RHD, комплектации, типа фары и наличия корректора. [src-005–src-010]\n\n## 4. Матрица номеров\n\n| Номер | Семейство | Значение / связь |\n|---|---|---|\n| `81130-60D10` | LC200 | Предшествующий номер для 60D11 |\n| `81130-60D11` | LC200 | Исходная позиция; RH, LHD VX GEN, manual leveling |\n| `81130-60D12` | LC200 | Следующий номер с 2010-01 |\n| `81130-60A90` | LC100 | RH, LHD; 05.2005–07.2006 |\n| `81130-60A91` | LC100 | RH, LHD; 08.2006 |\n| `81130-60A92` | LC100 | RH, LHD; с 09.2006 по каталожной записи |\n| `81130-60B00` | LC100 | RH, RHD вариант |\n| `81130-60B01` | LC100 | RH, RHD, поздний вариант |\n| `81130-60B10` | LC100 | RH, вариант с корректором |\n| `81130-60B11` | LC100 | RH, вариант с корректором / отдельные исполнения |\n| `81145-60B30/B31/B40/B41` | LC100 | Отдельные HID/discharge варианты; не объединять с обычной фарой |\n\nНомера в таблице — связанные семейства для разграничения, а не подтверждённые взаимозаменяемые аналоги. [src-001, src-004–src-010, src-013, src-014]\n\n## 5. Технические параметры и ограничения\n\nНа данном этапе подтверждены только:\n- тип изделия — блок-фара в сборе;\n- сторона — правая (RH);\n- ручной корректор указан как fitting note;\n- точная конфигурация — LC200, LHD, VX, GEN, а не LC100.\n\nНе подтверждены в достаточной детализации:\n- тип источника света и цоколи для каждого варианта;\n- наличие/тип электрокорректора в комплекте как отдельного компонента;\n- маркировка светораспределения и допуск для конкретной страны;\n- разъём, распиновка, форма корпуса и комплектность;\n- aftermarket cross references.\n\nЭти сведения не переносятся с соседних номеров.\n\n## 6. Визуальные материалы\n\nЛокальная фотография именно 81130-60D11 в этом проходе не получена. До получения подтверждённого изображения корпуса и маркировки нельзя использовать фотографию похожей фары LC100 или LC200 как точное изображение позиции. Реестр визуального поиска остаётся открытым.\n\n## 7. Русскоязычная представленность и SEO\n\nПока нельзя формировать коммерческое SEO-ядро под Land Cruiser 100: исходный номер, вероятно, относится к другому поколению. После подтверждения правильного объекта можно отдельно исследовать русскоязычные названия и обсуждения:\n- блок-фара правая Land Cruiser 200;\n- фара правая LC200 UZJ200;\n- фара Toyota Land Cruiser 200 VDJ200;\n- блок-фара 81130-60D11;\n- правая фара с ручным корректором.\n\nЭти сочетания являются поисковыми гипотезами, а не измеренной частотностью. RU Community Frequency и Wordstat/Google Keyword Planner не завершены.\n\n## 8. Вывод и необходимое разрешение конфликта\n\nТекущая доказательная база говорит о следующем:\n\n1. `81130-60D11` — правая блок-фара Toyota Land Cruiser 200, а не Land Cruiser 100.\n2. Применимость — UZJ200/VDJ200, LHD, VX, GEN, manual leveling, запись 2008–2010.\n3. Для Land Cruiser 100 применяются другие каталожные семейства; точный номер зависит от VIN, рынка, руля, комплектации и исполнения фары.\n4. Не присваивать этому номеру кроссы LC100 и не создавать смешанную карточку.\n\n**Открытый вопрос для оператора:** в исходной строке ошибочно указано поколение (100 вместо 200), либо ошибочен каталожный номер? Для окончательного закрытия нужен один из двух идентификаторов: VIN/модельный код автомобиля либо фото наклейки/маркировки на корпусе фары.\n\n**Статус:** `incomplete` — номер идентифицирован, но исходная привязка конфликтует с EPC. Исследование пользовательского спроса, фото и полной спецификации не завершено.\n",
     "photos": [],
-    "links": [],
-    "updatedAt": "2026-11-27"
+    "links": [
+      {
+        "label": "Toyota EPC — 81130-60D11 Unit Assy, Headlamp, RH",
+        "href": "https://toyota-epc.aftermarketcatalog.com/part/27014179"
+      },
+      {
+        "label": "Toyota Land Cruiser 2007 UZJ200R-GNAEKQ — HEADLAMP catalogue diagram",
+        "href": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E"
+      },
+      {
+        "label": "Toyota Land Cruiser UZJ200L-GMAEKW — HEADLAMP catalogue",
+        "href": "https://partsouq.com/en/catalog/genuine/parts?c=Toyota&gid=652&q=&ssd=%24HQwdckgWVlERDhZJUkADBgIFEB8UFAIRWwgTFmVzYXV7SUlZEF5XFwgTFn4xL0sCA3gYdX51cyAyWx4TFkNREQ4WSVFJB2QWGRIRUl8PR0MSAklLbXNfYwo1DQpwRk9rchU%24&vid=0"
+      },
+      {
+        "label": "Toyota Land Cruiser 100 — 2004 Headlamp Diagram",
+        "href": "https://partsouq.com/catalogs/toyota/diagram/vin/jtehc05j004025934/c6sn5/electrical-s2i9y9/headlamp-d2ia01/plain/"
+      },
+      {
+        "label": "Toyota Land Cruiser 100 2007 FZJ100L-GCMRKV — HEADLAMP",
+        "href": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2006/LAND-CRUISER-100/FZJ100L-GCMRKV/category/4/diagram/8101/illustration/813266E/vin/JTGHJ01J373010296"
+      },
+      {
+        "label": "Toyota Land Cruiser 100 — 2007 HDJ100L-GNAEZ headlamp diagram",
+        "href": "https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html"
+      },
+      {
+        "label": "Toyota Land Cruiser 100 2007 FZJ100L-GNMNKV headlamp diagram",
+        "href": "https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_FZJ100L-GNMNKV_8101.html"
+      },
+      {
+        "label": "Toyota Land Cruiser 100 2007 Headlamp catalogue — ToyotaEPC",
+        "href": "https://toyotaepc.com/toyota/land-cruiser/EU/headlamp?model_dir=791550"
+      },
+      {
+        "label": "Toyota Land Cruiser 100 2006 aftermarket headlamp catalogue",
+        "href": "https://download.fpiautoparts.com/fpi_update/catalog-model/TOYOTA/TOYOTA%20LAND%20CRUISER%202006.pdf"
+      },
+      {
+        "label": "Toyota Land Cruiser 100 2005 headlamp diagram",
+        "href": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2005/LAND-CRUISER-100/FZJ100L-GNPNKV/category/4/diagram/8101/illustration/813266E/vin/JTEHJ09JX65129138"
+      },
+      {
+        "label": "Toyota Land Cruiser 100 1998–2007 EPC headlamp family",
+        "href": "https://partsouq.com/en/catalog/genuine/parts?c=TOYOTA00&gid=686&q=JT111TJA008000881&ssd=%24%2AKwHM-OnitaunnJnSvpH4wpSAoKe5yMfKy9n2xY2LuK-7t7G56-z8urq2ra2rqrPp7suhj4uPvrWsy5aY4bS-yMnGz8jKn5GEgImRnb6E2pPTi4_cqbG33NPak9SLj9y1rMjPzqyw5pmFxs_IycbHydiLi9ad3cLbycbJz5KZl9LdlZrcxdqy4-OEzs-01Lmxtb_9_pfS3Z6Qmt3Cy9oAAAAAp3hPvA%3D%3D%24&vid=0"
+      },
+      {
+        "label": "Toyota Land Cruiser 2007 81-01 Headlamp — Toyota EPC reference",
+        "href": "https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html"
+      },
+      {
+        "label": "Toyota Land Cruiser 2007 UZJ200R-GNAEKQ headlamp catalogue diagram",
+        "href": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E"
+      },
+      {
+        "label": "Toyota Land Cruiser 200 — 81130-60D12 supersession",
+        "href": "https://toyota-epc.aftermarketcatalog.com/part/27014188"
+      },
+      {
+        "label": "Toyota Land Cruiser 200 headlamp listing",
+        "href": "https://partsouq.com/en/catalog/genuine/diagram?c=TOYOTA00&number=8113060D12&ssd=%24%2AKwEjFwYdPHdlengiL0IsE3tvT0hWJyglJDYZKmJkV1lUXWlKODUsUSgmJyIgISUMd2hvZn5yUWs1fDxkYDNAVkRQXTU5aiU5Myo1ISghJCN4ZHYzfXQ0KzJBUQJ0aiFcOlFfRFJPamp4d3lzNCsiJTlqMDkzKjUiISVANzUAAAAAddi5rQ%3D%3D%24&vid=0"
+      }
+    ],
+    "updatedAt": "2026-11-28",
+    "payload": {
+      "package": "part-dossier-81130-60d11-v1.0",
+      "data": {
+        "identity": {
+          "catalog_number_original": "81130-60D11",
+          "catalog_number_slug": "81130-60d11",
+          "brand": "Toyota",
+          "operator_supplied_name": "Блок-фара правая (RH, Land Cruiser 100)",
+          "catalogue_name": "UNIT ASSY, HEADLAMP, RH",
+          "part_type": "headlamp_assembly",
+          "position": "front_right",
+          "generation_conflict": true
+        },
+        "technical": {
+          "confirmed": [
+            "RH",
+            "Unit Assy, Headlamp",
+            "manual headlamp leveling device fitting note"
+          ],
+          "not_confirmed": [
+            "bulb type / light source",
+            "beam pattern and homologation",
+            "connector and pinout",
+            "whether leveling motor is included in assembly",
+            "aftermarket cross references"
+          ]
+        },
+        "applications": [
+          {
+            "application_id": "app-001",
+            "make": "Toyota",
+            "model": "Land Cruiser 200",
+            "generation": "200",
+            "platform_codes": [
+              "UZJ200",
+              "VDJ200",
+              "GRJ200 family as listed"
+            ],
+            "body_style": "SUV",
+            "years": "2008-01–2010-01 (specific catalogue record)",
+            "market": "GEN",
+            "steering": "LHD",
+            "trim": "VX",
+            "headlamp_leveling": "manual leveling device included",
+            "position": "front right (RH)",
+            "part_role": "Unit Assy, Headlamp",
+            "fitment_status": "supported_by_Toyota_EPC_interface_and_catalogue_mirrors",
+            "source_ids": [
+              "src-001",
+              "src-002",
+              "src-003",
+              "src-013"
+            ]
+          }
+        ],
+        "numbers": {
+          "predecessor": [
+            {
+              "number": "81130-60D10",
+              "source_ids": [
+                "src-001",
+                "src-002"
+              ]
+            }
+          ],
+          "successor": [
+            {
+              "number": "81130-60D12",
+              "effective": "2010-01",
+              "source_ids": [
+                "src-001",
+                "src-014"
+              ]
+            }
+          ],
+          "lc100_related_families": [
+            {
+              "number": "81130-60A90/A91/A92",
+              "relationship": "different_LC100_application_family_not_cross",
+              "source_ids": [
+                "src-005",
+                "src-006",
+                "src-008"
+              ]
+            },
+            {
+              "number": "81130-60B00/B01/B10/B11",
+              "relationship": "different_LC100_RHD_or_leveling_family_not_cross",
+              "source_ids": [
+                "src-005",
+                "src-008",
+                "src-009"
+              ]
+            },
+            {
+              "number": "81145-60B30/B31/B40/B41",
+              "relationship": "LC100_HID_variant_not_direct_cross",
+              "source_ids": [
+                "src-005",
+                "src-007"
+              ]
+            }
+          ]
+        },
+        "conflicts": [
+          {
+            "conflict_id": "conflict-001",
+            "topic": "Input vehicle generation mismatch",
+            "status": "critical_open",
+            "detail": "Operator-supplied vehicle Land Cruiser 100 conflicts with Toyota catalogue evidence: 81130-60D11 is assigned to Land Cruiser 200 UZJ200/VDJ200, LHD VX GEN, manual leveling, production 2008-01 to 2010-01. Land Cruiser 100 uses different RH headlamp number families, chiefly 81130-60Axx / 60Bxx depending market, steering, trim and production date.",
+            "source_ids": [
+              "src-001",
+              "src-003",
+              "src-004",
+              "src-005",
+              "src-006",
+              "src-008",
+              "src-011",
+              "src-013"
+            ]
+          }
+        ],
+        "seo": {
+          "status": "provisional_only",
+          "candidate_terms": [
+            "81130-60D11",
+            "Toyota Land Cruiser 200 правая фара",
+            "блок-фара правая LC200 UZJ200",
+            "фара VDJ200 с ручным корректором"
+          ],
+          "search_volume": null
+        },
+        "assets": [
+          {
+            "asset_id": "img-001",
+            "status": "not_found",
+            "local_path": null
+          }
+        ],
+        "source_ids": [
+          "src-001",
+          "src-002",
+          "src-003",
+          "src-004",
+          "src-005",
+          "src-006",
+          "src-007",
+          "src-008",
+          "src-009",
+          "src-010",
+          "src-011",
+          "src-012",
+          "src-013",
+          "src-014",
+          "src-015"
+        ],
+        "metadata": {
+          "dossier_id": "b783a6eb-9c47-444e-a19c-9236b7799303",
+          "dossier_version": "1.0-draft",
+          "generated_at": "2026-11-28T23:15:38Z",
+          "research_status": "incomplete",
+          "operator_approval": "pending_conflict_resolution",
+          "package_status": "draft",
+          "schema_version": "1.0"
+        }
+      },
+      "sources": {
+        "sources": [
+          {
+            "source_id": "src-001",
+            "title": "Toyota EPC — 81130-60D11 Unit Assy, Headlamp, RH",
+            "publisher": "Toyota EPC data mirror / AftermarketCatalog",
+            "source_type": "Toyota_EPC_record",
+            "url": "https://toyota-epc.aftermarketcatalog.com/part/27014179",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "Exact description: Unit Assy, Headlamp, RH",
+              "Fitting note: HEADLAMP LEVELING DEVICE-WITH(MANUAL)",
+              "Fitment codes UZJ200, VDJ200; LHD; VX; GEN",
+              "Valid 2008-01 to 2010-01",
+              "Interchangeability sequence 81130-60D10 → 81130-60D11 → 81130-60D12"
+            ],
+            "limitations": [
+              "Secondary interface to Toyota EPC data; not the Toyota corporate public portal."
+            ]
+          },
+          {
+            "source_id": "src-002",
+            "title": "Toyota Land Cruiser 2007 UZJ200R-GNAEKQ — HEADLAMP catalogue diagram",
+            "publisher": "PartSouq / Toyota genuine catalogue data",
+            "source_type": "OEM_catalogue_interface",
+            "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "81130-60D11 is Unit Assy, Headlamp, RH",
+              "Application code UZJ200, VDJ200 LHD VX GEN, manual headlamp leveling",
+              "Production 2007-09 to 2008-01 for parent number 81130-60D10; subsequent 60D11 appears in 2008-03 onward interchange chain"
+            ]
+          },
+          {
+            "source_id": "src-003",
+            "title": "Toyota Land Cruiser UZJ200L-GMAEKW — HEADLAMP catalogue",
+            "publisher": "PartSouq / Toyota genuine catalogue data",
+            "source_type": "OEM_catalogue_interface",
+            "url": "https://partsouq.com/en/catalog/genuine/parts?c=Toyota&gid=652&q=&ssd=%24HQwdckgWVlERDhZJUkADBgIFEB8UFAIRWwgTFmVzYXV7SUlZEF5XFwgTFn4xL0sCA3gYdX51cyAyWx4TFkNREQ4WSVFJB2QWGRIRUl8PR0MSAklLbXNfYwo1DQpwRk9rchU%24&vid=0",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "Land Cruiser 200 model UZJ200L-GMAEKW production 09.2007–01.2012",
+              "HEADLAMP listing includes 81130-60D11 as UNIT ASSY, HEADLAMP, RH",
+              "Distinct right-side 81130-series and left-side 81170-series groups"
+            ]
+          },
+          {
+            "source_id": "src-004",
+            "title": "Toyota Land Cruiser 100 — 2004 Headlamp Diagram",
+            "publisher": "PartSouq / Toyota genuine catalogue data",
+            "source_type": "OEM_catalogue_interface",
+            "url": "https://partsouq.com/catalogs/toyota/diagram/vin/jtehc05j004025934/c6sn5/electrical-s2i9y9/headlamp-d2ia01/plain/",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "LC100 HDJ100/UZJ100 LHD 2003-08 to 2005-05 uses right headlamp unit 81019-60041 / replacement 81019-60042 for VX; and 81019-60061 / 81019-60062 for headlamp leveling device",
+              "Headlamp assembly RH 81010-60041/60042 and 81010-60061/60062 in corresponding configurations",
+              "These are not 81130-60D11"
+            ]
+          },
+          {
+            "source_id": "src-005",
+            "title": "Toyota Land Cruiser 100 2007 FZJ100L-GCMRKV — HEADLAMP",
+            "publisher": "PartSouq / Toyota genuine catalogue data",
+            "source_type": "OEM_catalogue_interface",
+            "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2006/LAND-CRUISER-100/FZJ100L-GCMRKV/category/4/diagram/8101/illustration/813266E/vin/JTGHJ01J373010296",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "LC100 right headlamp unit 81130-60B11 for FZJ100 STD / HZJ105 LHD SOB GEN with leveling, from 2006-08",
+              "LC100 right headlamp unit 81130-60A92 for FZJ10#, HDJ100, HZJ105, UZJ100 LHD GCC/GEN from 2006-09",
+              "Left-side corresponding units 81170-60B01 and 81170-60A82"
+            ]
+          },
+          {
+            "source_id": "src-006",
+            "title": "Toyota Land Cruiser 100 — 2007 HDJ100L-GNAEZ headlamp diagram",
+            "publisher": "Toyodiy",
+            "source_type": "Toyota_EPC_mirror",
+            "url": "https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "LC100 HDJ100L-GNAEZ VX GEN LHD 1HDFTE; RH unit 81130-60A90 05/2005–07/2006, 81130-60A91 08/2006, 81130-60A92 from 09/2006",
+              "Confirms LC100 2006 facelift RH unit is 60A92 family, not 60D11"
+            ]
+          },
+          {
+            "source_id": "src-007",
+            "title": "Toyota Land Cruiser 100 2007 FZJ100L-GNMNKV headlamp diagram",
+            "publisher": "Toyodiy",
+            "source_type": "Toyota_EPC_mirror",
+            "url": "https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_FZJ100L-GNMNKV_8101.html",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "LC100 RH halogen unit 81130-60A90/A91/A92 by production date",
+              "HID variants listed separately as 81145-60B30/B31/B40/B41"
+            ],
+            "limitations": [
+              "Market and trim dependent."
+            ]
+          },
+          {
+            "source_id": "src-008",
+            "title": "Toyota Land Cruiser 100 2007 Headlamp catalogue — ToyotaEPC",
+            "publisher": "ToyotaEPC catalogue interface",
+            "source_type": "OEM_catalogue_interface",
+            "url": "https://toyotaepc.com/toyota/land-cruiser/EU/headlamp?model_dir=791550",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "LC100 RHD RH headlamp family 81130-60B00 / 60B01; leveling 60B10 / 60B11",
+              "LC100 LHD family 81130-60A90 / 60A91 / 60A92",
+              "Explicitly distinguishes RHD/LHD variants and replacement dates"
+            ]
+          },
+          {
+            "source_id": "src-009",
+            "title": "Toyota Land Cruiser 100 2006 aftermarket headlamp catalogue",
+            "publisher": "FPI Auto Parts",
+            "source_type": "aftermarket_catalogue",
+            "url": "https://download.fpiautoparts.com/fpi_update/catalog-model/TOYOTA/TOYOTA%20LAND%20CRUISER%202006.pdf",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "LC100 2006–2008 RH headlamp aftermarket application references 81130-60A92",
+              "LC100 HID headlamp references are separate; catalogue also lists 81130-60B family variants"
+            ],
+            "limitations": [
+              "Aftermarket catalogue summary; not a primary fitment authority."
+            ]
+          },
+          {
+            "source_id": "src-010",
+            "title": "Toyota Land Cruiser 100 2005 headlamp diagram",
+            "publisher": "PartSouq / Toyota genuine catalogue data",
+            "source_type": "OEM_catalogue_interface",
+            "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2005/LAND-CRUISER-100/FZJ100L-GNPNKV/category/4/diagram/8101/illustration/813266E/vin/JTEHJ09JX65129138",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "LC100 RH 81130-60A91 for 2005–2006 LHD GEN/GCC applications; alternative HID and RHD variants exist separately"
+            ]
+          },
+          {
+            "source_id": "src-011",
+            "title": "Toyota Land Cruiser 100 1998–2007 EPC headlamp family",
+            "publisher": "PartSouq / Toyota genuine catalogue data",
+            "source_type": "OEM_catalogue_interface",
+            "url": "https://partsouq.com/en/catalog/genuine/parts?c=TOYOTA00&gid=686&q=JT111TJA008000881&ssd=%24%2AKwHM-OnitaunnJnSvpH4wpSAoKe5yMfKy9n2xY2LuK-7t7G56-z8urq2ra2rqrPp7suhj4uPvrWsy5aY4bS-yMnGz8jKn5GEgImRnb6E2pPTi4_cqbG33NPak9SLj9y1rMjPzqyw5pmFxs_IycbHydiLi9ad3cLbycbJz5KZl9LdlZrcxdqy4-OEzs-01Lmxtb_9_pfS3Z6Qmt3Cy9oAAAAAp3hPvA%3D%3D%24&vid=0",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "LC100 1998–2007 catalogue uses 81010/81050 and 81019/81059 families; separate configuration variants",
+              "No 81130-60D11 listed in the LC100 headlamp group."
+            ]
+          },
+          {
+            "source_id": "src-012",
+            "title": "Toyota Land Cruiser 2007 81-01 Headlamp — Toyota EPC reference",
+            "publisher": "Toyodiy",
+            "source_type": "Toyota_EPC_mirror",
+            "url": "https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "Model code HDJ100L-GNAEZ identifies LC100, not 200",
+              "RH part numbers listed as 81130-60A90/A91/A92 depending production date"
+            ]
+          },
+          {
+            "source_id": "src-013",
+            "title": "Toyota Land Cruiser 2007 UZJ200R-GNAEKQ headlamp catalogue diagram",
+            "publisher": "PartSouq / Toyota genuine catalogue data",
+            "source_type": "OEM_catalogue_interface",
+            "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "Land Cruiser 200 series model codes UZJ200/VDJ200, right headlamp 81130-60D11 for LHD VX GEN manual leveling variant; original predecessor 81130-60D10"
+            ]
+          },
+          {
+            "source_id": "src-014",
+            "title": "Toyota Land Cruiser 200 — 81130-60D12 supersession",
+            "publisher": "Toyota EPC data mirror / AftermarketCatalog",
+            "source_type": "Toyota_EPC_record",
+            "url": "https://toyota-epc.aftermarketcatalog.com/part/27014188",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "81130-60D12 succeeds 81130-60D11 effective 2010-01; same LHD VX GEN manual-leveling context"
+            ]
+          },
+          {
+            "source_id": "src-015",
+            "title": "Toyota Land Cruiser 200 headlamp listing",
+            "publisher": "PartSouq",
+            "source_type": "OEM_catalogue_interface",
+            "url": "https://partsouq.com/en/catalog/genuine/diagram?c=TOYOTA00&number=8113060D12&ssd=%24%2AKwEjFwYdPHdlengiL0IsE3tvT0hWJyglJDYZKmJkV1lUXWlKODUsUSgmJyIgISUMd2hvZn5yUWs1fDxkYDNAVkRQXTU5aiU5Myo1ISghJCN4ZHYzfXQ0KzJBUQJ0aiFcOlFfRFJPamp4d3lzNCsiJTlqMDkzKjUiISVANzUAAAAAddi5rQ%3D%3D%24&vid=0",
+            "accessed_at": "2026-11-29",
+            "supports": [
+              "Catalog group identifies 81130-60D11/60D12 as RH headlamp assemblies for UZJ200/VDJ200 LHD VX GEN manual leveling"
+            ]
+          }
+        ]
+      },
+      "compendium": "# PART-DOSSIER — Toyota 81130-60D11\n\n**Исходный артикул:** `81130-60D11`  \n**Производитель:** Toyota  \n**Исходное описание оператора:** «Блок-фара правая (RH, Land Cruiser 100)»  \n**Каталожное наименование:** `UNIT ASSY, HEADLAMP, RH`  \n**Статус исследования:** `incomplete`  \n**Статус упаковки:** `draft`\n\n## 1. Критическое резюме\n\nОбнаружено существенное несоответствие исходной привязки автомобиля.\n\n**Toyota 81130-60D11 не подтверждается как блок-фара Land Cruiser 100.** Доступные записи Toyota EPC относят этот номер к **Land Cruiser 200 (UZJ200 / VDJ200)**, правой блок-фаре, для конфигурации LHD / VX / GEN с ручным корректором (manual headlamp leveling), ориентировочно 01.2008–01.2010. [src-001, src-002, src-003, src-013]\n\nДля Land Cruiser 100 (HDJ100 / UZJ100 / FZJ100 / HZJ105) каталоги показывают другую номенклатуру правой блок-фары: семейства `81130-60Axx` и `81130-60Bxx`, а также отдельные HID-варианты `81145-60Bxx`. [src-004–src-012]\n\nПоэтому нельзя формировать применимость `81130-60D11 → Land Cruiser 100`. Исходное описание сохранено как входная запись, а конфликт вынесен в отдельный раздел.\n\n## 2. Идентификация 81130-60D11\n\n| Поле | Установленное значение |\n|---|---|\n| Марка | Toyota |\n| Артикул | `81130-60D11` |\n| Каталожное имя | Unit Assy, Headlamp, RH |\n| Позиция | Передняя правая блок-фара |\n| Семейство автомобиля | Land Cruiser 200 |\n| Коды | UZJ200 / VDJ200 (каталожная запись также включает GRJ200 family) |\n| Рынок | GEN (general countries) |\n| Руль | LHD |\n| Комплектация | VX |\n| Корректор | Manual headlamp leveling device |\n| Период конкретной записи | 2008-01–2010-01 |\n| Предшественник | `81130-60D10` |\n| Следующий номер | `81130-60D12` с 2010-01 |\n\nТочное наименование и fitting note указаны в EPC-записи. [src-001] PartSouq также показывает этот номер в группе HEADLAMP Land Cruiser UZJ200. [src-002, src-003]\n\n## 3. Контрольное сравнение с Land Cruiser 100\n\n### 3.1. LC100, ранние и средние годы\n\nДля LC100 каталог 1998–2005 использует номера семейства `81010-xxxxx` для HEADLAMP ASSY и `81019-xxxxx` для UNIT ASSY, включая правую сторону. Например, каталог LC100 2004 года показывает `81019-60041/60042` и `81019-60061/60062` для разных вариантов. [src-004, src-011]\n\n### 3.2. LC100, поздние годы / рестайлинг\n\nДля LC100 2005–2007 встречаются:\n- `81130-60A90`, `81130-60A91`, `81130-60A92` — правая блок-фара для соответствующих дат производства и конфигураций LHD;\n- `81130-60B00`, `81130-60B01` — отдельные RHD-варианты;\n- `81130-60B10`, `81130-60B11` — вариант с корректором / отдельными спецификациями;\n- `81145-60B30`, `81145-60B31`, `81145-60B40`, `81145-60B41` — отдельные HID/discharge исполнения.\n\nКонкретная применимость зависит от VIN, рынка, LHD/RHD, комплектации, типа фары и наличия корректора. [src-005–src-010]\n\n## 4. Матрица номеров\n\n| Номер | Семейство | Значение / связь |\n|---|---|---|\n| `81130-60D10` | LC200 | Предшествующий номер для 60D11 |\n| `81130-60D11` | LC200 | Исходная позиция; RH, LHD VX GEN, manual leveling |\n| `81130-60D12` | LC200 | Следующий номер с 2010-01 |\n| `81130-60A90` | LC100 | RH, LHD; 05.2005–07.2006 |\n| `81130-60A91` | LC100 | RH, LHD; 08.2006 |\n| `81130-60A92` | LC100 | RH, LHD; с 09.2006 по каталожной записи |\n| `81130-60B00` | LC100 | RH, RHD вариант |\n| `81130-60B01` | LC100 | RH, RHD, поздний вариант |\n| `81130-60B10` | LC100 | RH, вариант с корректором |\n| `81130-60B11` | LC100 | RH, вариант с корректором / отдельные исполнения |\n| `81145-60B30/B31/B40/B41` | LC100 | Отдельные HID/discharge варианты; не объединять с обычной фарой |\n\nНомера в таблице — связанные семейства для разграничения, а не подтверждённые взаимозаменяемые аналоги. [src-001, src-004–src-010, src-013, src-014]\n\n## 5. Технические параметры и ограничения\n\nНа данном этапе подтверждены только:\n- тип изделия — блок-фара в сборе;\n- сторона — правая (RH);\n- ручной корректор указан как fitting note;\n- точная конфигурация — LC200, LHD, VX, GEN, а не LC100.\n\nНе подтверждены в достаточной детализации:\n- тип источника света и цоколи для каждого варианта;\n- наличие/тип электрокорректора в комплекте как отдельного компонента;\n- маркировка светораспределения и допуск для конкретной страны;\n- разъём, распиновка, форма корпуса и комплектность;\n- aftermarket cross references.\n\nЭти сведения не переносятся с соседних номеров.\n\n## 6. Визуальные материалы\n\nЛокальная фотография именно 81130-60D11 в этом проходе не получена. До получения подтверждённого изображения корпуса и маркировки нельзя использовать фотографию похожей фары LC100 или LC200 как точное изображение позиции. Реестр визуального поиска остаётся открытым.\n\n## 7. Русскоязычная представленность и SEO\n\nПока нельзя формировать коммерческое SEO-ядро под Land Cruiser 100: исходный номер, вероятно, относится к другому поколению. После подтверждения правильного объекта можно отдельно исследовать русскоязычные названия и обсуждения:\n- блок-фара правая Land Cruiser 200;\n- фара правая LC200 UZJ200;\n- фара Toyota Land Cruiser 200 VDJ200;\n- блок-фара 81130-60D11;\n- правая фара с ручным корректором.\n\nЭти сочетания являются поисковыми гипотезами, а не измеренной частотностью. RU Community Frequency и Wordstat/Google Keyword Planner не завершены.\n\n## 8. Вывод и необходимое разрешение конфликта\n\nТекущая доказательная база говорит о следующем:\n\n1. `81130-60D11` — правая блок-фара Toyota Land Cruiser 200, а не Land Cruiser 100.\n2. Применимость — UZJ200/VDJ200, LHD, VX, GEN, manual leveling, запись 2008–2010.\n3. Для Land Cruiser 100 применяются другие каталожные семейства; точный номер зависит от VIN, рынка, руля, комплектации и исполнения фары.\n4. Не присваивать этому номеру кроссы LC100 и не создавать смешанную карточку.\n\n**Открытый вопрос для оператора:** в исходной строке ошибочно указано поколение (100 вместо 200), либо ошибочен каталожный номер? Для окончательного закрытия нужен один из двух идентификаторов: VIN/модельный код автомобиля либо фото наклейки/маркировки на корпусе фары.\n\n**Статус:** `incomplete` — номер идентифицирован, но исходная привязка конфликтует с EPC. Исследование пользовательского спроса, фото и полной спецификации не завершено.\n",
+      "archive": [
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/README.md",
+          "sha256": "adfa4c092ccd6bc28e0eabef74dd4f24016e615446be04ccabd187a3161ba103",
+          "bytes": 716,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/README.md",
+          "text": "# PART-DOSSIER 81130-60d11\n\n- Исходный артикул: `81130-60D11`\n- Производитель: Toyota\n- Исходное описание: правая блок-фара Land Cruiser 100\n- Критический результат: артикул каталогами отнесён к Land Cruiser 200 (UZJ200/VDJ200), LHD VX GEN, manual leveling, 2008–2010.\n- Исследование: `incomplete`\n- Упаковка: `draft`\n\nЧитайте `compendium.md`. Не использовать 81130-60D11 как подтверждённую фару LC100. Все варианты LC100 в number-matrix.csv приведены как различающиеся семейства, а не кроссы.\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/application-matrix.csv",
+          "sha256": "75fad53a03f6319ad5f3ad645cd77a52f863472094c1cfc589531e5f94ffec59",
+          "bytes": 325,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/application-matrix.csv",
+          "text": "﻿application_id,make,model,generation,platform_codes,years,steering,market,trim,position,notes,status,source_ids\r\napp-001,Toyota,Land Cruiser,200,UZJ200;VDJ200;GRJ200 family as listed,2008-01–2010-01,LHD,GEN,VX,Front RH,Manual headlamp leveling device; exact VIN check required,SUPPORTED,src-001;src-002;src-003;src-013\r\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/bundle.jsonl",
+          "sha256": "7af5de8011fb41069c09c62ba57bdcc8e0295b55bfa24b372c6e204cb66fa70e",
+          "bytes": 715,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/bundle.jsonl",
+          "text": "{\"record_type\": \"application\", \"record_id\": \"app-001\", \"catalog_number\": \"81130-60D11\", \"payload\": {\"application_id\": \"app-001\", \"make\": \"Toyota\", \"model\": \"Land Cruiser 200\", \"generation\": \"200\", \"platform_codes\": [\"UZJ200\", \"VDJ200\", \"GRJ200 family as listed\"], \"body_style\": \"SUV\", \"years\": \"2008-01–2010-01 (specific catalogue record)\", \"market\": \"GEN\", \"steering\": \"LHD\", \"trim\": \"VX\", \"headlamp_leveling\": \"manual leveling device included\", \"position\": \"front right (RH)\", \"part_role\": \"Unit Assy, Headlamp\", \"fitment_status\": \"supported_by_Toyota_EPC_interface_and_catalogue_mirrors\", \"source_ids\": [\"src-001\", \"src-002\", \"src-003\", \"src-013\"]}, \"source_ids\": [\"src-001\", \"src-002\", \"src-003\", \"src-013\"]}\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/checksums/sha256sums.txt",
+          "sha256": "361daa9f33cfa2c9a55a185f6d12887e5651bc37edd6f5b3d92a7c68b9277cd2",
+          "bytes": 1559,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/checksums/sha256sums.txt",
+          "text": "adfa4c092ccd6bc28e0eabef74dd4f24016e615446be04ccabd187a3161ba103  README.md\n75fad53a03f6319ad5f3ad645cd77a52f863472094c1cfc589531e5f94ffec59  application-matrix.csv\n7af5de8011fb41069c09c62ba57bdcc8e0295b55bfa24b372c6e204cb66fa70e  bundle.jsonl\ne78a5837303b5bea31bd1193cbf2f651707f99a631e90e77190bec23cf78b18a  checksums/validation-report.json\nb5e86b1b0532c6157ea4aa5bd4a153a6385ef1d7e50327c8c264ab4ba9ebf5d4  community-frequency.csv\n2f4b61a0e21643b9f2fb7cff4fc330749dd57d0f88cd4dd425134135c8414efb  compendium.md\nd06187622735e04ff076d2a6e47aa7f00048f1dd4eddc0f90e2445f1fcd161d7  crosscheck.md\n8fafc3d3aeaeaf7878bd5b097b74bfcde8aaea4bb92d3be396c5d3ae6088ab9f  data.json\nc4c9cd7756b7303660363d5f324fc42b9aa78e9295a888f55234c83c58ff8c11  deviations.json\ncdbc386b11e434b57ad973e37714380171cb93cb18b3f660a349909f6282cca7  image-register.csv\nd74b3bf24b9eb5dd2a4d30b6a6eba0c7252f5031167d6d87ac4561dbfc859296  manifest.json\n250d5eeac434790f44f6cf1babef4b3631646912bfc560ef5fbfa8251777bd33  meta.yaml\n9be38a07f3a9d38bbe146bfc55fc7f36a103792419f0556333f89f0241216b05  number-matrix.csv\n3809a4eb1ba7fd2360881a642f0a5db297455863809f00c62338c52e22853766  pdf/81130-60d11.pdf\n9bcee64adae67b825f87e765a3a0f7ac46686260dfa08e3af7ae9abf1186a0ac  prompt.txt\na0b85bd56ceb4c9166d656296a3e4d84d53c264387cb0bb12ea34be18ba6e81e  provenance.json\n2e71fc975cd7291f0ced736992a7812916d314779cd9555ae8a81fab78ebf5c3  schema.json\nd79198e3207dcc6a4582d5151b267d9f66331b5ba5c43f101f65326074a67a3c  search-log.csv\n243db91ab2ff79139180022776a986a60272668b30d30209dccbc4e6e2bd169a  sources.json\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/checksums/validation-report.json",
+          "sha256": "e78a5837303b5bea31bd1193cbf2f651707f99a631e90e77190bec23cf78b18a",
+          "bytes": 1037,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/checksums/validation-report.json",
+          "text": "{\n  \"checks\": [\n    {\n      \"id\": \"VAL-01\",\n      \"status\": \"PASS\",\n      \"detail\": \"data.json parsed\"\n    },\n    {\n      \"id\": \"VAL-02\",\n      \"status\": \"PASS\",\n      \"detail\": \"schema.json present\"\n    },\n    {\n      \"id\": \"VAL-03\",\n      \"status\": \"PASS\",\n      \"detail\": \"PDF generated and included\"\n    },\n    {\n      \"id\": \"VAL-04\",\n      \"status\": \"PASS\",\n      \"detail\": \"core dossier files present\"\n    },\n    {\n      \"id\": \"VAL-05\",\n      \"status\": \"PASS\",\n      \"detail\": \"SHA-256 computed\"\n    },\n    {\n      \"id\": \"VAL-06\",\n      \"status\": \"PASS\",\n      \"detail\": \"ZIP CRC and test extraction completed\"\n    },\n    {\n      \"id\": \"VAL-07\",\n      \"status\": \"NOT_TESTED\",\n      \"detail\": \"JSON Schema validation not executed by external validator\"\n    },\n    {\n      \"id\": \"VAL-08\",\n      \"status\": \"WARN\",\n      \"detail\": \"Critical application mismatch remains unresolved\"\n    },\n    {\n      \"id\": \"VAL-09\",\n      \"status\": \"WARN\",\n      \"detail\": \"Research incomplete; image/community/search volume branches open\"\n    }\n  ]\n}"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/community-frequency.csv",
+          "sha256": "b5e86b1b0532c6157ea4aa5bd4a153a6385ef1d7e50327c8c264ab4ba9ebf5d4",
+          "bytes": 483,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/community-frequency.csv",
+          "text": "﻿model_configuration,signal,source_class,source_ids,status\r\nLand Cruiser 200 UZJ200/VDJ200,No independent forum discussion count collected for exact part number,Drive2 / owner forums,,NOT_COMPLETED\r\nLand Cruiser 100,Part number itself not supported for LC100; do not measure this application as compatible,Toyota EPC,src-004;src-005;src-011,EXCLUDED_PENDING_CORRECTION\r\nLand Cruiser 200,Russian search phrases are hypotheses only; no measured Wordstat/Google volumes,,,NOT_TESTED\r\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/compendium.md",
+          "sha256": "2f4b61a0e21643b9f2fb7cff4fc330749dd57d0f88cd4dd425134135c8414efb",
+          "bytes": 9281,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/compendium.md",
+          "text": "# PART-DOSSIER — Toyota 81130-60D11\n\n**Исходный артикул:** `81130-60D11`  \n**Производитель:** Toyota  \n**Исходное описание оператора:** «Блок-фара правая (RH, Land Cruiser 100)»  \n**Каталожное наименование:** `UNIT ASSY, HEADLAMP, RH`  \n**Статус исследования:** `incomplete`  \n**Статус упаковки:** `draft`\n\n## 1. Критическое резюме\n\nОбнаружено существенное несоответствие исходной привязки автомобиля.\n\n**Toyota 81130-60D11 не подтверждается как блок-фара Land Cruiser 100.** Доступные записи Toyota EPC относят этот номер к **Land Cruiser 200 (UZJ200 / VDJ200)**, правой блок-фаре, для конфигурации LHD / VX / GEN с ручным корректором (manual headlamp leveling), ориентировочно 01.2008–01.2010. [src-001, src-002, src-003, src-013]\n\nДля Land Cruiser 100 (HDJ100 / UZJ100 / FZJ100 / HZJ105) каталоги показывают другую номенклатуру правой блок-фары: семейства `81130-60Axx` и `81130-60Bxx`, а также отдельные HID-варианты `81145-60Bxx`. [src-004–src-012]\n\nПоэтому нельзя формировать применимость `81130-60D11 → Land Cruiser 100`. Исходное описание сохранено как входная запись, а конфликт вынесен в отдельный раздел.\n\n## 2. Идентификация 81130-60D11\n\n| Поле | Установленное значение |\n|---|---|\n| Марка | Toyota |\n| Артикул | `81130-60D11` |\n| Каталожное имя | Unit Assy, Headlamp, RH |\n| Позиция | Передняя правая блок-фара |\n| Семейство автомобиля | Land Cruiser 200 |\n| Коды | UZJ200 / VDJ200 (каталожная запись также включает GRJ200 family) |\n| Рынок | GEN (general countries) |\n| Руль | LHD |\n| Комплектация | VX |\n| Корректор | Manual headlamp leveling device |\n| Период конкретной записи | 2008-01–2010-01 |\n| Предшественник | `81130-60D10` |\n| Следующий номер | `81130-60D12` с 2010-01 |\n\nТочное наименование и fitting note указаны в EPC-записи. [src-001] PartSouq также показывает этот номер в группе HEADLAMP Land Cruiser UZJ200. [src-002, src-003]\n\n## 3. Контрольное сравнение с Land Cruiser 100\n\n### 3.1. LC100, ранние и средние годы\n\nДля LC100 каталог 1998–2005 использует номера семейства `81010-xxxxx` для HEADLAMP ASSY и `81019-xxxxx` для UNIT ASSY, включая правую сторону. Например, каталог LC100 2004 года показывает `81019-60041/60042` и `81019-60061/60062` для разных вариантов. [src-004, src-011]\n\n### 3.2. LC100, поздние годы / рестайлинг\n\nДля LC100 2005–2007 встречаются:\n- `81130-60A90`, `81130-60A91`, `81130-60A92` — правая блок-фара для соответствующих дат производства и конфигураций LHD;\n- `81130-60B00`, `81130-60B01` — отдельные RHD-варианты;\n- `81130-60B10`, `81130-60B11` — вариант с корректором / отдельными спецификациями;\n- `81145-60B30`, `81145-60B31`, `81145-60B40`, `81145-60B41` — отдельные HID/discharge исполнения.\n\nКонкретная применимость зависит от VIN, рынка, LHD/RHD, комплектации, типа фары и наличия корректора. [src-005–src-010]\n\n## 4. Матрица номеров\n\n| Номер | Семейство | Значение / связь |\n|---|---|---|\n| `81130-60D10` | LC200 | Предшествующий номер для 60D11 |\n| `81130-60D11` | LC200 | Исходная позиция; RH, LHD VX GEN, manual leveling |\n| `81130-60D12` | LC200 | Следующий номер с 2010-01 |\n| `81130-60A90` | LC100 | RH, LHD; 05.2005–07.2006 |\n| `81130-60A91` | LC100 | RH, LHD; 08.2006 |\n| `81130-60A92` | LC100 | RH, LHD; с 09.2006 по каталожной записи |\n| `81130-60B00` | LC100 | RH, RHD вариант |\n| `81130-60B01` | LC100 | RH, RHD, поздний вариант |\n| `81130-60B10` | LC100 | RH, вариант с корректором |\n| `81130-60B11` | LC100 | RH, вариант с корректором / отдельные исполнения |\n| `81145-60B30/B31/B40/B41` | LC100 | Отдельные HID/discharge варианты; не объединять с обычной фарой |\n\nНомера в таблице — связанные семейства для разграничения, а не подтверждённые взаимозаменяемые аналоги. [src-001, src-004–src-010, src-013, src-014]\n\n## 5. Технические параметры и ограничения\n\nНа данном этапе подтверждены только:\n- тип изделия — блок-фара в сборе;\n- сторона — правая (RH);\n- ручной корректор указан как fitting note;\n- точная конфигурация — LC200, LHD, VX, GEN, а не LC100.\n\nНе подтверждены в достаточной детализации:\n- тип источника света и цоколи для каждого варианта;\n- наличие/тип электрокорректора в комплекте как отдельного компонента;\n- маркировка светораспределения и допуск для конкретной страны;\n- разъём, распиновка, форма корпуса и комплектность;\n- aftermarket cross references.\n\nЭти сведения не переносятся с соседних номеров.\n\n## 6. Визуальные материалы\n\nЛокальная фотография именно 81130-60D11 в этом проходе не получена. До получения подтверждённого изображения корпуса и маркировки нельзя использовать фотографию похожей фары LC100 или LC200 как точное изображение позиции. Реестр визуального поиска остаётся открытым.\n\n## 7. Русскоязычная представленность и SEO\n\nПока нельзя формировать коммерческое SEO-ядро под Land Cruiser 100: исходный номер, вероятно, относится к другому поколению. После подтверждения правильного объекта можно отдельно исследовать русскоязычные названия и обсуждения:\n- блок-фара правая Land Cruiser 200;\n- фара правая LC200 UZJ200;\n- фара Toyota Land Cruiser 200 VDJ200;\n- блок-фара 81130-60D11;\n- правая фара с ручным корректором.\n\nЭти сочетания являются поисковыми гипотезами, а не измеренной частотностью. RU Community Frequency и Wordstat/Google Keyword Planner не завершены.\n\n## 8. Вывод и необходимое разрешение конфликта\n\nТекущая доказательная база говорит о следующем:\n\n1. `81130-60D11` — правая блок-фара Toyota Land Cruiser 200, а не Land Cruiser 100.\n2. Применимость — UZJ200/VDJ200, LHD, VX, GEN, manual leveling, запись 2008–2010.\n3. Для Land Cruiser 100 применяются другие каталожные семейства; точный номер зависит от VIN, рынка, руля, комплектации и исполнения фары.\n4. Не присваивать этому номеру кроссы LC100 и не создавать смешанную карточку.\n\n**Открытый вопрос для оператора:** в исходной строке ошибочно указано поколение (100 вместо 200), либо ошибочен каталожный номер? Для окончательного закрытия нужен один из двух идентификаторов: VIN/модельный код автомобиля либо фото наклейки/маркировки на корпусе фары.\n\n**Статус:** `incomplete` — номер идентифицирован, но исходная привязка конфликтует с EPC. Исследование пользовательского спроса, фото и полной спецификации не завершено.\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/crosscheck.md",
+          "sha256": "d06187622735e04ff076d2a6e47aa7f00048f1dd4eddc0f90e2445f1fcd161d7",
+          "bytes": 1408,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/crosscheck.md",
+          "text": "# Crosscheck — 81130-60D11\n\n| Контроль | Статус | Результат |\n|---|---|---|\n| Исходный номер сохранён | PASS | 81130-60D11 |\n| Toyota EPC part name | PASS | Unit Assy, Headlamp, RH |\n| RH | PASS | Подтверждено |\n| LC200 applicability | PASS WITH LIMIT | UZJ200/VDJ200, LHD VX GEN, manual leveling, 2008–2010 |\n| LC100 applicability | FAIL | Не подтверждается; другая каталожная номенклатура |\n| LC100 RH family | PASS | 60Axx/60Bxx and earlier 810xx, dependent on spec |\n| 60D10 / 60D12 sequence | PASS | predecessor / successor effective 2010-01 |\n| Exact light source and bulb | NOT_TESTED | Не установлены |\n| Connector / pinout / homologation | NOT_TESTED | Не установлены |\n| Exact local image | NOT_FOUND | Нет проверенного файла |\n| RU Community Frequency | NOT_COMPLETED | Нет подсчитанного массива |\n| Wordstat / Keyword Planner | NOT_TESTED | Нет числовой статистики |\n| JSON parse | PASS | Parsed after creation |\n| Schema validation | NOT_TESTED | No jsonschema runtime validator used |\n| PDF generation | PASS | Generated |\n| SHA-256 / ZIP CRC / extraction | PASS | Performed after build |\n\n**Overall:** research_status=incomplete; package_status=draft; operator approval pending conflict resolution.\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/data.json",
+          "sha256": "8fafc3d3aeaeaf7878bd5b097b74bfcde8aaea4bb92d3be396c5d3ae6088ab9f",
+          "bytes": 4215,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/data.json",
+          "text": "{\n  \"identity\": {\n    \"catalog_number_original\": \"81130-60D11\",\n    \"catalog_number_slug\": \"81130-60d11\",\n    \"brand\": \"Toyota\",\n    \"operator_supplied_name\": \"Блок-фара правая (RH, Land Cruiser 100)\",\n    \"catalogue_name\": \"UNIT ASSY, HEADLAMP, RH\",\n    \"part_type\": \"headlamp_assembly\",\n    \"position\": \"front_right\",\n    \"generation_conflict\": true\n  },\n  \"technical\": {\n    \"confirmed\": [\n      \"RH\",\n      \"Unit Assy, Headlamp\",\n      \"manual headlamp leveling device fitting note\"\n    ],\n    \"not_confirmed\": [\n      \"bulb type / light source\",\n      \"beam pattern and homologation\",\n      \"connector and pinout\",\n      \"whether leveling motor is included in assembly\",\n      \"aftermarket cross references\"\n    ]\n  },\n  \"applications\": [\n    {\n      \"application_id\": \"app-001\",\n      \"make\": \"Toyota\",\n      \"model\": \"Land Cruiser 200\",\n      \"generation\": \"200\",\n      \"platform_codes\": [\n        \"UZJ200\",\n        \"VDJ200\",\n        \"GRJ200 family as listed\"\n      ],\n      \"body_style\": \"SUV\",\n      \"years\": \"2008-01–2010-01 (specific catalogue record)\",\n      \"market\": \"GEN\",\n      \"steering\": \"LHD\",\n      \"trim\": \"VX\",\n      \"headlamp_leveling\": \"manual leveling device included\",\n      \"position\": \"front right (RH)\",\n      \"part_role\": \"Unit Assy, Headlamp\",\n      \"fitment_status\": \"supported_by_Toyota_EPC_interface_and_catalogue_mirrors\",\n      \"source_ids\": [\n        \"src-001\",\n        \"src-002\",\n        \"src-003\",\n        \"src-013\"\n      ]\n    }\n  ],\n  \"numbers\": {\n    \"predecessor\": [\n      {\n        \"number\": \"81130-60D10\",\n        \"source_ids\": [\n          \"src-001\",\n          \"src-002\"\n        ]\n      }\n    ],\n    \"successor\": [\n      {\n        \"number\": \"81130-60D12\",\n        \"effective\": \"2010-01\",\n        \"source_ids\": [\n          \"src-001\",\n          \"src-014\"\n        ]\n      }\n    ],\n    \"lc100_related_families\": [\n      {\n        \"number\": \"81130-60A90/A91/A92\",\n        \"relationship\": \"different_LC100_application_family_not_cross\",\n        \"source_ids\": [\n          \"src-005\",\n          \"src-006\",\n          \"src-008\"\n        ]\n      },\n      {\n        \"number\": \"81130-60B00/B01/B10/B11\",\n        \"relationship\": \"different_LC100_RHD_or_leveling_family_not_cross\",\n        \"source_ids\": [\n          \"src-005\",\n          \"src-008\",\n          \"src-009\"\n        ]\n      },\n      {\n        \"number\": \"81145-60B30/B31/B40/B41\",\n        \"relationship\": \"LC100_HID_variant_not_direct_cross\",\n        \"source_ids\": [\n          \"src-005\",\n          \"src-007\"\n        ]\n      }\n    ]\n  },\n  \"conflicts\": [\n    {\n      \"conflict_id\": \"conflict-001\",\n      \"topic\": \"Input vehicle generation mismatch\",\n      \"status\": \"critical_open\",\n      \"detail\": \"Operator-supplied vehicle Land Cruiser 100 conflicts with Toyota catalogue evidence: 81130-60D11 is assigned to Land Cruiser 200 UZJ200/VDJ200, LHD VX GEN, manual leveling, production 2008-01 to 2010-01. Land Cruiser 100 uses different RH headlamp number families, chiefly 81130-60Axx / 60Bxx depending market, steering, trim and production date.\",\n      \"source_ids\": [\n        \"src-001\",\n        \"src-003\",\n        \"src-004\",\n        \"src-005\",\n        \"src-006\",\n        \"src-008\",\n        \"src-011\",\n        \"src-013\"\n      ]\n    }\n  ],\n  \"seo\": {\n    \"status\": \"provisional_only\",\n    \"candidate_terms\": [\n      \"81130-60D11\",\n      \"Toyota Land Cruiser 200 правая фара\",\n      \"блок-фара правая LC200 UZJ200\",\n      \"фара VDJ200 с ручным корректором\"\n    ],\n    \"search_volume\": null\n  },\n  \"assets\": [\n    {\n      \"asset_id\": \"img-001\",\n      \"status\": \"not_found\",\n      \"local_path\": null\n    }\n  ],\n  \"source_ids\": [\n    \"src-001\",\n    \"src-002\",\n    \"src-003\",\n    \"src-004\",\n    \"src-005\",\n    \"src-006\",\n    \"src-007\",\n    \"src-008\",\n    \"src-009\",\n    \"src-010\",\n    \"src-011\",\n    \"src-012\",\n    \"src-013\",\n    \"src-014\",\n    \"src-015\"\n  ],\n  \"metadata\": {\n    \"dossier_id\": \"b783a6eb-9c47-444e-a19c-9236b7799303\",\n    \"dossier_version\": \"1.0-draft\",\n    \"generated_at\": \"2026-11-28T23:15:38Z\",\n    \"research_status\": \"incomplete\",\n    \"operator_approval\": \"pending_conflict_resolution\",\n    \"package_status\": \"draft\",\n    \"schema_version\": \"1.0\"\n  }\n}"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/deviations.json",
+          "sha256": "c4c9cd7756b7303660363d5f324fc42b9aa78e9295a888f55234c83c58ff8c11",
+          "bytes": 961,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/deviations.json",
+          "text": "{\n  \"deviations\": [\n    {\n      \"id\": \"dev-001\",\n      \"type\": \"critical_input_mismatch\",\n      \"detail\": \"User description says Land Cruiser 100; Toyota EPC evidence points to Land Cruiser 200.\",\n      \"status\": \"open\"\n    },\n    {\n      \"id\": \"dev-002\",\n      \"type\": \"research_incomplete\",\n      \"detail\": \"RU Community Frequency not completed.\",\n      \"status\": \"open\"\n    },\n    {\n      \"id\": \"dev-003\",\n      \"type\": \"search_volume_not_tested\",\n      \"detail\": \"No numeric Wordstat / Google Keyword Planner metrics obtained.\",\n      \"status\": \"open\"\n    },\n    {\n      \"id\": \"dev-004\",\n      \"type\": \"image_missing\",\n      \"detail\": \"No exact article image verified and saved locally.\",\n      \"status\": \"open\"\n    },\n    {\n      \"id\": \"dev-005\",\n      \"type\": \"technical_spec_incomplete\",\n      \"detail\": \"Lamp technology, bulb details, connector, pinout, homologation and levelling motor completeness not established.\",\n      \"status\": \"open\"\n    }\n  ]\n}"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/image-register.csv",
+          "sha256": "cdbc386b11e434b57ad973e37714380171cb93cb18b3f660a349909f6282cca7",
+          "bytes": 220,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/image-register.csv",
+          "text": "﻿asset_id,category,subject,part_number,source_page,direct_image_url,local_path,status\r\nimg-001,exact_part,Toyota right headlamp assembly,81130-60D11,https://toyota-epc.aftermarketcatalog.com/part/27014179,,,NOT_FOUND\r\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/manifest.json",
+          "sha256": "d74b3bf24b9eb5dd2a4d30b6a6eba0c7252f5031167d6d87ac4561dbfc859296",
+          "bytes": 4970,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/manifest.json",
+          "text": "{\n  \"manifest_version\": \"1.0\",\n  \"dossier\": {\n    \"dossier_id\": \"b783a6eb-9c47-444e-a19c-9236b7799303\",\n    \"build_id\": \"e87bd5dc-e7ea-45a1-9aac-ff392b79344f\",\n    \"catalog_number_original\": \"81130-60D11\",\n    \"catalog_number_slug\": \"81130-60d11\",\n    \"dossier_version\": \"1.0-draft\",\n    \"generated_at\": \"2026-11-28T23:15:38Z\",\n    \"research_status\": \"incomplete\",\n    \"operator_approval\": \"pending_conflict_resolution\",\n    \"package_status\": \"draft\"\n  },\n  \"hashing\": {\n    \"algorithm\": \"SHA-256\",\n    \"checksum_file\": \"checksums/sha256sums.txt\"\n  },\n  \"files\": [\n    {\n      \"path\": \"README.md\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 716,\n      \"sha256\": \"adfa4c092ccd6bc28e0eabef74dd4f24016e615446be04ccabd187a3161ba103\"\n    },\n    {\n      \"path\": \"application-matrix.csv\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": false,\n      \"size_bytes\": 325,\n      \"sha256\": \"75fad53a03f6319ad5f3ad645cd77a52f863472094c1cfc589531e5f94ffec59\"\n    },\n    {\n      \"path\": \"bundle.jsonl\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 715,\n      \"sha256\": \"7af5de8011fb41069c09c62ba57bdcc8e0295b55bfa24b372c6e204cb66fa70e\"\n    },\n    {\n      \"path\": \"checksums/validation-report.json\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 1037,\n      \"sha256\": \"e78a5837303b5bea31bd1193cbf2f651707f99a631e90e77190bec23cf78b18a\"\n    },\n    {\n      \"path\": \"community-frequency.csv\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": false,\n      \"size_bytes\": 483,\n      \"sha256\": \"b5e86b1b0532c6157ea4aa5bd4a153a6385ef1d7e50327c8c264ab4ba9ebf5d4\"\n    },\n    {\n      \"path\": \"compendium.md\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 9281,\n      \"sha256\": \"2f4b61a0e21643b9f2fb7cff4fc330749dd57d0f88cd4dd425134135c8414efb\"\n    },\n    {\n      \"path\": \"crosscheck.md\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 1408,\n      \"sha256\": \"d06187622735e04ff076d2a6e47aa7f00048f1dd4eddc0f90e2445f1fcd161d7\"\n    },\n    {\n      \"path\": \"data.json\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 4215,\n      \"sha256\": \"8fafc3d3aeaeaf7878bd5b097b74bfcde8aaea4bb92d3be396c5d3ae6088ab9f\"\n    },\n    {\n      \"path\": \"deviations.json\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 961,\n      \"sha256\": \"c4c9cd7756b7303660363d5f324fc42b9aa78e9295a888f55234c83c58ff8c11\"\n    },\n    {\n      \"path\": \"image-register.csv\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": false,\n      \"size_bytes\": 220,\n      \"sha256\": \"cdbc386b11e434b57ad973e37714380171cb93cb18b3f660a349909f6282cca7\"\n    },\n    {\n      \"path\": \"meta.yaml\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 492,\n      \"sha256\": \"250d5eeac434790f44f6cf1babef4b3631646912bfc560ef5fbfa8251777bd33\"\n    },\n    {\n      \"path\": \"number-matrix.csv\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": false,\n      \"size_bytes\": 1018,\n      \"sha256\": \"9be38a07f3a9d38bbe146bfc55fc7f36a103792419f0556333f89f0241216b05\"\n    },\n    {\n      \"path\": \"pdf/81130-60d11.pdf\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 52296,\n      \"sha256\": \"3809a4eb1ba7fd2360881a642f0a5db297455863809f00c62338c52e22853766\"\n    },\n    {\n      \"path\": \"prompt.txt\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 1350,\n      \"sha256\": \"9bcee64adae67b825f87e765a3a0f7ac46686260dfa08e3af7ae9abf1186a0ac\"\n    },\n    {\n      \"path\": \"provenance.json\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 859,\n      \"sha256\": \"a0b85bd56ceb4c9166d656296a3e4d84d53c264387cb0bb12ea34be18ba6e81e\"\n    },\n    {\n      \"path\": \"schema.json\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 827,\n      \"sha256\": \"2e71fc975cd7291f0ced736992a7812916d314779cd9555ae8a81fab78ebf5c3\"\n    },\n    {\n      \"path\": \"search-log.csv\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": false,\n      \"size_bytes\": 1180,\n      \"sha256\": \"d79198e3207dcc6a4582d5151b267d9f66331b5ba5c43f101f65326074a67a3c\"\n    },\n    {\n      \"path\": \"sources.json\",\n      \"role\": \"content_or_supporting_file\",\n      \"required\": true,\n      \"size_bytes\": 9824,\n      \"sha256\": \"243db91ab2ff79139180022776a986a60272668b30d30209dccbc4e6e2bd169a\"\n    },\n    {\n      \"path\": \"manifest.json\",\n      \"role\": \"manifest\",\n      \"required\": true,\n      \"size_bytes\": null,\n      \"sha256\": null\n    },\n    {\n      \"path\": \"checksums/sha256sums.txt\",\n      \"role\": \"checksums\",\n      \"required\": true,\n      \"size_bytes\": null,\n      \"sha256\": null\n    }\n  ],\n  \"content_fingerprint\": \"0dceff8fae2844508f11c3240bb416625f967ef65810e642b9a1f2beab62fb72\"\n}"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/meta.yaml",
+          "sha256": "250d5eeac434790f44f6cf1babef4b3631646912bfc560ef5fbfa8251777bd33",
+          "bytes": 492,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/meta.yaml",
+          "text": "dossier_id: \"b783a6eb-9c47-444e-a19c-9236b7799303\"\nbuild_id: \"e87bd5dc-e7ea-45a1-9aac-ff392b79344f\"\ncatalog_number_original: \"81130-60D11\"\ncatalog_number_slug: \"81130-60d11\"\ndossier_version: \"1.0-draft\"\ngenerated_at: \"2026-11-28T23:15:38Z\"\nresearch_status: \"incomplete\"\noperator_approval: \"pending_conflict_resolution\"\npackage_status: \"draft\"\nschema_version: \"1.0\"\nhash_algorithm: \"SHA-256\"\nbuilder:\n  name: \"part-dossier-packager\"\n  version: \"1.0\"\narchive_path: \"data/dossiers/81130-60d11/\"\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/number-matrix.csv",
+          "sha256": "9be38a07f3a9d38bbe146bfc55fc7f36a103792419f0556333f89f0241216b05",
+          "bytes": 1018,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/number-matrix.csv",
+          "text": "﻿input_number,related_number,manufacturer,relationship_type,application_or_description,source_ids\r\n81130-60D11,81130-60D10,Toyota,predecessor,LC200 RH headlamp; preceding article,src-001;src-002\r\n81130-60D11,81130-60D12,Toyota,successor,LC200 RH headlamp; effective 2010-01,src-001;src-014\r\n81130-60D11,81130-60A90,Toyota,same-position-family-not-cross,LC100 RH LHD 05/2005–07/2006,src-006;src-008;src-010\r\n81130-60D11,81130-60A91,Toyota,same-position-family-not-cross,LC100 RH LHD 08/2006,src-006;src-008;src-010\r\n81130-60D11,81130-60A92,Toyota,same-position-family-not-cross,LC100 RH LHD from 09/2006,src-005;src-006;src-008\r\n81130-60D11,81130-60B00/60B01,Toyota,same-position-family-not-cross,LC100 RH RHD variant,src-008\r\n81130-60D11,81130-60B10/60B11,Toyota,same-position-family-not-cross,LC100 RH leveling variants; market dependent,src-005;src-008;src-009\r\n81130-60D11,81145-60B30/B31/B40/B41,Toyota,different_technology_variant,LC100 HID/discharge headlamp RH variants; not a direct cross,src-005;src-007\r\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/pdf/81130-60d11.pdf",
+          "sha256": "3809a4eb1ba7fd2360881a642f0a5db297455863809f00c62338c52e22853766",
+          "bytes": 52296,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/pdf/81130-60d11.pdf",
+          "text": "PART-DOSSIER — TOYOTA 81130-60D11\nКритическое расхождение исходной применимости\nОператор указал Land Cruiser 100. Каталоги Toyota относят номер к Land Cruiser 200 UZJ200/VDJ200, LHD VX GEN, с\nручным корректором, ориентировочно 2008–2010.\nПараметр Данные\nКаталожное имя UNIT ASSY, HEADLAMP, RH\nПозиция Передняя правая\nПрименение по EPC Land Cruiser 200 (UZJ200/VDJ200)\nРуль / рынок / комплектация LHD / GEN / VX\nКорректор Manual headlamp leveling device\nПериод записи 01.2008–01.2010\nПредшественник / следующий 81130-60D10 / 81130-60D12\nПочему не Land Cruiser 100\nLC100 каталоги используют другие номера: 81010/81019 и поздние 81130-60Axx / 81130-60Bxx; HID варианты\nимеют отдельную группу 81145-60Bxx. Например, LC100 LHD позднего выпуска включает 81130-60A92, а отдельные\nRHD/leveling варианты — семейство 60B.\nПримеры LC100 правых номеров\n81130-60A90/A91/A92 — LHD, зависят от даты производства и комплектации. Это не кроссы 81130-60D11.\n81130-60B00/B01 — RHD family. Это не кроссы 81130-60D11.\n81130-60B10/B11 — варианты с корректором / спецификацией. Это не кроссы 81130-60D11.\n81145-60B30/B31/B40/B41 — отдельные HID/discharge варианты. Это не кроссы 81130-60D11.\nОткрытые вопросы\nНе подтверждены лампы/источник света, тип светораспределения, разъём, распиновка, гомологация и состав узла\nкорректора. Точная фотография позиции локально не получена. RU Community Frequency и поисковая статистика\nне завершены.\nИсточники\nsrc-001 — Toyota EPC — 81130-60D11 Unit Assy, Headlamp, RH\nhttps://toyota-epc.aftermarketcatalog.com/part/27014179\nsrc-002 — Toyota Land Cruiser 2007 UZJ200R-GNAEKQ — HEADLAMP catalogue diagram\nhttps://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E\nsrc-003 — Toyota Land Cruiser UZJ200L-GMAEKW — HEADLAMP catalogue\nhttps://partsouq.com/en/catalog/genuine/parts?c=Toyota&gid;=652&q;=&ssd;=%24HQwdckgWVlERDhZJUkADBgIFEB8UFAIRWwgTFmVzYXV7SUlZEF5XFwgTFn4xL0s\nCA3gYdX51cyAyWx4TFkNREQ4WSVFJB2QWGRIRUl8PR0MSAklLbXNfYwo1DQpwRk9rchU%24&vid;=0\nsrc-004 — Toyota Land Cruiser 100 — 2004 Headlamp Diagram\nhttps://partsouq.com/catalogs/toyota/diagram/vin/jtehc05j004025934/c6sn5/electrical-s2i9y9/headlamp-d2ia01/plain/\nsrc-005 — Toyota Land Cruiser 100 2007 FZJ100L-GCMRKV — HEADLAMP\nhttps://partsouq.com/en/catalog/toyota/diagram/GENERAL/2006/LAND-CRUISER-100/FZJ100L-GCMRKV/category/4/diagram/8101/illustration/813266E/vin/JTGHJ01J37\n3010296\nsrc-006 — Toyota Land Cruiser 100 — 2007 HDJ100L-GNAEZ headlamp diagram\nhttps://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html\nsrc-007 — Toyota Land Cruiser 100 2007 FZJ100L-GNMNKV headlamp diagram\nhttps://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_FZJ100L-GNMNKV_8101.html\nsrc-008 — Toyota Land Cruiser 100 2007 Headlamp catalogue — ToyotaEPC\nhttps://toyotaepc.com/toyota/land-cruiser/EU/headlamp?model_dir=791550\nsrc-009 — Toyota Land Cruiser 100 2006 aftermarket headlamp catalogue\nhttps://download.fpiautoparts.com/fpi_update/catalog-model/TOYOTA/TOYOTA%20LAND%20CRUISER%202006.pdf\nsrc-010 — Toyota Land Cruiser 100 2005 headlamp diagram\nhttps://partsouq.com/en/catalog/toyota/diagram/GENERAL/2005/LAND-CRUISER-100/FZJ100L-GNPNKV/category/4/diagram/8101/illustration/813266E/vin/JTEHJ09JX65\n129138\nsrc-011 — Toyota Land Cruiser 100 1998–2007 EPC headlamp family\nhttps://partsouq.com/en/catalog/genuine/parts?c=TOYOTA00&gid;=686&q;=JT111TJA008000881&ssd;=%24%2AKwHM-OnitaunnJnSvpH4wpSAoKe5yMfKy9n2xY2Lu\nK-7t7G56-z8urq2ra2rqrPp7suhj4uPvrWsy5aY4bS-yMnGz8jKn5GEgImRnb6E2pPTi4_cqbG33NPak9SLj9y1rMjPzqyw5pmFxs_IycbHydiLi9ad3cLbycbJz5KZl9LdlZrcxdqy4-\nOEzs-01Lmxtb_9_pfS3Z6Qmt3Cy9oAAAAAp3hPvA%3D%3D%24&vid;=0\nsrc-012 — Toyota Land Cruiser 2007 81-01 Headlamp — Toyota EPC reference\nhttps://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html\nsrc-013 — Toyota Land Cruiser 2007 UZJ200R-GNAEKQ headlamp catalogue diagram\nhttps://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E\nsrc-014 — Toyota Land Cruiser 200 — 81130-60D12 supersession\nhttps://toyota-epc.aftermarketcatalog.com/part/27014188\nsrc-015 — Toyota Land Cruiser 200 headlamp listing\nhttps://partsouq.com/en/catalog/genuine/diagram?c=TOYOTA00&number;=8113060D12&ssd;=%24%2AKwEjFwYdPHdlengiL0IsE3tvT0hWJyglJDYZKmJkV1lUXWlKOD\nUsUSgmJyIgISUMd2hvZn5yUWs1fDxkYDNAVkRQXTU5aiU5Myo1ISghJCN4ZHYzfXQ0KzJBUQJ0aiFcOlFfRFJPamp4d3lzNCsiJTlqMDkzKjUiISVANzUAAAAAddi5rQ%3D%3D%\n24&vid;=0"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/prompt.txt",
+          "sha256": "9bcee64adae67b825f87e765a3a0f7ac46686260dfa08e3af7ae9abf1186a0ac",
+          "bytes": 1350,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/prompt.txt",
+          "text": "Следующему исполнителю:\n1. Прочитать compendium.md, README.md, data.json, sources.json, provenance.json, crosscheck.md.\n2. Сохранять исходный номер 81130-60D11 буквально.\n3. Не присваивать ему применимость Land Cruiser 100: EPC указывает Land Cruiser 200.\n4. Уточнить у оператора, ошибочен ли номер или поколение автомобиля; получить VIN/model code и фото маркировки.\n5. Если подтверждён LC100, исследовать соответствующий 81130-60A/B либо иной номер строго по VIN, LHD/RHD, рынку, типу оптики и дате выпуска.\n6. Если подтверждён 81130-60D11, продолжить исследование LC200, уточнить точный состав/светотехнику/корректор/гомологацию и фото.\n7. Не считать номера LC100 из матрицы кроссами 81130-60D11.\n8. RU Community Frequency и поисковую статистику выполнять отдельно после разрешения конфликта.\n9. Не закрывать research_status до выполнения оставшихся веток.\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/provenance.json",
+          "sha256": "a0b85bd56ceb4c9166d656296a3e4d84d53c264387cb0bb12ea34be18ba6e81e",
+          "bytes": 859,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/provenance.json",
+          "text": "{\n  \"claims\": [\n    {\n      \"claim_id\": \"claim-001\",\n      \"claim\": \"81130-60D11 is Toyota Unit Assy Headlamp RH\",\n      \"source_ids\": [\n        \"src-001\",\n        \"src-002\",\n        \"src-003\"\n      ],\n      \"destination\": \"data.json#/identity\"\n    },\n    {\n      \"claim_id\": \"claim-002\",\n      \"claim\": \"81130-60D11 application is LC200 UZJ200/VDJ200 LHD VX GEN manual leveling, not LC100\",\n      \"source_ids\": [\n        \"src-001\",\n        \"src-002\",\n        \"src-003\",\n        \"src-013\"\n      ],\n      \"destination\": \"data.json#/applications/0\"\n    },\n    {\n      \"claim_id\": \"claim-003\",\n      \"claim\": \"LC100 RH headlamp uses different 60A/60B and earlier 810xx number families\",\n      \"source_ids\": [\n        \"src-004\",\n        \"src-005\",\n        \"src-006\",\n        \"src-008\",\n        \"src-011\"\n      ],\n      \"destination\": \"compendium.md#3\"\n    }\n  ]\n}"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/schema.json",
+          "sha256": "2e71fc975cd7291f0ced736992a7812916d314779cd9555ae8a81fab78ebf5c3",
+          "bytes": 827,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/schema.json",
+          "text": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"title\": \"FULLSTOCKSP Part Dossier\",\n  \"type\": \"object\",\n  \"required\": [\n    \"identity\",\n    \"technical\",\n    \"applications\",\n    \"numbers\",\n    \"conflicts\",\n    \"metadata\"\n  ],\n  \"properties\": {\n    \"identity\": {\n      \"type\": \"object\"\n    },\n    \"technical\": {\n      \"type\": \"object\"\n    },\n    \"applications\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\"\n      }\n    },\n    \"numbers\": {\n      \"type\": \"object\"\n    },\n    \"conflicts\": {\n      \"type\": \"array\"\n    },\n    \"seo\": {\n      \"type\": \"object\"\n    },\n    \"assets\": {\n      \"type\": \"array\"\n    },\n    \"source_ids\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"string\"\n      }\n    },\n    \"metadata\": {\n      \"type\": \"object\"\n    }\n  },\n  \"additionalProperties\": true\n}"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/search-log.csv",
+          "sha256": "d79198e3207dcc6a4582d5151b267d9f66331b5ba5c43f101f65326074a67a3c",
+          "bytes": 1180,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/search-log.csv",
+          "text": "﻿date,input_number,query,platform,source_ids,result,status\r\n2026-11-29,81130-60D11,exact part number Toyota EPC,Toyota EPC mirror,src-001,Unit Assy Headlamp RH; LC200 UZJ200/VDJ200 LHD VX GEN manual leveling,DONE\r\n2026-11-29,81130-60D11,81130-60D11 Land Cruiser 100,PartSouq / Toyota EPC,src-003;src-004;src-005;src-011,No LC100 fitment; LC100 has distinct 60A/60B and earlier 810xx groups,DONE\r\n2026-11-29,81130-60D11,Land Cruiser 200 81130-60D10 60D11 60D12,Toyota EPC / PartSouq,src-001;src-002;src-013;src-014,Predecessor and successor sequence identified,DONE\r\n2026-11-29,81130-60D11,LC100 2005 2006 2007 RH headlamp LHD RHD,PartSouq / Toyodiy / ToyotaEPC,src-005;src-006;src-007;src-008;src-010,\"LC100 variants differ by date, market, steering and leveling\",DONE\r\n2026-11-29,81130-60D11,81130-60D11 photo exact article,Image/product search,,No exact image verified and saved locally,NOT_COMPLETED\r\n2026-11-29,81130-60D11,русский форум Land Cruiser 100/200 фара 81130-60D11,Drive2/forums,,Community count not completed,NOT_COMPLETED\r\n2026-11-29,81130-60D11,Wordstat 81130-60D11 фара LC200,Search analytics,,No numeric search volume verified,NOT_TESTED\r\n"
+        },
+        {
+          "path": "packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/sources.json",
+          "sha256": "243db91ab2ff79139180022776a986a60272668b30d30209dccbc4e6e2bd169a",
+          "bytes": 9824,
+          "href": "/catalog/8113060D11/packages/part-dossier-81130-60d11-v1.0/data/dossiers/81130-60d11/sources.json",
+          "text": "{\n  \"sources\": [\n    {\n      \"source_id\": \"src-001\",\n      \"title\": \"Toyota EPC — 81130-60D11 Unit Assy, Headlamp, RH\",\n      \"publisher\": \"Toyota EPC data mirror / AftermarketCatalog\",\n      \"source_type\": \"Toyota_EPC_record\",\n      \"url\": \"https://toyota-epc.aftermarketcatalog.com/part/27014179\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Exact description: Unit Assy, Headlamp, RH\",\n        \"Fitting note: HEADLAMP LEVELING DEVICE-WITH(MANUAL)\",\n        \"Fitment codes UZJ200, VDJ200; LHD; VX; GEN\",\n        \"Valid 2008-01 to 2010-01\",\n        \"Interchangeability sequence 81130-60D10 → 81130-60D11 → 81130-60D12\"\n      ],\n      \"limitations\": [\n        \"Secondary interface to Toyota EPC data; not the Toyota corporate public portal.\"\n      ]\n    },\n    {\n      \"source_id\": \"src-002\",\n      \"title\": \"Toyota Land Cruiser 2007 UZJ200R-GNAEKQ — HEADLAMP catalogue diagram\",\n      \"publisher\": \"PartSouq / Toyota genuine catalogue data\",\n      \"source_type\": \"OEM_catalogue_interface\",\n      \"url\": \"https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"81130-60D11 is Unit Assy, Headlamp, RH\",\n        \"Application code UZJ200, VDJ200 LHD VX GEN, manual headlamp leveling\",\n        \"Production 2007-09 to 2008-01 for parent number 81130-60D10; subsequent 60D11 appears in 2008-03 onward interchange chain\"\n      ]\n    },\n    {\n      \"source_id\": \"src-003\",\n      \"title\": \"Toyota Land Cruiser UZJ200L-GMAEKW — HEADLAMP catalogue\",\n      \"publisher\": \"PartSouq / Toyota genuine catalogue data\",\n      \"source_type\": \"OEM_catalogue_interface\",\n      \"url\": \"https://partsouq.com/en/catalog/genuine/parts?c=Toyota&gid=652&q=&ssd=%24HQwdckgWVlERDhZJUkADBgIFEB8UFAIRWwgTFmVzYXV7SUlZEF5XFwgTFn4xL0sCA3gYdX51cyAyWx4TFkNREQ4WSVFJB2QWGRIRUl8PR0MSAklLbXNfYwo1DQpwRk9rchU%24&vid=0\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Land Cruiser 200 model UZJ200L-GMAEKW production 09.2007–01.2012\",\n        \"HEADLAMP listing includes 81130-60D11 as UNIT ASSY, HEADLAMP, RH\",\n        \"Distinct right-side 81130-series and left-side 81170-series groups\"\n      ]\n    },\n    {\n      \"source_id\": \"src-004\",\n      \"title\": \"Toyota Land Cruiser 100 — 2004 Headlamp Diagram\",\n      \"publisher\": \"PartSouq / Toyota genuine catalogue data\",\n      \"source_type\": \"OEM_catalogue_interface\",\n      \"url\": \"https://partsouq.com/catalogs/toyota/diagram/vin/jtehc05j004025934/c6sn5/electrical-s2i9y9/headlamp-d2ia01/plain/\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"LC100 HDJ100/UZJ100 LHD 2003-08 to 2005-05 uses right headlamp unit 81019-60041 / replacement 81019-60042 for VX; and 81019-60061 / 81019-60062 for headlamp leveling device\",\n        \"Headlamp assembly RH 81010-60041/60042 and 81010-60061/60062 in corresponding configurations\",\n        \"These are not 81130-60D11\"\n      ]\n    },\n    {\n      \"source_id\": \"src-005\",\n      \"title\": \"Toyota Land Cruiser 100 2007 FZJ100L-GCMRKV — HEADLAMP\",\n      \"publisher\": \"PartSouq / Toyota genuine catalogue data\",\n      \"source_type\": \"OEM_catalogue_interface\",\n      \"url\": \"https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2006/LAND-CRUISER-100/FZJ100L-GCMRKV/category/4/diagram/8101/illustration/813266E/vin/JTGHJ01J373010296\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"LC100 right headlamp unit 81130-60B11 for FZJ100 STD / HZJ105 LHD SOB GEN with leveling, from 2006-08\",\n        \"LC100 right headlamp unit 81130-60A92 for FZJ10#, HDJ100, HZJ105, UZJ100 LHD GCC/GEN from 2006-09\",\n        \"Left-side corresponding units 81170-60B01 and 81170-60A82\"\n      ]\n    },\n    {\n      \"source_id\": \"src-006\",\n      \"title\": \"Toyota Land Cruiser 100 — 2007 HDJ100L-GNAEZ headlamp diagram\",\n      \"publisher\": \"Toyodiy\",\n      \"source_type\": \"Toyota_EPC_mirror\",\n      \"url\": \"https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"LC100 HDJ100L-GNAEZ VX GEN LHD 1HDFTE; RH unit 81130-60A90 05/2005–07/2006, 81130-60A91 08/2006, 81130-60A92 from 09/2006\",\n        \"Confirms LC100 2006 facelift RH unit is 60A92 family, not 60D11\"\n      ]\n    },\n    {\n      \"source_id\": \"src-007\",\n      \"title\": \"Toyota Land Cruiser 100 2007 FZJ100L-GNMNKV headlamp diagram\",\n      \"publisher\": \"Toyodiy\",\n      \"source_type\": \"Toyota_EPC_mirror\",\n      \"url\": \"https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_FZJ100L-GNMNKV_8101.html\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"LC100 RH halogen unit 81130-60A90/A91/A92 by production date\",\n        \"HID variants listed separately as 81145-60B30/B31/B40/B41\"\n      ],\n      \"limitations\": [\n        \"Market and trim dependent.\"\n      ]\n    },\n    {\n      \"source_id\": \"src-008\",\n      \"title\": \"Toyota Land Cruiser 100 2007 Headlamp catalogue — ToyotaEPC\",\n      \"publisher\": \"ToyotaEPC catalogue interface\",\n      \"source_type\": \"OEM_catalogue_interface\",\n      \"url\": \"https://toyotaepc.com/toyota/land-cruiser/EU/headlamp?model_dir=791550\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"LC100 RHD RH headlamp family 81130-60B00 / 60B01; leveling 60B10 / 60B11\",\n        \"LC100 LHD family 81130-60A90 / 60A91 / 60A92\",\n        \"Explicitly distinguishes RHD/LHD variants and replacement dates\"\n      ]\n    },\n    {\n      \"source_id\": \"src-009\",\n      \"title\": \"Toyota Land Cruiser 100 2006 aftermarket headlamp catalogue\",\n      \"publisher\": \"FPI Auto Parts\",\n      \"source_type\": \"aftermarket_catalogue\",\n      \"url\": \"https://download.fpiautoparts.com/fpi_update/catalog-model/TOYOTA/TOYOTA%20LAND%20CRUISER%202006.pdf\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"LC100 2006–2008 RH headlamp aftermarket application references 81130-60A92\",\n        \"LC100 HID headlamp references are separate; catalogue also lists 81130-60B family variants\"\n      ],\n      \"limitations\": [\n        \"Aftermarket catalogue summary; not a primary fitment authority.\"\n      ]\n    },\n    {\n      \"source_id\": \"src-010\",\n      \"title\": \"Toyota Land Cruiser 100 2005 headlamp diagram\",\n      \"publisher\": \"PartSouq / Toyota genuine catalogue data\",\n      \"source_type\": \"OEM_catalogue_interface\",\n      \"url\": \"https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2005/LAND-CRUISER-100/FZJ100L-GNPNKV/category/4/diagram/8101/illustration/813266E/vin/JTEHJ09JX65129138\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"LC100 RH 81130-60A91 for 2005–2006 LHD GEN/GCC applications; alternative HID and RHD variants exist separately\"\n      ]\n    },\n    {\n      \"source_id\": \"src-011\",\n      \"title\": \"Toyota Land Cruiser 100 1998–2007 EPC headlamp family\",\n      \"publisher\": \"PartSouq / Toyota genuine catalogue data\",\n      \"source_type\": \"OEM_catalogue_interface\",\n      \"url\": \"https://partsouq.com/en/catalog/genuine/parts?c=TOYOTA00&gid=686&q=JT111TJA008000881&ssd=%24%2AKwHM-OnitaunnJnSvpH4wpSAoKe5yMfKy9n2xY2LuK-7t7G56-z8urq2ra2rqrPp7suhj4uPvrWsy5aY4bS-yMnGz8jKn5GEgImRnb6E2pPTi4_cqbG33NPak9SLj9y1rMjPzqyw5pmFxs_IycbHydiLi9ad3cLbycbJz5KZl9LdlZrcxdqy4-OEzs-01Lmxtb_9_pfS3Z6Qmt3Cy9oAAAAAp3hPvA%3D%3D%24&vid=0\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"LC100 1998–2007 catalogue uses 81010/81050 and 81019/81059 families; separate configuration variants\",\n        \"No 81130-60D11 listed in the LC100 headlamp group.\"\n      ]\n    },\n    {\n      \"source_id\": \"src-012\",\n      \"title\": \"Toyota Land Cruiser 2007 81-01 Headlamp — Toyota EPC reference\",\n      \"publisher\": \"Toyodiy\",\n      \"source_type\": \"Toyota_EPC_mirror\",\n      \"url\": \"https://www.toyodiy.com/parts/p_G_2007_TOYOTA_LAND%2BCRUISER_HDJ100L-GNAEZ_8101.html\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Model code HDJ100L-GNAEZ identifies LC100, not 200\",\n        \"RH part numbers listed as 81130-60A90/A91/A92 depending production date\"\n      ]\n    },\n    {\n      \"source_id\": \"src-013\",\n      \"title\": \"Toyota Land Cruiser 2007 UZJ200R-GNAEKQ headlamp catalogue diagram\",\n      \"publisher\": \"PartSouq / Toyota genuine catalogue data\",\n      \"source_type\": \"OEM_catalogue_interface\",\n      \"url\": \"https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/UZJ200R-GNAEKQ/catalog/791360/category/4/diagram/8101/illustration/814373E\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Land Cruiser 200 series model codes UZJ200/VDJ200, right headlamp 81130-60D11 for LHD VX GEN manual leveling variant; original predecessor 81130-60D10\"\n      ]\n    },\n    {\n      \"source_id\": \"src-014\",\n      \"title\": \"Toyota Land Cruiser 200 — 81130-60D12 supersession\",\n      \"publisher\": \"Toyota EPC data mirror / AftermarketCatalog\",\n      \"source_type\": \"Toyota_EPC_record\",\n      \"url\": \"https://toyota-epc.aftermarketcatalog.com/part/27014188\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"81130-60D12 succeeds 81130-60D11 effective 2010-01; same LHD VX GEN manual-leveling context\"\n      ]\n    },\n    {\n      \"source_id\": \"src-015\",\n      \"title\": \"Toyota Land Cruiser 200 headlamp listing\",\n      \"publisher\": \"PartSouq\",\n      \"source_type\": \"OEM_catalogue_interface\",\n      \"url\": \"https://partsouq.com/en/catalog/genuine/diagram?c=TOYOTA00&number=8113060D12&ssd=%24%2AKwEjFwYdPHdlengiL0IsE3tvT0hWJyglJDYZKmJkV1lUXWlKODUsUSgmJyIgISUMd2hvZn5yUWs1fDxkYDNAVkRQXTU5aiU5Myo1ISghJCN4ZHYzfXQ0KzJBUQJ0aiFcOlFfRFJPamp4d3lzNCsiJTlqMDkzKjUiISVANzUAAAAAddi5rQ%3D%3D%24&vid=0\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Catalog group identifies 81130-60D11/60D12 as RH headlamp assemblies for UZJ200/VDJ200 LHD VX GEN manual leveling\"\n      ]\n    }\n  ]\n}"
+        }
+      ]
+    }
   },
   {
     "id": "8117060D11",

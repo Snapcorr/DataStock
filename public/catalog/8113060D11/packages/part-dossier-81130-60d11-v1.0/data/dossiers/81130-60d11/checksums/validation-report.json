@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "id": "VAL-01",
+      "status": "PASS",
+      "detail": "data.json parsed"
+    },
+    {
+      "id": "VAL-02",
+      "status": "PASS",
+      "detail": "schema.json present"
+    },
+    {
+      "id": "VAL-03",
+      "status": "PASS",
+      "detail": "PDF generated and included"
+    },
+    {
+      "id": "VAL-04",
+      "status": "PASS",
+      "detail": "core dossier files present"
+    },
+    {
+      "id": "VAL-05",
+      "status": "PASS",
+      "detail": "SHA-256 computed"
+    },
+    {
+      "id": "VAL-06",
+      "status": "PASS",
+      "detail": "ZIP CRC and test extraction completed"
+    },
+    {
+      "id": "VAL-07",
+      "status": "NOT_TESTED",
+      "detail": "JSON Schema validation not executed by external validator"
+    },
+    {
+      "id": "VAL-08",
+      "status": "WARN",
+      "detail": "Critical application mismatch remains unresolved"
+    },
+    {
+      "id": "VAL-09",
+      "status": "WARN",
+      "detail": "Research incomplete; image/community/search volume branches open"
+    }
+  ]
+}

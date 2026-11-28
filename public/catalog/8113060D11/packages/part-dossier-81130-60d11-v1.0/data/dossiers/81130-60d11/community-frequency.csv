@@ -1,0 +1,4 @@
+﻿model_configuration,signal,source_class,source_ids,status
+Land Cruiser 200 UZJ200/VDJ200,No independent forum discussion count collected for exact part number,Drive2 / owner forums,,NOT_COMPLETED
+Land Cruiser 100,Part number itself not supported for LC100; do not measure this application as compatible,Toyota EPC,src-004;src-005;src-011,EXCLUDED_PENDING_CORRECTION
+Land Cruiser 200,Russian search phrases are hypotheses only; no measured Wordstat/Google volumes,,,NOT_TESTED

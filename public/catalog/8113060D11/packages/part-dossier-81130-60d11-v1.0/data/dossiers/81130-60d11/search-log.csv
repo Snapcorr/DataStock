@@ -1,0 +1,8 @@
+﻿date,input_number,query,platform,source_ids,result,status
+2026-11-29,81130-60D11,exact part number Toyota EPC,Toyota EPC mirror,src-001,Unit Assy Headlamp RH; LC200 UZJ200/VDJ200 LHD VX GEN manual leveling,DONE
+2026-11-29,81130-60D11,81130-60D11 Land Cruiser 100,PartSouq / Toyota EPC,src-003;src-004;src-005;src-011,No LC100 fitment; LC100 has distinct 60A/60B and earlier 810xx groups,DONE
+2026-11-29,81130-60D11,Land Cruiser 200 81130-60D10 60D11 60D12,Toyota EPC / PartSouq,src-001;src-002;src-013;src-014,Predecessor and successor sequence identified,DONE
+2026-11-29,81130-60D11,LC100 2005 2006 2007 RH headlamp LHD RHD,PartSouq / Toyodiy / ToyotaEPC,src-005;src-006;src-007;src-008;src-010,"LC100 variants differ by date, market, steering and leveling",DONE
+2026-11-29,81130-60D11,81130-60D11 photo exact article,Image/product search,,No exact image verified and saved locally,NOT_COMPLETED
+2026-11-29,81130-60D11,русский форум Land Cruiser 100/200 фара 81130-60D11,Drive2/forums,,Community count not completed,NOT_COMPLETED
+2026-11-29,81130-60D11,Wordstat 81130-60D11 фара LC200,Search analytics,,No numeric search volume verified,NOT_TESTED
