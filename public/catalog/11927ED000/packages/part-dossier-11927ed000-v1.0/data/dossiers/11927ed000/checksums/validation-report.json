@@ -1,0 +1,18 @@
+{
+  "validation_status": "pass_with_declared_gaps",
+  "errors": [],
+  "warnings": [
+    "No exact local product image included; external image and match limitation recorded.",
+    "No VIN-specific Nissan EPC lookup supplied for Qashqai.",
+    "No verified forum frequency or search-volume metrics obtained."
+  ],
+  "checks": {
+    "json_parse": true,
+    "sha256_files_verified": true,
+    "canonical_paths": true,
+    "pdf_exists": true,
+    "required_technical_discrepancies_file": true,
+    "research_registers_present": true,
+    "zip_testzip": "pass"
+  }
+}

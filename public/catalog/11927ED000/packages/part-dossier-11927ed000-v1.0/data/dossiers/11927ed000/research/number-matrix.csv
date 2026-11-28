@@ -1,0 +1,21 @@
+﻿number,brand,relation,status,source_ids
+11927ED000,Nissan,source_number_under_research,primary_target,"['S01', 'S02', 'S05', 'S06', 'S07']"
+11927ED00B,Nissan,related_oem_reference,cross_reference_supported; supersession_direction_unverified,"['S05', 'S06', 'S07', 'S09']"
+119271HC0A,Nissan,related_oem_reference,catalogue_family_reference; exact_replace_direction_unverified,"['S03', 'S04', 'S05', 'S06', 'S10']"
+119271HC0B,Nissan,related_oem_reference,cross_reference_listed,['S06']
+119271HC0C,Nissan,related_oem_reference,cross_reference_listed,['S06']
+119271HC0D,Nissan,related_oem_reference,catalogue_variant; exact_replace_direction_unverified,"['S03', 'S04', 'S05', 'S06', 'S08', 'S10']"
+11927BB00A,Nissan,later_catalogue_variant_in_lookup_code_11927,not_declared_direct_cross,['S04']
+VKM62022,SKF,aftermarket_cross_reference,cross_reference_supported_for_TFD1132_OES_11927ED00B,"['S06', 'S09', 'S10']"
+532078010,INA,aftermarket_cross_reference,aggregator_cross_reference,"['S06', 'S10']"
+T36608,Gates,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']
+APV3073,Dayco,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']
+0287J10,Febest,aftermarket_cross_reference,catalogue_cross_reference,"['S06', 'S09', 'S10']"
+ADN196506,Blue Print,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']
+J1141046,Herth+Buss Jakoparts,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']
+103320,Febi,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']
+82103320,Swag,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']
+PT62022,Patron,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']
+ST11927ED00B,SAT,aftermarket_cross_reference,retail_catalogue_cross_reference,"['S06', 'S09']"
+MIP2004,Masuma,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']
+0N2240,Optimal,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']

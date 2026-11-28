@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fullstocksp.local/schemas/part-dossier-1.0.json",
+  "title": "FullStockSP Part Dossier",
+  "type": "object",
+  "required": [
+    "dossier_id",
+    "catalog_number_original",
+    "catalog_number_slug",
+    "brand",
+    "identity_status",
+    "research_status",
+    "applications",
+    "numbers",
+    "source_ids"
+  ],
+  "properties": {
+    "dossier_id": {
+      "type": "string"
+    },
+    "catalog_number_original": {
+      "type": "string"
+    },
+    "catalog_number_slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "identity_status": {
+      "type": "string"
+    },
+    "research_status": {
+      "enum": [
+        "complete",
+        "complete_with_gaps",
+        "incomplete",
+        "blocked"
+      ]
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "numbers": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

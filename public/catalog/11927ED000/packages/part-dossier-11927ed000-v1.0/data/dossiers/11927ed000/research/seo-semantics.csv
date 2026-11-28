@@ -1,0 +1,21 @@
+﻿term,cluster,origin_type,priority,source_ids,status,notes
+11927ED000,oem_number,operator_seed,high,[],observed,Исходный номер; сохранять без дефиса как исходную строку.
+11927-ED000,oem_format_variant,analyst_normalization,medium,"['S01', 'S05', 'S06', 'S09', 'S10']",analyst_generated,Форматная запись для поиска; не отдельный номер.
+11927ED00B,related_oem_reference,catalogue_cross_reference,high,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Не называть официальной заменой без подтверждения направления.
+119271HC0A,related_oem_reference,catalogue_cross_reference,high,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Связанная запись семейства 11927; VIN/EPC check.
+119271HC0D,related_oem_reference,catalogue_cross_reference,high,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Связанная запись семейства 11927; VIN/EPC check.
+SKF VKM62022,aftermarket_part_number,manufacturer_cross_reference,high,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Кросс указан Tatsumi для TFD1132 OES ED00B.
+INA 532078010,aftermarket_part_number,catalogue_cross_reference,medium,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Агрегаторный кросс.
+Gates T36608,aftermarket_part_number,manufacturer_catalog_term,medium,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Кросс-лист производителя TFD1132.
+Dayco APV3073,aftermarket_part_number,manufacturer_catalog_term,medium,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Кросс-лист производителя TFD1132.
+Febest 0287J10,aftermarket_part_number,catalogue_cross_reference,medium,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Кросс-лист; сверять конфигурацию.
+ролик обводной ремня Nissan Tiida C11 HR16DE,model_configuration,analyst_expansion,high,"['S01', 'S05', 'S06']",analyst_generated,SEO-запрос на основе каталожного термина и подтверждённой модельной конфигурации; не verbatim query.
+ролик обводной ремня Nissan Qashqai J10 HR16DE,model_configuration,analyst_expansion,high,"['S01', 'S05', 'S06']",analyst_generated,Только условная совместимость до VIN/EPC проверки.
+ролик натяжителя ремня Tiida C11,user_language_plus_analyst,supplier_term,high,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Фраза розничного рынка; не доказательство OEM функции.
+ролик натяжителя ремня Qashqai J10,user_language_plus_analyst,supplier_term,high,"['S01', 'S05', 'S06', 'S09', 'S10']",observed,Использовать с оговоркой по точному номеру и VIN.
+шкив обводной приводного ремня Nissan,part_name,oem_term_translation,high,"['S01', 'S05', 'S06']",observed,Точное нейтральное наименование для чистого описания.
+idler pulley Nissan 11927ED000,english_oem_search,analyst_expansion,medium,"['S01', 'S05', 'S06']",analyst_generated,Англоязычная поисковая форма.
+pulley idler 11927ED000,english_oem_search,analyst_expansion,medium,"['S01', 'S05', 'S06']",analyst_generated,Вариант OEM-терминологии.
+11927ED000 HR15DE,engine_configuration,analyst_expansion,high,"['S01', 'S05', 'S06']",analyst_generated,Конфигурационный поисковый кластер.
+11927ED000 HR16DE,engine_configuration,analyst_expansion,high,"['S01', 'S05', 'S06']",analyst_generated,Конфигурационный поисковый кластер; подтверждение неоднородно.
+ролик приводного ремня Nissan Note E11,adjacent_model,analyst_expansion,medium,"['S01', 'S05', 'S06']",analyst_generated,Смежная модель из supplier cross-reference; не основной пользовательский ввод.

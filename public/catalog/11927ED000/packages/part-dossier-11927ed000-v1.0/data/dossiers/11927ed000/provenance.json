@@ -1,0 +1,22 @@
+{
+  "dossier_id": "fsps-11927ed000-20261129-001",
+  "snapshot_id": "snapshot-11927ed000-20261129-001",
+  "snapshot_date": "2026-11-29",
+  "snapshot_basis": "web research results and exact source pages listed in sources.json",
+  "source_registry": "sources.json",
+  "research_files": [
+    "research/number-matrix.csv",
+    "research/application-matrix.csv",
+    "research/search-log.csv",
+    "research/community-frequency.csv",
+    "research/user-language.csv",
+    "research/seo-semantics.csv",
+    "research/image-register.csv"
+  ],
+  "limitations": [
+    "Drive2 search blocked by robots.txt",
+    "No VIN/frame supplied",
+    "Exact product image could not be downloaded into local assets",
+    "No verified search-volume metrics obtained"
+  ]
+}

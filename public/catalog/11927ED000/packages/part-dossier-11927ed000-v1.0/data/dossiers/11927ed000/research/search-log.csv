@@ -1,0 +1,9 @@
+﻿search_id,date,seed_number,query,platforms,result,new_branch,access,source_ids
+Q01,2026-11-29,11927ED000,11927ED000 Nissan OEM fitment,"Partsouq, FitinPart, Avto.pro",Found Nissan EPC and aftermarket references,cross_reference,available,"['S01', 'S02', 'S05', 'S06', 'S10']"
+Q02,2026-11-29,11927ED000,11927ED000 Qashqai J10 HR16DE,"Partsouq, FitinPart, Tatsumi",Aftermarket application present; selected EPC variant discrepancy,cross_reference,available,"['S03', 'S04', 'S05', 'S06']"
+Q03,2026-11-29,11927ED000,11927ED000 Tiida C11 HR15DE HR16DE,"Partsouq, FitinPart, Tatsumi",EPC direct listing for selected HR15DE record; aftermarket HR16DE cross-reference,cross_reference,available,"['S01', 'S02', 'S05', 'S06']"
+Q04,2026-11-29,11927ED000,11927ED00B cross VKM62022,"Tatsumi, FitinPart, 0086parts",Cross-reference chain found; ED00B is supplier page OES,cross_reference,available,"['S05', 'S06', 'S07', 'S10']"
+Q05,2026-11-29,11927ED000,11927ED000 dimensions 70x33,0086parts,70x33 mm reported in one catalogue; not independently confirmed for all executions,technical,available,['S07']
+Q06,2026-11-29,11927ED000,Nissan Tiida C11 HR16DE drive belt idler service manual,"Zinref, ManualMachine",Service procedure and torque found,technical,available,"['S08', 'S12']"
+Q07,2026-11-29,11927ED000,site:drive2.ru 11927ED000,Drive2,Access blocked by robots.txt in search session; no verifiable post captured,community_demand,partial,[]
+Q08,2026-11-29,11927ED000,Nissan Tiida Qashqai HR16DE pulley forums,General web search,"No unique, attributable forum cases retained as evidence",community_demand,available,[]

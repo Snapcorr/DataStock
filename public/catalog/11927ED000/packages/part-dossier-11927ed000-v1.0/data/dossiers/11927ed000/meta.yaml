@@ -1,0 +1,14 @@
+dossier_id: fsps-11927ed000-20261129-001
+build_id: fsps-11927ed000-20261129-001
+version: 1.0
+created_date: 2026-11-29
+catalog_number_original: "11927ED000"
+catalog_number_slug: 11927ed000
+brand: Nissan
+research_status: complete_with_gaps
+packaging_status: built_qa_passed_with_declared_gaps
+source_count: 12
+application_records: 8
+number_records: 20
+technical_conflicts: 4
+price_data_included: false

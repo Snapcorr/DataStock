@@ -1,0 +1,3 @@
+NEXT ASSISTANT INSTRUCTION
+
+Continue work only from the evidence inside this archive. Preserve OEM 11927ED000 exactly. First resolve TC-11927-002 and TC-11927-003 using VIN/frame-specific Nissan EPC data and authoritative supersession records. Do not merge ED000/ED00B/HC0A/HC0D/BB00A solely because they share lookup code 11927. Do not claim Qashqai compatibility without exact configuration confirmation. Keep aftermarket cross references separate. Do not add prices or stock data; SINGER is a separate branch. Any new facts must be added with source_id, exact URL, access date, supported fact, limitations and independent-source assessment. Rebuild from a new snapshot/build_id; do not overwrite this archive.

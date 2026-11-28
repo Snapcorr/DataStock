@@ -1,0 +1,131 @@
+{
+  "dossier_id": "fsps-11927ed000-20261129-001",
+  "build_id": "fsps-11927ed000-20261129-001",
+  "version": "1.0",
+  "created_at": "2026-11-29T00:42:00+03:00",
+  "catalog_number_original": "11927ED000",
+  "catalog_number_slug": "11927ed000",
+  "research_status": "complete_with_gaps",
+  "packaging_status": "built",
+  "file_count_excluding_manifest_and_checksums": 22,
+  "files": [
+    {
+      "path": "data/dossiers/11927ed000/assets/parts/readme.md",
+      "size_bytes": 128,
+      "sha256": "16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9"
+    },
+    {
+      "path": "data/dossiers/11927ed000/assets/technical/readme.md",
+      "size_bytes": 128,
+      "sha256": "16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9"
+    },
+    {
+      "path": "data/dossiers/11927ed000/assets/vehicles/readme.md",
+      "size_bytes": 128,
+      "sha256": "16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9"
+    },
+    {
+      "path": "data/dossiers/11927ed000/bundle.jsonl",
+      "size_bytes": 13726,
+      "sha256": "555f1a07dfe9c766b976a7afbb69bc094e5142f5c7d42a84603d44b597262330"
+    },
+    {
+      "path": "data/dossiers/11927ed000/compendium.md",
+      "size_bytes": 14283,
+      "sha256": "f383d1f11237e47380babc7c5422ff773f9370e6ddd4350000d222c822223b1b"
+    },
+    {
+      "path": "data/dossiers/11927ed000/crosscheck.md",
+      "size_bytes": 965,
+      "sha256": "fa5656857f2b2f05e18e21823e9a5107631ee420b972f2a654928bfb0808aecb"
+    },
+    {
+      "path": "data/dossiers/11927ed000/data.json",
+      "size_bytes": 25696,
+      "sha256": "bf2bccfb1e85ef14a1a97d84f0486c0dfcd233da5f50df71151c749fc64a84c6"
+    },
+    {
+      "path": "data/dossiers/11927ed000/deviations.json",
+      "size_bytes": 175,
+      "sha256": "1f372f6632edc36ccd2af26d5adbff2eb4b88b6248070cecf3b41de61a63d91a"
+    },
+    {
+      "path": "data/dossiers/11927ed000/meta.yaml",
+      "size_bytes": 400,
+      "sha256": "c3501e7ecfebe01bf13cad11e18f7906c385aaedeef12cf0a135318be97934ab"
+    },
+    {
+      "path": "data/dossiers/11927ed000/prompt.txt",
+      "size_bytes": 713,
+      "sha256": "05ea1659b6c1b1fe1f308d950e5666fffdc7968a1c74c850dfc955e54f2b452c"
+    },
+    {
+      "path": "data/dossiers/11927ed000/provenance.json",
+      "size_bytes": 751,
+      "sha256": "77b1782570b0b7181653eb37aaede105d458fbadc20b37451967de2837e1e973"
+    },
+    {
+      "path": "data/dossiers/11927ed000/readme.md",
+      "size_bytes": 892,
+      "sha256": "cfb437e321e58a6e0869b69b924f8c521d4344fe89dbd06f2f688278e052860b"
+    },
+    {
+      "path": "data/dossiers/11927ed000/research/application-matrix.csv",
+      "size_bytes": 3307,
+      "sha256": "054699bb6ba39c7f03698bc68a93899af15c64d444af61c1f0b88442092cfeb8"
+    },
+    {
+      "path": "data/dossiers/11927ed000/research/community-frequency.csv",
+      "size_bytes": 478,
+      "sha256": "65c00e5a750a0b041e3db40886cd78b9a29880663c12d2ebfe6e0109d145a694"
+    },
+    {
+      "path": "data/dossiers/11927ed000/research/image-register.csv",
+      "size_bytes": 889,
+      "sha256": "3832db931cd2b82fc7a68e95f1a9ba796450c2a736bd9d7bb3fc7d1141aea989"
+    },
+    {
+      "path": "data/dossiers/11927ed000/research/number-matrix.csv",
+      "size_bytes": 2013,
+      "sha256": "ea8f54a03dfb90a9512b521cecfb5911e8900aa0077de870bd367b4438eb7692"
+    },
+    {
+      "path": "data/dossiers/11927ed000/research/search-log.csv",
+      "size_bytes": 1617,
+      "sha256": "8c3492583ed45604d85d30cae17763fca2c529e791527d567ae97f73396e861f"
+    },
+    {
+      "path": "data/dossiers/11927ed000/research/seo-semantics.csv",
+      "size_bytes": 4162,
+      "sha256": "a0293f902b0bf5678d4b67274fdfe1cff8aeb1b50eadad5d419e39f1a8329195"
+    },
+    {
+      "path": "data/dossiers/11927ed000/research/user-language.csv",
+      "size_bytes": 496,
+      "sha256": "7a0a3730231f4c8ffd3f327fa0a05bd668888d0f057823fc971a87daa142edf4"
+    },
+    {
+      "path": "data/dossiers/11927ed000/schema.json",
+      "size_bytes": 1185,
+      "sha256": "b842812621d841be07ceaed9083372d058d657408337a9d4e4fc259054854b70"
+    },
+    {
+      "path": "data/dossiers/11927ed000/sources.json",
+      "size_bytes": 8492,
+      "sha256": "bf1c9bad7e60f7eeac0e83a01b8563cd223b31ad26c4f2299320458e0d43df1d"
+    },
+    {
+      "path": "data/dossiers/11927ed000/technical_discrepancies.md",
+      "size_bytes": 1425,
+      "sha256": "3ed43a53ad2175e061d9f8ce1e5e817c1b30042b83b54d842cd45af45ce263f8"
+    }
+  ],
+  "known_gaps": [
+    "VIN-specific Qashqai EPC confirmation",
+    "official supersession direction",
+    "factory dimensions",
+    "exact local product photo",
+    "verified community demand/search-volume metrics"
+  ],
+  "price_data_included": false
+}

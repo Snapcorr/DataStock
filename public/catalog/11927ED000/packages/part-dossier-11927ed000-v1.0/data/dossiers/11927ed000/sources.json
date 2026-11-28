@@ -1,0 +1,146 @@
+[
+  {
+    "source_id": "S01",
+    "title": "Nissan Parts Catalogs — TIIDA, Compressor Mounting & Fitting; 4WD",
+    "publisher": "PartSouq Genuine Catalogs",
+    "source_type": "OEM/EPC mirror",
+    "url": "https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=C11-003805&ssd=%24%2AKwEANCU4XQBHAktwAlQCBlhMbGt1BAsGBxUGEFZzTxdGEQ4UKEdVEF5TVhAJbxQxVFseEW4HEB8WbFhHJE9NQVxWc08UBgwdEAkMBgsfFlsMBlsIEW4HEB8WQwhHQxABAwBzEwQGWUcETEVdUXJIFl8fR0MQdWZ0f3YWGkkMChAJFnYDAgQGWF1JBxEYF1dSFgwwOAQAAAAAd556aw%3D%3D%24&uid=340541&vid=0",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Nissan EPC lookup code 11927 and name PULLEY-IDLER; records 11927ED000 and 11927ED00B in Tiida C11 HR15DE compressor mounting/fitting group"
+    ],
+    "limitations": "Catalog mirror; exact VIN-specific applicability should be checked against the vehicle frame and market."
+  },
+  {
+    "source_id": "S02",
+    "title": "Nissan Parts Catalogs — TIIDA LATIO, Compressor Mounting & Fitting",
+    "publisher": "PartSouq Genuine Catalogs",
+    "source_type": "OEM/EPC mirror",
+    "url": "https://partsouq.com/en/catalog/genuine/diagram?c=Nissan&number=119311HC0A&ssd=%24%2AKwGLv66L8M7JjJTp1IqNp9PH5-D-j4CNjJ6Ym934xJzQzJ2Hwr6z6_nynJWa0s-JitCDmvXum5Sd0JPMyJvr_I-ImpOfhYiEm4KNkpvd3p_atdCI5-yclZqN4qi8w4z8-pyVmozi0rm2m5SdiuaJiu7CwtCM54v_7ZriwAAAAACrKR6-%24",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Nissan catalog names 11927ED000 and 11927ED00B as PULLEY-IDLER in Tiida Latio compressor mounting/fitting; nearby associated hardware is listed separately"
+    ],
+    "limitations": "The catalog result is for a specific vehicle record/engine and does not prove all Tiida variants."
+  },
+  {
+    "source_id": "S03",
+    "title": "Nissan Parts Catalogs — QASHQAI J10 HR16DE, Compressor Mounting & Fitting",
+    "publisher": "PartSouq Genuine Catalogs",
+    "source_type": "OEM/EPC mirror",
+    "url": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A&ssd=%24%2AKwH3w9L-oI72sZC8iYD036-7m5yC8_zx8OLN_rawg42Aib2e7OH4hfXy-_b08onfos-7sqqmhb_hqOiwtOeUgpCEieHtvv_8rKDh-OeDj-OwsOO25vngj_XzhL6-rKCiteD_9_ftvvfv5_6Y4PSb9omz0Kzp5vGdjZby99jXrOnm8J2Ci47jsLC6mvaUhufo4fTDxsuOioLg6eb1ntqnrJi5AAAAABcLKLw%3D%24",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Qashqai J10 HR16DE 2010–2014 EPC lists 119271HC0A and 119271HC0D as PULLEY-IDLER under code 11927; ED000 is not listed in this selected vehicle record"
+    ],
+    "limitations": "This specific vehicle/market/production record only; absence of ED000 in this record is not proof of universal incompatibility."
+  },
+  {
+    "source_id": "S04",
+    "title": "Nissan Parts Catalogs — QASHQAI+2 JJ10E HR16DE",
+    "publisher": "PartSouq Genuine Catalogs",
+    "source_type": "OEM/EPC mirror",
+    "url": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Qashqai+2 JJ10E HR16DE 2010–2013 catalog lists 119271HC0A and 119271HC0D as PULLEY-IDLER, plus distinct 11927BB00A in same lookup code family"
+    ],
+    "limitations": "The URL resolves to a catalog query; vehicle-specific EPC/VIN check is required. Search result is a selected JJ10E record."
+  },
+  {
+    "source_id": "S05",
+    "title": "NISSAN 11927-ED00B — application and OE number table",
+    "publisher": "FitinPart",
+    "source_type": "aftermarket catalog / cross-reference",
+    "url": "https://www.fitinpart.sg/v2/en/product/598618/nissan-11927-ed00b",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Page identifies 11927-ED00B as pulley tensioner; OE list includes Nissan 11927-ED000 and 11927-1HC0A/B/C/D; fitment list includes Qashqai J10E HR16DE 2006–2014; Qashqai+2 JJ10E HR16DE 2010–2015; Tiida C11 HR15DE and C11X HR16DE; Tiida Sedan SC11X HR16DE"
+    ],
+    "limitations": "The page is centered on 11927-ED00B and presents 11927-ED000 as an OE reference; it is not a Nissan factory supersession statement. Region and market variants vary."
+  },
+  {
+    "source_id": "S06",
+    "title": "Tensioner Roller TFD1132",
+    "publisher": "Tatsumi",
+    "source_type": "manufacturer catalogue",
+    "url": "https://tmitatsumi.com/catalogue/tfd1132/",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "TFD1132 has OES 11927ED00B and SKF cross VKM62022; detailed applications include Tiida C11X/SC11X HR16DE, Qashqai J10/JJ10 HR16DE, Note E11 HR16DE, Juke F15 HR16DE and others; cross-reference list includes Nissan 11927ED000 and ED00B"
+    ],
+    "limitations": "Primary product page is for TFD1132 / OES ED00B, not a direct Nissan OEM fitment record for ED000. It lists a Tiida C13 HR12DDT application that conflicts with other catalog scopes and needs separate VIN/EPC verification."
+  },
+  {
+    "source_id": "S07",
+    "title": "Tensioner Pulley — OE reference table",
+    "publisher": "0086parts / TEMCO catalogue PDF",
+    "source_type": "manufacturer / aftermarket catalogue",
+    "url": "https://www.0086parts.com/auto/product/tensionerpulley.pdf",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Lists OE 119271HC0A, 11927ED00B and 11927ED000 in same pulley family; lists Cube Z12, NV200, Micra K13 and Tiida C11X 1.6; dimension 70×33 mm"
+    ],
+    "limitations": "Catalog grouping does not establish exact Nissan supersession or every vehicle fitment. Dimensions should be independently checked before commercial specification."
+  },
+  {
+    "source_id": "S08",
+    "title": "Drive Belts — Nissan Tiida C11 Service Manual, HR16DE",
+    "publisher": "Zinref mirror of Nissan service manual",
+    "source_type": "service manual",
+    "url": "https://www.zinref.ru/avtomobili/Nissan/001_00_00_Nissan_Tiida_C11_Service_Manual_ENGLISH/666.htm",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Describes HR16DE drive-belt adjustment through idler pulley and adjusting bolt; warns not to loosen locknut more than 45 degrees; gives locknut torque 34.8 N·m"
+    ],
+    "limitations": "Procedure for Tiida C11 HR16DE only; torque must not be transferred to another model/engine without its manual."
+  },
+  {
+    "source_id": "S09",
+    "title": "VKM62022 — Nissan Note / Tiida / Qashqai / Juke",
+    "publisher": "Nissan-vsem",
+    "source_type": "Russian aftermarket catalogue listing",
+    "url": "https://www.nissan-vsem.ru/articles/Rolik_privod_rem_Nissan_Note_Tiida_Qashqai_608/",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Russian-language retail listing associates SKF VKM62022 with Note E11, Tiida C11, Qashqai J10 and Juke F15; shows original reference numbers including 11927ED000 and 11927ED00B"
+    ],
+    "limitations": "Retail cross-reference, not OEM authority. Listing includes prices but prices are deliberately excluded from this technical dossier."
+  },
+  {
+    "source_id": "S10",
+    "title": "11927ED000 Nissan/Infiniti — replacement numbers",
+    "publisher": "Avto.pro",
+    "source_type": "aggregator / cross-reference",
+    "url": "https://avto.pro/part-11927ED000-NISSAN-481/",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Aggregates Nissan references 119271HC0A, 119271HC0D and 11927ED00B; aftermarket equivalents include INA 532078010, SKF VKM62022, Febest 0287J10, Gates T36608, Dayco APV3073 and others"
+    ],
+    "limitations": "Aggregator equivalence graph; not a substitute for OE supersession documentation or vehicle-specific EPC."
+  },
+  {
+    "source_id": "S11",
+    "title": "Nissan Qashqai+2 HR16DE catalog record",
+    "publisher": "PartSouq Genuine Catalogs",
+    "source_type": "OEM/EPC mirror",
+    "url": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Selected Qashqai+2 HR16DE EPC record shows the 11927 lookup-code family and variant-specific idler pulley numbers"
+    ],
+    "limitations": "Catalog query record; full frame-specific parts diagram should be checked before sale."
+  },
+  {
+    "source_id": "S12",
+    "title": "Nissan Tiida C11 service manual — belt adjustment section",
+    "publisher": "ManualMachine / service manual mirror",
+    "source_type": "service manual mirror",
+    "url": "https://manualmachine.com/nissan/tiidac112008/27169859-service-repair-manual/",
+    "accessed_at": "2026-11-29",
+    "supports": [
+      "Corroborates manual belt tension adjustment and idler pulley locknut handling for HR16DE Tiida C11"
+    ],
+    "limitations": "Secondary hosting of service-manual content."
+  }
+]

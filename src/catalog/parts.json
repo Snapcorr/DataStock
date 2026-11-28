@@ -1378,13 +1378,1219 @@
     "catalogNumber": "11927ED000",
     "quantity": 24,
     "quantityNote": "24 шт.",
-    "status": "skeleton",
-    "title": "",
-    "summary": "",
-    "body": "",
+    "status": "dossier",
+    "title": "Ролик (шкив) обводной приводного ремня",
+    "summary": "PULLEY-IDLER",
+    "body": "# PART-DOSSIER — Nissan 11927ED000\n\n**Dossier ID:** `fsps-11927ed000-20261129-001`  \n**Build ID:** `fsps-11927ed000-20261129-001`  \n**Версия досье:** `1.0`  \n**Дата фиксации исследования:** 29.11.2026  \n**Статус исследования:** `complete_with_gaps`  \n**Статус упаковки:** `built; QA passed with declared evidence gaps`  \n**Исходный номер:** `11927ED000`  \n**Бренд:** Nissan  \n**Исходное наименование оператора:** ролик натяжителя ремня (Tiida / Qashqai)\n\n## 1. Краткий результат идентификации\n\nВ каталогах Nissan позиция с lookup code `11927` называется **PULLEY-IDLER** (обводной/направляющий шкив). В розничных и aftermarket-каталогах та же товарная группа часто именуется «ролик натяжителя» или `Tensioner Roller`. Поэтому для технически нейтрального описания рекомендуется: **ролик/шкив обводной приводного ремня (idler pulley), Nissan OEM 11927ED000**. Не следует называть его автоматическим натяжителем в сборе.\n\nКаталожная запись Nissan для выбранной конфигурации Tiida C11 HR15DE непосредственно содержит `11927ED000` и `11927ED00B` как `PULLEY-IDLER` под кодом 11927 [S01]. Каталог Tiida Latio также содержит `11927ED000` под тем же наименованием [S02]. Это наиболее сильное подтверждение идентичности самой позиции.\n\n## 2. Номера и связи\n\n- **Исходный OEM:** `11927ED000`.\n- **Связанный OEM-reference:** `11927ED00B`, `119271HC0A`, `119271HC0B`, `119271HC0C`, `119271HC0D`.\n- **Другой номер в той же lookup-группе для выбранного Qashqai+2 EPC:** `11927BB00A`.\n- **Aftermarket-кроссы:** SKF `VKM62022`; INA `532078010`; Gates `T36608`; Dayco `APV3073`; Febest `0287J10`; Blue Print `ADN196506`; Herth+Buss Jakoparts `J1141046`; Febi `103320`; Swag `82103320`; Patron `PT62022`; SAT `ST11927ED00B`; Masuma `MIP2004`; Optimal `0N2240` [S06, S09, S10].\n\n**Ограничение:** совместное перечисление номеров в кросс-таблице не доказывает направление официальной замены (supersession). До получения VIN-специфичной Nissan EPC-цепочки номера считаются связанными reference, но не выстроенными в хронологическую цепь замен.\n\n## 3. Матрица применимости\n\n| Модель / кузов | Двигатель | Период по источнику | Статус для 11927ED000 |\n|---|---|---|---|\n| Tiida Hatchback C11 | HR15DE, 1.5 | 2004-09–2009-06 | Наиболее сильное подтверждение для выбранной EPC-записи: Nissan EPC прямо показывает ED000 как PULLEY-IDLER [S01] |\n| Tiida Hatchback C11X | HR16DE, 1.6 | 2007-02–2015-01 | Вторичная каталожная связь через ED00B/OE-list; точный ED000 по каждому VIN не доказан [S05, S06] |\n| Tiida Sedan / Latio SC11 / SC11X | HR15DE / HR16DE | 2004-10–2017-12 в разных записях | EPC подтверждает ED000 в выбранной Tiida Latio HR15DE записи; другие исполнения требуют проверки [S02, S05] |\n| Qashqai J10E | HR16DE, 1.6 | 2006-12–2014-03 по aftermarket-каталогу | Условно: aftermarket-каталоги связывают ED000/ED00B, но выбранный Nissan EPC record показывает HC0A/HC0D, а не ED000 [S03, S05, S06] |\n| Qashqai+2 JJ10E | HR16DE, 1.6 | 2010-04–2015-01 по aftermarket-каталогу | Условно: нужен VIN/EPC; выбранный EPC содержит HC0A/HC0D и 11927BB00A [S04, S05, S06] |\n| Note E11 / E11E | HR15DE / HR16DE | 2005–2013 | Смежное применение в aftermarket-каталогах; не исходный приоритет [S05, S06] |\n| Juke F15 | HR16DE | 2010–2019 | Смежное применение для TFD1132 OES ED00B; ED000 требует точного подтверждения [S05, S06] |\n| Cube Z12 | HR15DE / HR16DE | с 2008/2010, зависит от двигателя и рынка | Кандидат; вторичные каталоги, требуется EPC [S06, S07] |\n\n**Вывод по Tiida / Qashqai:** Tiida C11 HR15DE имеет прямое подтверждение ED000 в выбранной Nissan EPC записи. Для Tiida HR16DE доказательство преимущественно перекрёстное. Для Qashqai J10/JJ10 существует существенное расхождение между широкими aftermarket-кроссами и выбранными OEM EPC-записями. В заголовке объявления Qashqai допустим только с оговоркой «подбор по VIN/OEM»; без VIN не заявлять безусловную применимость.\n\n## 4. Технические сведения\n\n- Тип: отдельный шкив/ролик обводной (idler pulley), а не полный узел автоматического натяжителя.\n- Lookup code Nissan: `11927`.\n- В одном aftermarket-каталоге для группы ED000/ED00B/HC0A приведён размер **70 × 33 мм** [S07]. Размер имеет статус предварительного: он не подтверждён чертежом Nissan и должен быть сверён с физической деталью/конкретной модификацией.\n- Nissan Tiida C11 HR16DE service manual описывает ручную регулировку натяжения приводного ремня через idler pulley и регулировочный болт; для указанной процедуры приведён момент затяжки гайки 34,8 Н·м. Это параметр процедуры Tiida C11 HR16DE, а не универсальная характеристика самой детали [S08].\n- Комплектность, материал, тип подшипника, ширина рабочей дорожки, offset и точные размеры Nissan в просмотренных источниках не подтверждены.\n\n## 5. Технические противоречия и ограничения\n\nСм. `technical_discrepancies.md`. Главные открытые вопросы: (1) «idler pulley» против коммерческого «tensioner roller»; (2) Qashqai J10/JJ10 — ED000/ED00B против HC0A/HC0D/BB00A в выбранных EPC записях; (3) отсутствует подтверждённое направление supersession; (4) единичная запись Tiida C13 HR12DDT в каталоге Tatsumi не подтверждена Nissan EPC.\n\n## 6. Российская представленность\n\nВ русскоязычном каталоге Nissan-vsem представлены исходный номер `11927ED000`, связанный `11927ED00B`, SKF `VKM62022` и SAT `ST11927ED000`; также перечислены Tiida, Qashqai, Note и Juke [S09]. Это доказывает присутствие терминов и кроссов в российском каталожном предложении, но не объём продаж и не реальный спрос. Цены намеренно не включены.\n\n## 7. RU Community Frequency / Demand Intelligence\n\nНа текущем поисковом проходе не получено проверяемого набора уникальных пользовательских тем с прямым упоминанием `11927ED000` или подтверждённой установкой. Доступ к Drive2 в поисковой сессии ограничен robots.txt. Поэтому количественная частотность не рассчитывается. В `research/community-frequency.csv` зафиксированы нулевые **верифицированные записи текущего прохода**, а не утверждение об отсутствии обсуждений вообще.\n\nДоступные сигналы ограничены каталогами и товарными карточками: Tiida C11/C11X и Qashqai J10/JJ10 повторяются в нескольких независимых каталогах; Note E11, Juke F15, Cube Z12 встречаются как дополнительные применения. Это лишь повторяемость каталожного покрытия, не измерение поискового спроса.\n\n## 8. Терминология и SEO\n\n**Рекомендуемый технический заголовок:** `Nissan 11927ED000 — ролик (шкив) обводной приводного ремня`.\n\n**Вариант с модельной семантикой, только с VIN-оговоркой:** `Ролик обводной ремня Nissan Tiida C11 / Qashqai J10 — 11927ED000 (подбор по OEM/VIN)`.\n\nОсновные кластеры:\n1. Номер: `11927ED000`, `11927-ED000`, `11927ED00B`.\n2. OEM/reference: `119271HC0A`, `119271HC0D` — связанные reference, не гарантированная замена.\n3. Аналоги: `SKF VKM62022`, `INA 532078010`, `Gates T36608`, `Dayco APV3073`, `Febest 0287J10`.\n4. Номенклатура: `ролик обводной ремня`, `шкив обводной приводного ремня`, `idler pulley`, `tensioner roller`.\n5. Конфигурации: `Tiida C11 HR15DE`, `Tiida C11X HR16DE`, `Tiida Latio SC11 HR15DE`, `Qashqai J10 HR16DE`, `Qashqai+2 JJ10E HR16DE`.\n\nФразы, созданные аналитически, не выдаются за реальные поисковые запросы пользователей. В `research/seo-semantics.csv` происхождение каждого термина указано отдельно. Проверяемых Wordstat/Trends volume-метрик в рамках текущего сбора не получено.\n\n## 9. Визуальные материалы\n\nТочная фотография оригинальной детали Nissan 11927ED000 локально не включена: в доступном источнике изображение привязано к aftermarket TFD1132 / OES 11927ED00B, а не к физически подтверждённому экземпляру ED000. Внешняя карточка Tatsumi содержит изображение TFD1132, URL изображения указан в `research/image-register.csv`; файл не удалось загрузить в локальный пакет из-за недоступности внешнего ресурса из среды сборки. В каталоге 0086parts приведена иллюстрация семейства 70×33 мм, но её точность для ED000 не доказана. Поэтому папки assets оставлены без ложных изображений. Отсутствие фото зафиксировано явно.\n\n## 10. Итоговый статус\n\n`complete_with_gaps` — идентификация и часть применимости исследованы; подтверждённые и условные конфигурации разделены; основные источники и противоречия сохранены. Не закрыты VIN-специфичная EPC проверка Qashqai, направление официальной замены, точные заводские размеры и локальное включение точной фотографии. Досье пригодно для следующего этапа проверки/операторского ревью, но не даёт основания обещать универсальную совместимость.\n\n## Источники\n\n- [S01] [PartSouq — Tiida C11 HR15DE EPC](https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=C11-003805&ssd=%24%2AKwEANCU4XQBHAktwAlQCBlhMbGt1BAsGBxUGEFZzTxdGEQ4UKEdVEF5TVhAJbxQxVFseEW4HEB8WbFhHJE9NQVxWc08UBgwdEAkMBgsfFlsMBlsIEW4HEB8WQwhHQxABAwBzEwQGWUcETEVdUXJIFl8fR0MQdWZ0f3YWGkkMChAJFnYDAgQGWF1JBxEYF1dSFgwwOAQAAAAAd556aw%3D%3D%24&uid=340541&vid=0)\n- [S02] [PartSouq — Tiida Latio EPC](https://partsouq.com/en/catalog/genuine/diagram?c=Nissan&number=119311HC0A)\n- [S03] [PartSouq — Qashqai J10 HR16DE EPC](https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A)\n- [S04] [PartSouq — Qashqai+2 JJ10E EPC](https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A)\n- [S05] [FitinPart — 11927-ED00B and OE/application table](https://www.fitinpart.sg/v2/en/product/598618/nissan-11927-ed00b)\n- [S06] [Tatsumi — TFD1132](https://tmitatsumi.com/catalogue/tfd1132/)\n- [S07] [0086parts — Tensioner Pulley catalogue PDF](https://www.0086parts.com/auto/product/tensionerpulley.pdf)\n- [S08] [Nissan Tiida C11 service manual — drive belts](https://www.zinref.ru/avtomobili/Nissan/001_00_00_Nissan_Tiida_C11_Service_Manual_ENGLISH/666.htm)\n- [S09] [Nissan-vsem — VKM62022 / Nissan Tiida-Qashqai](https://www.nissan-vsem.ru/articles/Rolik_privod_rem_Nissan_Note_Tiida_Qashqai_608/)\n- [S10] [Avto.pro — 11927ED000 cross references](https://avto.pro/part-11927ED000-NISSAN-481/)\n- [S12] [ManualMachine — Tiida C11 service manual](https://manualmachine.com/nissan/tiidac112008/27169859-service-repair-manual/)\n",
     "photos": [],
-    "links": [],
-    "updatedAt": "2026-11-27"
+    "links": [
+      {
+        "label": "Nissan Parts Catalogs — TIIDA, Compressor Mounting & Fitting; 4WD",
+        "href": "https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=C11-003805&ssd=%24%2AKwEANCU4XQBHAktwAlQCBlhMbGt1BAsGBxUGEFZzTxdGEQ4UKEdVEF5TVhAJbxQxVFseEW4HEB8WbFhHJE9NQVxWc08UBgwdEAkMBgsfFlsMBlsIEW4HEB8WQwhHQxABAwBzEwQGWUcETEVdUXJIFl8fR0MQdWZ0f3YWGkkMChAJFnYDAgQGWF1JBxEYF1dSFgwwOAQAAAAAd556aw%3D%3D%24&uid=340541&vid=0"
+      },
+      {
+        "label": "Nissan Parts Catalogs — TIIDA LATIO, Compressor Mounting & Fitting",
+        "href": "https://partsouq.com/en/catalog/genuine/diagram?c=Nissan&number=119311HC0A&ssd=%24%2AKwGLv66L8M7JjJTp1IqNp9PH5-D-j4CNjJ6Ym934xJzQzJ2Hwr6z6_nynJWa0s-JitCDmvXum5Sd0JPMyJvr_I-ImpOfhYiEm4KNkpvd3p_atdCI5-yclZqN4qi8w4z8-pyVmozi0rm2m5SdiuaJiu7CwtCM54v_7ZriwAAAAACrKR6-%24"
+      },
+      {
+        "label": "Nissan Parts Catalogs — QASHQAI J10 HR16DE, Compressor Mounting & Fitting",
+        "href": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A&ssd=%24%2AKwH3w9L-oI72sZC8iYD036-7m5yC8_zx8OLN_rawg42Aib2e7OH4hfXy-_b08onfos-7sqqmhb_hqOiwtOeUgpCEieHtvv_8rKDh-OeDj-OwsOO25vngj_XzhL6-rKCiteD_9_ftvvfv5_6Y4PSb9omz0Kzp5vGdjZby99jXrOnm8J2Ci47jsLC6mvaUhufo4fTDxsuOioLg6eb1ntqnrJi5AAAAABcLKLw%3D%24"
+      },
+      {
+        "label": "Nissan Parts Catalogs — QASHQAI+2 JJ10E HR16DE",
+        "href": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A"
+      },
+      {
+        "label": "NISSAN 11927-ED00B — application and OE number table",
+        "href": "https://www.fitinpart.sg/v2/en/product/598618/nissan-11927-ed00b"
+      },
+      {
+        "label": "Tensioner Roller TFD1132",
+        "href": "https://tmitatsumi.com/catalogue/tfd1132/"
+      },
+      {
+        "label": "Tensioner Pulley — OE reference table",
+        "href": "https://www.0086parts.com/auto/product/tensionerpulley.pdf"
+      },
+      {
+        "label": "Drive Belts — Nissan Tiida C11 Service Manual, HR16DE",
+        "href": "https://www.zinref.ru/avtomobili/Nissan/001_00_00_Nissan_Tiida_C11_Service_Manual_ENGLISH/666.htm"
+      },
+      {
+        "label": "VKM62022 — Nissan Note / Tiida / Qashqai / Juke",
+        "href": "https://www.nissan-vsem.ru/articles/Rolik_privod_rem_Nissan_Note_Tiida_Qashqai_608/"
+      },
+      {
+        "label": "11927ED000 Nissan/Infiniti — replacement numbers",
+        "href": "https://avto.pro/part-11927ED000-NISSAN-481/"
+      },
+      {
+        "label": "Nissan Qashqai+2 HR16DE catalog record",
+        "href": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A"
+      },
+      {
+        "label": "Nissan Tiida C11 service manual — belt adjustment section",
+        "href": "https://manualmachine.com/nissan/tiidac112008/27169859-service-repair-manual/"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "payload": {
+      "package": "part-dossier-11927ed000-v1.0",
+      "data": {
+        "dossier_id": "fsps-11927ed000-20261129-001",
+        "catalog_number_original": "11927ED000",
+        "catalog_number_slug": "11927ed000",
+        "brand": "Nissan",
+        "operator_supplied_name": "Ролик натяжителя ремня (Tiida / Qashqai)",
+        "catalogue_name": "PULLEY-IDLER",
+        "recommended_name_ru": "Ролик (шкив) обводной приводного ремня",
+        "part_type": "idler_pulley",
+        "identity_status": "supported",
+        "research_status": "complete_with_gaps",
+        "applications": [
+          {
+            "application_id": "APP01",
+            "make": "Nissan",
+            "model": "Tiida Hatchback",
+            "body_code": "C11",
+            "engine_code": "HR15DE",
+            "displacement_cc": 1498,
+            "power_kw_hp": null,
+            "production_period": "2004-09 to 2009-06 (FitinPart table); selected EPC record 2008-01",
+            "market": "Japan / market-specific record",
+            "part_number_context": "11927ED000 explicitly listed in Nissan EPC lookup code 11927 for Tiida C11 HR15DE",
+            "evidence_level": "A/B",
+            "status": "supported_for_selected_catalog_record",
+            "source_ids": [
+              "S01",
+              "S05"
+            ],
+            "notes": "EPC lists part as PULLEY-IDLER. Verify exact frame and compressor configuration."
+          },
+          {
+            "application_id": "APP02",
+            "make": "Nissan",
+            "model": "Tiida Hatchback",
+            "body_code": "C11X",
+            "engine_code": "HR16DE",
+            "displacement_cc": 1598,
+            "power_kw_hp": "81 kW / 110 hp",
+            "production_period": "2007-02 to 2015-01 (FitinPart); 2007-2011 (Tatsumi cross-referenced TFD1132)",
+            "market": "multiple / market-specific",
+            "part_number_context": "FitinPart associates 11927ED000 as OE reference under 11927-ED00B; Tatsumi TFD1132 OES ED00B includes this application",
+            "evidence_level": "B",
+            "status": "secondary_catalog_cross_reference",
+            "source_ids": [
+              "S05",
+              "S06"
+            ],
+            "notes": "Not independently established as exact factory-installed ED000 for every HR16DE C11X variant."
+          },
+          {
+            "application_id": "APP03",
+            "make": "Nissan",
+            "model": "Tiida Sedan / Tiida Latio",
+            "body_code": "SC11 / SC11X",
+            "engine_code": "HR15DE / HR16DE",
+            "displacement_cc": null,
+            "power_kw_hp": null,
+            "production_period": "2004-10 to 2012-06 / 2007-02 to 2017-12 (FitinPart records)",
+            "market": "market-specific",
+            "part_number_context": "FitinPart associates ED000 as OE reference; PartSouq Tiida Latio EPC lists ED000 as PULLEY-IDLER in HR15DE record",
+            "evidence_level": "A/B",
+            "status": "supported_for_selected_record; variants require VIN check",
+            "source_ids": [
+              "S02",
+              "S05"
+            ],
+            "notes": "Do not generalize across all SC11/SC11X engines."
+          },
+          {
+            "application_id": "APP04",
+            "make": "Nissan",
+            "model": "Qashqai",
+            "body_code": "J10E",
+            "engine_code": "HR16DE",
+            "displacement_cc": 1598,
+            "power_kw_hp": null,
+            "production_period": "2006-12 to 2014-03 (FitinPart); 2010-01 to 2014-03 selected EPC record",
+            "market": "General/Asia LHD and other variants",
+            "part_number_context": "FitinPart lists Qashqai J10E HR16DE for 11927-ED00B and OE number list includes ED000; Tatsumi TFD1132 OES ED00B lists J10/JJ10 HR16DE. Selected Nissan EPC 2010–2014 lists 119271HC0A/HC0D but not ED000.",
+            "evidence_level": "B with conflict",
+            "status": "conditional_requires_vin_epc_check",
+            "source_ids": [
+              "S03",
+              "S05",
+              "S06",
+              "S09"
+            ],
+            "notes": "Do not publish blanket Qashqai compatibility. EPC variant difference is material."
+          },
+          {
+            "application_id": "APP05",
+            "make": "Nissan",
+            "model": "Qashqai+2",
+            "body_code": "JJ10E",
+            "engine_code": "HR16DE",
+            "displacement_cc": 1598,
+            "power_kw_hp": null,
+            "production_period": "2010-04 to 2015-01 (FitinPart); 2010-01 to 2013-12 selected EPC record",
+            "market": "Europe LHD / region-specific",
+            "part_number_context": "FitinPart lists JJ10E HR16DE; Tatsumi lists J10/JJ10 HR16DE; selected Nissan EPC shows 119271HC0A/HC0D and 11927BB00A, not ED000.",
+            "evidence_level": "B with conflict",
+            "status": "conditional_requires_vin_epc_check",
+            "source_ids": [
+              "S04",
+              "S05",
+              "S06"
+            ],
+            "notes": "Confirm exact frame, build date, A/C and belt-drive layout."
+          },
+          {
+            "application_id": "APP06",
+            "make": "Nissan",
+            "model": "Note",
+            "body_code": "E11 / E11E",
+            "engine_code": "HR15DE / HR16DE",
+            "displacement_cc": null,
+            "power_kw_hp": null,
+            "production_period": "2005-01 to 2013-08 (FitinPart)",
+            "market": "market-specific",
+            "part_number_context": "FitinPart lists Note E11 HR16DE and HR15DE; Tatsumi TFD1132 lists Note E11 HR16DE; EPC result lists ED000/ED00B under Note E11 HR16DE lookup code 11927.",
+            "evidence_level": "B",
+            "status": "secondary_catalog_cross_reference",
+            "source_ids": [
+              "S05",
+              "S06"
+            ],
+            "notes": "Related model useful for cross-search; not initial operator-provided application."
+          },
+          {
+            "application_id": "APP07",
+            "make": "Nissan",
+            "model": "Juke",
+            "body_code": "F15",
+            "engine_code": "HR16DE",
+            "displacement_cc": 1598,
+            "power_kw_hp": null,
+            "production_period": "2010-06 to 2019 (FitinPart / TMI listing scope)",
+            "market": "market-specific",
+            "part_number_context": "Tatsumi TFD1132 OES ED00B lists Juke F15 HR16DE; FitinPart page OE number list includes ED000.",
+            "evidence_level": "B",
+            "status": "secondary_catalog_cross_reference",
+            "source_ids": [
+              "S05",
+              "S06",
+              "S09"
+            ],
+            "notes": "Exact ED000 application not established in Nissan EPC for a VIN."
+          },
+          {
+            "application_id": "APP08",
+            "make": "Nissan",
+            "model": "Cube",
+            "body_code": "Z12",
+            "engine_code": "HR15DE / HR16DE",
+            "displacement_cc": null,
+            "power_kw_hp": null,
+            "production_period": "2008-11 onward / market-dependent",
+            "market": "Japan / other",
+            "part_number_context": "Aftermarket catalog 0086parts groups ED000 with 119271HC0A/ED00B and lists Cube Z12; Tatsumi TFD1132 lists Cube Z12 HR16DE for OES ED00B.",
+            "evidence_level": "C",
+            "status": "candidate_only",
+            "source_ids": [
+              "S06",
+              "S07"
+            ],
+            "notes": "Requires exact Nissan EPC record before claiming ED000 fitment."
+          }
+        ],
+        "numbers": [
+          {
+            "number": "11927ED000",
+            "brand": "Nissan",
+            "relation": "source_number_under_research",
+            "status": "primary_target",
+            "source_ids": [
+              "S01",
+              "S02",
+              "S05",
+              "S06",
+              "S07"
+            ]
+          },
+          {
+            "number": "11927ED00B",
+            "brand": "Nissan",
+            "relation": "related_oem_reference",
+            "status": "cross_reference_supported; supersession_direction_unverified",
+            "source_ids": [
+              "S05",
+              "S06",
+              "S07",
+              "S09"
+            ]
+          },
+          {
+            "number": "119271HC0A",
+            "brand": "Nissan",
+            "relation": "related_oem_reference",
+            "status": "catalogue_family_reference; exact_replace_direction_unverified",
+            "source_ids": [
+              "S03",
+              "S04",
+              "S05",
+              "S06",
+              "S10"
+            ]
+          },
+          {
+            "number": "119271HC0B",
+            "brand": "Nissan",
+            "relation": "related_oem_reference",
+            "status": "cross_reference_listed",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "119271HC0C",
+            "brand": "Nissan",
+            "relation": "related_oem_reference",
+            "status": "cross_reference_listed",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "119271HC0D",
+            "brand": "Nissan",
+            "relation": "related_oem_reference",
+            "status": "catalogue_variant; exact_replace_direction_unverified",
+            "source_ids": [
+              "S03",
+              "S04",
+              "S05",
+              "S06",
+              "S08",
+              "S10"
+            ]
+          },
+          {
+            "number": "11927BB00A",
+            "brand": "Nissan",
+            "relation": "later_catalogue_variant_in_lookup_code_11927",
+            "status": "not_declared_direct_cross",
+            "source_ids": [
+              "S04"
+            ]
+          },
+          {
+            "number": "VKM62022",
+            "brand": "SKF",
+            "relation": "aftermarket_cross_reference",
+            "status": "cross_reference_supported_for_TFD1132_OES_11927ED00B",
+            "source_ids": [
+              "S06",
+              "S09",
+              "S10"
+            ]
+          },
+          {
+            "number": "532078010",
+            "brand": "INA",
+            "relation": "aftermarket_cross_reference",
+            "status": "aggregator_cross_reference",
+            "source_ids": [
+              "S06",
+              "S10"
+            ]
+          },
+          {
+            "number": "T36608",
+            "brand": "Gates",
+            "relation": "aftermarket_cross_reference",
+            "status": "manufacturer_catalog_cross_reference",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "APV3073",
+            "brand": "Dayco",
+            "relation": "aftermarket_cross_reference",
+            "status": "manufacturer_catalog_cross_reference",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "0287J10",
+            "brand": "Febest",
+            "relation": "aftermarket_cross_reference",
+            "status": "catalogue_cross_reference",
+            "source_ids": [
+              "S06",
+              "S09",
+              "S10"
+            ]
+          },
+          {
+            "number": "ADN196506",
+            "brand": "Blue Print",
+            "relation": "aftermarket_cross_reference",
+            "status": "manufacturer_catalog_cross_reference",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "J1141046",
+            "brand": "Herth+Buss Jakoparts",
+            "relation": "aftermarket_cross_reference",
+            "status": "manufacturer_catalog_cross_reference",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "103320",
+            "brand": "Febi",
+            "relation": "aftermarket_cross_reference",
+            "status": "manufacturer_catalog_cross_reference",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "82103320",
+            "brand": "Swag",
+            "relation": "aftermarket_cross_reference",
+            "status": "manufacturer_catalog_cross_reference",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "PT62022",
+            "brand": "Patron",
+            "relation": "aftermarket_cross_reference",
+            "status": "manufacturer_catalog_cross_reference",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "ST11927ED00B",
+            "brand": "SAT",
+            "relation": "aftermarket_cross_reference",
+            "status": "retail_catalogue_cross_reference",
+            "source_ids": [
+              "S06",
+              "S09"
+            ]
+          },
+          {
+            "number": "MIP2004",
+            "brand": "Masuma",
+            "relation": "aftermarket_cross_reference",
+            "status": "manufacturer_catalog_cross_reference",
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "number": "0N2240",
+            "brand": "Optimal",
+            "relation": "aftermarket_cross_reference",
+            "status": "manufacturer_catalog_cross_reference",
+            "source_ids": [
+              "S06"
+            ]
+          }
+        ],
+        "technical": {
+          "lookup_code": "11927",
+          "reported_dimensions_mm": {
+            "outer_diameter": 70,
+            "width": 33,
+            "status": "single aftermarket catalogue only; unverified"
+          },
+          "service_note": "Tiida C11 HR16DE manual describes manual adjustment via idler pulley; 34.8 N·m locknut torque applies only to cited procedure.",
+          "unknowns": [
+            "exact OEM dimensions",
+            "material",
+            "bearing type",
+            "offset",
+            "kit contents"
+          ]
+        },
+        "technical_conflicts": [
+          {
+            "conflict_id": "TC-11927-001",
+            "subject": "Part nomenclature / function",
+            "claim_a": "Nissan EPC labels lookup-code 11927 item as PULLEY-IDLER.",
+            "claim_b": "Retail and aftermarket sources often call the same family tensioner pulley / tensioner roller.",
+            "evidence": [
+              "S01",
+              "S02",
+              "S05",
+              "S06",
+              "S08",
+              "S09"
+            ],
+            "status": "partially_resolved",
+            "resolution": "Use neutral catalogue wording “ролик/шкив обводной (idler pulley) ремня”; “ролик натяжителя” is a common retail synonym but must not imply a complete automatic tensioner assembly.",
+            "residual_uncertainty": "Exact mechanical function and location may differ by engine/A-C configuration."
+          },
+          {
+            "conflict_id": "TC-11927-002",
+            "subject": "Qashqai J10/JJ10 exact OEM applicability",
+            "claim_a": "Aftermarket cross-reference sources associate ED000/ED00B family with Qashqai J10/JJ10 HR16DE.",
+            "claim_b": "Selected Nissan EPC records for Qashqai J10/JJ10 HR16DE show 119271HC0A/HC0D and, in one record, 11927BB00A; ED000 is absent from those selected records.",
+            "evidence": [
+              "S03",
+              "S04",
+              "S05",
+              "S06"
+            ],
+            "status": "unresolved",
+            "resolution": "Do not claim unconditional 11927ED000 fitment for Qashqai. Require VIN/frame + production date + market + exact EPC lookup code 11927.",
+            "residual_uncertainty": "No VIN-specific lookup supplied; selected records are not exhaustive across all markets."
+          },
+          {
+            "conflict_id": "TC-11927-003",
+            "subject": "OE supersession direction",
+            "claim_a": "Cross-reference tables list ED000, ED00B and HC0A/HC0D together.",
+            "claim_b": "No opened authoritative Nissan supersession chain establishes direction and effective dates.",
+            "evidence": [
+              "S05",
+              "S06",
+              "S07",
+              "S10"
+            ],
+            "status": "unresolved",
+            "resolution": "Treat as related OE references, not a proven chronological replacement chain.",
+            "residual_uncertainty": "Supersession must be confirmed by Nissan EPC/dealer VIN lookup."
+          },
+          {
+            "conflict_id": "TC-11927-004",
+            "subject": "Tiida C13 / HR12DDT application",
+            "claim_a": "Tatsumi TFD1132 listing includes Tiida C13 HR12DDT.",
+            "claim_b": "The same TFD1132 page OES is 11927ED00B and the core cross-application sources focus on HR15DE/HR16DE; no direct Nissan EPC evidence for C13/HR12DDT was found.",
+            "evidence": [
+              "S05",
+              "S06"
+            ],
+            "status": "unresolved",
+            "resolution": "Exclude Tiida C13 HR12DDT from confirmed fitment; retain only as a disputed supplier-catalog candidate.",
+            "residual_uncertainty": "Need vehicle-specific Nissan EPC diagram and belt layout."
+          }
+        ],
+        "community_frequency": [
+          {
+            "record_id": "COM-001",
+            "platform": "Drive2",
+            "query": "11927ED000",
+            "unique_threads": null,
+            "direct_oem_mentions": null,
+            "real_installations": null,
+            "views_replies": null,
+            "status": "not_accessible",
+            "notes": "Search access blocked by robots.txt; no posts counted."
+          },
+          {
+            "record_id": "COM-002",
+            "platform": "Open web forums",
+            "query": "Nissan Tiida C11 HR16DE idler pulley / drive belt",
+            "unique_threads": 0,
+            "direct_oem_mentions": 0,
+            "real_installations": 0,
+            "views_replies": null,
+            "status": "no_verifiable_records_retained",
+            "notes": "Search did not yield attributable, deduplicated forum cases. Zero here means zero verified records in this search pass, not zero real-world discussion."
+          }
+        ],
+        "user_language": [
+          {
+            "phrase": "ролик натяжителя приводного ремня",
+            "origin_type": "supplier_term",
+            "source_ids": [
+              "S09"
+            ],
+            "context": "Retail product naming for VKM62022 / Nissan family",
+            "status": "observed"
+          },
+          {
+            "phrase": "ролик натяжителя",
+            "origin_type": "supplier_term",
+            "source_ids": [
+              "S09"
+            ],
+            "context": "Short Russian retail category wording",
+            "status": "observed"
+          },
+          {
+            "phrase": "PULLEY-IDLER",
+            "origin_type": "oem_catalog_term",
+            "source_ids": [
+              "S01",
+              "S02",
+              "S03"
+            ],
+            "context": "Nissan EPC name under lookup code 11927",
+            "status": "observed"
+          },
+          {
+            "phrase": "Tensioner Roller",
+            "origin_type": "manufacturer_catalog_term",
+            "source_ids": [
+              "S06"
+            ],
+            "context": "Tatsumi TFD1132 product category",
+            "status": "observed"
+          }
+        ],
+        "seo": {
+          "recommended_title": "Nissan 11927ED000 — ролик (шкив) обводной приводного ремня",
+          "conditional_title": "Ролик обводной ремня Nissan Tiida C11 / Qashqai J10 — 11927ED000 (подбор по OEM/VIN)",
+          "terms": [
+            {
+              "term": "11927ED000",
+              "cluster": "oem_number",
+              "origin_type": "operator_seed",
+              "priority": "high",
+              "source_ids": [],
+              "status": "observed",
+              "notes": "Исходный номер; сохранять без дефиса как исходную строку."
+            },
+            {
+              "term": "11927-ED000",
+              "cluster": "oem_format_variant",
+              "origin_type": "analyst_normalization",
+              "priority": "medium",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "analyst_generated",
+              "notes": "Форматная запись для поиска; не отдельный номер."
+            },
+            {
+              "term": "11927ED00B",
+              "cluster": "related_oem_reference",
+              "origin_type": "catalogue_cross_reference",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Не называть официальной заменой без подтверждения направления."
+            },
+            {
+              "term": "119271HC0A",
+              "cluster": "related_oem_reference",
+              "origin_type": "catalogue_cross_reference",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Связанная запись семейства 11927; VIN/EPC check."
+            },
+            {
+              "term": "119271HC0D",
+              "cluster": "related_oem_reference",
+              "origin_type": "catalogue_cross_reference",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Связанная запись семейства 11927; VIN/EPC check."
+            },
+            {
+              "term": "SKF VKM62022",
+              "cluster": "aftermarket_part_number",
+              "origin_type": "manufacturer_cross_reference",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Кросс указан Tatsumi для TFD1132 OES ED00B."
+            },
+            {
+              "term": "INA 532078010",
+              "cluster": "aftermarket_part_number",
+              "origin_type": "catalogue_cross_reference",
+              "priority": "medium",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Агрегаторный кросс."
+            },
+            {
+              "term": "Gates T36608",
+              "cluster": "aftermarket_part_number",
+              "origin_type": "manufacturer_catalog_term",
+              "priority": "medium",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Кросс-лист производителя TFD1132."
+            },
+            {
+              "term": "Dayco APV3073",
+              "cluster": "aftermarket_part_number",
+              "origin_type": "manufacturer_catalog_term",
+              "priority": "medium",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Кросс-лист производителя TFD1132."
+            },
+            {
+              "term": "Febest 0287J10",
+              "cluster": "aftermarket_part_number",
+              "origin_type": "catalogue_cross_reference",
+              "priority": "medium",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Кросс-лист; сверять конфигурацию."
+            },
+            {
+              "term": "ролик обводной ремня Nissan Tiida C11 HR16DE",
+              "cluster": "model_configuration",
+              "origin_type": "analyst_expansion",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06"
+              ],
+              "status": "analyst_generated",
+              "notes": "SEO-запрос на основе каталожного термина и подтверждённой модельной конфигурации; не verbatim query."
+            },
+            {
+              "term": "ролик обводной ремня Nissan Qashqai J10 HR16DE",
+              "cluster": "model_configuration",
+              "origin_type": "analyst_expansion",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06"
+              ],
+              "status": "analyst_generated",
+              "notes": "Только условная совместимость до VIN/EPC проверки."
+            },
+            {
+              "term": "ролик натяжителя ремня Tiida C11",
+              "cluster": "user_language_plus_analyst",
+              "origin_type": "supplier_term",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Фраза розничного рынка; не доказательство OEM функции."
+            },
+            {
+              "term": "ролик натяжителя ремня Qashqai J10",
+              "cluster": "user_language_plus_analyst",
+              "origin_type": "supplier_term",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06",
+                "S09",
+                "S10"
+              ],
+              "status": "observed",
+              "notes": "Использовать с оговоркой по точному номеру и VIN."
+            },
+            {
+              "term": "шкив обводной приводного ремня Nissan",
+              "cluster": "part_name",
+              "origin_type": "oem_term_translation",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06"
+              ],
+              "status": "observed",
+              "notes": "Точное нейтральное наименование для чистого описания."
+            },
+            {
+              "term": "idler pulley Nissan 11927ED000",
+              "cluster": "english_oem_search",
+              "origin_type": "analyst_expansion",
+              "priority": "medium",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06"
+              ],
+              "status": "analyst_generated",
+              "notes": "Англоязычная поисковая форма."
+            },
+            {
+              "term": "pulley idler 11927ED000",
+              "cluster": "english_oem_search",
+              "origin_type": "analyst_expansion",
+              "priority": "medium",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06"
+              ],
+              "status": "analyst_generated",
+              "notes": "Вариант OEM-терминологии."
+            },
+            {
+              "term": "11927ED000 HR15DE",
+              "cluster": "engine_configuration",
+              "origin_type": "analyst_expansion",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06"
+              ],
+              "status": "analyst_generated",
+              "notes": "Конфигурационный поисковый кластер."
+            },
+            {
+              "term": "11927ED000 HR16DE",
+              "cluster": "engine_configuration",
+              "origin_type": "analyst_expansion",
+              "priority": "high",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06"
+              ],
+              "status": "analyst_generated",
+              "notes": "Конфигурационный поисковый кластер; подтверждение неоднородно."
+            },
+            {
+              "term": "ролик приводного ремня Nissan Note E11",
+              "cluster": "adjacent_model",
+              "origin_type": "analyst_expansion",
+              "priority": "medium",
+              "source_ids": [
+                "S01",
+                "S05",
+                "S06"
+              ],
+              "status": "analyst_generated",
+              "notes": "Смежная модель из supplier cross-reference; не основной пользовательский ввод."
+            }
+          ],
+          "search_volume_metrics": "not_obtained"
+        },
+        "assets": [],
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S08",
+          "S09",
+          "S10",
+          "S11",
+          "S12"
+        ],
+        "metadata": {
+          "build_id": "fsps-11927ed000-20261129-001",
+          "version": "1.0",
+          "created_at": "2026-11-29T00:00:00+03:00",
+          "operator_trigger": "explicit request to build ZIP",
+          "approval_scope": "approval of this build operation; technical facts remain individually status-labelled"
+        }
+      },
+      "sources": [
+        {
+          "source_id": "S01",
+          "title": "Nissan Parts Catalogs — TIIDA, Compressor Mounting & Fitting; 4WD",
+          "publisher": "PartSouq Genuine Catalogs",
+          "source_type": "OEM/EPC mirror",
+          "url": "https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=C11-003805&ssd=%24%2AKwEANCU4XQBHAktwAlQCBlhMbGt1BAsGBxUGEFZzTxdGEQ4UKEdVEF5TVhAJbxQxVFseEW4HEB8WbFhHJE9NQVxWc08UBgwdEAkMBgsfFlsMBlsIEW4HEB8WQwhHQxABAwBzEwQGWUcETEVdUXJIFl8fR0MQdWZ0f3YWGkkMChAJFnYDAgQGWF1JBxEYF1dSFgwwOAQAAAAAd556aw%3D%3D%24&uid=340541&vid=0",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Nissan EPC lookup code 11927 and name PULLEY-IDLER; records 11927ED000 and 11927ED00B in Tiida C11 HR15DE compressor mounting/fitting group"
+          ],
+          "limitations": "Catalog mirror; exact VIN-specific applicability should be checked against the vehicle frame and market."
+        },
+        {
+          "source_id": "S02",
+          "title": "Nissan Parts Catalogs — TIIDA LATIO, Compressor Mounting & Fitting",
+          "publisher": "PartSouq Genuine Catalogs",
+          "source_type": "OEM/EPC mirror",
+          "url": "https://partsouq.com/en/catalog/genuine/diagram?c=Nissan&number=119311HC0A&ssd=%24%2AKwGLv66L8M7JjJTp1IqNp9PH5-D-j4CNjJ6Ym934xJzQzJ2Hwr6z6_nynJWa0s-JitCDmvXum5Sd0JPMyJvr_I-ImpOfhYiEm4KNkpvd3p_atdCI5-yclZqN4qi8w4z8-pyVmozi0rm2m5SdiuaJiu7CwtCM54v_7ZriwAAAAACrKR6-%24",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Nissan catalog names 11927ED000 and 11927ED00B as PULLEY-IDLER in Tiida Latio compressor mounting/fitting; nearby associated hardware is listed separately"
+          ],
+          "limitations": "The catalog result is for a specific vehicle record/engine and does not prove all Tiida variants."
+        },
+        {
+          "source_id": "S03",
+          "title": "Nissan Parts Catalogs — QASHQAI J10 HR16DE, Compressor Mounting & Fitting",
+          "publisher": "PartSouq Genuine Catalogs",
+          "source_type": "OEM/EPC mirror",
+          "url": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A&ssd=%24%2AKwH3w9L-oI72sZC8iYD036-7m5yC8_zx8OLN_rawg42Aib2e7OH4hfXy-_b08onfos-7sqqmhb_hqOiwtOeUgpCEieHtvv_8rKDh-OeDj-OwsOO25vngj_XzhL6-rKCiteD_9_ftvvfv5_6Y4PSb9omz0Kzp5vGdjZby99jXrOnm8J2Ci47jsLC6mvaUhufo4fTDxsuOioLg6eb1ntqnrJi5AAAAABcLKLw%3D%24",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Qashqai J10 HR16DE 2010–2014 EPC lists 119271HC0A and 119271HC0D as PULLEY-IDLER under code 11927; ED000 is not listed in this selected vehicle record"
+          ],
+          "limitations": "This specific vehicle/market/production record only; absence of ED000 in this record is not proof of universal incompatibility."
+        },
+        {
+          "source_id": "S04",
+          "title": "Nissan Parts Catalogs — QASHQAI+2 JJ10E HR16DE",
+          "publisher": "PartSouq Genuine Catalogs",
+          "source_type": "OEM/EPC mirror",
+          "url": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Qashqai+2 JJ10E HR16DE 2010–2013 catalog lists 119271HC0A and 119271HC0D as PULLEY-IDLER, plus distinct 11927BB00A in same lookup code family"
+          ],
+          "limitations": "The URL resolves to a catalog query; vehicle-specific EPC/VIN check is required. Search result is a selected JJ10E record."
+        },
+        {
+          "source_id": "S05",
+          "title": "NISSAN 11927-ED00B — application and OE number table",
+          "publisher": "FitinPart",
+          "source_type": "aftermarket catalog / cross-reference",
+          "url": "https://www.fitinpart.sg/v2/en/product/598618/nissan-11927-ed00b",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Page identifies 11927-ED00B as pulley tensioner; OE list includes Nissan 11927-ED000 and 11927-1HC0A/B/C/D; fitment list includes Qashqai J10E HR16DE 2006–2014; Qashqai+2 JJ10E HR16DE 2010–2015; Tiida C11 HR15DE and C11X HR16DE; Tiida Sedan SC11X HR16DE"
+          ],
+          "limitations": "The page is centered on 11927-ED00B and presents 11927-ED000 as an OE reference; it is not a Nissan factory supersession statement. Region and market variants vary."
+        },
+        {
+          "source_id": "S06",
+          "title": "Tensioner Roller TFD1132",
+          "publisher": "Tatsumi",
+          "source_type": "manufacturer catalogue",
+          "url": "https://tmitatsumi.com/catalogue/tfd1132/",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "TFD1132 has OES 11927ED00B and SKF cross VKM62022; detailed applications include Tiida C11X/SC11X HR16DE, Qashqai J10/JJ10 HR16DE, Note E11 HR16DE, Juke F15 HR16DE and others; cross-reference list includes Nissan 11927ED000 and ED00B"
+          ],
+          "limitations": "Primary product page is for TFD1132 / OES ED00B, not a direct Nissan OEM fitment record for ED000. It lists a Tiida C13 HR12DDT application that conflicts with other catalog scopes and needs separate VIN/EPC verification."
+        },
+        {
+          "source_id": "S07",
+          "title": "Tensioner Pulley — OE reference table",
+          "publisher": "0086parts / TEMCO catalogue PDF",
+          "source_type": "manufacturer / aftermarket catalogue",
+          "url": "https://www.0086parts.com/auto/product/tensionerpulley.pdf",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Lists OE 119271HC0A, 11927ED00B and 11927ED000 in same pulley family; lists Cube Z12, NV200, Micra K13 and Tiida C11X 1.6; dimension 70×33 mm"
+          ],
+          "limitations": "Catalog grouping does not establish exact Nissan supersession or every vehicle fitment. Dimensions should be independently checked before commercial specification."
+        },
+        {
+          "source_id": "S08",
+          "title": "Drive Belts — Nissan Tiida C11 Service Manual, HR16DE",
+          "publisher": "Zinref mirror of Nissan service manual",
+          "source_type": "service manual",
+          "url": "https://www.zinref.ru/avtomobili/Nissan/001_00_00_Nissan_Tiida_C11_Service_Manual_ENGLISH/666.htm",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Describes HR16DE drive-belt adjustment through idler pulley and adjusting bolt; warns not to loosen locknut more than 45 degrees; gives locknut torque 34.8 N·m"
+          ],
+          "limitations": "Procedure for Tiida C11 HR16DE only; torque must not be transferred to another model/engine without its manual."
+        },
+        {
+          "source_id": "S09",
+          "title": "VKM62022 — Nissan Note / Tiida / Qashqai / Juke",
+          "publisher": "Nissan-vsem",
+          "source_type": "Russian aftermarket catalogue listing",
+          "url": "https://www.nissan-vsem.ru/articles/Rolik_privod_rem_Nissan_Note_Tiida_Qashqai_608/",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Russian-language retail listing associates SKF VKM62022 with Note E11, Tiida C11, Qashqai J10 and Juke F15; shows original reference numbers including 11927ED000 and 11927ED00B"
+          ],
+          "limitations": "Retail cross-reference, not OEM authority. Listing includes prices but prices are deliberately excluded from this technical dossier."
+        },
+        {
+          "source_id": "S10",
+          "title": "11927ED000 Nissan/Infiniti — replacement numbers",
+          "publisher": "Avto.pro",
+          "source_type": "aggregator / cross-reference",
+          "url": "https://avto.pro/part-11927ED000-NISSAN-481/",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Aggregates Nissan references 119271HC0A, 119271HC0D and 11927ED00B; aftermarket equivalents include INA 532078010, SKF VKM62022, Febest 0287J10, Gates T36608, Dayco APV3073 and others"
+          ],
+          "limitations": "Aggregator equivalence graph; not a substitute for OE supersession documentation or vehicle-specific EPC."
+        },
+        {
+          "source_id": "S11",
+          "title": "Nissan Qashqai+2 HR16DE catalog record",
+          "publisher": "PartSouq Genuine Catalogs",
+          "source_type": "OEM/EPC mirror",
+          "url": "https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Selected Qashqai+2 HR16DE EPC record shows the 11927 lookup-code family and variant-specific idler pulley numbers"
+          ],
+          "limitations": "Catalog query record; full frame-specific parts diagram should be checked before sale."
+        },
+        {
+          "source_id": "S12",
+          "title": "Nissan Tiida C11 service manual — belt adjustment section",
+          "publisher": "ManualMachine / service manual mirror",
+          "source_type": "service manual mirror",
+          "url": "https://manualmachine.com/nissan/tiidac112008/27169859-service-repair-manual/",
+          "accessed_at": "2026-11-29",
+          "supports": [
+            "Corroborates manual belt tension adjustment and idler pulley locknut handling for HR16DE Tiida C11"
+          ],
+          "limitations": "Secondary hosting of service-manual content."
+        }
+      ],
+      "compendium": "# PART-DOSSIER — Nissan 11927ED000\n\n**Dossier ID:** `fsps-11927ed000-20261129-001`  \n**Build ID:** `fsps-11927ed000-20261129-001`  \n**Версия досье:** `1.0`  \n**Дата фиксации исследования:** 29.11.2026  \n**Статус исследования:** `complete_with_gaps`  \n**Статус упаковки:** `built; QA passed with declared evidence gaps`  \n**Исходный номер:** `11927ED000`  \n**Бренд:** Nissan  \n**Исходное наименование оператора:** ролик натяжителя ремня (Tiida / Qashqai)\n\n## 1. Краткий результат идентификации\n\nВ каталогах Nissan позиция с lookup code `11927` называется **PULLEY-IDLER** (обводной/направляющий шкив). В розничных и aftermarket-каталогах та же товарная группа часто именуется «ролик натяжителя» или `Tensioner Roller`. Поэтому для технически нейтрального описания рекомендуется: **ролик/шкив обводной приводного ремня (idler pulley), Nissan OEM 11927ED000**. Не следует называть его автоматическим натяжителем в сборе.\n\nКаталожная запись Nissan для выбранной конфигурации Tiida C11 HR15DE непосредственно содержит `11927ED000` и `11927ED00B` как `PULLEY-IDLER` под кодом 11927 [S01]. Каталог Tiida Latio также содержит `11927ED000` под тем же наименованием [S02]. Это наиболее сильное подтверждение идентичности самой позиции.\n\n## 2. Номера и связи\n\n- **Исходный OEM:** `11927ED000`.\n- **Связанный OEM-reference:** `11927ED00B`, `119271HC0A`, `119271HC0B`, `119271HC0C`, `119271HC0D`.\n- **Другой номер в той же lookup-группе для выбранного Qashqai+2 EPC:** `11927BB00A`.\n- **Aftermarket-кроссы:** SKF `VKM62022`; INA `532078010`; Gates `T36608`; Dayco `APV3073`; Febest `0287J10`; Blue Print `ADN196506`; Herth+Buss Jakoparts `J1141046`; Febi `103320`; Swag `82103320`; Patron `PT62022`; SAT `ST11927ED00B`; Masuma `MIP2004`; Optimal `0N2240` [S06, S09, S10].\n\n**Ограничение:** совместное перечисление номеров в кросс-таблице не доказывает направление официальной замены (supersession). До получения VIN-специфичной Nissan EPC-цепочки номера считаются связанными reference, но не выстроенными в хронологическую цепь замен.\n\n## 3. Матрица применимости\n\n| Модель / кузов | Двигатель | Период по источнику | Статус для 11927ED000 |\n|---|---|---|---|\n| Tiida Hatchback C11 | HR15DE, 1.5 | 2004-09–2009-06 | Наиболее сильное подтверждение для выбранной EPC-записи: Nissan EPC прямо показывает ED000 как PULLEY-IDLER [S01] |\n| Tiida Hatchback C11X | HR16DE, 1.6 | 2007-02–2015-01 | Вторичная каталожная связь через ED00B/OE-list; точный ED000 по каждому VIN не доказан [S05, S06] |\n| Tiida Sedan / Latio SC11 / SC11X | HR15DE / HR16DE | 2004-10–2017-12 в разных записях | EPC подтверждает ED000 в выбранной Tiida Latio HR15DE записи; другие исполнения требуют проверки [S02, S05] |\n| Qashqai J10E | HR16DE, 1.6 | 2006-12–2014-03 по aftermarket-каталогу | Условно: aftermarket-каталоги связывают ED000/ED00B, но выбранный Nissan EPC record показывает HC0A/HC0D, а не ED000 [S03, S05, S06] |\n| Qashqai+2 JJ10E | HR16DE, 1.6 | 2010-04–2015-01 по aftermarket-каталогу | Условно: нужен VIN/EPC; выбранный EPC содержит HC0A/HC0D и 11927BB00A [S04, S05, S06] |\n| Note E11 / E11E | HR15DE / HR16DE | 2005–2013 | Смежное применение в aftermarket-каталогах; не исходный приоритет [S05, S06] |\n| Juke F15 | HR16DE | 2010–2019 | Смежное применение для TFD1132 OES ED00B; ED000 требует точного подтверждения [S05, S06] |\n| Cube Z12 | HR15DE / HR16DE | с 2008/2010, зависит от двигателя и рынка | Кандидат; вторичные каталоги, требуется EPC [S06, S07] |\n\n**Вывод по Tiida / Qashqai:** Tiida C11 HR15DE имеет прямое подтверждение ED000 в выбранной Nissan EPC записи. Для Tiida HR16DE доказательство преимущественно перекрёстное. Для Qashqai J10/JJ10 существует существенное расхождение между широкими aftermarket-кроссами и выбранными OEM EPC-записями. В заголовке объявления Qashqai допустим только с оговоркой «подбор по VIN/OEM»; без VIN не заявлять безусловную применимость.\n\n## 4. Технические сведения\n\n- Тип: отдельный шкив/ролик обводной (idler pulley), а не полный узел автоматического натяжителя.\n- Lookup code Nissan: `11927`.\n- В одном aftermarket-каталоге для группы ED000/ED00B/HC0A приведён размер **70 × 33 мм** [S07]. Размер имеет статус предварительного: он не подтверждён чертежом Nissan и должен быть сверён с физической деталью/конкретной модификацией.\n- Nissan Tiida C11 HR16DE service manual описывает ручную регулировку натяжения приводного ремня через idler pulley и регулировочный болт; для указанной процедуры приведён момент затяжки гайки 34,8 Н·м. Это параметр процедуры Tiida C11 HR16DE, а не универсальная характеристика самой детали [S08].\n- Комплектность, материал, тип подшипника, ширина рабочей дорожки, offset и точные размеры Nissan в просмотренных источниках не подтверждены.\n\n## 5. Технические противоречия и ограничения\n\nСм. `technical_discrepancies.md`. Главные открытые вопросы: (1) «idler pulley» против коммерческого «tensioner roller»; (2) Qashqai J10/JJ10 — ED000/ED00B против HC0A/HC0D/BB00A в выбранных EPC записях; (3) отсутствует подтверждённое направление supersession; (4) единичная запись Tiida C13 HR12DDT в каталоге Tatsumi не подтверждена Nissan EPC.\n\n## 6. Российская представленность\n\nВ русскоязычном каталоге Nissan-vsem представлены исходный номер `11927ED000`, связанный `11927ED00B`, SKF `VKM62022` и SAT `ST11927ED000`; также перечислены Tiida, Qashqai, Note и Juke [S09]. Это доказывает присутствие терминов и кроссов в российском каталожном предложении, но не объём продаж и не реальный спрос. Цены намеренно не включены.\n\n## 7. RU Community Frequency / Demand Intelligence\n\nНа текущем поисковом проходе не получено проверяемого набора уникальных пользовательских тем с прямым упоминанием `11927ED000` или подтверждённой установкой. Доступ к Drive2 в поисковой сессии ограничен robots.txt. Поэтому количественная частотность не рассчитывается. В `research/community-frequency.csv` зафиксированы нулевые **верифицированные записи текущего прохода**, а не утверждение об отсутствии обсуждений вообще.\n\nДоступные сигналы ограничены каталогами и товарными карточками: Tiida C11/C11X и Qashqai J10/JJ10 повторяются в нескольких независимых каталогах; Note E11, Juke F15, Cube Z12 встречаются как дополнительные применения. Это лишь повторяемость каталожного покрытия, не измерение поискового спроса.\n\n## 8. Терминология и SEO\n\n**Рекомендуемый технический заголовок:** `Nissan 11927ED000 — ролик (шкив) обводной приводного ремня`.\n\n**Вариант с модельной семантикой, только с VIN-оговоркой:** `Ролик обводной ремня Nissan Tiida C11 / Qashqai J10 — 11927ED000 (подбор по OEM/VIN)`.\n\nОсновные кластеры:\n1. Номер: `11927ED000`, `11927-ED000`, `11927ED00B`.\n2. OEM/reference: `119271HC0A`, `119271HC0D` — связанные reference, не гарантированная замена.\n3. Аналоги: `SKF VKM62022`, `INA 532078010`, `Gates T36608`, `Dayco APV3073`, `Febest 0287J10`.\n4. Номенклатура: `ролик обводной ремня`, `шкив обводной приводного ремня`, `idler pulley`, `tensioner roller`.\n5. Конфигурации: `Tiida C11 HR15DE`, `Tiida C11X HR16DE`, `Tiida Latio SC11 HR15DE`, `Qashqai J10 HR16DE`, `Qashqai+2 JJ10E HR16DE`.\n\nФразы, созданные аналитически, не выдаются за реальные поисковые запросы пользователей. В `research/seo-semantics.csv` происхождение каждого термина указано отдельно. Проверяемых Wordstat/Trends volume-метрик в рамках текущего сбора не получено.\n\n## 9. Визуальные материалы\n\nТочная фотография оригинальной детали Nissan 11927ED000 локально не включена: в доступном источнике изображение привязано к aftermarket TFD1132 / OES 11927ED00B, а не к физически подтверждённому экземпляру ED000. Внешняя карточка Tatsumi содержит изображение TFD1132, URL изображения указан в `research/image-register.csv`; файл не удалось загрузить в локальный пакет из-за недоступности внешнего ресурса из среды сборки. В каталоге 0086parts приведена иллюстрация семейства 70×33 мм, но её точность для ED000 не доказана. Поэтому папки assets оставлены без ложных изображений. Отсутствие фото зафиксировано явно.\n\n## 10. Итоговый статус\n\n`complete_with_gaps` — идентификация и часть применимости исследованы; подтверждённые и условные конфигурации разделены; основные источники и противоречия сохранены. Не закрыты VIN-специфичная EPC проверка Qashqai, направление официальной замены, точные заводские размеры и локальное включение точной фотографии. Досье пригодно для следующего этапа проверки/операторского ревью, но не даёт основания обещать универсальную совместимость.\n\n## Источники\n\n- [S01] [PartSouq — Tiida C11 HR15DE EPC](https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=C11-003805&ssd=%24%2AKwEANCU4XQBHAktwAlQCBlhMbGt1BAsGBxUGEFZzTxdGEQ4UKEdVEF5TVhAJbxQxVFseEW4HEB8WbFhHJE9NQVxWc08UBgwdEAkMBgsfFlsMBlsIEW4HEB8WQwhHQxABAwBzEwQGWUcETEVdUXJIFl8fR0MQdWZ0f3YWGkkMChAJFnYDAgQGWF1JBxEYF1dSFgwwOAQAAAAAd556aw%3D%3D%24&uid=340541&vid=0)\n- [S02] [PartSouq — Tiida Latio EPC](https://partsouq.com/en/catalog/genuine/diagram?c=Nissan&number=119311HC0A)\n- [S03] [PartSouq — Qashqai J10 HR16DE EPC](https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A)\n- [S04] [PartSouq — Qashqai+2 JJ10E EPC](https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A)\n- [S05] [FitinPart — 11927-ED00B and OE/application table](https://www.fitinpart.sg/v2/en/product/598618/nissan-11927-ed00b)\n- [S06] [Tatsumi — TFD1132](https://tmitatsumi.com/catalogue/tfd1132/)\n- [S07] [0086parts — Tensioner Pulley catalogue PDF](https://www.0086parts.com/auto/product/tensionerpulley.pdf)\n- [S08] [Nissan Tiida C11 service manual — drive belts](https://www.zinref.ru/avtomobili/Nissan/001_00_00_Nissan_Tiida_C11_Service_Manual_ENGLISH/666.htm)\n- [S09] [Nissan-vsem — VKM62022 / Nissan Tiida-Qashqai](https://www.nissan-vsem.ru/articles/Rolik_privod_rem_Nissan_Note_Tiida_Qashqai_608/)\n- [S10] [Avto.pro — 11927ED000 cross references](https://avto.pro/part-11927ED000-NISSAN-481/)\n- [S12] [ManualMachine — Tiida C11 service manual](https://manualmachine.com/nissan/tiidac112008/27169859-service-repair-manual/)\n",
+      "archive": [
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/assets/parts/readme.md",
+          "sha256": "16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9",
+          "bytes": 128,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/assets/parts/readme.md",
+          "text": "No local image files in this category. See research/image-register.csv for external source URLs and match-accuracy limitations.\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/assets/technical/readme.md",
+          "sha256": "16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9",
+          "bytes": 128,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/assets/technical/readme.md",
+          "text": "No local image files in this category. See research/image-register.csv for external source URLs and match-accuracy limitations.\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/assets/vehicles/readme.md",
+          "sha256": "16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9",
+          "bytes": 128,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/assets/vehicles/readme.md",
+          "text": "No local image files in this category. See research/image-register.csv for external source URLs and match-accuracy limitations.\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/bundle.jsonl",
+          "sha256": "555f1a07dfe9c766b976a7afbb69bc094e5142f5c7d42a84603d44b597262330",
+          "bytes": 13726,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/bundle.jsonl",
+          "text": "{\"record_type\": \"source\", \"record\": {\"source_id\": \"S01\", \"title\": \"Nissan Parts Catalogs — TIIDA, Compressor Mounting & Fitting; 4WD\", \"publisher\": \"PartSouq Genuine Catalogs\", \"source_type\": \"OEM/EPC mirror\", \"url\": \"https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=C11-003805&ssd=%24%2AKwEANCU4XQBHAktwAlQCBlhMbGt1BAsGBxUGEFZzTxdGEQ4UKEdVEF5TVhAJbxQxVFseEW4HEB8WbFhHJE9NQVxWc08UBgwdEAkMBgsfFlsMBlsIEW4HEB8WQwhHQxABAwBzEwQGWUcETEVdUXJIFl8fR0MQdWZ0f3YWGkkMChAJFnYDAgQGWF1JBxEYF1dSFgwwOAQAAAAAd556aw%3D%3D%24&uid=340541&vid=0\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Nissan EPC lookup code 11927 and name PULLEY-IDLER; records 11927ED000 and 11927ED00B in Tiida C11 HR15DE compressor mounting/fitting group\"], \"limitations\": \"Catalog mirror; exact VIN-specific applicability should be checked against the vehicle frame and market.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S02\", \"title\": \"Nissan Parts Catalogs — TIIDA LATIO, Compressor Mounting & Fitting\", \"publisher\": \"PartSouq Genuine Catalogs\", \"source_type\": \"OEM/EPC mirror\", \"url\": \"https://partsouq.com/en/catalog/genuine/diagram?c=Nissan&number=119311HC0A&ssd=%24%2AKwGLv66L8M7JjJTp1IqNp9PH5-D-j4CNjJ6Ym934xJzQzJ2Hwr6z6_nynJWa0s-JitCDmvXum5Sd0JPMyJvr_I-ImpOfhYiEm4KNkpvd3p_atdCI5-yclZqN4qi8w4z8-pyVmozi0rm2m5SdiuaJiu7CwtCM54v_7ZriwAAAAACrKR6-%24\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Nissan catalog names 11927ED000 and 11927ED00B as PULLEY-IDLER in Tiida Latio compressor mounting/fitting; nearby associated hardware is listed separately\"], \"limitations\": \"The catalog result is for a specific vehicle record/engine and does not prove all Tiida variants.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S03\", \"title\": \"Nissan Parts Catalogs — QASHQAI J10 HR16DE, Compressor Mounting & Fitting\", \"publisher\": \"PartSouq Genuine Catalogs\", \"source_type\": \"OEM/EPC mirror\", \"url\": \"https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A&ssd=%24%2AKwH3w9L-oI72sZC8iYD036-7m5yC8_zx8OLN_rawg42Aib2e7OH4hfXy-_b08onfos-7sqqmhb_hqOiwtOeUgpCEieHtvv_8rKDh-OeDj-OwsOO25vngj_XzhL6-rKCiteD_9_ftvvfv5_6Y4PSb9omz0Kzp5vGdjZby99jXrOnm8J2Ci47jsLC6mvaUhufo4fTDxsuOioLg6eb1ntqnrJi5AAAAABcLKLw%3D%24\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Qashqai J10 HR16DE 2010–2014 EPC lists 119271HC0A and 119271HC0D as PULLEY-IDLER under code 11927; ED000 is not listed in this selected vehicle record\"], \"limitations\": \"This specific vehicle/market/production record only; absence of ED000 in this record is not proof of universal incompatibility.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S04\", \"title\": \"Nissan Parts Catalogs — QASHQAI+2 JJ10E HR16DE\", \"publisher\": \"PartSouq Genuine Catalogs\", \"source_type\": \"OEM/EPC mirror\", \"url\": \"https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Qashqai+2 JJ10E HR16DE 2010–2013 catalog lists 119271HC0A and 119271HC0D as PULLEY-IDLER, plus distinct 11927BB00A in same lookup code family\"], \"limitations\": \"The URL resolves to a catalog query; vehicle-specific EPC/VIN check is required. Search result is a selected JJ10E record.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S05\", \"title\": \"NISSAN 11927-ED00B — application and OE number table\", \"publisher\": \"FitinPart\", \"source_type\": \"aftermarket catalog / cross-reference\", \"url\": \"https://www.fitinpart.sg/v2/en/product/598618/nissan-11927-ed00b\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Page identifies 11927-ED00B as pulley tensioner; OE list includes Nissan 11927-ED000 and 11927-1HC0A/B/C/D; fitment list includes Qashqai J10E HR16DE 2006–2014; Qashqai+2 JJ10E HR16DE 2010–2015; Tiida C11 HR15DE and C11X HR16DE; Tiida Sedan SC11X HR16DE\"], \"limitations\": \"The page is centered on 11927-ED00B and presents 11927-ED000 as an OE reference; it is not a Nissan factory supersession statement. Region and market variants vary.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S06\", \"title\": \"Tensioner Roller TFD1132\", \"publisher\": \"Tatsumi\", \"source_type\": \"manufacturer catalogue\", \"url\": \"https://tmitatsumi.com/catalogue/tfd1132/\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"TFD1132 has OES 11927ED00B and SKF cross VKM62022; detailed applications include Tiida C11X/SC11X HR16DE, Qashqai J10/JJ10 HR16DE, Note E11 HR16DE, Juke F15 HR16DE and others; cross-reference list includes Nissan 11927ED000 and ED00B\"], \"limitations\": \"Primary product page is for TFD1132 / OES ED00B, not a direct Nissan OEM fitment record for ED000. It lists a Tiida C13 HR12DDT application that conflicts with other catalog scopes and needs separate VIN/EPC verification.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S07\", \"title\": \"Tensioner Pulley — OE reference table\", \"publisher\": \"0086parts / TEMCO catalogue PDF\", \"source_type\": \"manufacturer / aftermarket catalogue\", \"url\": \"https://www.0086parts.com/auto/product/tensionerpulley.pdf\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Lists OE 119271HC0A, 11927ED00B and 11927ED000 in same pulley family; lists Cube Z12, NV200, Micra K13 and Tiida C11X 1.6; dimension 70×33 mm\"], \"limitations\": \"Catalog grouping does not establish exact Nissan supersession or every vehicle fitment. Dimensions should be independently checked before commercial specification.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S08\", \"title\": \"Drive Belts — Nissan Tiida C11 Service Manual, HR16DE\", \"publisher\": \"Zinref mirror of Nissan service manual\", \"source_type\": \"service manual\", \"url\": \"https://www.zinref.ru/avtomobili/Nissan/001_00_00_Nissan_Tiida_C11_Service_Manual_ENGLISH/666.htm\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Describes HR16DE drive-belt adjustment through idler pulley and adjusting bolt; warns not to loosen locknut more than 45 degrees; gives locknut torque 34.8 N·m\"], \"limitations\": \"Procedure for Tiida C11 HR16DE only; torque must not be transferred to another model/engine without its manual.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S09\", \"title\": \"VKM62022 — Nissan Note / Tiida / Qashqai / Juke\", \"publisher\": \"Nissan-vsem\", \"source_type\": \"Russian aftermarket catalogue listing\", \"url\": \"https://www.nissan-vsem.ru/articles/Rolik_privod_rem_Nissan_Note_Tiida_Qashqai_608/\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Russian-language retail listing associates SKF VKM62022 with Note E11, Tiida C11, Qashqai J10 and Juke F15; shows original reference numbers including 11927ED000 and 11927ED00B\"], \"limitations\": \"Retail cross-reference, not OEM authority. Listing includes prices but prices are deliberately excluded from this technical dossier.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S10\", \"title\": \"11927ED000 Nissan/Infiniti — replacement numbers\", \"publisher\": \"Avto.pro\", \"source_type\": \"aggregator / cross-reference\", \"url\": \"https://avto.pro/part-11927ED000-NISSAN-481/\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Aggregates Nissan references 119271HC0A, 119271HC0D and 11927ED00B; aftermarket equivalents include INA 532078010, SKF VKM62022, Febest 0287J10, Gates T36608, Dayco APV3073 and others\"], \"limitations\": \"Aggregator equivalence graph; not a substitute for OE supersession documentation or vehicle-specific EPC.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S11\", \"title\": \"Nissan Qashqai+2 HR16DE catalog record\", \"publisher\": \"PartSouq Genuine Catalogs\", \"source_type\": \"OEM/EPC mirror\", \"url\": \"https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Selected Qashqai+2 HR16DE EPC record shows the 11927 lookup-code family and variant-specific idler pulley numbers\"], \"limitations\": \"Catalog query record; full frame-specific parts diagram should be checked before sale.\"}}\n{\"record_type\": \"source\", \"record\": {\"source_id\": \"S12\", \"title\": \"Nissan Tiida C11 service manual — belt adjustment section\", \"publisher\": \"ManualMachine / service manual mirror\", \"source_type\": \"service manual mirror\", \"url\": \"https://manualmachine.com/nissan/tiidac112008/27169859-service-repair-manual/\", \"accessed_at\": \"2026-11-29\", \"supports\": [\"Corroborates manual belt tension adjustment and idler pulley locknut handling for HR16DE Tiida C11\"], \"limitations\": \"Secondary hosting of service-manual content.\"}}\n{\"record_type\": \"application\", \"record\": {\"application_id\": \"APP01\", \"make\": \"Nissan\", \"model\": \"Tiida Hatchback\", \"body_code\": \"C11\", \"engine_code\": \"HR15DE\", \"displacement_cc\": 1498, \"power_kw_hp\": null, \"production_period\": \"2004-09 to 2009-06 (FitinPart table); selected EPC record 2008-01\", \"market\": \"Japan / market-specific record\", \"part_number_context\": \"11927ED000 explicitly listed in Nissan EPC lookup code 11927 for Tiida C11 HR15DE\", \"evidence_level\": \"A/B\", \"status\": \"supported_for_selected_catalog_record\", \"source_ids\": [\"S01\", \"S05\"], \"notes\": \"EPC lists part as PULLEY-IDLER. Verify exact frame and compressor configuration.\"}}\n{\"record_type\": \"application\", \"record\": {\"application_id\": \"APP02\", \"make\": \"Nissan\", \"model\": \"Tiida Hatchback\", \"body_code\": \"C11X\", \"engine_code\": \"HR16DE\", \"displacement_cc\": 1598, \"power_kw_hp\": \"81 kW / 110 hp\", \"production_period\": \"2007-02 to 2015-01 (FitinPart); 2007-2011 (Tatsumi cross-referenced TFD1132)\", \"market\": \"multiple / market-specific\", \"part_number_context\": \"FitinPart associates 11927ED000 as OE reference under 11927-ED00B; Tatsumi TFD1132 OES ED00B includes this application\", \"evidence_level\": \"B\", \"status\": \"secondary_catalog_cross_reference\", \"source_ids\": [\"S05\", \"S06\"], \"notes\": \"Not independently established as exact factory-installed ED000 for every HR16DE C11X variant.\"}}\n{\"record_type\": \"application\", \"record\": {\"application_id\": \"APP03\", \"make\": \"Nissan\", \"model\": \"Tiida Sedan / Tiida Latio\", \"body_code\": \"SC11 / SC11X\", \"engine_code\": \"HR15DE / HR16DE\", \"displacement_cc\": null, \"power_kw_hp\": null, \"production_period\": \"2004-10 to 2012-06 / 2007-02 to 2017-12 (FitinPart records)\", \"market\": \"market-specific\", \"part_number_context\": \"FitinPart associates ED000 as OE reference; PartSouq Tiida Latio EPC lists ED000 as PULLEY-IDLER in HR15DE record\", \"evidence_level\": \"A/B\", \"status\": \"supported_for_selected_record; variants require VIN check\", \"source_ids\": [\"S02\", \"S05\"], \"notes\": \"Do not generalize across all SC11/SC11X engines.\"}}\n{\"record_type\": \"application\", \"record\": {\"application_id\": \"APP04\", \"make\": \"Nissan\", \"model\": \"Qashqai\", \"body_code\": \"J10E\", \"engine_code\": \"HR16DE\", \"displacement_cc\": 1598, \"power_kw_hp\": null, \"production_period\": \"2006-12 to 2014-03 (FitinPart); 2010-01 to 2014-03 selected EPC record\", \"market\": \"General/Asia LHD and other variants\", \"part_number_context\": \"FitinPart lists Qashqai J10E HR16DE for 11927-ED00B and OE number list includes ED000; Tatsumi TFD1132 OES ED00B lists J10/JJ10 HR16DE. Selected Nissan EPC 2010–2014 lists 119271HC0A/HC0D but not ED000.\", \"evidence_level\": \"B with conflict\", \"status\": \"conditional_requires_vin_epc_check\", \"source_ids\": [\"S03\", \"S05\", \"S06\", \"S09\"], \"notes\": \"Do not publish blanket Qashqai compatibility. EPC variant difference is material.\"}}\n{\"record_type\": \"application\", \"record\": {\"application_id\": \"APP05\", \"make\": \"Nissan\", \"model\": \"Qashqai+2\", \"body_code\": \"JJ10E\", \"engine_code\": \"HR16DE\", \"displacement_cc\": 1598, \"power_kw_hp\": null, \"production_period\": \"2010-04 to 2015-01 (FitinPart); 2010-01 to 2013-12 selected EPC record\", \"market\": \"Europe LHD / region-specific\", \"part_number_context\": \"FitinPart lists JJ10E HR16DE; Tatsumi lists J10/JJ10 HR16DE; selected Nissan EPC shows 119271HC0A/HC0D and 11927BB00A, not ED000.\", \"evidence_level\": \"B with conflict\", \"status\": \"conditional_requires_vin_epc_check\", \"source_ids\": [\"S04\", \"S05\", \"S06\"], \"notes\": \"Confirm exact frame, build date, A/C and belt-drive layout.\"}}\n{\"record_type\": \"application\", \"record\": {\"application_id\": \"APP06\", \"make\": \"Nissan\", \"model\": \"Note\", \"body_code\": \"E11 / E11E\", \"engine_code\": \"HR15DE / HR16DE\", \"displacement_cc\": null, \"power_kw_hp\": null, \"production_period\": \"2005-01 to 2013-08 (FitinPart)\", \"market\": \"market-specific\", \"part_number_context\": \"FitinPart lists Note E11 HR16DE and HR15DE; Tatsumi TFD1132 lists Note E11 HR16DE; EPC result lists ED000/ED00B under Note E11 HR16DE lookup code 11927.\", \"evidence_level\": \"B\", \"status\": \"secondary_catalog_cross_reference\", \"source_ids\": [\"S05\", \"S06\"], \"notes\": \"Related model useful for cross-search; not initial operator-provided application.\"}}\n{\"record_type\": \"application\", \"record\": {\"application_id\": \"APP07\", \"make\": \"Nissan\", \"model\": \"Juke\", \"body_code\": \"F15\", \"engine_code\": \"HR16DE\", \"displacement_cc\": 1598, \"power_kw_hp\": null, \"production_period\": \"2010-06 to 2019 (FitinPart / TMI listing scope)\", \"market\": \"market-specific\", \"part_number_context\": \"Tatsumi TFD1132 OES ED00B lists Juke F15 HR16DE; FitinPart page OE number list includes ED000.\", \"evidence_level\": \"B\", \"status\": \"secondary_catalog_cross_reference\", \"source_ids\": [\"S05\", \"S06\", \"S09\"], \"notes\": \"Exact ED000 application not established in Nissan EPC for a VIN.\"}}\n{\"record_type\": \"application\", \"record\": {\"application_id\": \"APP08\", \"make\": \"Nissan\", \"model\": \"Cube\", \"body_code\": \"Z12\", \"engine_code\": \"HR15DE / HR16DE\", \"displacement_cc\": null, \"power_kw_hp\": null, \"production_period\": \"2008-11 onward / market-dependent\", \"market\": \"Japan / other\", \"part_number_context\": \"Aftermarket catalog 0086parts groups ED000 with 119271HC0A/ED00B and lists Cube Z12; Tatsumi TFD1132 lists Cube Z12 HR16DE for OES ED00B.\", \"evidence_level\": \"C\", \"status\": \"candidate_only\", \"source_ids\": [\"S06\", \"S07\"], \"notes\": \"Requires exact Nissan EPC record before claiming ED000 fitment.\"}}\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/checksums/sha256sums.txt",
+          "sha256": "d81d2ca21e19019560273a2b2f9b334a6cb0ce5444650c58bf30b80b54e348b7",
+          "bytes": 2442,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/checksums/sha256sums.txt",
+          "text": "16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9  data/dossiers/11927ed000/assets/parts/readme.md\n16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9  data/dossiers/11927ed000/assets/technical/readme.md\n16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9  data/dossiers/11927ed000/assets/vehicles/readme.md\n555f1a07dfe9c766b976a7afbb69bc094e5142f5c7d42a84603d44b597262330  data/dossiers/11927ed000/bundle.jsonl\nf383d1f11237e47380babc7c5422ff773f9370e6ddd4350000d222c822223b1b  data/dossiers/11927ed000/compendium.md\nfa5656857f2b2f05e18e21823e9a5107631ee420b972f2a654928bfb0808aecb  data/dossiers/11927ed000/crosscheck.md\nbf2bccfb1e85ef14a1a97d84f0486c0dfcd233da5f50df71151c749fc64a84c6  data/dossiers/11927ed000/data.json\n1f372f6632edc36ccd2af26d5adbff2eb4b88b6248070cecf3b41de61a63d91a  data/dossiers/11927ed000/deviations.json\nc3501e7ecfebe01bf13cad11e18f7906c385aaedeef12cf0a135318be97934ab  data/dossiers/11927ed000/meta.yaml\n05ea1659b6c1b1fe1f308d950e5666fffdc7968a1c74c850dfc955e54f2b452c  data/dossiers/11927ed000/prompt.txt\n77b1782570b0b7181653eb37aaede105d458fbadc20b37451967de2837e1e973  data/dossiers/11927ed000/provenance.json\ncfb437e321e58a6e0869b69b924f8c521d4344fe89dbd06f2f688278e052860b  data/dossiers/11927ed000/readme.md\n054699bb6ba39c7f03698bc68a93899af15c64d444af61c1f0b88442092cfeb8  data/dossiers/11927ed000/research/application-matrix.csv\n65c00e5a750a0b041e3db40886cd78b9a29880663c12d2ebfe6e0109d145a694  data/dossiers/11927ed000/research/community-frequency.csv\n3832db931cd2b82fc7a68e95f1a9ba796450c2a736bd9d7bb3fc7d1141aea989  data/dossiers/11927ed000/research/image-register.csv\nea8f54a03dfb90a9512b521cecfb5911e8900aa0077de870bd367b4438eb7692  data/dossiers/11927ed000/research/number-matrix.csv\n8c3492583ed45604d85d30cae17763fca2c529e791527d567ae97f73396e861f  data/dossiers/11927ed000/research/search-log.csv\na0293f902b0bf5678d4b67274fdfe1cff8aeb1b50eadad5d419e39f1a8329195  data/dossiers/11927ed000/research/seo-semantics.csv\n7a0a3730231f4c8ffd3f327fa0a05bd668888d0f057823fc971a87daa142edf4  data/dossiers/11927ed000/research/user-language.csv\nb842812621d841be07ceaed9083372d058d657408337a9d4e4fc259054854b70  data/dossiers/11927ed000/schema.json\nbf1c9bad7e60f7eeac0e83a01b8563cd223b31ad26c4f2299320458e0d43df1d  data/dossiers/11927ed000/sources.json\n3ed43a53ad2175e061d9f8ce1e5e817c1b30042b83b54d842cd45af45ce263f8  data/dossiers/11927ed000/technical_discrepancies.md\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/checksums/validation-report.json",
+          "sha256": "15e699cbeea788c039c163f9733c55e20e8c457109b1ed5d1f1dc1c9a27bd3a7",
+          "bytes": 562,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/checksums/validation-report.json",
+          "text": "{\n  \"validation_status\": \"pass_with_declared_gaps\",\n  \"errors\": [],\n  \"warnings\": [\n    \"No exact local product image included; external image and match limitation recorded.\",\n    \"No VIN-specific Nissan EPC lookup supplied for Qashqai.\",\n    \"No verified forum frequency or search-volume metrics obtained.\"\n  ],\n  \"checks\": {\n    \"json_parse\": true,\n    \"sha256_files_verified\": true,\n    \"canonical_paths\": true,\n    \"pdf_exists\": true,\n    \"required_technical_discrepancies_file\": true,\n    \"research_registers_present\": true,\n    \"zip_testzip\": \"pass\"\n  }\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/compendium.md",
+          "sha256": "f383d1f11237e47380babc7c5422ff773f9370e6ddd4350000d222c822223b1b",
+          "bytes": 14283,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/compendium.md",
+          "text": "# PART-DOSSIER — Nissan 11927ED000\n\n**Dossier ID:** `fsps-11927ed000-20261129-001`  \n**Build ID:** `fsps-11927ed000-20261129-001`  \n**Версия досье:** `1.0`  \n**Дата фиксации исследования:** 29.11.2026  \n**Статус исследования:** `complete_with_gaps`  \n**Статус упаковки:** `built; QA passed with declared evidence gaps`  \n**Исходный номер:** `11927ED000`  \n**Бренд:** Nissan  \n**Исходное наименование оператора:** ролик натяжителя ремня (Tiida / Qashqai)\n\n## 1. Краткий результат идентификации\n\nВ каталогах Nissan позиция с lookup code `11927` называется **PULLEY-IDLER** (обводной/направляющий шкив). В розничных и aftermarket-каталогах та же товарная группа часто именуется «ролик натяжителя» или `Tensioner Roller`. Поэтому для технически нейтрального описания рекомендуется: **ролик/шкив обводной приводного ремня (idler pulley), Nissan OEM 11927ED000**. Не следует называть его автоматическим натяжителем в сборе.\n\nКаталожная запись Nissan для выбранной конфигурации Tiida C11 HR15DE непосредственно содержит `11927ED000` и `11927ED00B` как `PULLEY-IDLER` под кодом 11927 [S01]. Каталог Tiida Latio также содержит `11927ED000` под тем же наименованием [S02]. Это наиболее сильное подтверждение идентичности самой позиции.\n\n## 2. Номера и связи\n\n- **Исходный OEM:** `11927ED000`.\n- **Связанный OEM-reference:** `11927ED00B`, `119271HC0A`, `119271HC0B`, `119271HC0C`, `119271HC0D`.\n- **Другой номер в той же lookup-группе для выбранного Qashqai+2 EPC:** `11927BB00A`.\n- **Aftermarket-кроссы:** SKF `VKM62022`; INA `532078010`; Gates `T36608`; Dayco `APV3073`; Febest `0287J10`; Blue Print `ADN196506`; Herth+Buss Jakoparts `J1141046`; Febi `103320`; Swag `82103320`; Patron `PT62022`; SAT `ST11927ED00B`; Masuma `MIP2004`; Optimal `0N2240` [S06, S09, S10].\n\n**Ограничение:** совместное перечисление номеров в кросс-таблице не доказывает направление официальной замены (supersession). До получения VIN-специфичной Nissan EPC-цепочки номера считаются связанными reference, но не выстроенными в хронологическую цепь замен.\n\n## 3. Матрица применимости\n\n| Модель / кузов | Двигатель | Период по источнику | Статус для 11927ED000 |\n|---|---|---|---|\n| Tiida Hatchback C11 | HR15DE, 1.5 | 2004-09–2009-06 | Наиболее сильное подтверждение для выбранной EPC-записи: Nissan EPC прямо показывает ED000 как PULLEY-IDLER [S01] |\n| Tiida Hatchback C11X | HR16DE, 1.6 | 2007-02–2015-01 | Вторичная каталожная связь через ED00B/OE-list; точный ED000 по каждому VIN не доказан [S05, S06] |\n| Tiida Sedan / Latio SC11 / SC11X | HR15DE / HR16DE | 2004-10–2017-12 в разных записях | EPC подтверждает ED000 в выбранной Tiida Latio HR15DE записи; другие исполнения требуют проверки [S02, S05] |\n| Qashqai J10E | HR16DE, 1.6 | 2006-12–2014-03 по aftermarket-каталогу | Условно: aftermarket-каталоги связывают ED000/ED00B, но выбранный Nissan EPC record показывает HC0A/HC0D, а не ED000 [S03, S05, S06] |\n| Qashqai+2 JJ10E | HR16DE, 1.6 | 2010-04–2015-01 по aftermarket-каталогу | Условно: нужен VIN/EPC; выбранный EPC содержит HC0A/HC0D и 11927BB00A [S04, S05, S06] |\n| Note E11 / E11E | HR15DE / HR16DE | 2005–2013 | Смежное применение в aftermarket-каталогах; не исходный приоритет [S05, S06] |\n| Juke F15 | HR16DE | 2010–2019 | Смежное применение для TFD1132 OES ED00B; ED000 требует точного подтверждения [S05, S06] |\n| Cube Z12 | HR15DE / HR16DE | с 2008/2010, зависит от двигателя и рынка | Кандидат; вторичные каталоги, требуется EPC [S06, S07] |\n\n**Вывод по Tiida / Qashqai:** Tiida C11 HR15DE имеет прямое подтверждение ED000 в выбранной Nissan EPC записи. Для Tiida HR16DE доказательство преимущественно перекрёстное. Для Qashqai J10/JJ10 существует существенное расхождение между широкими aftermarket-кроссами и выбранными OEM EPC-записями. В заголовке объявления Qashqai допустим только с оговоркой «подбор по VIN/OEM»; без VIN не заявлять безусловную применимость.\n\n## 4. Технические сведения\n\n- Тип: отдельный шкив/ролик обводной (idler pulley), а не полный узел автоматического натяжителя.\n- Lookup code Nissan: `11927`.\n- В одном aftermarket-каталоге для группы ED000/ED00B/HC0A приведён размер **70 × 33 мм** [S07]. Размер имеет статус предварительного: он не подтверждён чертежом Nissan и должен быть сверён с физической деталью/конкретной модификацией.\n- Nissan Tiida C11 HR16DE service manual описывает ручную регулировку натяжения приводного ремня через idler pulley и регулировочный болт; для указанной процедуры приведён момент затяжки гайки 34,8 Н·м. Это параметр процедуры Tiida C11 HR16DE, а не универсальная характеристика самой детали [S08].\n- Комплектность, материал, тип подшипника, ширина рабочей дорожки, offset и точные размеры Nissan в просмотренных источниках не подтверждены.\n\n## 5. Технические противоречия и ограничения\n\nСм. `technical_discrepancies.md`. Главные открытые вопросы: (1) «idler pulley» против коммерческого «tensioner roller»; (2) Qashqai J10/JJ10 — ED000/ED00B против HC0A/HC0D/BB00A в выбранных EPC записях; (3) отсутствует подтверждённое направление supersession; (4) единичная запись Tiida C13 HR12DDT в каталоге Tatsumi не подтверждена Nissan EPC.\n\n## 6. Российская представленность\n\nВ русскоязычном каталоге Nissan-vsem представлены исходный номер `11927ED000`, связанный `11927ED00B`, SKF `VKM62022` и SAT `ST11927ED000`; также перечислены Tiida, Qashqai, Note и Juke [S09]. Это доказывает присутствие терминов и кроссов в российском каталожном предложении, но не объём продаж и не реальный спрос. Цены намеренно не включены.\n\n## 7. RU Community Frequency / Demand Intelligence\n\nНа текущем поисковом проходе не получено проверяемого набора уникальных пользовательских тем с прямым упоминанием `11927ED000` или подтверждённой установкой. Доступ к Drive2 в поисковой сессии ограничен robots.txt. Поэтому количественная частотность не рассчитывается. В `research/community-frequency.csv` зафиксированы нулевые **верифицированные записи текущего прохода**, а не утверждение об отсутствии обсуждений вообще.\n\nДоступные сигналы ограничены каталогами и товарными карточками: Tiida C11/C11X и Qashqai J10/JJ10 повторяются в нескольких независимых каталогах; Note E11, Juke F15, Cube Z12 встречаются как дополнительные применения. Это лишь повторяемость каталожного покрытия, не измерение поискового спроса.\n\n## 8. Терминология и SEO\n\n**Рекомендуемый технический заголовок:** `Nissan 11927ED000 — ролик (шкив) обводной приводного ремня`.\n\n**Вариант с модельной семантикой, только с VIN-оговоркой:** `Ролик обводной ремня Nissan Tiida C11 / Qashqai J10 — 11927ED000 (подбор по OEM/VIN)`.\n\nОсновные кластеры:\n1. Номер: `11927ED000`, `11927-ED000`, `11927ED00B`.\n2. OEM/reference: `119271HC0A`, `119271HC0D` — связанные reference, не гарантированная замена.\n3. Аналоги: `SKF VKM62022`, `INA 532078010`, `Gates T36608`, `Dayco APV3073`, `Febest 0287J10`.\n4. Номенклатура: `ролик обводной ремня`, `шкив обводной приводного ремня`, `idler pulley`, `tensioner roller`.\n5. Конфигурации: `Tiida C11 HR15DE`, `Tiida C11X HR16DE`, `Tiida Latio SC11 HR15DE`, `Qashqai J10 HR16DE`, `Qashqai+2 JJ10E HR16DE`.\n\nФразы, созданные аналитически, не выдаются за реальные поисковые запросы пользователей. В `research/seo-semantics.csv` происхождение каждого термина указано отдельно. Проверяемых Wordstat/Trends volume-метрик в рамках текущего сбора не получено.\n\n## 9. Визуальные материалы\n\nТочная фотография оригинальной детали Nissan 11927ED000 локально не включена: в доступном источнике изображение привязано к aftermarket TFD1132 / OES 11927ED00B, а не к физически подтверждённому экземпляру ED000. Внешняя карточка Tatsumi содержит изображение TFD1132, URL изображения указан в `research/image-register.csv`; файл не удалось загрузить в локальный пакет из-за недоступности внешнего ресурса из среды сборки. В каталоге 0086parts приведена иллюстрация семейства 70×33 мм, но её точность для ED000 не доказана. Поэтому папки assets оставлены без ложных изображений. Отсутствие фото зафиксировано явно.\n\n## 10. Итоговый статус\n\n`complete_with_gaps` — идентификация и часть применимости исследованы; подтверждённые и условные конфигурации разделены; основные источники и противоречия сохранены. Не закрыты VIN-специфичная EPC проверка Qashqai, направление официальной замены, точные заводские размеры и локальное включение точной фотографии. Досье пригодно для следующего этапа проверки/операторского ревью, но не даёт основания обещать универсальную совместимость.\n\n## Источники\n\n- [S01] [PartSouq — Tiida C11 HR15DE EPC](https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=C11-003805&ssd=%24%2AKwEANCU4XQBHAktwAlQCBlhMbGt1BAsGBxUGEFZzTxdGEQ4UKEdVEF5TVhAJbxQxVFseEW4HEB8WbFhHJE9NQVxWc08UBgwdEAkMBgsfFlsMBlsIEW4HEB8WQwhHQxABAwBzEwQGWUcETEVdUXJIFl8fR0MQdWZ0f3YWGkkMChAJFnYDAgQGWF1JBxEYF1dSFgwwOAQAAAAAd556aw%3D%3D%24&uid=340541&vid=0)\n- [S02] [PartSouq — Tiida Latio EPC](https://partsouq.com/en/catalog/genuine/diagram?c=Nissan&number=119311HC0A)\n- [S03] [PartSouq — Qashqai J10 HR16DE EPC](https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A)\n- [S04] [PartSouq — Qashqai+2 JJ10E EPC](https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A)\n- [S05] [FitinPart — 11927-ED00B and OE/application table](https://www.fitinpart.sg/v2/en/product/598618/nissan-11927-ed00b)\n- [S06] [Tatsumi — TFD1132](https://tmitatsumi.com/catalogue/tfd1132/)\n- [S07] [0086parts — Tensioner Pulley catalogue PDF](https://www.0086parts.com/auto/product/tensionerpulley.pdf)\n- [S08] [Nissan Tiida C11 service manual — drive belts](https://www.zinref.ru/avtomobili/Nissan/001_00_00_Nissan_Tiida_C11_Service_Manual_ENGLISH/666.htm)\n- [S09] [Nissan-vsem — VKM62022 / Nissan Tiida-Qashqai](https://www.nissan-vsem.ru/articles/Rolik_privod_rem_Nissan_Note_Tiida_Qashqai_608/)\n- [S10] [Avto.pro — 11927ED000 cross references](https://avto.pro/part-11927ED000-NISSAN-481/)\n- [S12] [ManualMachine — Tiida C11 service manual](https://manualmachine.com/nissan/tiidac112008/27169859-service-repair-manual/)\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/crosscheck.md",
+          "sha256": "fa5656857f2b2f05e18e21823e9a5107631ee420b972f2a654928bfb0808aecb",
+          "bytes": 965,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/crosscheck.md",
+          "text": "# Cross-check and QA\n\n- [x] Source OEM string preserved exactly: `11927ED000`.\n- [x] Slug normalized separately: `11927ed000`.\n- [x] Nissan catalog terminology captured as `PULLEY-IDLER`.\n- [x] Tiida and Qashqai configurations separated by engine/body/market.\n- [x] Qashqai EPC conflict isolated in `technical_discrepancies.md`.\n- [x] OEM references are not presented as a proven supersession chain.\n- [x] Aftermarket numbers are distinguished from Nissan OE references.\n- [x] SEO analyst-generated terms are labelled as such.\n- [x] Community search limitations are declared; no fabricated forum metrics.\n- [x] No prices or stock fields included.\n- [ ] Exact VIN-specific Nissan EPC confirmation for Qashqai J10/JJ10.\n- [ ] Official Nissan supersession chain.\n- [ ] Exact physical dimensions and construction confirmed against ED000.\n- [ ] Local copy of exact ED000 product photograph.\n\nResult: `complete_with_gaps`; archive structure and file integrity validated.\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/data.json",
+          "sha256": "bf2bccfb1e85ef14a1a97d84f0486c0dfcd233da5f50df71151c749fc64a84c6",
+          "bytes": 25696,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/data.json",
+          "text": "{\n  \"dossier_id\": \"fsps-11927ed000-20261129-001\",\n  \"catalog_number_original\": \"11927ED000\",\n  \"catalog_number_slug\": \"11927ed000\",\n  \"brand\": \"Nissan\",\n  \"operator_supplied_name\": \"Ролик натяжителя ремня (Tiida / Qashqai)\",\n  \"catalogue_name\": \"PULLEY-IDLER\",\n  \"recommended_name_ru\": \"Ролик (шкив) обводной приводного ремня\",\n  \"part_type\": \"idler_pulley\",\n  \"identity_status\": \"supported\",\n  \"research_status\": \"complete_with_gaps\",\n  \"applications\": [\n    {\n      \"application_id\": \"APP01\",\n      \"make\": \"Nissan\",\n      \"model\": \"Tiida Hatchback\",\n      \"body_code\": \"C11\",\n      \"engine_code\": \"HR15DE\",\n      \"displacement_cc\": 1498,\n      \"power_kw_hp\": null,\n      \"production_period\": \"2004-09 to 2009-06 (FitinPart table); selected EPC record 2008-01\",\n      \"market\": \"Japan / market-specific record\",\n      \"part_number_context\": \"11927ED000 explicitly listed in Nissan EPC lookup code 11927 for Tiida C11 HR15DE\",\n      \"evidence_level\": \"A/B\",\n      \"status\": \"supported_for_selected_catalog_record\",\n      \"source_ids\": [\n        \"S01\",\n        \"S05\"\n      ],\n      \"notes\": \"EPC lists part as PULLEY-IDLER. Verify exact frame and compressor configuration.\"\n    },\n    {\n      \"application_id\": \"APP02\",\n      \"make\": \"Nissan\",\n      \"model\": \"Tiida Hatchback\",\n      \"body_code\": \"C11X\",\n      \"engine_code\": \"HR16DE\",\n      \"displacement_cc\": 1598,\n      \"power_kw_hp\": \"81 kW / 110 hp\",\n      \"production_period\": \"2007-02 to 2015-01 (FitinPart); 2007-2011 (Tatsumi cross-referenced TFD1132)\",\n      \"market\": \"multiple / market-specific\",\n      \"part_number_context\": \"FitinPart associates 11927ED000 as OE reference under 11927-ED00B; Tatsumi TFD1132 OES ED00B includes this application\",\n      \"evidence_level\": \"B\",\n      \"status\": \"secondary_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S05\",\n        \"S06\"\n      ],\n      \"notes\": \"Not independently established as exact factory-installed ED000 for every HR16DE C11X variant.\"\n    },\n    {\n      \"application_id\": \"APP03\",\n      \"make\": \"Nissan\",\n      \"model\": \"Tiida Sedan / Tiida Latio\",\n      \"body_code\": \"SC11 / SC11X\",\n      \"engine_code\": \"HR15DE / HR16DE\",\n      \"displacement_cc\": null,\n      \"power_kw_hp\": null,\n      \"production_period\": \"2004-10 to 2012-06 / 2007-02 to 2017-12 (FitinPart records)\",\n      \"market\": \"market-specific\",\n      \"part_number_context\": \"FitinPart associates ED000 as OE reference; PartSouq Tiida Latio EPC lists ED000 as PULLEY-IDLER in HR15DE record\",\n      \"evidence_level\": \"A/B\",\n      \"status\": \"supported_for_selected_record; variants require VIN check\",\n      \"source_ids\": [\n        \"S02\",\n        \"S05\"\n      ],\n      \"notes\": \"Do not generalize across all SC11/SC11X engines.\"\n    },\n    {\n      \"application_id\": \"APP04\",\n      \"make\": \"Nissan\",\n      \"model\": \"Qashqai\",\n      \"body_code\": \"J10E\",\n      \"engine_code\": \"HR16DE\",\n      \"displacement_cc\": 1598,\n      \"power_kw_hp\": null,\n      \"production_period\": \"2006-12 to 2014-03 (FitinPart); 2010-01 to 2014-03 selected EPC record\",\n      \"market\": \"General/Asia LHD and other variants\",\n      \"part_number_context\": \"FitinPart lists Qashqai J10E HR16DE for 11927-ED00B and OE number list includes ED000; Tatsumi TFD1132 OES ED00B lists J10/JJ10 HR16DE. Selected Nissan EPC 2010–2014 lists 119271HC0A/HC0D but not ED000.\",\n      \"evidence_level\": \"B with conflict\",\n      \"status\": \"conditional_requires_vin_epc_check\",\n      \"source_ids\": [\n        \"S03\",\n        \"S05\",\n        \"S06\",\n        \"S09\"\n      ],\n      \"notes\": \"Do not publish blanket Qashqai compatibility. EPC variant difference is material.\"\n    },\n    {\n      \"application_id\": \"APP05\",\n      \"make\": \"Nissan\",\n      \"model\": \"Qashqai+2\",\n      \"body_code\": \"JJ10E\",\n      \"engine_code\": \"HR16DE\",\n      \"displacement_cc\": 1598,\n      \"power_kw_hp\": null,\n      \"production_period\": \"2010-04 to 2015-01 (FitinPart); 2010-01 to 2013-12 selected EPC record\",\n      \"market\": \"Europe LHD / region-specific\",\n      \"part_number_context\": \"FitinPart lists JJ10E HR16DE; Tatsumi lists J10/JJ10 HR16DE; selected Nissan EPC shows 119271HC0A/HC0D and 11927BB00A, not ED000.\",\n      \"evidence_level\": \"B with conflict\",\n      \"status\": \"conditional_requires_vin_epc_check\",\n      \"source_ids\": [\n        \"S04\",\n        \"S05\",\n        \"S06\"\n      ],\n      \"notes\": \"Confirm exact frame, build date, A/C and belt-drive layout.\"\n    },\n    {\n      \"application_id\": \"APP06\",\n      \"make\": \"Nissan\",\n      \"model\": \"Note\",\n      \"body_code\": \"E11 / E11E\",\n      \"engine_code\": \"HR15DE / HR16DE\",\n      \"displacement_cc\": null,\n      \"power_kw_hp\": null,\n      \"production_period\": \"2005-01 to 2013-08 (FitinPart)\",\n      \"market\": \"market-specific\",\n      \"part_number_context\": \"FitinPart lists Note E11 HR16DE and HR15DE; Tatsumi TFD1132 lists Note E11 HR16DE; EPC result lists ED000/ED00B under Note E11 HR16DE lookup code 11927.\",\n      \"evidence_level\": \"B\",\n      \"status\": \"secondary_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S05\",\n        \"S06\"\n      ],\n      \"notes\": \"Related model useful for cross-search; not initial operator-provided application.\"\n    },\n    {\n      \"application_id\": \"APP07\",\n      \"make\": \"Nissan\",\n      \"model\": \"Juke\",\n      \"body_code\": \"F15\",\n      \"engine_code\": \"HR16DE\",\n      \"displacement_cc\": 1598,\n      \"power_kw_hp\": null,\n      \"production_period\": \"2010-06 to 2019 (FitinPart / TMI listing scope)\",\n      \"market\": \"market-specific\",\n      \"part_number_context\": \"Tatsumi TFD1132 OES ED00B lists Juke F15 HR16DE; FitinPart page OE number list includes ED000.\",\n      \"evidence_level\": \"B\",\n      \"status\": \"secondary_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S05\",\n        \"S06\",\n        \"S09\"\n      ],\n      \"notes\": \"Exact ED000 application not established in Nissan EPC for a VIN.\"\n    },\n    {\n      \"application_id\": \"APP08\",\n      \"make\": \"Nissan\",\n      \"model\": \"Cube\",\n      \"body_code\": \"Z12\",\n      \"engine_code\": \"HR15DE / HR16DE\",\n      \"displacement_cc\": null,\n      \"power_kw_hp\": null,\n      \"production_period\": \"2008-11 onward / market-dependent\",\n      \"market\": \"Japan / other\",\n      \"part_number_context\": \"Aftermarket catalog 0086parts groups ED000 with 119271HC0A/ED00B and lists Cube Z12; Tatsumi TFD1132 lists Cube Z12 HR16DE for OES ED00B.\",\n      \"evidence_level\": \"C\",\n      \"status\": \"candidate_only\",\n      \"source_ids\": [\n        \"S06\",\n        \"S07\"\n      ],\n      \"notes\": \"Requires exact Nissan EPC record before claiming ED000 fitment.\"\n    }\n  ],\n  \"numbers\": [\n    {\n      \"number\": \"11927ED000\",\n      \"brand\": \"Nissan\",\n      \"relation\": \"source_number_under_research\",\n      \"status\": \"primary_target\",\n      \"source_ids\": [\n        \"S01\",\n        \"S02\",\n        \"S05\",\n        \"S06\",\n        \"S07\"\n      ]\n    },\n    {\n      \"number\": \"11927ED00B\",\n      \"brand\": \"Nissan\",\n      \"relation\": \"related_oem_reference\",\n      \"status\": \"cross_reference_supported; supersession_direction_unverified\",\n      \"source_ids\": [\n        \"S05\",\n        \"S06\",\n        \"S07\",\n        \"S09\"\n      ]\n    },\n    {\n      \"number\": \"119271HC0A\",\n      \"brand\": \"Nissan\",\n      \"relation\": \"related_oem_reference\",\n      \"status\": \"catalogue_family_reference; exact_replace_direction_unverified\",\n      \"source_ids\": [\n        \"S03\",\n        \"S04\",\n        \"S05\",\n        \"S06\",\n        \"S10\"\n      ]\n    },\n    {\n      \"number\": \"119271HC0B\",\n      \"brand\": \"Nissan\",\n      \"relation\": \"related_oem_reference\",\n      \"status\": \"cross_reference_listed\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"119271HC0C\",\n      \"brand\": \"Nissan\",\n      \"relation\": \"related_oem_reference\",\n      \"status\": \"cross_reference_listed\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"119271HC0D\",\n      \"brand\": \"Nissan\",\n      \"relation\": \"related_oem_reference\",\n      \"status\": \"catalogue_variant; exact_replace_direction_unverified\",\n      \"source_ids\": [\n        \"S03\",\n        \"S04\",\n        \"S05\",\n        \"S06\",\n        \"S08\",\n        \"S10\"\n      ]\n    },\n    {\n      \"number\": \"11927BB00A\",\n      \"brand\": \"Nissan\",\n      \"relation\": \"later_catalogue_variant_in_lookup_code_11927\",\n      \"status\": \"not_declared_direct_cross\",\n      \"source_ids\": [\n        \"S04\"\n      ]\n    },\n    {\n      \"number\": \"VKM62022\",\n      \"brand\": \"SKF\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"cross_reference_supported_for_TFD1132_OES_11927ED00B\",\n      \"source_ids\": [\n        \"S06\",\n        \"S09\",\n        \"S10\"\n      ]\n    },\n    {\n      \"number\": \"532078010\",\n      \"brand\": \"INA\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"aggregator_cross_reference\",\n      \"source_ids\": [\n        \"S06\",\n        \"S10\"\n      ]\n    },\n    {\n      \"number\": \"T36608\",\n      \"brand\": \"Gates\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"manufacturer_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"APV3073\",\n      \"brand\": \"Dayco\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"manufacturer_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"0287J10\",\n      \"brand\": \"Febest\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"catalogue_cross_reference\",\n      \"source_ids\": [\n        \"S06\",\n        \"S09\",\n        \"S10\"\n      ]\n    },\n    {\n      \"number\": \"ADN196506\",\n      \"brand\": \"Blue Print\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"manufacturer_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"J1141046\",\n      \"brand\": \"Herth+Buss Jakoparts\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"manufacturer_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"103320\",\n      \"brand\": \"Febi\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"manufacturer_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"82103320\",\n      \"brand\": \"Swag\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"manufacturer_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"PT62022\",\n      \"brand\": \"Patron\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"manufacturer_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"ST11927ED00B\",\n      \"brand\": \"SAT\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"retail_catalogue_cross_reference\",\n      \"source_ids\": [\n        \"S06\",\n        \"S09\"\n      ]\n    },\n    {\n      \"number\": \"MIP2004\",\n      \"brand\": \"Masuma\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"manufacturer_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"number\": \"0N2240\",\n      \"brand\": \"Optimal\",\n      \"relation\": \"aftermarket_cross_reference\",\n      \"status\": \"manufacturer_catalog_cross_reference\",\n      \"source_ids\": [\n        \"S06\"\n      ]\n    }\n  ],\n  \"technical\": {\n    \"lookup_code\": \"11927\",\n    \"reported_dimensions_mm\": {\n      \"outer_diameter\": 70,\n      \"width\": 33,\n      \"status\": \"single aftermarket catalogue only; unverified\"\n    },\n    \"service_note\": \"Tiida C11 HR16DE manual describes manual adjustment via idler pulley; 34.8 N·m locknut torque applies only to cited procedure.\",\n    \"unknowns\": [\n      \"exact OEM dimensions\",\n      \"material\",\n      \"bearing type\",\n      \"offset\",\n      \"kit contents\"\n    ]\n  },\n  \"technical_conflicts\": [\n    {\n      \"conflict_id\": \"TC-11927-001\",\n      \"subject\": \"Part nomenclature / function\",\n      \"claim_a\": \"Nissan EPC labels lookup-code 11927 item as PULLEY-IDLER.\",\n      \"claim_b\": \"Retail and aftermarket sources often call the same family tensioner pulley / tensioner roller.\",\n      \"evidence\": [\n        \"S01\",\n        \"S02\",\n        \"S05\",\n        \"S06\",\n        \"S08\",\n        \"S09\"\n      ],\n      \"status\": \"partially_resolved\",\n      \"resolution\": \"Use neutral catalogue wording “ролик/шкив обводной (idler pulley) ремня”; “ролик натяжителя” is a common retail synonym but must not imply a complete automatic tensioner assembly.\",\n      \"residual_uncertainty\": \"Exact mechanical function and location may differ by engine/A-C configuration.\"\n    },\n    {\n      \"conflict_id\": \"TC-11927-002\",\n      \"subject\": \"Qashqai J10/JJ10 exact OEM applicability\",\n      \"claim_a\": \"Aftermarket cross-reference sources associate ED000/ED00B family with Qashqai J10/JJ10 HR16DE.\",\n      \"claim_b\": \"Selected Nissan EPC records for Qashqai J10/JJ10 HR16DE show 119271HC0A/HC0D and, in one record, 11927BB00A; ED000 is absent from those selected records.\",\n      \"evidence\": [\n        \"S03\",\n        \"S04\",\n        \"S05\",\n        \"S06\"\n      ],\n      \"status\": \"unresolved\",\n      \"resolution\": \"Do not claim unconditional 11927ED000 fitment for Qashqai. Require VIN/frame + production date + market + exact EPC lookup code 11927.\",\n      \"residual_uncertainty\": \"No VIN-specific lookup supplied; selected records are not exhaustive across all markets.\"\n    },\n    {\n      \"conflict_id\": \"TC-11927-003\",\n      \"subject\": \"OE supersession direction\",\n      \"claim_a\": \"Cross-reference tables list ED000, ED00B and HC0A/HC0D together.\",\n      \"claim_b\": \"No opened authoritative Nissan supersession chain establishes direction and effective dates.\",\n      \"evidence\": [\n        \"S05\",\n        \"S06\",\n        \"S07\",\n        \"S10\"\n      ],\n      \"status\": \"unresolved\",\n      \"resolution\": \"Treat as related OE references, not a proven chronological replacement chain.\",\n      \"residual_uncertainty\": \"Supersession must be confirmed by Nissan EPC/dealer VIN lookup.\"\n    },\n    {\n      \"conflict_id\": \"TC-11927-004\",\n      \"subject\": \"Tiida C13 / HR12DDT application\",\n      \"claim_a\": \"Tatsumi TFD1132 listing includes Tiida C13 HR12DDT.\",\n      \"claim_b\": \"The same TFD1132 page OES is 11927ED00B and the core cross-application sources focus on HR15DE/HR16DE; no direct Nissan EPC evidence for C13/HR12DDT was found.\",\n      \"evidence\": [\n        \"S05\",\n        \"S06\"\n      ],\n      \"status\": \"unresolved\",\n      \"resolution\": \"Exclude Tiida C13 HR12DDT from confirmed fitment; retain only as a disputed supplier-catalog candidate.\",\n      \"residual_uncertainty\": \"Need vehicle-specific Nissan EPC diagram and belt layout.\"\n    }\n  ],\n  \"community_frequency\": [\n    {\n      \"record_id\": \"COM-001\",\n      \"platform\": \"Drive2\",\n      \"query\": \"11927ED000\",\n      \"unique_threads\": null,\n      \"direct_oem_mentions\": null,\n      \"real_installations\": null,\n      \"views_replies\": null,\n      \"status\": \"not_accessible\",\n      \"notes\": \"Search access blocked by robots.txt; no posts counted.\"\n    },\n    {\n      \"record_id\": \"COM-002\",\n      \"platform\": \"Open web forums\",\n      \"query\": \"Nissan Tiida C11 HR16DE idler pulley / drive belt\",\n      \"unique_threads\": 0,\n      \"direct_oem_mentions\": 0,\n      \"real_installations\": 0,\n      \"views_replies\": null,\n      \"status\": \"no_verifiable_records_retained\",\n      \"notes\": \"Search did not yield attributable, deduplicated forum cases. Zero here means zero verified records in this search pass, not zero real-world discussion.\"\n    }\n  ],\n  \"user_language\": [\n    {\n      \"phrase\": \"ролик натяжителя приводного ремня\",\n      \"origin_type\": \"supplier_term\",\n      \"source_ids\": [\n        \"S09\"\n      ],\n      \"context\": \"Retail product naming for VKM62022 / Nissan family\",\n      \"status\": \"observed\"\n    },\n    {\n      \"phrase\": \"ролик натяжителя\",\n      \"origin_type\": \"supplier_term\",\n      \"source_ids\": [\n        \"S09\"\n      ],\n      \"context\": \"Short Russian retail category wording\",\n      \"status\": \"observed\"\n    },\n    {\n      \"phrase\": \"PULLEY-IDLER\",\n      \"origin_type\": \"oem_catalog_term\",\n      \"source_ids\": [\n        \"S01\",\n        \"S02\",\n        \"S03\"\n      ],\n      \"context\": \"Nissan EPC name under lookup code 11927\",\n      \"status\": \"observed\"\n    },\n    {\n      \"phrase\": \"Tensioner Roller\",\n      \"origin_type\": \"manufacturer_catalog_term\",\n      \"source_ids\": [\n        \"S06\"\n      ],\n      \"context\": \"Tatsumi TFD1132 product category\",\n      \"status\": \"observed\"\n    }\n  ],\n  \"seo\": {\n    \"recommended_title\": \"Nissan 11927ED000 — ролик (шкив) обводной приводного ремня\",\n    \"conditional_title\": \"Ролик обводной ремня Nissan Tiida C11 / Qashqai J10 — 11927ED000 (подбор по OEM/VIN)\",\n    \"terms\": [\n      {\n        \"term\": \"11927ED000\",\n        \"cluster\": \"oem_number\",\n        \"origin_type\": \"operator_seed\",\n        \"priority\": \"high\",\n        \"source_ids\": [],\n        \"status\": \"observed\",\n        \"notes\": \"Исходный номер; сохранять без дефиса как исходную строку.\"\n      },\n      {\n        \"term\": \"11927-ED000\",\n        \"cluster\": \"oem_format_variant\",\n        \"origin_type\": \"analyst_normalization\",\n        \"priority\": \"medium\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"analyst_generated\",\n        \"notes\": \"Форматная запись для поиска; не отдельный номер.\"\n      },\n      {\n        \"term\": \"11927ED00B\",\n        \"cluster\": \"related_oem_reference\",\n        \"origin_type\": \"catalogue_cross_reference\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Не называть официальной заменой без подтверждения направления.\"\n      },\n      {\n        \"term\": \"119271HC0A\",\n        \"cluster\": \"related_oem_reference\",\n        \"origin_type\": \"catalogue_cross_reference\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Связанная запись семейства 11927; VIN/EPC check.\"\n      },\n      {\n        \"term\": \"119271HC0D\",\n        \"cluster\": \"related_oem_reference\",\n        \"origin_type\": \"catalogue_cross_reference\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Связанная запись семейства 11927; VIN/EPC check.\"\n      },\n      {\n        \"term\": \"SKF VKM62022\",\n        \"cluster\": \"aftermarket_part_number\",\n        \"origin_type\": \"manufacturer_cross_reference\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Кросс указан Tatsumi для TFD1132 OES ED00B.\"\n      },\n      {\n        \"term\": \"INA 532078010\",\n        \"cluster\": \"aftermarket_part_number\",\n        \"origin_type\": \"catalogue_cross_reference\",\n        \"priority\": \"medium\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Агрегаторный кросс.\"\n      },\n      {\n        \"term\": \"Gates T36608\",\n        \"cluster\": \"aftermarket_part_number\",\n        \"origin_type\": \"manufacturer_catalog_term\",\n        \"priority\": \"medium\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Кросс-лист производителя TFD1132.\"\n      },\n      {\n        \"term\": \"Dayco APV3073\",\n        \"cluster\": \"aftermarket_part_number\",\n        \"origin_type\": \"manufacturer_catalog_term\",\n        \"priority\": \"medium\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Кросс-лист производителя TFD1132.\"\n      },\n      {\n        \"term\": \"Febest 0287J10\",\n        \"cluster\": \"aftermarket_part_number\",\n        \"origin_type\": \"catalogue_cross_reference\",\n        \"priority\": \"medium\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Кросс-лист; сверять конфигурацию.\"\n      },\n      {\n        \"term\": \"ролик обводной ремня Nissan Tiida C11 HR16DE\",\n        \"cluster\": \"model_configuration\",\n        \"origin_type\": \"analyst_expansion\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\"\n        ],\n        \"status\": \"analyst_generated\",\n        \"notes\": \"SEO-запрос на основе каталожного термина и подтверждённой модельной конфигурации; не verbatim query.\"\n      },\n      {\n        \"term\": \"ролик обводной ремня Nissan Qashqai J10 HR16DE\",\n        \"cluster\": \"model_configuration\",\n        \"origin_type\": \"analyst_expansion\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\"\n        ],\n        \"status\": \"analyst_generated\",\n        \"notes\": \"Только условная совместимость до VIN/EPC проверки.\"\n      },\n      {\n        \"term\": \"ролик натяжителя ремня Tiida C11\",\n        \"cluster\": \"user_language_plus_analyst\",\n        \"origin_type\": \"supplier_term\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Фраза розничного рынка; не доказательство OEM функции.\"\n      },\n      {\n        \"term\": \"ролик натяжителя ремня Qashqai J10\",\n        \"cluster\": \"user_language_plus_analyst\",\n        \"origin_type\": \"supplier_term\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\",\n          \"S09\",\n          \"S10\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Использовать с оговоркой по точному номеру и VIN.\"\n      },\n      {\n        \"term\": \"шкив обводной приводного ремня Nissan\",\n        \"cluster\": \"part_name\",\n        \"origin_type\": \"oem_term_translation\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\"\n        ],\n        \"status\": \"observed\",\n        \"notes\": \"Точное нейтральное наименование для чистого описания.\"\n      },\n      {\n        \"term\": \"idler pulley Nissan 11927ED000\",\n        \"cluster\": \"english_oem_search\",\n        \"origin_type\": \"analyst_expansion\",\n        \"priority\": \"medium\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\"\n        ],\n        \"status\": \"analyst_generated\",\n        \"notes\": \"Англоязычная поисковая форма.\"\n      },\n      {\n        \"term\": \"pulley idler 11927ED000\",\n        \"cluster\": \"english_oem_search\",\n        \"origin_type\": \"analyst_expansion\",\n        \"priority\": \"medium\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\"\n        ],\n        \"status\": \"analyst_generated\",\n        \"notes\": \"Вариант OEM-терминологии.\"\n      },\n      {\n        \"term\": \"11927ED000 HR15DE\",\n        \"cluster\": \"engine_configuration\",\n        \"origin_type\": \"analyst_expansion\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\"\n        ],\n        \"status\": \"analyst_generated\",\n        \"notes\": \"Конфигурационный поисковый кластер.\"\n      },\n      {\n        \"term\": \"11927ED000 HR16DE\",\n        \"cluster\": \"engine_configuration\",\n        \"origin_type\": \"analyst_expansion\",\n        \"priority\": \"high\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\"\n        ],\n        \"status\": \"analyst_generated\",\n        \"notes\": \"Конфигурационный поисковый кластер; подтверждение неоднородно.\"\n      },\n      {\n        \"term\": \"ролик приводного ремня Nissan Note E11\",\n        \"cluster\": \"adjacent_model\",\n        \"origin_type\": \"analyst_expansion\",\n        \"priority\": \"medium\",\n        \"source_ids\": [\n          \"S01\",\n          \"S05\",\n          \"S06\"\n        ],\n        \"status\": \"analyst_generated\",\n        \"notes\": \"Смежная модель из supplier cross-reference; не основной пользовательский ввод.\"\n      }\n    ],\n    \"search_volume_metrics\": \"not_obtained\"\n  },\n  \"assets\": [],\n  \"source_ids\": [\n    \"S01\",\n    \"S02\",\n    \"S03\",\n    \"S04\",\n    \"S05\",\n    \"S06\",\n    \"S07\",\n    \"S08\",\n    \"S09\",\n    \"S10\",\n    \"S11\",\n    \"S12\"\n  ],\n  \"metadata\": {\n    \"build_id\": \"fsps-11927ed000-20261129-001\",\n    \"version\": \"1.0\",\n    \"created_at\": \"2026-11-29T00:00:00+03:00\",\n    \"operator_trigger\": \"explicit request to build ZIP\",\n    \"approval_scope\": \"approval of this build operation; technical facts remain individually status-labelled\"\n  }\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/deviations.json",
+          "sha256": "1f372f6632edc36ccd2af26d5adbff2eb4b88b6248070cecf3b41de61a63d91a",
+          "bytes": 175,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/deviations.json",
+          "text": "{\n  \"deviations\": [],\n  \"note\": \"No EPIS packaging deviations detected. Technical contradictions are not packaging deviations and are stored in technical_discrepancies.md.\"\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/manifest.json",
+          "sha256": "d523726e2b0890b553c749881d164b556d2cd7a5257f66f2324ae316fe25e1d6",
+          "bytes": 4679,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/manifest.json",
+          "text": "{\n  \"dossier_id\": \"fsps-11927ed000-20261129-001\",\n  \"build_id\": \"fsps-11927ed000-20261129-001\",\n  \"version\": \"1.0\",\n  \"created_at\": \"2026-11-29T00:42:00+03:00\",\n  \"catalog_number_original\": \"11927ED000\",\n  \"catalog_number_slug\": \"11927ed000\",\n  \"research_status\": \"complete_with_gaps\",\n  \"packaging_status\": \"built\",\n  \"file_count_excluding_manifest_and_checksums\": 22,\n  \"files\": [\n    {\n      \"path\": \"data/dossiers/11927ed000/assets/parts/readme.md\",\n      \"size_bytes\": 128,\n      \"sha256\": \"16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/assets/technical/readme.md\",\n      \"size_bytes\": 128,\n      \"sha256\": \"16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/assets/vehicles/readme.md\",\n      \"size_bytes\": 128,\n      \"sha256\": \"16f42b71f32e56531799bd0a1f7a74b2d678c9205570bb3e6cbacd91829459d9\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/bundle.jsonl\",\n      \"size_bytes\": 13726,\n      \"sha256\": \"555f1a07dfe9c766b976a7afbb69bc094e5142f5c7d42a84603d44b597262330\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/compendium.md\",\n      \"size_bytes\": 14283,\n      \"sha256\": \"f383d1f11237e47380babc7c5422ff773f9370e6ddd4350000d222c822223b1b\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/crosscheck.md\",\n      \"size_bytes\": 965,\n      \"sha256\": \"fa5656857f2b2f05e18e21823e9a5107631ee420b972f2a654928bfb0808aecb\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/data.json\",\n      \"size_bytes\": 25696,\n      \"sha256\": \"bf2bccfb1e85ef14a1a97d84f0486c0dfcd233da5f50df71151c749fc64a84c6\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/deviations.json\",\n      \"size_bytes\": 175,\n      \"sha256\": \"1f372f6632edc36ccd2af26d5adbff2eb4b88b6248070cecf3b41de61a63d91a\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/meta.yaml\",\n      \"size_bytes\": 400,\n      \"sha256\": \"c3501e7ecfebe01bf13cad11e18f7906c385aaedeef12cf0a135318be97934ab\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/prompt.txt\",\n      \"size_bytes\": 713,\n      \"sha256\": \"05ea1659b6c1b1fe1f308d950e5666fffdc7968a1c74c850dfc955e54f2b452c\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/provenance.json\",\n      \"size_bytes\": 751,\n      \"sha256\": \"77b1782570b0b7181653eb37aaede105d458fbadc20b37451967de2837e1e973\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/readme.md\",\n      \"size_bytes\": 892,\n      \"sha256\": \"cfb437e321e58a6e0869b69b924f8c521d4344fe89dbd06f2f688278e052860b\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/research/application-matrix.csv\",\n      \"size_bytes\": 3307,\n      \"sha256\": \"054699bb6ba39c7f03698bc68a93899af15c64d444af61c1f0b88442092cfeb8\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/research/community-frequency.csv\",\n      \"size_bytes\": 478,\n      \"sha256\": \"65c00e5a750a0b041e3db40886cd78b9a29880663c12d2ebfe6e0109d145a694\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/research/image-register.csv\",\n      \"size_bytes\": 889,\n      \"sha256\": \"3832db931cd2b82fc7a68e95f1a9ba796450c2a736bd9d7bb3fc7d1141aea989\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/research/number-matrix.csv\",\n      \"size_bytes\": 2013,\n      \"sha256\": \"ea8f54a03dfb90a9512b521cecfb5911e8900aa0077de870bd367b4438eb7692\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/research/search-log.csv\",\n      \"size_bytes\": 1617,\n      \"sha256\": \"8c3492583ed45604d85d30cae17763fca2c529e791527d567ae97f73396e861f\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/research/seo-semantics.csv\",\n      \"size_bytes\": 4162,\n      \"sha256\": \"a0293f902b0bf5678d4b67274fdfe1cff8aeb1b50eadad5d419e39f1a8329195\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/research/user-language.csv\",\n      \"size_bytes\": 496,\n      \"sha256\": \"7a0a3730231f4c8ffd3f327fa0a05bd668888d0f057823fc971a87daa142edf4\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/schema.json\",\n      \"size_bytes\": 1185,\n      \"sha256\": \"b842812621d841be07ceaed9083372d058d657408337a9d4e4fc259054854b70\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/sources.json\",\n      \"size_bytes\": 8492,\n      \"sha256\": \"bf1c9bad7e60f7eeac0e83a01b8563cd223b31ad26c4f2299320458e0d43df1d\"\n    },\n    {\n      \"path\": \"data/dossiers/11927ed000/technical_discrepancies.md\",\n      \"size_bytes\": 1425,\n      \"sha256\": \"3ed43a53ad2175e061d9f8ce1e5e817c1b30042b83b54d842cd45af45ce263f8\"\n    }\n  ],\n  \"known_gaps\": [\n    \"VIN-specific Qashqai EPC confirmation\",\n    \"official supersession direction\",\n    \"factory dimensions\",\n    \"exact local product photo\",\n    \"verified community demand/search-volume metrics\"\n  ],\n  \"price_data_included\": false\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/meta.yaml",
+          "sha256": "c3501e7ecfebe01bf13cad11e18f7906c385aaedeef12cf0a135318be97934ab",
+          "bytes": 400,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/meta.yaml",
+          "text": "dossier_id: fsps-11927ed000-20261129-001\nbuild_id: fsps-11927ed000-20261129-001\nversion: 1.0\ncreated_date: 2026-11-29\ncatalog_number_original: \"11927ED000\"\ncatalog_number_slug: 11927ed000\nbrand: Nissan\nresearch_status: complete_with_gaps\npackaging_status: built_qa_passed_with_declared_gaps\nsource_count: 12\napplication_records: 8\nnumber_records: 20\ntechnical_conflicts: 4\nprice_data_included: false\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/prompt.txt",
+          "sha256": "05ea1659b6c1b1fe1f308d950e5666fffdc7968a1c74c850dfc955e54f2b452c",
+          "bytes": 713,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/prompt.txt",
+          "text": "NEXT ASSISTANT INSTRUCTION\n\nContinue work only from the evidence inside this archive. Preserve OEM 11927ED000 exactly. First resolve TC-11927-002 and TC-11927-003 using VIN/frame-specific Nissan EPC data and authoritative supersession records. Do not merge ED000/ED00B/HC0A/HC0D/BB00A solely because they share lookup code 11927. Do not claim Qashqai compatibility without exact configuration confirmation. Keep aftermarket cross references separate. Do not add prices or stock data; SINGER is a separate branch. Any new facts must be added with source_id, exact URL, access date, supported fact, limitations and independent-source assessment. Rebuild from a new snapshot/build_id; do not overwrite this archive.\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/provenance.json",
+          "sha256": "77b1782570b0b7181653eb37aaede105d458fbadc20b37451967de2837e1e973",
+          "bytes": 751,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/provenance.json",
+          "text": "{\n  \"dossier_id\": \"fsps-11927ed000-20261129-001\",\n  \"snapshot_id\": \"snapshot-11927ed000-20261129-001\",\n  \"snapshot_date\": \"2026-11-29\",\n  \"snapshot_basis\": \"web research results and exact source pages listed in sources.json\",\n  \"source_registry\": \"sources.json\",\n  \"research_files\": [\n    \"research/number-matrix.csv\",\n    \"research/application-matrix.csv\",\n    \"research/search-log.csv\",\n    \"research/community-frequency.csv\",\n    \"research/user-language.csv\",\n    \"research/seo-semantics.csv\",\n    \"research/image-register.csv\"\n  ],\n  \"limitations\": [\n    \"Drive2 search blocked by robots.txt\",\n    \"No VIN/frame supplied\",\n    \"Exact product image could not be downloaded into local assets\",\n    \"No verified search-volume metrics obtained\"\n  ]\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/readme.md",
+          "sha256": "cfb437e321e58a6e0869b69b924f8c521d4344fe89dbd06f2f688278e052860b",
+          "bytes": 892,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/readme.md",
+          "text": "# PART-DOSSIER 11927ed000\n\n- OEM: `11927ED000`\n- Brand: Nissan\n- Dossier ID: `fsps-11927ed000-20261129-001`\n- Version: `1.0`\n- Research status: `complete_with_gaps`\n- Build date: `2026-11-29`\n- Main report: `compendium.md` and `pdf/11927ed000.pdf`\n\n## Reading order\n1. `compendium.md` — full human-readable dossier.\n2. `technical_discrepancies.md` — unresolved technical conflicts and constraints.\n3. `research/` — matrices, source/search/image/community/SEO registers.\n4. `data.json` / `schema.json` — machine-readable data and schema.\n5. `sources.json` / `provenance.json` — source traceability.\n6. `checksums/` — SHA-256 and QA report.\n\nThis archive is self-contained. Do not use the original chat as an evidence source. No price or stock data is included. The exact local product photograph was not available; the image register records the external image and the limitation.\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/application-matrix.csv",
+          "sha256": "054699bb6ba39c7f03698bc68a93899af15c64d444af61c1f0b88442092cfeb8",
+          "bytes": 3307,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/application-matrix.csv",
+          "text": "﻿application_id,make,model,body_code,engine_code,displacement_cc,power_kw_hp,production_period,market,part_number_context,evidence_level,status,source_ids,notes\r\nAPP01,Nissan,Tiida Hatchback,C11,HR15DE,1498,,2004-09 to 2009-06 (FitinPart table); selected EPC record 2008-01,Japan / market-specific record,11927ED000 explicitly listed in Nissan EPC lookup code 11927 for Tiida C11 HR15DE,A/B,supported_for_selected_catalog_record,\"['S01', 'S05']\",EPC lists part as PULLEY-IDLER. Verify exact frame and compressor configuration.\r\nAPP02,Nissan,Tiida Hatchback,C11X,HR16DE,1598,81 kW / 110 hp,2007-02 to 2015-01 (FitinPart); 2007-2011 (Tatsumi cross-referenced TFD1132),multiple / market-specific,FitinPart associates 11927ED000 as OE reference under 11927-ED00B; Tatsumi TFD1132 OES ED00B includes this application,B,secondary_catalog_cross_reference,\"['S05', 'S06']\",Not independently established as exact factory-installed ED000 for every HR16DE C11X variant.\r\nAPP03,Nissan,Tiida Sedan / Tiida Latio,SC11 / SC11X,HR15DE / HR16DE,,,2004-10 to 2012-06 / 2007-02 to 2017-12 (FitinPart records),market-specific,FitinPart associates ED000 as OE reference; PartSouq Tiida Latio EPC lists ED000 as PULLEY-IDLER in HR15DE record,A/B,supported_for_selected_record; variants require VIN check,\"['S02', 'S05']\",Do not generalize across all SC11/SC11X engines.\r\nAPP04,Nissan,Qashqai,J10E,HR16DE,1598,,2006-12 to 2014-03 (FitinPart); 2010-01 to 2014-03 selected EPC record,General/Asia LHD and other variants,FitinPart lists Qashqai J10E HR16DE for 11927-ED00B and OE number list includes ED000; Tatsumi TFD1132 OES ED00B lists J10/JJ10 HR16DE. Selected Nissan EPC 2010–2014 lists 119271HC0A/HC0D but not ED000.,B with conflict,conditional_requires_vin_epc_check,\"['S03', 'S05', 'S06', 'S09']\",Do not publish blanket Qashqai compatibility. EPC variant difference is material.\r\nAPP05,Nissan,Qashqai+2,JJ10E,HR16DE,1598,,2010-04 to 2015-01 (FitinPart); 2010-01 to 2013-12 selected EPC record,Europe LHD / region-specific,\"FitinPart lists JJ10E HR16DE; Tatsumi lists J10/JJ10 HR16DE; selected Nissan EPC shows 119271HC0A/HC0D and 11927BB00A, not ED000.\",B with conflict,conditional_requires_vin_epc_check,\"['S04', 'S05', 'S06']\",\"Confirm exact frame, build date, A/C and belt-drive layout.\"\r\nAPP06,Nissan,Note,E11 / E11E,HR15DE / HR16DE,,,2005-01 to 2013-08 (FitinPart),market-specific,FitinPart lists Note E11 HR16DE and HR15DE; Tatsumi TFD1132 lists Note E11 HR16DE; EPC result lists ED000/ED00B under Note E11 HR16DE lookup code 11927.,B,secondary_catalog_cross_reference,\"['S05', 'S06']\",Related model useful for cross-search; not initial operator-provided application.\r\nAPP07,Nissan,Juke,F15,HR16DE,1598,,2010-06 to 2019 (FitinPart / TMI listing scope),market-specific,Tatsumi TFD1132 OES ED00B lists Juke F15 HR16DE; FitinPart page OE number list includes ED000.,B,secondary_catalog_cross_reference,\"['S05', 'S06', 'S09']\",Exact ED000 application not established in Nissan EPC for a VIN.\r\nAPP08,Nissan,Cube,Z12,HR15DE / HR16DE,,,2008-11 onward / market-dependent,Japan / other,Aftermarket catalog 0086parts groups ED000 with 119271HC0A/ED00B and lists Cube Z12; Tatsumi TFD1132 lists Cube Z12 HR16DE for OES ED00B.,C,candidate_only,\"['S06', 'S07']\",Requires exact Nissan EPC record before claiming ED000 fitment.\r\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/community-frequency.csv",
+          "sha256": "65c00e5a750a0b041e3db40886cd78b9a29880663c12d2ebfe6e0109d145a694",
+          "bytes": 478,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/community-frequency.csv",
+          "text": "﻿record_id,platform,query,unique_threads,direct_oem_mentions,real_installations,views_replies,status,notes\r\nCOM-001,Drive2,11927ED000,,,,,not_accessible,Search access blocked by robots.txt; no posts counted.\r\nCOM-002,Open web forums,Nissan Tiida C11 HR16DE idler pulley / drive belt,0,0,0,,no_verifiable_records_retained,\"Search did not yield attributable, deduplicated forum cases. Zero here means zero verified records in this search pass, not zero real-world discussion.\"\r\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/image-register.csv",
+          "sha256": "3832db931cd2b82fc7a68e95f1a9ba796450c2a736bd9d7bb3fc7d1141aea989",
+          "bytes": 889,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/image-register.csv",
+          "text": "﻿asset_id,image_type,depicted_object,match_accuracy,source_id,source_page_url,image_url,local_path,quality,included_locally,notes\r\nIMG-001,product_photo,Tatsumi TFD1132 tensioner roller; OES 11927ED00B,related aftermarket reference only; not verified exact ED000 item,S06,https://tmitatsumi.com/catalogue/tfd1132/,https://tmitatsumi.com/assets/uploads/products/image-1/TFD1132.jpg,,source page provides product image; download unavailable from build environment,false,Do not use as a photograph of original Nissan 11927ED000.\r\nIMG-002,catalogue_product_image,Pulley family grouped under OE 119271HC0A / 11927ED00B / 11927ED000,catalogue group image; exact execution not proven,S07,https://www.0086parts.com/auto/product/tensionerpulley.pdf,,,catalogue PDF includes generic family image,false,No image extracted because group-level match is not precise enough to publish as exact ED000.\r\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/number-matrix.csv",
+          "sha256": "ea8f54a03dfb90a9512b521cecfb5911e8900aa0077de870bd367b4438eb7692",
+          "bytes": 2013,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/number-matrix.csv",
+          "text": "﻿number,brand,relation,status,source_ids\r\n11927ED000,Nissan,source_number_under_research,primary_target,\"['S01', 'S02', 'S05', 'S06', 'S07']\"\r\n11927ED00B,Nissan,related_oem_reference,cross_reference_supported; supersession_direction_unverified,\"['S05', 'S06', 'S07', 'S09']\"\r\n119271HC0A,Nissan,related_oem_reference,catalogue_family_reference; exact_replace_direction_unverified,\"['S03', 'S04', 'S05', 'S06', 'S10']\"\r\n119271HC0B,Nissan,related_oem_reference,cross_reference_listed,['S06']\r\n119271HC0C,Nissan,related_oem_reference,cross_reference_listed,['S06']\r\n119271HC0D,Nissan,related_oem_reference,catalogue_variant; exact_replace_direction_unverified,\"['S03', 'S04', 'S05', 'S06', 'S08', 'S10']\"\r\n11927BB00A,Nissan,later_catalogue_variant_in_lookup_code_11927,not_declared_direct_cross,['S04']\r\nVKM62022,SKF,aftermarket_cross_reference,cross_reference_supported_for_TFD1132_OES_11927ED00B,\"['S06', 'S09', 'S10']\"\r\n532078010,INA,aftermarket_cross_reference,aggregator_cross_reference,\"['S06', 'S10']\"\r\nT36608,Gates,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']\r\nAPV3073,Dayco,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']\r\n0287J10,Febest,aftermarket_cross_reference,catalogue_cross_reference,\"['S06', 'S09', 'S10']\"\r\nADN196506,Blue Print,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']\r\nJ1141046,Herth+Buss Jakoparts,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']\r\n103320,Febi,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']\r\n82103320,Swag,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']\r\nPT62022,Patron,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']\r\nST11927ED00B,SAT,aftermarket_cross_reference,retail_catalogue_cross_reference,\"['S06', 'S09']\"\r\nMIP2004,Masuma,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']\r\n0N2240,Optimal,aftermarket_cross_reference,manufacturer_catalog_cross_reference,['S06']\r\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/search-log.csv",
+          "sha256": "8c3492583ed45604d85d30cae17763fca2c529e791527d567ae97f73396e861f",
+          "bytes": 1617,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/search-log.csv",
+          "text": "﻿search_id,date,seed_number,query,platforms,result,new_branch,access,source_ids\r\nQ01,2026-11-29,11927ED000,11927ED000 Nissan OEM fitment,\"Partsouq, FitinPart, Avto.pro\",Found Nissan EPC and aftermarket references,cross_reference,available,\"['S01', 'S02', 'S05', 'S06', 'S10']\"\r\nQ02,2026-11-29,11927ED000,11927ED000 Qashqai J10 HR16DE,\"Partsouq, FitinPart, Tatsumi\",Aftermarket application present; selected EPC variant discrepancy,cross_reference,available,\"['S03', 'S04', 'S05', 'S06']\"\r\nQ03,2026-11-29,11927ED000,11927ED000 Tiida C11 HR15DE HR16DE,\"Partsouq, FitinPart, Tatsumi\",EPC direct listing for selected HR15DE record; aftermarket HR16DE cross-reference,cross_reference,available,\"['S01', 'S02', 'S05', 'S06']\"\r\nQ04,2026-11-29,11927ED000,11927ED00B cross VKM62022,\"Tatsumi, FitinPart, 0086parts\",Cross-reference chain found; ED00B is supplier page OES,cross_reference,available,\"['S05', 'S06', 'S07', 'S10']\"\r\nQ05,2026-11-29,11927ED000,11927ED000 dimensions 70x33,0086parts,70x33 mm reported in one catalogue; not independently confirmed for all executions,technical,available,['S07']\r\nQ06,2026-11-29,11927ED000,Nissan Tiida C11 HR16DE drive belt idler service manual,\"Zinref, ManualMachine\",Service procedure and torque found,technical,available,\"['S08', 'S12']\"\r\nQ07,2026-11-29,11927ED000,site:drive2.ru 11927ED000,Drive2,Access blocked by robots.txt in search session; no verifiable post captured,community_demand,partial,[]\r\nQ08,2026-11-29,11927ED000,Nissan Tiida Qashqai HR16DE pulley forums,General web search,\"No unique, attributable forum cases retained as evidence\",community_demand,available,[]\r\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/seo-semantics.csv",
+          "sha256": "a0293f902b0bf5678d4b67274fdfe1cff8aeb1b50eadad5d419e39f1a8329195",
+          "bytes": 4162,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/seo-semantics.csv",
+          "text": "﻿term,cluster,origin_type,priority,source_ids,status,notes\r\n11927ED000,oem_number,operator_seed,high,[],observed,Исходный номер; сохранять без дефиса как исходную строку.\r\n11927-ED000,oem_format_variant,analyst_normalization,medium,\"['S01', 'S05', 'S06', 'S09', 'S10']\",analyst_generated,Форматная запись для поиска; не отдельный номер.\r\n11927ED00B,related_oem_reference,catalogue_cross_reference,high,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Не называть официальной заменой без подтверждения направления.\r\n119271HC0A,related_oem_reference,catalogue_cross_reference,high,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Связанная запись семейства 11927; VIN/EPC check.\r\n119271HC0D,related_oem_reference,catalogue_cross_reference,high,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Связанная запись семейства 11927; VIN/EPC check.\r\nSKF VKM62022,aftermarket_part_number,manufacturer_cross_reference,high,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Кросс указан Tatsumi для TFD1132 OES ED00B.\r\nINA 532078010,aftermarket_part_number,catalogue_cross_reference,medium,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Агрегаторный кросс.\r\nGates T36608,aftermarket_part_number,manufacturer_catalog_term,medium,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Кросс-лист производителя TFD1132.\r\nDayco APV3073,aftermarket_part_number,manufacturer_catalog_term,medium,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Кросс-лист производителя TFD1132.\r\nFebest 0287J10,aftermarket_part_number,catalogue_cross_reference,medium,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Кросс-лист; сверять конфигурацию.\r\nролик обводной ремня Nissan Tiida C11 HR16DE,model_configuration,analyst_expansion,high,\"['S01', 'S05', 'S06']\",analyst_generated,SEO-запрос на основе каталожного термина и подтверждённой модельной конфигурации; не verbatim query.\r\nролик обводной ремня Nissan Qashqai J10 HR16DE,model_configuration,analyst_expansion,high,\"['S01', 'S05', 'S06']\",analyst_generated,Только условная совместимость до VIN/EPC проверки.\r\nролик натяжителя ремня Tiida C11,user_language_plus_analyst,supplier_term,high,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Фраза розничного рынка; не доказательство OEM функции.\r\nролик натяжителя ремня Qashqai J10,user_language_plus_analyst,supplier_term,high,\"['S01', 'S05', 'S06', 'S09', 'S10']\",observed,Использовать с оговоркой по точному номеру и VIN.\r\nшкив обводной приводного ремня Nissan,part_name,oem_term_translation,high,\"['S01', 'S05', 'S06']\",observed,Точное нейтральное наименование для чистого описания.\r\nidler pulley Nissan 11927ED000,english_oem_search,analyst_expansion,medium,\"['S01', 'S05', 'S06']\",analyst_generated,Англоязычная поисковая форма.\r\npulley idler 11927ED000,english_oem_search,analyst_expansion,medium,\"['S01', 'S05', 'S06']\",analyst_generated,Вариант OEM-терминологии.\r\n11927ED000 HR15DE,engine_configuration,analyst_expansion,high,\"['S01', 'S05', 'S06']\",analyst_generated,Конфигурационный поисковый кластер.\r\n11927ED000 HR16DE,engine_configuration,analyst_expansion,high,\"['S01', 'S05', 'S06']\",analyst_generated,Конфигурационный поисковый кластер; подтверждение неоднородно.\r\nролик приводного ремня Nissan Note E11,adjacent_model,analyst_expansion,medium,\"['S01', 'S05', 'S06']\",analyst_generated,Смежная модель из supplier cross-reference; не основной пользовательский ввод.\r\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/user-language.csv",
+          "sha256": "7a0a3730231f4c8ffd3f327fa0a05bd668888d0f057823fc971a87daa142edf4",
+          "bytes": 496,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/research/user-language.csv",
+          "text": "﻿phrase,origin_type,source_ids,context,status\r\nролик натяжителя приводного ремня,supplier_term,['S09'],Retail product naming for VKM62022 / Nissan family,observed\r\nролик натяжителя,supplier_term,['S09'],Short Russian retail category wording,observed\r\nPULLEY-IDLER,oem_catalog_term,\"['S01', 'S02', 'S03']\",Nissan EPC name under lookup code 11927,observed\r\nTensioner Roller,manufacturer_catalog_term,['S06'],Tatsumi TFD1132 product category,observed\r\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/schema.json",
+          "sha256": "b842812621d841be07ceaed9083372d058d657408337a9d4e4fc259054854b70",
+          "bytes": 1185,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/schema.json",
+          "text": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"$id\": \"https://fullstocksp.local/schemas/part-dossier-1.0.json\",\n  \"title\": \"FullStockSP Part Dossier\",\n  \"type\": \"object\",\n  \"required\": [\n    \"dossier_id\",\n    \"catalog_number_original\",\n    \"catalog_number_slug\",\n    \"brand\",\n    \"identity_status\",\n    \"research_status\",\n    \"applications\",\n    \"numbers\",\n    \"source_ids\"\n  ],\n  \"properties\": {\n    \"dossier_id\": {\n      \"type\": \"string\"\n    },\n    \"catalog_number_original\": {\n      \"type\": \"string\"\n    },\n    \"catalog_number_slug\": {\n      \"type\": \"string\",\n      \"pattern\": \"^[a-z0-9]+(?:-[a-z0-9]+)*$\"\n    },\n    \"brand\": {\n      \"type\": \"string\"\n    },\n    \"identity_status\": {\n      \"type\": \"string\"\n    },\n    \"research_status\": {\n      \"enum\": [\n        \"complete\",\n        \"complete_with_gaps\",\n        \"incomplete\",\n        \"blocked\"\n      ]\n    },\n    \"applications\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\"\n      }\n    },\n    \"numbers\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\"\n      }\n    },\n    \"source_ids\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"string\"\n      }\n    }\n  }\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/sources.json",
+          "sha256": "bf1c9bad7e60f7eeac0e83a01b8563cd223b31ad26c4f2299320458e0d43df1d",
+          "bytes": 8492,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/sources.json",
+          "text": "[\n  {\n    \"source_id\": \"S01\",\n    \"title\": \"Nissan Parts Catalogs — TIIDA, Compressor Mounting & Fitting; 4WD\",\n    \"publisher\": \"PartSouq Genuine Catalogs\",\n    \"source_type\": \"OEM/EPC mirror\",\n    \"url\": \"https://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid=&q=C11-003805&ssd=%24%2AKwEANCU4XQBHAktwAlQCBlhMbGt1BAsGBxUGEFZzTxdGEQ4UKEdVEF5TVhAJbxQxVFseEW4HEB8WbFhHJE9NQVxWc08UBgwdEAkMBgsfFlsMBlsIEW4HEB8WQwhHQxABAwBzEwQGWUcETEVdUXJIFl8fR0MQdWZ0f3YWGkkMChAJFnYDAgQGWF1JBxEYF1dSFgwwOAQAAAAAd556aw%3D%3D%24&uid=340541&vid=0\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Nissan EPC lookup code 11927 and name PULLEY-IDLER; records 11927ED000 and 11927ED00B in Tiida C11 HR15DE compressor mounting/fitting group\"\n    ],\n    \"limitations\": \"Catalog mirror; exact VIN-specific applicability should be checked against the vehicle frame and market.\"\n  },\n  {\n    \"source_id\": \"S02\",\n    \"title\": \"Nissan Parts Catalogs — TIIDA LATIO, Compressor Mounting & Fitting\",\n    \"publisher\": \"PartSouq Genuine Catalogs\",\n    \"source_type\": \"OEM/EPC mirror\",\n    \"url\": \"https://partsouq.com/en/catalog/genuine/diagram?c=Nissan&number=119311HC0A&ssd=%24%2AKwGLv66L8M7JjJTp1IqNp9PH5-D-j4CNjJ6Ym934xJzQzJ2Hwr6z6_nynJWa0s-JitCDmvXum5Sd0JPMyJvr_I-ImpOfhYiEm4KNkpvd3p_atdCI5-yclZqN4qi8w4z8-pyVmozi0rm2m5SdiuaJiu7CwtCM54v_7ZriwAAAAACrKR6-%24\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Nissan catalog names 11927ED000 and 11927ED00B as PULLEY-IDLER in Tiida Latio compressor mounting/fitting; nearby associated hardware is listed separately\"\n    ],\n    \"limitations\": \"The catalog result is for a specific vehicle record/engine and does not prove all Tiida variants.\"\n  },\n  {\n    \"source_id\": \"S03\",\n    \"title\": \"Nissan Parts Catalogs — QASHQAI J10 HR16DE, Compressor Mounting & Fitting\",\n    \"publisher\": \"PartSouq Genuine Catalogs\",\n    \"source_type\": \"OEM/EPC mirror\",\n    \"url\": \"https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A&ssd=%24%2AKwH3w9L-oI72sZC8iYD036-7m5yC8_zx8OLN_rawg42Aib2e7OH4hfXy-_b08onfos-7sqqmhb_hqOiwtOeUgpCEieHtvv_8rKDh-OeDj-OwsOO25vngj_XzhL6-rKCiteD_9_ftvvfv5_6Y4PSb9omz0Kzp5vGdjZby99jXrOnm8J2Ci47jsLC6mvaUhufo4fTDxsuOioLg6eb1ntqnrJi5AAAAABcLKLw%3D%24\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Qashqai J10 HR16DE 2010–2014 EPC lists 119271HC0A and 119271HC0D as PULLEY-IDLER under code 11927; ED000 is not listed in this selected vehicle record\"\n    ],\n    \"limitations\": \"This specific vehicle/market/production record only; absence of ED000 in this record is not proof of universal incompatibility.\"\n  },\n  {\n    \"source_id\": \"S04\",\n    \"title\": \"Nissan Parts Catalogs — QASHQAI+2 JJ10E HR16DE\",\n    \"publisher\": \"PartSouq Genuine Catalogs\",\n    \"source_type\": \"OEM/EPC mirror\",\n    \"url\": \"https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Qashqai+2 JJ10E HR16DE 2010–2013 catalog lists 119271HC0A and 119271HC0D as PULLEY-IDLER, plus distinct 11927BB00A in same lookup code family\"\n    ],\n    \"limitations\": \"The URL resolves to a catalog query; vehicle-specific EPC/VIN check is required. Search result is a selected JJ10E record.\"\n  },\n  {\n    \"source_id\": \"S05\",\n    \"title\": \"NISSAN 11927-ED00B — application and OE number table\",\n    \"publisher\": \"FitinPart\",\n    \"source_type\": \"aftermarket catalog / cross-reference\",\n    \"url\": \"https://www.fitinpart.sg/v2/en/product/598618/nissan-11927-ed00b\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Page identifies 11927-ED00B as pulley tensioner; OE list includes Nissan 11927-ED000 and 11927-1HC0A/B/C/D; fitment list includes Qashqai J10E HR16DE 2006–2014; Qashqai+2 JJ10E HR16DE 2010–2015; Tiida C11 HR15DE and C11X HR16DE; Tiida Sedan SC11X HR16DE\"\n    ],\n    \"limitations\": \"The page is centered on 11927-ED00B and presents 11927-ED000 as an OE reference; it is not a Nissan factory supersession statement. Region and market variants vary.\"\n  },\n  {\n    \"source_id\": \"S06\",\n    \"title\": \"Tensioner Roller TFD1132\",\n    \"publisher\": \"Tatsumi\",\n    \"source_type\": \"manufacturer catalogue\",\n    \"url\": \"https://tmitatsumi.com/catalogue/tfd1132/\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"TFD1132 has OES 11927ED00B and SKF cross VKM62022; detailed applications include Tiida C11X/SC11X HR16DE, Qashqai J10/JJ10 HR16DE, Note E11 HR16DE, Juke F15 HR16DE and others; cross-reference list includes Nissan 11927ED000 and ED00B\"\n    ],\n    \"limitations\": \"Primary product page is for TFD1132 / OES ED00B, not a direct Nissan OEM fitment record for ED000. It lists a Tiida C13 HR12DDT application that conflicts with other catalog scopes and needs separate VIN/EPC verification.\"\n  },\n  {\n    \"source_id\": \"S07\",\n    \"title\": \"Tensioner Pulley — OE reference table\",\n    \"publisher\": \"0086parts / TEMCO catalogue PDF\",\n    \"source_type\": \"manufacturer / aftermarket catalogue\",\n    \"url\": \"https://www.0086parts.com/auto/product/tensionerpulley.pdf\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Lists OE 119271HC0A, 11927ED00B and 11927ED000 in same pulley family; lists Cube Z12, NV200, Micra K13 and Tiida C11X 1.6; dimension 70×33 mm\"\n    ],\n    \"limitations\": \"Catalog grouping does not establish exact Nissan supersession or every vehicle fitment. Dimensions should be independently checked before commercial specification.\"\n  },\n  {\n    \"source_id\": \"S08\",\n    \"title\": \"Drive Belts — Nissan Tiida C11 Service Manual, HR16DE\",\n    \"publisher\": \"Zinref mirror of Nissan service manual\",\n    \"source_type\": \"service manual\",\n    \"url\": \"https://www.zinref.ru/avtomobili/Nissan/001_00_00_Nissan_Tiida_C11_Service_Manual_ENGLISH/666.htm\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Describes HR16DE drive-belt adjustment through idler pulley and adjusting bolt; warns not to loosen locknut more than 45 degrees; gives locknut torque 34.8 N·m\"\n    ],\n    \"limitations\": \"Procedure for Tiida C11 HR16DE only; torque must not be transferred to another model/engine without its manual.\"\n  },\n  {\n    \"source_id\": \"S09\",\n    \"title\": \"VKM62022 — Nissan Note / Tiida / Qashqai / Juke\",\n    \"publisher\": \"Nissan-vsem\",\n    \"source_type\": \"Russian aftermarket catalogue listing\",\n    \"url\": \"https://www.nissan-vsem.ru/articles/Rolik_privod_rem_Nissan_Note_Tiida_Qashqai_608/\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Russian-language retail listing associates SKF VKM62022 with Note E11, Tiida C11, Qashqai J10 and Juke F15; shows original reference numbers including 11927ED000 and 11927ED00B\"\n    ],\n    \"limitations\": \"Retail cross-reference, not OEM authority. Listing includes prices but prices are deliberately excluded from this technical dossier.\"\n  },\n  {\n    \"source_id\": \"S10\",\n    \"title\": \"11927ED000 Nissan/Infiniti — replacement numbers\",\n    \"publisher\": \"Avto.pro\",\n    \"source_type\": \"aggregator / cross-reference\",\n    \"url\": \"https://avto.pro/part-11927ED000-NISSAN-481/\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Aggregates Nissan references 119271HC0A, 119271HC0D and 11927ED00B; aftermarket equivalents include INA 532078010, SKF VKM62022, Febest 0287J10, Gates T36608, Dayco APV3073 and others\"\n    ],\n    \"limitations\": \"Aggregator equivalence graph; not a substitute for OE supersession documentation or vehicle-specific EPC.\"\n  },\n  {\n    \"source_id\": \"S11\",\n    \"title\": \"Nissan Qashqai+2 HR16DE catalog record\",\n    \"publisher\": \"PartSouq Genuine Catalogs\",\n    \"source_type\": \"OEM/EPC mirror\",\n    \"url\": \"https://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number=119301HC0A\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Selected Qashqai+2 HR16DE EPC record shows the 11927 lookup-code family and variant-specific idler pulley numbers\"\n    ],\n    \"limitations\": \"Catalog query record; full frame-specific parts diagram should be checked before sale.\"\n  },\n  {\n    \"source_id\": \"S12\",\n    \"title\": \"Nissan Tiida C11 service manual — belt adjustment section\",\n    \"publisher\": \"ManualMachine / service manual mirror\",\n    \"source_type\": \"service manual mirror\",\n    \"url\": \"https://manualmachine.com/nissan/tiidac112008/27169859-service-repair-manual/\",\n    \"accessed_at\": \"2026-11-29\",\n    \"supports\": [\n      \"Corroborates manual belt tension adjustment and idler pulley locknut handling for HR16DE Tiida C11\"\n    ],\n    \"limitations\": \"Secondary hosting of service-manual content.\"\n  }\n]\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/technical_discrepancies.md",
+          "sha256": "3ed43a53ad2175e061d9f8ce1e5e817c1b30042b83b54d842cd45af45ce263f8",
+          "bytes": 1425,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/data/dossiers/11927ed000/technical_discrepancies.md",
+          "text": "# Technical Discrepancies — Nissan 11927ED000\n\n## TC-11927-001 — Nomenclature\nNissan EPC: `PULLEY-IDLER`; retail/aftermarket: «ролик натяжителя» / `Tensioner Roller`. Use neutral term «ролик/шкив обводной приводного ремня». Do not imply a complete automatic tensioner assembly. Status: partially resolved.\n\n## TC-11927-002 — Qashqai J10/JJ10 applicability\nAftermarket sources map ED000/ED00B to Qashqai J10/JJ10 HR16DE. Selected Nissan EPC records instead list 119271HC0A/HC0D and, for one JJ10 record, 11927BB00A; ED000 is not present in those selected records. Status: unresolved. VIN/frame, production date, market and exact EPC lookup required.\n\n## TC-11927-003 — Supersession direction\nCross-reference lists group ED000, ED00B, HC0A/HC0D, but no authoritative source opened establishes the direction/effective dates of supersession. Do not call them a confirmed replacement chain. Status: unresolved.\n\n## TC-11927-004 — Tiida C13 HR12DDT\nTatsumi TFD1132 application table includes Tiida C13 HR12DDT, but this is not supported by direct Nissan EPC evidence in the collected set and the product page OES is ED00B. Exclude from confirmed fitment. Status: unresolved candidate.\n\n## Decision boundary\nThese discrepancies are retained separately and are not silently resolved in the clean application matrix. No Qashqai universal compatibility claim is authorized.\n"
+        },
+        {
+          "path": "packages/part-dossier-11927ed000-v1.0/pdf/11927ed000.pdf",
+          "sha256": "f414d2da5cc4397d1a2d22a1b30d9579957286552cef0cc74b7c9c192cb1e3e0",
+          "bytes": 52405,
+          "href": "/catalog/11927ED000/packages/part-dossier-11927ed000-v1.0/pdf/11927ed000.pdf",
+          "text": "NISSAN 11927ED000\nИсследовательское досье PART-DOSSIER · EPIS v1.0\nСтатус: complete_with_gaps · Сборка: 29.11.2026 · Dossier ID: fsps-11927ed000-20261129-001\nИсходное наименование: ролик натяжителя ремня (Tiida / Qashqai)\n1. Идентификация\nNissan EPC labels lookup code 11927 as PULLEY-IDLER. Recommended neutral name: ролик/шкив обводной\nприводного ремня (idler pulley). Retail sources also say «ролик натяжителя» / Tensioner Roller; this does not\nprove the part is a complete automatic tensioner assembly.\n2. Номера\nИсходный OEM: 11927ED000. Related OE references: 11927ED00B, 119271HC0A/B/C/D. Another variant in\nselected Qashqai+2 EPC record: 11927BB00A. Aftermarket references include SKF VKM62022, INA 532078010,\nGates T36608, Dayco APV3073, Febest 0287J10, Blue Print ADN196506, Febi 103320, Swag 82103320, Patron\nPT62022, SAT ST11927ED00B, Masuma MIP2004 and Optimal 0N2240. These are not a proven supersession chain.\n3. Применимость\nTiida C11 HR15DE: strongest direct evidence; Nissan EPC selected record lists 11927ED000 as PULLEY-IDLER. Tiida\nC11X HR16DE and SC11/SC11X: secondary cross-reference evidence; exact VIN/market verification remains\nnecessary. Qashqai J10/JJ10 HR16DE: aftermarket catalogs list ED000/ED00B family, while selected Nissan EPC\nrecords show HC0A/HC0D and in one record 11927BB00A, not ED000. Qashqai compatibility is conditional and\nmust not be promised without VIN/EPC confirmation.\n4. Технические данные\nOne aftermarket catalog reports 70×33 mm for the grouped family; this is preliminary, not factory-verified. Tiida\nC11 HR16DE service manual describes manual adjustment through idler pulley and adjusting bolt; 34.8 N·m\nlocknut torque applies only to that procedure. Material, bearing type, offset and exact Nissan dimensions are\nunknown.\n5. Противоречия\nTC-001 nomenclature; TC-002 Qashqai EPC mismatch; TC-003 supersession direction; TC-004 Tiida C13 HR12DDT\ncandidate. Full register: technical_discrepancies.md.\n6. Demand / SEO\nNo deduplicated verifiable community-installation sample was obtained. Drive2 search access was blocked.\nSearch-volume metrics (Wordstat/Trends) were not obtained. Catalog repetition is not a search-volume measure.\nRecommended technical title: Nissan 11927ED000 — ролик (шкив) обводной приводного ремня. Qashqai model\nkeywords require VIN caveat.\n7. Визуальные материалы\nNo exact local photograph of Nissan 11927ED000 is included. Tatsumi page image depicts TFD1132 / OES\n11927ED00B, not verified original ED000. Image URLs and accuracy notes are in research/image-register.csv.\n8. Итог\ncomplete_with_gaps. Main identity is supported; some Tiida and Qashqai applications remain conditional. Exact\nQashqai VIN/EPC, supersession direction, dimensions and precise product photo remain open.\nКлючевые источники\nS01 — Nissan Parts Catalogs — TIIDA, Compressor Mounting & Fitting; 4WD (PartSouq Genuine Catalogs)\nhttps://partsouq.com/en/catalog/genuine/unit?c=Nissan&cid;=&q;=C11-003805&ssd;=%24%2AKwEANCU4XQBHAktwAlQCBlhMbGt1BAsGBxUGEFZzTxd\nGEQ4UKEdVEF5TVhAJbxQxVFseEW4HEB8WbFhHJE9NQVxWc08UBgwdEAkMBgsfFlsMBlsIEW4HEB8WQwhHQxABAwBzEwQGWUcETEVdUXJIFl8fR0MQdWZ0\nf3YWGkkMChAJFnYDAgQGWF1JBxEYF1dSFgwwOAQAAAAAd556aw%3D%3D%24&uid;=340541&vid;=0\nS02 — Nissan Parts Catalogs — TIIDA LATIO, Compressor Mounting & Fitting (PartSouq Genuine Catalogs)\nhttps://partsouq.com/en/catalog/genuine/diagram?c=Nissan&number;=119311HC0A&ssd;=%24%2AKwGLv66L8M7JjJTp1IqNp9PH5-D-j4CNjJ6Ym934xJzQ\nzJ2Hwr6z6_nynJWa0s-JitCDmvXum5Sd0JPMyJvr_I-ImpOfhYiEm4KNkpvd3p_atdCI5-yclZqN4qi8w4z8-pyVmozi0rm2m5SdiuaJiu7CwtCM54v_7ZriwAAAAACrK\nR6-%24\nS03 — Nissan Parts Catalogs — QASHQAI J10 HR16DE, Compressor Mounting & Fitting (PartSouq Genuine Catalogs)\nhttps://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number;=119301HC0A&ssd;=%24%2AKwH3w9L-oI72sZC8iYD036-7m5yC8_zx8OL\nN_rawg42Aib2e7OH4hfXy-_b08onfos-7sqqmhb_hqOiwtOeUgpCEieHtvv_8rKDh-OeDj-OwsOO25vngj_XzhL6-rKCiteD_9_ftvvfv5_6Y4PSb9omz0Kzp5vGdjZby\n99jXrOnm8J2Ci47jsLC6mvaUhufo4fTDxsuOioLg6eb1ntqnrJi5AAAAABcLKLw%3D%24\nS04 — Nissan Parts Catalogs — QASHQAI+2 JJ10E HR16DE (PartSouq Genuine Catalogs)\nhttps://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number;=119301HC0A\nS05 — NISSAN 11927-ED00B — application and OE number table (FitinPart)\nhttps://www.fitinpart.sg/v2/en/product/598618/nissan-11927-ed00b\nS06 — Tensioner Roller TFD1132 (Tatsumi)\nhttps://tmitatsumi.com/catalogue/tfd1132/\nS07 — Tensioner Pulley — OE reference table (0086parts / TEMCO catalogue PDF)\nhttps://www.0086parts.com/auto/product/tensionerpulley.pdf\nS08 — Drive Belts — Nissan Tiida C11 Service Manual, HR16DE (Zinref mirror of Nissan service manual)\nhttps://www.zinref.ru/avtomobili/Nissan/001_00_00_Nissan_Tiida_C11_Service_Manual_ENGLISH/666.htm\nS09 — VKM62022 — Nissan Note / Tiida / Qashqai / Juke (Nissan-vsem)\nhttps://www.nissan-vsem.ru/articles/Rolik_privod_rem_Nissan_Note_Tiida_Qashqai_608/\nS10 — 11927ED000 Nissan/Infiniti — replacement numbers (Avto.pro)\nhttps://avto.pro/part-11927ED000-NISSAN-481/\nS11 — Nissan Qashqai+2 HR16DE catalog record (PartSouq Genuine Catalogs)\nhttps://partsouq.com/en/catalog/genuine/diagram?c=NISSAN201809&number;=119301HC0A\nS12 — Nissan Tiida C11 service manual — belt adjustment section (ManualMachine / service manual mirror)\nhttps://manualmachine.com/nissan/tiidac112008/27169859-service-repair-manual/"
+        }
+      ]
+    }
   },
   {
     "id": "1202232",

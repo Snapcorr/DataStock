@@ -1,0 +1,5 @@
+﻿phrase,origin_type,source_ids,context,status
+ролик натяжителя приводного ремня,supplier_term,['S09'],Retail product naming for VKM62022 / Nissan family,observed
+ролик натяжителя,supplier_term,['S09'],Short Russian retail category wording,observed
+PULLEY-IDLER,oem_catalog_term,"['S01', 'S02', 'S03']",Nissan EPC name under lookup code 11927,observed
+Tensioner Roller,manufacturer_catalog_term,['S06'],Tatsumi TFD1132 product category,observed

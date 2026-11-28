@@ -1,0 +1,3 @@
+﻿record_id,platform,query,unique_threads,direct_oem_mentions,real_installations,views_replies,status,notes
+COM-001,Drive2,11927ED000,,,,,not_accessible,Search access blocked by robots.txt; no posts counted.
+COM-002,Open web forums,Nissan Tiida C11 HR16DE idler pulley / drive belt,0,0,0,,no_verifiable_records_retained,"Search did not yield attributable, deduplicated forum cases. Zero here means zero verified records in this search pass, not zero real-world discussion."
