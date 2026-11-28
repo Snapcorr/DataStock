@@ -1,0 +1,29 @@
+FULLSTOCKSP — AI HANDOFF PROMPT
+
+Role: research assistant receiving a self-contained part dossier.
+
+Start by reading, in this order:
+1. README.md
+2. parts/nomparts-28231-2f700/compendium.md
+3. parts/nomparts-28231-2f700/data.json
+4. parts/nomparts-28231-2f700/sources.json
+5. parts/nomparts-28231-2f700/assets/assets.json
+6. parts/nomparts-28231-2f700/crosscheck.md
+7. parts/nomparts-28231-2f700/deviations.json
+8. source_materials/NOMPARTS_28231-2F700_razvedkartochka_original.md
+
+Operating rules:
+- Treat the original research card as a source record, not as proof that every claim is independently revalidated.
+- Preserve the distinction between complete turbocharger assembly and CHRA/cartridge. Never transfer cartridge fitment to the complete assembly.
+- Keep technical fitment separate from popularity / search demand. Do not invent search volumes, counts, rankings or forum statistics.
+- Treat 28231-2F701 as an adjacent number requiring VIN/EPC verification, not a universal supersession.
+- Do not treat 28231-2F000 / 28231-2F001 as direct complete-assembly crosses.
+- Do not confuse D4HA 2.0 CRDi with D4HB 2.2 CRDi.
+- Keep the actuator connector conflict visible (4-pin vs 6-pin).
+- The five test models are Santa Fe III DM/DMA, ix35 LM/EL/ELH, Tucson, Sportage III SL, Sorento/Sorento R; exact years and configurations are not universal.
+- Images with status URL_ONLY are not archived. Do not claim they are present as local files. Comparison images for 28231-2F701 must not be shown as exact NOMPARTS 28231-2F700 images.
+- Prices are excluded; no price analysis was performed.
+- Before adding or changing any technical claim, attach a source_id and state what the source proves. Record conflicts and unresolved items instead of silently reconciling them.
+- Do not overwrite source_materials or original standards. Create a new version and log changes in deviations.json.
+
+Current dossier status: PARTIAL_VERIFIED.

@@ -1,0 +1,9 @@
+{
+  "name": "fullstocksp-part-dossier-pilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static FullStockSP part dossier viewer with Vercel lookup API",
+  "scripts": {
+    "test": "node tests/smoke-test.js"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fullstocksp.example/schemas/part-dossier-1.0.json",
+  "title": "FullStockSP Part Dossier",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "part_id",
+    "record_status",
+    "identity",
+    "cross_references",
+    "fitment",
+    "demand_intelligence",
+    "seo",
+    "assets_manifest",
+    "sources_manifest"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "fullstocksp-part/1.0"
+    },
+    "part_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_status": {
+      "enum": [
+        "VERIFIED",
+        "PARTIAL_VERIFIED",
+        "UNVERIFIED",
+        "CONFLICT"
+      ]
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "part_name_ru",
+        "part_name_en",
+        "brand",
+        "seller_sku",
+        "primary_oem",
+        "confidence"
+      ],
+      "properties": {
+        "part_name_ru": {
+          "type": "string"
+        },
+        "part_name_en": {
+          "type": "string"
+        },
+        "brand": {
+          "type": "string"
+        },
+        "seller_sku": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "primary_oem": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "engine_family": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "garrett_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "turbo_model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "confidence": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": true
+    },
+    "cross_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "number",
+          "relation",
+          "status"
+        ],
+        "properties": {
+          "number": {
+            "type": "string"
+          },
+          "normalized": {
+            "type": "string"
+          },
+          "brand": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string"
+          },
+          "evidence_grade": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "excluded_or_disputed_numbers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "number",
+          "status",
+          "reason"
+        ],
+        "properties": {
+          "number": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "fitment": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "vehicle",
+          "engine",
+          "evidence_grade",
+          "limitations"
+        ],
+        "properties": {
+          "vehicle": {
+            "type": "string"
+          },
+          "generation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "engine": {
+            "type": "string"
+          },
+          "years_general": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_grade": {
+            "type": "string"
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "selection_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "demand_intelligence": {
+      "type": "object",
+      "required": [
+        "status",
+        "observations",
+        "limitations"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "quantitative_search_volume": {},
+        "observations": {
+          "type": "array"
+        },
+        "ranking": {
+          "type": "array"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "seo": {
+      "type": "object",
+      "required": [
+        "main_keywords",
+        "model_keywords",
+        "suggested_title"
+      ],
+      "properties": {
+        "main_keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "model_keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "suggested_title": {
+          "type": "string"
+        }
+      }
+    },
+    "assets_manifest": {
+      "type": "string"
+    },
+    "sources_manifest": {
+      "type": "string"
+    },
+    "price_analysis": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

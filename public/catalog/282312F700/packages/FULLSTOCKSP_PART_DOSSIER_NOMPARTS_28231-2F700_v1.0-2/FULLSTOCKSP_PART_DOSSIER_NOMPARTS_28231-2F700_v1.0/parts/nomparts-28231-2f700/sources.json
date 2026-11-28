@@ -1,0 +1,157 @@
+{
+  "schema_version": "fullstocksp-sources/1.0",
+  "part_id": "nomparts-28231-2f700",
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "name": "DVS / Глобал Авто — NOMPARTS 28231-2F700",
+      "url": "https://www.dvsavto.ru/catalog/turbiny_/turbiny_i_kartridzhi_nomparts/turbokompressory_nomparts/turbina_28231_2f700_sorento_santa_fe_tucson_ix35_sportage_d4ha_c_aktuatorom_nomparts_yu_koreya/",
+      "source_type": "seller_product_listing",
+      "access_status": "opened_during_package_build",
+      "supports": [
+        "seller_sku=282312F700N",
+        "NOMPARTS branding",
+        "seller-stated fitment list",
+        "seller-listed analog numbers",
+        "main image URL"
+      ],
+      "limitations": [
+        "Seller listing is not an OEM EPC proof for every listed vehicle",
+        "Current listed prices and stock deliberately excluded from dossier"
+      ]
+    },
+    {
+      "source_id": "SRC-002",
+      "name": "AUTODOC — Garrett 796017-5008S",
+      "url": "https://www.autodoc.parts/garrett/13268725",
+      "source_type": "professional_parts_catalogue",
+      "access_status": "carried_over_from_original_research_card_not_reopened_in_this_export",
+      "supports": [
+        "Garrett 796017-5008S association",
+        "GTB1752VKL family",
+        "electric actuator / R ENG 2.0 details as recorded in original card"
+      ],
+      "limitations": [
+        "Original card's summary retained; page not re-opened during packaging"
+      ]
+    },
+    {
+      "source_id": "SRC-003",
+      "name": "PartSouq — Hyundai genuine parts catalogue, specific Santa Fe VIN",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Hyundai&cid=1367770426&q=KMHSW81UBDU047954&uid=941724652&vid=947222499",
+      "source_type": "OEM_parts_catalogue",
+      "access_status": "carried_over_from_original_research_card_not_reopened_in_this_export",
+      "supports": [
+        "282312F700 in exhaust-manifold group for one specific Santa Fe configuration and date interval as transcribed in original card"
+      ],
+      "limitations": [
+        "One VIN/configuration is not universal model-wide fitment"
+      ]
+    },
+    {
+      "source_id": "SRC-004",
+      "name": "Trodo — Garrett 796017-5008S",
+      "url": "https://www.trodo.com/charger-charging-system-garrett-796017-5008s",
+      "source_type": "professional_parts_catalogue",
+      "access_status": "carried_over_from_original_research_card_not_reopened_in_this_export",
+      "supports": [
+        "Garrett application references for ix35, Santa Fe and Sorento R as recorded in original card"
+      ],
+      "limitations": [
+        "Garrett cross-reference does not by itself prove all complete-assembly configurations"
+      ]
+    },
+    {
+      "source_id": "SRC-005",
+      "name": "Garrett Motion — application list",
+      "url": "https://mkto.garrettmotion.com/PV-NA-applications.html",
+      "source_type": "manufacturer_application_reference",
+      "access_status": "carried_over_from_original_research_card_not_reopened_in_this_export",
+      "supports": [
+        "Santa Fe, ix35 and Tucson 2.0 CRDi / GTB1752VKL / 796017-5008S association as recorded in original card"
+      ],
+      "limitations": [
+        "Application list is not a VIN-specific fitment certificate"
+      ]
+    },
+    {
+      "source_id": "SRC-006",
+      "name": "AUTODOC — EVORON CHRA component listing",
+      "url": "https://www.autodoc.co.uk/evoron/22990863",
+      "source_type": "professional_parts_catalogue_component",
+      "access_status": "carried_over_from_original_research_card_not_reopened_in_this_export",
+      "supports": [
+        "Sportage Mk3, ix35 LM, Santa Fe DM family references; 136–184 hp and 2010–2018 as recorded in original card"
+      ],
+      "limitations": [
+        "CHRA/cartridge application only; cannot be promoted to complete turbocharger fitment proof"
+      ]
+    },
+    {
+      "source_id": "SRC-007",
+      "name": "Diesel-OK — D4HA 2.0L turbocharger 28231-2F700",
+      "url": "https://diesel-ok.ru/turbina-d4ha-r2.0l-28231-2f700-santa-fe",
+      "source_type": "specialist_seller_or_rebuilder_listing",
+      "access_status": "carried_over_from_original_research_card_not_reopened_in_this_export",
+      "supports": [
+        "Electro-mechanical actuator 4-pin description as recorded in original card"
+      ],
+      "limitations": [
+        "Conflicts with separate aftermarket actuator references; connector must be checked physically or by VIN"
+      ]
+    },
+    {
+      "source_id": "SRC-008",
+      "name": "K-Spare — Hyundai/Kia Turbocharger 282312F700",
+      "url": "https://k-spare.com/hyundai-kia-turbocharger-282312f700.html",
+      "source_type": "seller_product_listing",
+      "access_status": "search_result_and_image_result_seen_during_package_build",
+      "supports": [
+        "Page identifies MPN 28231-2F700; lists Santa Fe DM 2.0 2012–2014 and Kia Sorento R 2.0 2009–2012"
+      ],
+      "limitations": [
+        "Sorento year range differs from Trodo's 2012+ reference; resolve by VIN/EPC",
+        "Image URL filename contains 282312f701; image-to-variant identity requires visual/manual verification"
+      ]
+    },
+    {
+      "source_id": "SRC-009",
+      "name": "K MOTORSHOP — BTS Turbo T917217",
+      "url": "https://www.kmotorshop.com/en/article-detail/view/395888/charger-charging-supercharged-turbocharged-t917217-bts-turbo-282312f700-28231-2f700-282312f701",
+      "source_type": "professional_parts_catalogue_remanufactured",
+      "access_status": "search_result_seen_during_package_build",
+      "supports": [
+        "Listing cross-references 282312F700, 28231-2F700, 282312F701 and ix35 2.0 CRDi 2009/08–2015/12"
+      ],
+      "limitations": [
+        "Listing is remanufactured; not evidence of a new NOMPARTS assembly"
+      ]
+    },
+    {
+      "source_id": "SRC-010",
+      "name": "Ulti — Turbo VGT electronic actuator 28231-2F701",
+      "url": "https://www.ulti.cl/producto/Turbo-VGT-con-actuador-electr%C3%B3nico-28231-2F701/67645de5715ffd821987a6aa",
+      "source_type": "seller_product_listing_comparison",
+      "access_status": "image_result_seen_during_package_build",
+      "supports": [
+        "Comparison image for adjacent 28231-2F701 variant; Tucson LM / Sportage SL reference on listing"
+      ],
+      "limitations": [
+        "Not the exact NOMPARTS 28231-2F700 unit; comparison only"
+      ]
+    },
+    {
+      "source_id": "SRC-011",
+      "name": "FarPost — OEM 282312F700 search listings",
+      "url": "https://www.farpost.ru/oem/282312F700/",
+      "source_type": "marketplace_search_results",
+      "access_status": "search_result_seen_during_package_build",
+      "supports": [
+        "Marketplace listing examples and repeated seller references to 282312F700"
+      ],
+      "limitations": [
+        "Marketplace listings are not OEM compatibility evidence; no search-volume statistics inferred"
+      ]
+    }
+  ]
+}

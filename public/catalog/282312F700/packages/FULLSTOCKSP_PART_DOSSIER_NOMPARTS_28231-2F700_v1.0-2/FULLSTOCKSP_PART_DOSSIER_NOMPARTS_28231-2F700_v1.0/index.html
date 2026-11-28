@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FULLSTOCKSP Part Dossier — каталог исследованных автозапчастей">
+  <title>FULLSTOCKSP — Part Dossier</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="brand"><span class="brand-mark">FS</span><div><strong>FULLSTOCKSP</strong><small>PART DOSSIER / PILOT 1.0</small></div></div><span class="env-tag">DEPLOYMENT TEST</span></header>
+  <main class="shell">
+    <section class="hero"><div class="eyebrow">MASTER CATALOG / ONE PART — ONE DOSSIER</div><h1>Каталог разведданных</h1><p>Поиск по OEM, артикулу продавца и каталожным номерам. Результат поиска не заменяет проверку применимости по VIN.</p>
+      <form id="searchForm" class="searchbar"><input id="searchInput" type="search" placeholder="OEM / артикул / кросс-номер" value="28231-2F700" autocomplete="off"><button type="submit">Найти</button></form>
+      <div id="searchMeta" class="muted">Загрузка каталога…</div>
+    </section>
+    <section id="results" class="results"></section>
+    <section id="partView" class="part-view" aria-live="polite"><div class="loading">Загрузка разведкарточки…</div></section>
+    <footer><span>FULLSTOCKSP / PART DOSSIER STANDARD PILOT</span><span>Data status: PARTIAL_VERIFIED</span></footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body></html>

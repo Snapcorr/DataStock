@@ -1,0 +1,28 @@
+{
+  "schema_version": "fullstocksp-catalog/1.0",
+  "generated_at": "2026-11-27",
+  "items": [
+    {
+      "id": "nomparts-28231-2f700",
+      "name": "Турбокомпрессор NOMPARTS 28231-2F700",
+      "brand": "NOMPARTS",
+      "primary_oem": "28231-2F700",
+      "seller_sku": "282312F700N",
+      "search_keys": [
+        "28231-2F700",
+        "282312F700",
+        "282312F700N",
+        "796017-5008S",
+        "796017-5008",
+        "GTB1752VKL",
+        "28231-2F701",
+        "282312F701"
+      ],
+      "record_status": "PARTIAL_VERIFIED",
+      "data_url": "/parts/nomparts-28231-2f700/data.json",
+      "compendium_url": "/parts/nomparts-28231-2f700/compendium.md",
+      "assets_url": "/parts/nomparts-28231-2f700/assets/assets.json",
+      "warning": "Search match is not a vehicle-fitment confirmation. Verify VIN and old turbo number."
+    }
+  ]
+}

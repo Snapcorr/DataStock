@@ -1,0 +1,61 @@
+{
+  "schema_version": "fullstocksp-assets/1.0",
+  "part_id": "nomparts-28231-2f700",
+  "storage_policy": "Local binary files are required for ARCHIVED status. URL_ONLY means the image was found but its original bytes were not downloaded into this package.",
+  "summary": {
+    "found_image_references": 4,
+    "local_binary_files": 0,
+    "url_only": 4,
+    "comparison_only": 2
+  },
+  "assets": [
+    {
+      "asset_id": "IMG-001",
+      "file_name": null,
+      "category": "PART_REFERENCE",
+      "variant": "28231-2F700 / NOMPARTS",
+      "source_name": "DVS / Глобал Авто",
+      "source_page": "https://www.dvsavto.ru/catalog/turbiny_/turbiny_i_kartridzhi_nomparts/turbokompressory_nomparts/turbina_28231_2f700_sorento_santa_fe_tucson_ix35_sportage_d4ha_c_aktuatorom_nomparts_yu_koreya/",
+      "source_url": "https://www.dvsavto.ru/upload/iblock/e7f/01lop18bycpoawgnuuyqp04pb0w5qzzd.jpeg",
+      "status": "URL_ONLY",
+      "is_exact_part_reference": true,
+      "notes": "Image search result for the DVS listing of NOMPARTS 282312F700N. This is the strongest exact-product visual reference found in this run. Original image bytes are not embedded in the ZIP."
+    },
+    {
+      "asset_id": "IMG-002",
+      "file_name": null,
+      "category": "PART_REFERENCE_PAGE_LEVEL",
+      "variant": "Hyundai/Kia MPN 28231-2F700; image filename suggests 282312F701",
+      "source_name": "K-Spare",
+      "source_page": "https://k-spare.com/hyundai-kia-turbocharger-282312f700.html",
+      "source_url": "https://k-spare.com/image/cache/data/hyundai-kia-turbocharger-assy-282312f701-282312f701-222-500x500.jpg",
+      "status": "URL_ONLY_REQUIRES_VARIANT_CHECK",
+      "is_exact_part_reference": false,
+      "notes": "The product page identifies MPN 28231-2F700, but the image URL filename contains 282312F701. Keep as page-level visual reference only until exact variant is checked."
+    },
+    {
+      "asset_id": "IMG-003",
+      "file_name": null,
+      "category": "COMPARISON_REFERENCE",
+      "variant": "28231-2F701",
+      "source_name": "Ulti",
+      "source_page": "https://www.ulti.cl/producto/Turbo-VGT-con-actuador-electr%C3%B3nico-28231-2F701/67645de5715ffd821987a6aa",
+      "source_url": "https://cdn.ulti.cl/asa/091240118c.webp",
+      "status": "URL_ONLY_COMPARISON_ONLY",
+      "is_exact_part_reference": false,
+      "notes": "Image of adjacent 28231-2F701 product; not to be presented as exact NOMPARTS 28231-2F700."
+    },
+    {
+      "asset_id": "IMG-004",
+      "file_name": null,
+      "category": "COMPARISON_REFERENCE",
+      "variant": "28231-2F701 / KEMP-branded listing",
+      "source_name": "Ulti",
+      "source_page": "https://www.ulti.cl/producto/Turbo-VGT-con-actuador-electr%C3%B3nico-28231-2F701/67645de5715ffd821987a6aa",
+      "source_url": "https://cdn.ulti.cl/asa/091240118e.webp",
+      "status": "URL_ONLY_COMPARISON_ONLY",
+      "is_exact_part_reference": false,
+      "notes": "Comparison image showing an adjacent 28231-2F701 listing with KEMP packaging; not the exact NOMPARTS product."
+    }
+  ]
+}

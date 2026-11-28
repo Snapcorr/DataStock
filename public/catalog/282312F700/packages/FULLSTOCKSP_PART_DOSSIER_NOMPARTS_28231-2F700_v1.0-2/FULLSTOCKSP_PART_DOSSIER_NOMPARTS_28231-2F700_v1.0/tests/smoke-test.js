@@ -1,0 +1,26 @@
+const assert = require('assert');
+const fs = require('fs');
+const path = require('path');
+const root = path.resolve(__dirname, '..');
+process.chdir(root);
+const readJson = p => JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+const catalog = readJson('catalog/index.json');
+const data = readJson('parts/nomparts-28231-2f700/data.json');
+const schema = readJson('schema.json');
+const assets = readJson('parts/nomparts-28231-2f700/assets/assets.json');
+assert.equal(catalog.items.length, 1, 'catalog should contain one pilot record');
+assert.equal(data.fitment.length, 5, 'five fitment models expected');
+assert.equal(schema.$schema, 'https://json-schema.org/draft/2020-12/schema');
+assert.equal(assets.summary.local_binary_files, 0, 'binary image status must remain explicit');
+assert.ok(fs.existsSync(path.join(root,'index.html')));
+assert.ok(fs.existsSync(path.join(root,'parts/nomparts-28231-2f700/manifest.json')));
+assert.ok(fs.existsSync(path.join(root,'app.js')));
+const lookup = require(path.join(root,'api/lookup.js'));
+const part = require(path.join(root,'api/parts/[id].js'));
+function mockRes(){return {code:200,headers:{},body:null,setHeader(k,v){this.headers[k]=v;},status(c){this.code=c;return this;},json(b){this.body=b;return this;}};}
+let res=mockRes(); lookup({query:{number:'28231-2F700'}},res); assert.equal(res.code,200); assert.equal(res.body.count,1);
+res=mockRes(); lookup({query:{number:'796017-5008S'}},res); assert.equal(res.body.count,1);
+res=mockRes(); part({query:{id:'nomparts-28231-2f700'}},res); assert.equal(res.code,200); assert.equal(res.body.part_id,'nomparts-28231-2f700');
+res=mockRes(); part({query:{id:'not-a-part'}},res); assert.equal(res.code,404);
+console.log('PASS: static files, JSON parse, five fitment entries, lookup API and part API.');
+console.log('WARN: external image binaries are URL_ONLY; remote deployment not tested.');

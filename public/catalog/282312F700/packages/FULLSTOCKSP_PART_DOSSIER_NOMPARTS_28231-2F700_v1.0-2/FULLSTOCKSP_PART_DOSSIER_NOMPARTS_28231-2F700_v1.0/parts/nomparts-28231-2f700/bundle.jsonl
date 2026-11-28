@@ -1,0 +1,7 @@
+{"event_id": "EVT-001", "step": "source_inventory", "status": "PASS", "detail": "Original card, template v2 and three standards files copied unchanged."}
+{"event_id": "EVT-002", "step": "normalize_part_data", "status": "PASS", "detail": "Created data.json with primary numbers, fitment, uncertainty and demand fields."}
+{"event_id": "EVT-003", "step": "source_registry", "status": "PASS", "detail": "Created source IDs and recorded source access limitations."}
+{"event_id": "EVT-004", "step": "image_discovery", "status": "PARTIAL", "detail": "Four image URLs registered; zero binary image files archived."}
+{"event_id": "EVT-005", "step": "crosscheck", "status": "PASS_WITH_WARNINGS", "detail": "12 package checks recorded; unresolved fitment, demand and asset limitations remain visible."}
+{"event_id": "EVT-006", "step": "deployment_scaffold", "status": "PASS", "detail": "Static viewer and Vercel serverless lookup endpoints included."}
+{"event_id": "EVT-007", "step": "remote_deploy", "status": "NOT_TESTED", "detail": "No authenticated Vercel deployment was run."}

@@ -1,0 +1,349 @@
+{
+  "$schema": "../../schema.json",
+  "schema_version": "fullstocksp-part/1.0",
+  "part_id": "nomparts-28231-2f700",
+  "record_status": "PARTIAL_VERIFIED",
+  "recorded_at": "2026-11-27",
+  "identity": {
+    "part_name_ru": "Турбокомпрессор в сборе с электронным актуатором (по карточке продавца)",
+    "part_name_en": "Turbocharger assembly",
+    "brand": "NOMPARTS / NOM PARTS",
+    "seller_sku": "282312F700N",
+    "primary_oem": [
+      "28231-2F700",
+      "282312F700"
+    ],
+    "engine_family": "Hyundai/Kia D4HA 2.0 CRDi / R-engine",
+    "garrett_reference": "796017-5008S",
+    "turbo_model": "GTB1752VKL",
+    "confidence": {
+      "identity": "HIGH",
+      "complete_vehicle_fitment_without_vin": "MEDIUM"
+    },
+    "product_scope_note": "The original research card describes a complete turbocharger with actuator. Cartridge/CHRA listings are retained only as supporting evidence and are not treated as proof of complete-assembly interchangeability."
+  },
+  "cross_references": [
+    {
+      "number": "28231-2F700",
+      "normalized": "282312F700",
+      "brand": "Hyundai/Kia",
+      "relation": "PRIMARY_OE_NUMBER",
+      "evidence_grade": "A_FOR_SPECIFIC_PART_CATALOG_ENTRY",
+      "status": "PRIMARY",
+      "notes": "Primary OE number in the original research card; PartSouq record is configuration-specific."
+    },
+    {
+      "number": "282312F700",
+      "normalized": "282312F700",
+      "brand": "Hyundai/Kia",
+      "relation": "FORMAT_VARIANT",
+      "evidence_grade": "A_FOR_SPECIFIC_PART_CATALOG_ENTRY",
+      "status": "PRIMARY",
+      "notes": "Same number without hyphens."
+    },
+    {
+      "number": "282312F700N",
+      "normalized": "282312F700N",
+      "brand": "NOMPARTS",
+      "relation": "SELLER_SKU",
+      "evidence_grade": "D_SELLER_LISTING",
+      "status": "SELLER_ARTICLE",
+      "notes": "Seller article stated on DVS listing."
+    },
+    {
+      "number": "28231-2F701",
+      "normalized": "282312F701",
+      "brand": "Hyundai/Kia",
+      "relation": "ADJACENT_OE_OR_CLOSE_REPLACEMENT",
+      "evidence_grade": "B_OR_D_DEPENDING_ON_SOURCE",
+      "status": "REQUIRES_VIN_CHECK",
+      "notes": "Recorded as close/adjacent OE in the original card and listed by sellers/catalogues; no verified universal supersession chain included."
+    },
+    {
+      "number": "282312F701",
+      "normalized": "282312F701",
+      "brand": "Hyundai/Kia",
+      "relation": "FORMAT_VARIANT_OF_ADJACENT_OE",
+      "evidence_grade": "B_OR_D_DEPENDING_ON_SOURCE",
+      "status": "REQUIRES_VIN_CHECK",
+      "notes": "Do not present as a guaranteed direct replacement without VIN/EPC check."
+    },
+    {
+      "number": "796017-5008S",
+      "normalized": "7960175008S",
+      "brand": "Garrett",
+      "relation": "KEY_CATALOGUE_CROSS_REFERENCE",
+      "evidence_grade": "B_CATALOGUE_REFERENCE",
+      "status": "KEY_CROSS_REFERENCE",
+      "notes": "Main Garrett reference retained in original card."
+    },
+    {
+      "number": "796017-5008",
+      "normalized": "7960175008",
+      "brand": "Garrett",
+      "relation": "GARRETT_TRADE_NUMBER_FAMILY",
+      "evidence_grade": "C_ORIGINAL_CARD_REFERENCE",
+      "status": "RELATED_TRADE_NUMBER",
+      "notes": "Listed as a trade-number variant in AUTODOC-derived data; exact assembly interchangeability not individually proven here."
+    },
+    {
+      "number": "796017-0008",
+      "normalized": "7960170008",
+      "brand": "Garrett",
+      "relation": "GARRETT_TRADE_NUMBER_FAMILY",
+      "evidence_grade": "C_ORIGINAL_CARD_REFERENCE",
+      "status": "RELATED_TRADE_NUMBER",
+      "notes": "Retained from the original card; not individually validated in this export."
+    },
+    {
+      "number": "796017-9008S",
+      "normalized": "7960179008S",
+      "brand": "Garrett",
+      "relation": "GARRETT_TRADE_NUMBER_FAMILY",
+      "evidence_grade": "C_ORIGINAL_CARD_REFERENCE",
+      "status": "RELATED_TRADE_NUMBER",
+      "notes": "Retained from the original card; not individually validated in this export."
+    },
+    {
+      "number": "796017-8",
+      "normalized": "7960178",
+      "brand": "Garrett",
+      "relation": "GARRETT_TRADE_NUMBER_FAMILY",
+      "evidence_grade": "C_ORIGINAL_CARD_REFERENCE",
+      "status": "RELATED_TRADE_NUMBER",
+      "notes": "Retained from the original card; not individually validated in this export."
+    },
+    {
+      "number": "796017-5002S",
+      "normalized": "7960175002S",
+      "brand": "Garrett",
+      "relation": "GARRETT_TRADE_NUMBER_FAMILY",
+      "evidence_grade": "C_ORIGINAL_CARD_REFERENCE",
+      "status": "RELATED_TRADE_NUMBER",
+      "notes": "Retained from the original card; not individually validated in this export."
+    },
+    {
+      "number": "796017-5003S",
+      "normalized": "7960175003S",
+      "brand": "Garrett",
+      "relation": "GARRETT_TRADE_NUMBER_FAMILY",
+      "evidence_grade": "C_ORIGINAL_CARD_REFERENCE",
+      "status": "RELATED_TRADE_NUMBER",
+      "notes": "Retained from the original card; not individually validated in this export."
+    },
+    {
+      "number": "796017-0002",
+      "normalized": "7960170002",
+      "brand": "Garrett",
+      "relation": "GARRETT_TRADE_NUMBER_FAMILY",
+      "evidence_grade": "C_ORIGINAL_CARD_REFERENCE",
+      "status": "RELATED_TRADE_NUMBER",
+      "notes": "Retained from the original card; not individually validated in this export."
+    },
+    {
+      "number": "796017-0003",
+      "normalized": "7960170003",
+      "brand": "Garrett",
+      "relation": "GARRETT_TRADE_NUMBER_FAMILY",
+      "evidence_grade": "C_ORIGINAL_CARD_REFERENCE",
+      "status": "RELATED_TRADE_NUMBER",
+      "notes": "Retained from the original card; not individually validated in this export."
+    },
+    {
+      "number": "GTB1752VKL",
+      "normalized": "GTB1752VKL",
+      "brand": "Garrett",
+      "relation": "TURBO_MODEL",
+      "evidence_grade": "B_CATALOGUE_REFERENCE",
+      "status": "MODEL_REFERENCE",
+      "notes": "Main turbo model stated in the original card."
+    },
+    {
+      "number": "GTB1752VLK",
+      "normalized": "GTB1752VLK",
+      "brand": "Garrett",
+      "relation": "VARIANT_SPELLING_IN_SOURCE",
+      "evidence_grade": "NOT_TESTED",
+      "status": "VERIFY_SPELLING",
+      "notes": "Alternative spelling in original card; do not normalize as an equal model without verification."
+    },
+    {
+      "number": "796027-5002",
+      "normalized": "7960275002",
+      "brand": "Garrett / seller catalogue",
+      "relation": "SELLER_LISTED_CATALOGUE_CROSS",
+      "evidence_grade": "D_SELLER_LISTING",
+      "status": "SECONDARY_CROSS_REFERENCE",
+      "notes": "DVS lists it as an analogue; original card explicitly does not treat it as the main Garrett number."
+    }
+  ],
+  "excluded_or_disputed_numbers": [
+    {
+      "number": "28231-2F000",
+      "status": "NOT_CONFIRMED_AS_COMPLETE_TURBO_CROSS",
+      "reason": "Appears near D4HA/GTB1752, especially for cartridges and earlier ix35/Sportage, but not confirmed as full turbocharger replacement."
+    },
+    {
+      "number": "28231-2F001",
+      "status": "NOT_CONFIRMED_AS_COMPLETE_TURBO_CROSS",
+      "reason": "Same restriction as 28231-2F000; do not list as direct full-assembly cross without VIN verification."
+    },
+    {
+      "number": "28235-2F250",
+      "status": "ACTUATOR_COMPONENT_REFERENCE_ONLY",
+      "reason": "Separate actuator reference; 4-pin/6-pin descriptions conflict. It is not the complete turbocharger number."
+    },
+    {
+      "number": "28231-2F650",
+      "status": "DIFFERENT_ENGINE_FAMILY_WARNING",
+      "reason": "Original card notes this family in connection with D4HB 2.2 CRDi; do not conflate with D4HA 2.0 CRDi."
+    }
+  ],
+  "fitment": [
+    {
+      "vehicle": "Hyundai Santa Fe III",
+      "generation": "DM / DMA",
+      "engine": "D4HA 2.0 CRDi / R-engine",
+      "displacement_cc": 1995,
+      "power_hp_range": [
+        150,
+        185
+      ],
+      "power_kw_range": [
+        110,
+        136
+      ],
+      "years_general": "approximately 2012+ (not a universal VIN range)",
+      "exact_catalog_example": {
+        "from": "2012-04-01",
+        "to": "2013-04-08",
+        "transmission": "6-speed automatic",
+        "drive": "2WD",
+        "emission": "Euro 5",
+        "source_id": "SRC-003"
+      },
+      "evidence_grade": "A_FOR_SPECIFIC_CONFIGURATION; B/D_FOR_BROAD_MODEL_CLAIM",
+      "fitment_scope": "complete turbocharger reference in exact PartSouq configuration plus seller listing",
+      "limitations": [
+        "The OEM catalog record is tied to one VIN/configuration; verify by VIN for other variants."
+      ]
+    },
+    {
+      "vehicle": "Hyundai ix35",
+      "generation": "LM / EL / ELH",
+      "engine": "D4HA 2.0 CRDi",
+      "displacement_cc": 1995,
+      "years_general": "catalogue references approximately 2010–2015; a remanufactured catalogue listing spans 2009/08–2015/12",
+      "evidence_grade": "B_FOR_GARRETT_CROSS_REFERENCE; DVS_SELLER_LISTING_FOR_NOMPARTS",
+      "fitment_scope": "Garrett 796017-5008S catalogue application and seller listing for NOMPARTS 28231-2F700",
+      "limitations": [
+        "Check exact turbo number, actuator and VIN."
+      ]
+    },
+    {
+      "vehicle": "Hyundai Tucson",
+      "generation": "not specified in original card",
+      "engine": "D4HA 2.0 CRDi",
+      "years_general": null,
+      "evidence_grade": "B_FOR_GARRETT_APPLICATION_LIST; D_FOR_SELLER_LISTING",
+      "fitment_scope": "Garrett application list and DVS seller-stated application",
+      "limitations": [
+        "Exact generation, years and vehicle configuration not established in the captured card; do not broaden to all Tucson variants."
+      ]
+    },
+    {
+      "vehicle": "Kia Sportage III",
+      "generation": "SL",
+      "engine": "D4HA 2.0 CRDi",
+      "years_general": "approximately 2010–2015 in original card",
+      "power_hp_range": [
+        136,
+        184
+      ],
+      "evidence_grade": "D_FOR_COMPLETE_ASSEMBLY_SELLER_LISTING; CHRA_SUPPORT_ONLY_FROM_AUTODOC",
+      "fitment_scope": "DVS seller listing for complete Nomparts turbo; AUTODOC CHRA data is supplementary only",
+      "limitations": [
+        "AUTODOC fitment concerns CHRA/cartridge, not proof of complete assembly fitment; verify exact turbo number by VIN."
+      ]
+    },
+    {
+      "vehicle": "Kia Sorento / Sorento R",
+      "generation": "Sorento R",
+      "engine": "D4HA 2.0 CRDi / R ENG",
+      "years_general": "conflicting references: Trodo approximately 2012+; K-Spare lists 2009–2012",
+      "evidence_grade": "B_FOR_GARRETT_CROSS_REFERENCE; D_FOR_NOMPARTS_SELLER_LISTING",
+      "fitment_scope": "Trodo Garrett application, K-Spare page-level OEM listing and DVS seller listing",
+      "limitations": [
+        "Year ranges conflict; do not publish a universal year range. Resolve exact application by VIN/EPC."
+      ]
+    }
+  ],
+  "selection_constraints": [
+    "Engine must be D4HA 2.0 CRDi; do not include petrol engines.",
+    "Do not confuse D4HA 2.0 with D4HB 2.2 CRDi.",
+    "Check old turbocharger number on housing: 28231-2F700 / 28231-2F701 / 796017-5008S / 796017-0008, subject to VIN verification.",
+    "Check actuator type and connector physically or by VIN; 4-pin and 6-pin descriptions conflict.",
+    "Check Euro 5 / Euro 6, market, drive and transmission by VIN.",
+    "Do not transfer CHRA/cartridge compatibility to the complete turbocharger assembly."
+  ],
+  "demand_intelligence": {
+    "status": "INSUFFICIENT_DATA_FOR_RANKING",
+    "quantitative_search_volume": null,
+    "date_checked": "2026-11-27",
+    "observations": [
+      {
+        "signal": "AUTODOC page describes Sportage Mk3, ix35 LM and Santa Fe DM as popular models for a CHRA listing",
+        "type": "SOURCE_QUALITATIVE_LABEL",
+        "scope": "CHRA/cartridge, not complete assembly",
+        "source_id": "SRC-006"
+      },
+      {
+        "signal": "DVS seller listing names Sorento, Santa Fe, Tucson, ix35 and Sportage",
+        "type": "SELLER_APPLICATION_CLAIM",
+        "scope": "seller-stated fitment, not demand measurement",
+        "source_id": "SRC-001"
+      }
+    ],
+    "ranking": [],
+    "limitations": [
+      "No Wordstat or Google search-volume metrics captured in the source card.",
+      "No counted forum/Drive2/Drom discussion corpus is included.",
+      "No numerical popularity ranking is asserted.",
+      "Technical fitment and demand remain separate dimensions."
+    ]
+  },
+  "seo": {
+    "main_keywords": [
+      "турбина Hyundai Kia 2.0 CRDi D4HA",
+      "турбокомпрессор 28231-2F700",
+      "турбина 282312F700",
+      "Garrett 796017-5008S",
+      "GTB1752VKL"
+    ],
+    "model_keywords": [
+      "Hyundai Santa Fe DM 2.0 CRDi",
+      "Hyundai ix35 2.0 CRDi",
+      "Hyundai Tucson 2.0 CRDi",
+      "Kia Sportage 2.0 CRDi",
+      "Kia Sorento 2.0 CRDi"
+    ],
+    "additional_keywords": [
+      "28231-2F701",
+      "D4HA R-engine турбина с актуатором"
+    ],
+    "excluded_or_caution_keywords": [
+      "28231-2F000",
+      "28231-2F001",
+      "D4HB 2.2 CRDi"
+    ],
+    "suggested_title": "Турбина NOMPARTS 28231-2F700 D4HA 2.0 CRDi Hyundai Kia",
+    "title_priority_note": "No demand ranking was established; title order is based on identification clarity, not measured popularity. Keep all vehicle claims conditional on VIN / old turbo number check."
+  },
+  "assets_manifest": "assets/assets.json",
+  "sources_manifest": "sources.json",
+  "price_analysis": {
+    "included": false,
+    "status": "NOT_ANALYZED",
+    "reason": "The accepted research card states prices were not analyzed; pricing data is excluded from this dossier."
+  }
+}

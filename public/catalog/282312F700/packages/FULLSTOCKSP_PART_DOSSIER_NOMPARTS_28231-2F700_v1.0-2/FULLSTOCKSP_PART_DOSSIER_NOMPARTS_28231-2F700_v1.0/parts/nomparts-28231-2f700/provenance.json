@@ -1,0 +1,56 @@
+{
+  "schema_version": "fullstocksp-provenance/1.0",
+  "part_id": "nomparts-28231-2f700",
+  "generated_at": "2026-11-27",
+  "primary_research_input": {
+    "path": "source_materials/NOMPARTS_28231-2F700_razvedkartochka_original.md",
+    "role": "original research card; content preserved unchanged"
+  },
+  "template_input": {
+    "path": "source_materials/SHABLON_razvedkartochki_zapchasti_v2_original.md",
+    "role": "structure reference; content preserved unchanged"
+  },
+  "standards_inputs": [
+    {
+      "path": "standards/Методология оцифровки визуальных данных Easy2do.pdf",
+      "role": "visual data / deterministic traceability / self-check / traffic-light / operator protocol"
+    },
+    {
+      "path": "standards/Анализ цене Модуль 3.2 Рефакторинг аномалий).TXT",
+      "role": "price analysis standard; included unchanged as reference only; no pricing performed"
+    },
+    {
+      "path": "standards/Анализ цен Версия 3.0.TXT",
+      "role": "SINGER 3.0 reference UI / bimodal detection concept; included unchanged"
+    }
+  ],
+  "web_sources": [
+    "SRC-001",
+    "SRC-008",
+    "SRC-009",
+    "SRC-010",
+    "SRC-011"
+  ],
+  "inherited_sources": [
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-005",
+    "SRC-006",
+    "SRC-007"
+  ],
+  "transformation_rules": [
+    "Preserve original research card unchanged.",
+    "Separate technical fitment from demand ranking.",
+    "Do not convert CHRA-only fitment into complete turbocharger fitment.",
+    "Do not promote unverified adjacent numbers to direct crosses.",
+    "Do not include prices.",
+    "Mark external images URL_ONLY unless local binary bytes exist."
+  ],
+  "limitations": [
+    "Original chat image previews were not available as local source files.",
+    "Image binary downloads failed in this runtime; see DEV-001.",
+    "No new full VIN-level fitment audit was performed.",
+    "No quantitative search-demand audit was performed."
+  ]
+}

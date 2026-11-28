@@ -1,0 +1,12 @@
+project: FULLSTOCKSP
+artifact: PART-DOSSIER
+version: 1.0
+part_id: nomparts-28231-2f700
+primary_oem: 28231-2F700
+seller_sku: 282312F700N
+status: PARTIAL_VERIFIED
+created_at: 2026-11-27
+local_image_binaries: 0
+image_url_references: 4
+remote_deployment: NOT_TESTED
+pricing: EXCLUDED

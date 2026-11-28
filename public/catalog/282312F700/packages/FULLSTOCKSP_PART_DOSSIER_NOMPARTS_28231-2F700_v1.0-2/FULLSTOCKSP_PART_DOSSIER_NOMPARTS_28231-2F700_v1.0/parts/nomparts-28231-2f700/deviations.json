@@ -1,0 +1,60 @@
+{
+  "schema_version": "fullstocksp-deviations/1.0",
+  "part_id": "nomparts-28231-2f700",
+  "deviations": [
+    {
+      "id": "DEV-001",
+      "severity": "HIGH",
+      "topic": "image_binary_capture",
+      "status": "OPEN",
+      "description": "Four image URLs were found, but the runtime could not download the original image bytes. No image is marked ARCHIVED.",
+      "impact": "ZIP includes source URLs and image metadata, not physical image files.",
+      "next_action": "Download the original image files in an environment with external network access; visually verify variant; update assets.json, manifest.json and checksums."
+    },
+    {
+      "id": "DEV-002",
+      "severity": "MEDIUM",
+      "topic": "demand_ranking",
+      "status": "OPEN",
+      "description": "No quantitative Wordstat/Google metrics or counted forum corpus are present in the source research card.",
+      "impact": "No popularity ranking is claimed for the five models.",
+      "next_action": "Collect dated, region-specific demand signals in a separate research pass."
+    },
+    {
+      "id": "DEV-003",
+      "severity": "MEDIUM",
+      "topic": "sorento_year_conflict",
+      "status": "OPEN",
+      "description": "Trodo reference is recorded as approximately 2012+, while K-Spare lists Sorento R 2009–2012.",
+      "impact": "No universal Sorento year range is stated.",
+      "next_action": "Resolve by exact VIN and OEM EPC selection."
+    },
+    {
+      "id": "DEV-004",
+      "severity": "MEDIUM",
+      "topic": "actuator_connector",
+      "status": "OPEN",
+      "description": "Source card records 4-pin and 6-pin descriptions for related actuator references.",
+      "impact": "Connector type is not asserted as universal.",
+      "next_action": "Check physical connector or exact VIN/OE actuator number."
+    },
+    {
+      "id": "DEV-005",
+      "severity": "MEDIUM",
+      "topic": "garrett_trade_numbers",
+      "status": "OPEN",
+      "description": "Some Garrett trade-number variants were copied from the original card without individual revalidation in this export.",
+      "impact": "They are labelled RELATED_TRADE_NUMBER, not all as direct guaranteed substitutes.",
+      "next_action": "Verify each number against manufacturer catalogue and assembly configuration before publishing as a direct cross."
+    },
+    {
+      "id": "DEV-006",
+      "severity": "LOW",
+      "topic": "deployment_verification",
+      "status": "OPEN",
+      "description": "Package passed local structural and API smoke tests, but no authenticated remote Vercel deployment was performed.",
+      "impact": "Actual hosted deployment remains to be tested with the user's Vercel account/project.",
+      "next_action": "Deploy extracted project with Vercel CLI or import its repository, then test /api/health and /api/lookup."
+    }
+  ]
+}
