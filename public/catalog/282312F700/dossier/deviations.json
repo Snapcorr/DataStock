@@ -1,0 +1,63 @@
+{
+  "dossier_id": "ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a",
+  "deviations": [
+    {
+      "deviation_id": "DEV-001",
+      "type": "product_image_external_only",
+      "status": "documented",
+      "description": "Exact NOMPARTS product listing image was found on DVS, but direct image download was unavailable. It is linked in compendium/image-register but not embedded in PDF/assets.",
+      "impact": "Archive contains no local exact product photo.",
+      "related_asset_ids": [
+        "EXT-IMG-001"
+      ],
+      "related_source_ids": [
+        "SRC-008"
+      ]
+    },
+    {
+      "deviation_id": "DEV-002",
+      "type": "vehicle_previews_external_only",
+      "status": "documented",
+      "description": "Generation-specific vehicle preview pages were found, but image files were not locally retrieved. No generic/generated replacement was inserted.",
+      "impact": "Vehicle previews are external references only; not embedded in PDF.",
+      "related_asset_ids": [
+        "EXT-IMG-002",
+        "EXT-IMG-003",
+        "EXT-IMG-004",
+        "EXT-IMG-005",
+        "EXT-IMG-006"
+      ],
+      "related_source_ids": [
+        "SRC-021",
+        "SRC-022",
+        "SRC-023",
+        "SRC-024",
+        "SRC-025"
+      ]
+    },
+    {
+      "deviation_id": "DEV-003",
+      "type": "oem_drawing_not_available",
+      "status": "documented",
+      "description": "No complete factory exploded view and dimensional drawing for exact NOMPARTS 282312F700N was obtained.",
+      "impact": "Cooling circuit, wheel dimensions, A/R, flange dimensions and actuator calibration remain unresolved.",
+      "related_asset_ids": [],
+      "related_source_ids": [
+        "SRC-001",
+        "SRC-002",
+        "SRC-009",
+        "SRC-010",
+        "SRC-011"
+      ]
+    },
+    {
+      "deviation_id": "DEV-004",
+      "type": "standard_internal_naming_inconsistency",
+      "status": "documented",
+      "description": "EPIS v1.0 lists README.md in its canonical tree/read order while also requiring lowercase ASCII paths. This package follows explicit canonical filename README.md, matching deployed Isuzu dossier.",
+      "impact": "Known EPIS v1.0 naming conflict remains for future standard revision.",
+      "related_asset_ids": [],
+      "related_source_ids": []
+    }
+  ]
+}

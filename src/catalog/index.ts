@@ -24,7 +24,10 @@ function collectValues(value: unknown, out: string[]): void {
     return;
   }
   if (value && typeof value === "object") {
-    for (const nested of Object.values(value)) collectValues(nested, out);
+    for (const [key, nested] of Object.entries(value)) {
+      out.push(key);
+      collectValues(nested, out);
+    }
   }
 }
 

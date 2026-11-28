@@ -1,0 +1,180 @@
+{
+  "dossier_id": "8a78690d-9160-4c73-b9ef-76caf61ae77d",
+  "catalog_number_original": "1-37151-897-1",
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim": "Catalog listing identifies ISUZU Shaft; Prop for 1-37151-897-1.",
+      "field_paths": [
+        "identity.brand",
+        "identity.part_name_original",
+        "identity.part_type"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "strength": "third_party_catalog_listing",
+      "limitation": "not OEM/EPC"
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim": "1371518971, 137151-8971 and 1-37151897-1 are displayed as formatting variants in the same catalog entry.",
+      "field_paths": [
+        "numbers.format_variants"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "strength": "same_listing_same_digit_sequence"
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim": "EQ-HIT lookup requires vehicle specification data such as MD, production date, option codes and/or VIN.",
+      "field_paths": [
+        "technical.chassis_or_MD",
+        "application_status"
+      ],
+      "source_ids": [
+        "SRC-002",
+        "SRC-003"
+      ],
+      "strength": "official_catalog_workflow"
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim": "No exact subject number was found in the searchable text of the 2011 FRR catalog mirror.",
+      "field_paths": [
+        "market_presence",
+        "applications"
+      ],
+      "source_ids": [
+        "SRC-004"
+      ],
+      "search_record_ids": [
+        "Q-014"
+      ],
+      "strength": "limited_negative_search",
+      "limitation": "only this catalog copy and searchable text"
+    },
+    {
+      "claim_id": "CLM-005",
+      "claim": "N-Series service material is generic context and does not establish subject-number fitment.",
+      "field_paths": [
+        "technical.generic_context_source_ids",
+        "applications"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-006",
+        "SRC-007",
+        "SRC-008"
+      ],
+      "strength": "category_context_only"
+    },
+    {
+      "claim_id": "CLM-006",
+      "claim": "Neighboring Shaft; Prop numbers are separate catalog entries and not confirmed crosses.",
+      "field_paths": [
+        "numbers.neighboring_catalog_entries",
+        "numbers.cross_numbers"
+      ],
+      "source_ids": [
+        "SRC-016",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "strength": "catalog_entry_comparison"
+    },
+    {
+      "claim_id": "CLM-007",
+      "claim": "Russian-language terms were extracted from technical and supplier pages; component phrases are separated from the full shaft.",
+      "field_paths": [
+        "user_language.phrases",
+        "seo.base_terms"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-006",
+        "SRC-008",
+        "SRC-011",
+        "SRC-012",
+        "SRC-013",
+        "SRC-014"
+      ],
+      "strength": "source_derived_market_language"
+    },
+    {
+      "claim_id": "CLM-008",
+      "claim": "No confirmed application exists in this dossier; model frequency is therefore not rankable.",
+      "field_paths": [
+        "applications",
+        "community_frequency"
+      ],
+      "search_record_ids": [
+        "Q-006",
+        "Q-007",
+        "Q-013",
+        "Q-014",
+        "Q-019",
+        "Q-020",
+        "Q-021",
+        "Q-022"
+      ],
+      "strength": "bounded_search_result"
+    },
+    {
+      "claim_id": "CLM-009",
+      "claim": "Generated visual assets are generic and do not depict the exact OEM part.",
+      "field_paths": [
+        "assets"
+      ],
+      "generated_asset_ids": [
+        "ASSET-001",
+        "ASSET-002"
+      ],
+      "strength": "asset_provenance"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "ASSET-001",
+      "relative_path": "assets/parts/part-01-generic-propeller-shaft-reference.png",
+      "origin": "generated",
+      "generation_note": "Generic studio-style visual of a propeller shaft; not branded or represented as the exact OEM."
+    },
+    {
+      "asset_id": "ASSET-002",
+      "relative_path": "assets/technical/propeller-shaft-generic-schematic-01.png",
+      "origin": "generated",
+      "generation_note": "Generic schematic of possible propeller-shaft elements; not an OEM drawing."
+    }
+  ],
+  "derived_files": [
+    {
+      "path": "compendium.md",
+      "derived_from": [
+        "data.json",
+        "sources.json",
+        "research/search-log.csv",
+        "research/number-matrix.csv",
+        "research/application-matrix.csv",
+        "research/community-frequency.csv",
+        "research/image-register.csv"
+      ]
+    },
+    {
+      "path": "pdf/1-37151-897-1.pdf",
+      "derived_from": [
+        "compendium.md",
+        "assets/parts/part-01-generic-propeller-shaft-reference.png",
+        "assets/technical/propeller-shaft-generic-schematic-01.png"
+      ]
+    },
+    {
+      "path": "bundle.jsonl",
+      "derived_from": [
+        "data.json"
+      ]
+    }
+  ]
+}

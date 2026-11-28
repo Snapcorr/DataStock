@@ -1,0 +1,222 @@
+{
+  "dossier_id": "ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a",
+  "catalog_number_original": "28231-2F700",
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim": "DVS lists NOMPARTS product SKU 282312F700N with OEM reference 28231-2F700.",
+      "field_paths": [
+        "identity.aftermarket_manufacturer",
+        "identity.aftermarket_sku",
+        "identity.oem_reference"
+      ],
+      "source_ids": [
+        "SRC-008"
+      ],
+      "strength": "supplier_product_listing",
+      "limitation": "not OEM manufacturer proof"
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim": "PartSouq lists 28231-2F700 for Santa Fe 2.0 R Auto6 2WD Euro5 and 2F701 for 4WD.",
+      "field_paths": [
+        "applications[0]",
+        "applications[1]",
+        "numbers.cross_numbers"
+      ],
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "strength": "configuration_specific_oem_catalog_record"
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim": "Garrett maps 796017-5008S to GTB1752VKL for Santa Fe, ix35 and Tucson 2.0 CRDi; it separately maps 784114-5003S to GTB1752VLK for ix35.",
+      "field_paths": [
+        "numbers.cross_numbers",
+        "technical.turbo_model_garrett_primary",
+        "applications"
+      ],
+      "source_ids": [
+        "SRC-005"
+      ],
+      "strength": "manufacturer_application_list"
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim": "BTS T917217 is remanufactured and cross-references OE 2F700/2F701; its listed fitment covers ix35, Santa Fe DM, Tucson TL and Sportage QL.",
+      "field_paths": [
+        "numbers.cross_numbers",
+        "applications"
+      ],
+      "source_ids": [
+        "SRC-006",
+        "SRC-007"
+      ],
+      "strength": "aftermarket_reman_catalog",
+      "limitation": "not new NOMPARTS or OEM EPC"
+    },
+    {
+      "claim_id": "CLM-005",
+      "claim": "2F000/2F001 are a separate 784114 turbo family, not merely CHRA-only references.",
+      "field_paths": [
+        "numbers.neighboring_catalog_entries",
+        "technical.technical_note"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-012",
+        "SRC-013",
+        "SRC-014"
+      ],
+      "strength": "manufacturer_and_supplier_catalog_convergence"
+    },
+    {
+      "claim_id": "CLM-006",
+      "claim": "Cooling method conflicts across OEM-related plumbing, supplier technical page and aftermarket manufacturer pages.",
+      "field_paths": [
+        "technical.cooling"
+      ],
+      "source_ids": [
+        "SRC-002",
+        "SRC-009",
+        "SRC-010",
+        "SRC-011"
+      ],
+      "strength": "source_conflict",
+      "limitation": "requires physical check and factory technical documentation"
+    },
+    {
+      "claim_id": "CLM-007",
+      "claim": "Four-contact actuator and flange details are supplier technical claims.",
+      "field_paths": [
+        "technical.actuator_pin_count",
+        "technical.supplier_geometry_claims"
+      ],
+      "source_ids": [
+        "SRC-009"
+      ],
+      "strength": "supplier_technical_listing",
+      "limitation": "not OEM drawing"
+    },
+    {
+      "claim_id": "CLM-008",
+      "claim": "CarMasters, Autoprogs, Dieselirk and OEM-ZAP contain D4HA turbo/boost/actuator signals but no exact 2F700 user mention.",
+      "field_paths": [
+        "community_frequency",
+        "user_language"
+      ],
+      "source_ids": [
+        "SRC-015",
+        "SRC-016",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "strength": "community_and_service_content_review"
+    },
+    {
+      "claim_id": "CLM-009",
+      "claim": "Drom and FarPost show mixed supply listings, not sales volume.",
+      "field_paths": [
+        "market_presence"
+      ],
+      "source_ids": [
+        "SRC-019",
+        "SRC-020"
+      ],
+      "strength": "marketplace_aggregate",
+      "limitation": "offers include components and analogues"
+    },
+    {
+      "claim_id": "CLM-010",
+      "claim": "Model-generation image pages are visual references only and do not prove fitment.",
+      "field_paths": [
+        "visual_search_brief"
+      ],
+      "source_ids": [
+        "SRC-021",
+        "SRC-022",
+        "SRC-023",
+        "SRC-024",
+        "SRC-025"
+      ],
+      "strength": "visual_reference_only"
+    },
+    {
+      "claim_id": "CLM-011",
+      "claim": "Tucson TL/TLE and Sportage QL 2.0 D4HA 100 kW / 136 hp Euro 6 are listed with separate BV40 / OE 28231-2F670 / BorgWarner 54409700030 family.",
+      "field_paths": [
+        "numbers.neighboring_catalog_entries",
+        "applications[6]",
+        "applications[8]"
+      ],
+      "source_ids": [
+        "SRC-014",
+        "SRC-027",
+        "SRC-028",
+        "SRC-030"
+      ],
+      "strength": "multiple_aftermarket_catalogues",
+      "limitation": "not OEM EPC; VIN-specific confirmation still required"
+    },
+    {
+      "claim_id": "CLM-012",
+      "claim": "28235-2F700 is an actuator reference in the BV40 / 2F670 branch, not the turbocharger 28231-2F700.",
+      "field_paths": [
+        "numbers.neighboring_catalog_entries",
+        "technical.related_parts",
+        "technical.actuator_mapping_conflicts"
+      ],
+      "source_ids": [
+        "SRC-014",
+        "SRC-027"
+      ],
+      "strength": "supplier_actuator_catalogue_convergence"
+    },
+    {
+      "claim_id": "CLM-013",
+      "claim": "BTS T917217 application table includes both 136 hp and 185 hp Tucson/Sportage entries while separate catalogues map the 136 hp Euro 6 variants to BV40/2F670; this is a catalog conflict requiring VIN/tag resolution.",
+      "field_paths": [
+        "applications",
+        "application_status",
+        "seo.model_specific_terms"
+      ],
+      "source_ids": [
+        "SRC-007",
+        "SRC-027",
+        "SRC-028",
+        "SRC-029",
+        "SRC-030"
+      ],
+      "strength": "cross_catalog_conflict"
+    }
+  ],
+  "internal_reference": {
+    "prior_working_card": "NOMPARTS 28231-2F700 prior research card in project Library (RTF and Markdown variants)",
+    "use": "Historical baseline only; not treated as external factual authority where new OEM/manufacturer sources conflict."
+  },
+  "assets": [],
+  "derived_files": [
+    {
+      "path": "compendium.md",
+      "derivation": "Human-readable dossier from source claims, limitations and nine-block card logic."
+    },
+    {
+      "path": "pdf/28231-2f700.pdf",
+      "derivation": "Rendered from compendium.md; full text and tables retained."
+    },
+    {
+      "path": "data.json",
+      "derivation": "Structured projection of source claims and status."
+    },
+    {
+      "path": "bundle.jsonl",
+      "derivation": "JSONL projection of data.json; semantically checked."
+    },
+    {
+      "path": "research/",
+      "derivation": "Search log and number/application/community/image matrices."
+    }
+  ]
+}

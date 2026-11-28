@@ -1,0 +1,421 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "title": "Hyundai Santa Fe 2012–2015 genuine parts catalogue — turbocharger numbers by configuration",
+      "publisher": "PartSouq",
+      "source_type": "oem_epc_catalog_mirror",
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=HYUNDAI202404&gid=25&q=&ssd=%24%2AKwHV6NXEsdSClJ-mmsHdkpbFraWvqralro-CjsvEhMLdxKm66_7opq_T0NXS0decnI6UxNvCt8ScneHw6dS8sYSPqKSr7-mNmbm-oNHe09LA79yUkqG1qa2vrOn-0riWkpansai5_-Lo1dyygYmSgMP41QAAAABtfcuS%24&vid=496755400",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "2F700 for 2WD Auto6 Euro5",
+        "2F701 for 4WD Auto6 Euro5",
+        "2F750 is separate 2.2 R"
+      ],
+      "status": "available",
+      "limitations": "PartSouq is a genuine-parts catalogue mirror, not live Hyundai Mobis EPC; records are configuration-specific."
+    },
+    {
+      "source_id": "SRC-002",
+      "title": "Hyundai Santa Fe 07.02.2013 — EXHAUST MANIFOLD; 1",
+      "publisher": "PartSouq",
+      "source_type": "oem_epc_vehicle_record",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Hyundai&cid=998532117&q=KMHSW81UBDU125141&ssd=%24%2AKwHnyuvyobGhhLS4oIe-wsWIqp2zo4Lhsvj63q72sPDv9pafrq68pvbp8Jv2rq_Z7PehguGxoayTqq7xvO_24ern7OaQvbO8qKqFt72C4bL4-t6u9rDw7_aYlcPPzpGZ4uD3-PG0rri8nY2GnJGVmuO8sKrl4PH-97nx667G04Lh4ZeW4ZXzoKDt9-7xlPf48aeuuLyemZuBguzihM7Gy-Tm5uPh5fGs8t3eoYPnsJ2Vn7nUyvH0qoyNleLr4738waWnp5KDkZuYz87bnJCWnIGHh4PFzNmri6Oho5SYnMTRye3lhpCRgeLjubOq5Kq6v7KBob3asN62taf95_ub_sfG0ZiEl5_k5vzjtK-s7eGS4-QAAAAAzPNTnw%3D%3D%24&uid=695907841&vid=1992256986",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Exact 2013 Santa Fe 2WD record lists 282312F700",
+        "EPC diagram lists oil feed pipe and water inlet hose"
+      ],
+      "status": "available",
+      "limitations": "Vehicle-specific record; not every market or drivetrain."
+    },
+    {
+      "source_id": "SRC-003",
+      "title": "Kia Sportage 2014 — 282312F701 turbocharger, 2WD record",
+      "publisher": "PartSouq",
+      "source_type": "oem_epc_vehicle_record",
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=Kia&gid=58&q=KNAPE813BEK651392&ssd=%24%2AKwGfop-O-57I3tXs0IuX2NyP5-_l4Pz45cXOxIGOzoiXjuDgtcjWn5ibno-AicTWwMT-4Pyfn-nonLLYyo_fiZCP6omF1ozEl47g5Oz87pHFyaTo552fnJ-Sm9aHmPLs5dPU_4bjoq2v9N-K1PLz65_MyNfT89vZ2ez97LyzpeHp4u7o4v_6oKiv4-vV9d3f3em_tKf96ZObnu7u4sLP156VmQAAAAC9bLED%24&vid=896647580",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Specific 2014 Sportage record lists 282312F701",
+        "Lists related actuator rod 282132F700"
+      ],
+      "status": "available",
+      "limitations": "Does not establish all Sportage III configurations."
+    },
+    {
+      "source_id": "SRC-004",
+      "title": "Kia Sportage 2014 — 282312F701 turbocharger, 4WD record",
+      "publisher": "PartSouq",
+      "source_type": "oem_epc_vehicle_record",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Kia&cid=1576672933&q=KNAPE813DEK596378&ssd=%24%2AKwELJgceTV1NaFhUTGtSLilkRnFfT24NXhQWMkIaXBwDGnpzQkJQShoFHHcaQkM1ABtNbg1dTUB_RkIdUAMaDQYLAAp_UVxQREZpW1FuDV4UFjJCGlwcAxp0eS8jImp0DgobFB1YQlRQcnF-DAkKCw1UTF4bWkw0GxQdSBsCHXYuLyJ8AA4NfX10CFlYQQ4AHUNHZ38IUwkTeHlqf0t6bhweMS15DgcMCEZgTRMaMm99d3d6dHp0JCs8bWtrbHB2eEM_HgFPeHRweGh6BVFdNnxzCgcPCwgFHgcfXm1NUm8Kf14BGl0LF3QRcnxwcDA9PggMEAwBFQ0FVSxDCwAAAAARGlPk%24&uid=273342888&vid=998799528",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Specific 2014 Sportage 4WD record lists 282312F701",
+        "Lists actuator rod 282132F700"
+      ],
+      "status": "available",
+      "limitations": "Vehicle-specific record; not universal."
+    },
+    {
+      "source_id": "SRC-005",
+      "title": "Garrett Motion passenger vehicle applications list",
+      "publisher": "Garrett Motion",
+      "source_type": "manufacturer_application_list",
+      "url": "https://mkto.garrettmotion.com/PV-NA-applications.html",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "796017-5008S = GTB1752VKL for Santa Fe/ix35/Tucson 2.0 CRDi new",
+        "784114-5003S = GTB1752VLK for ix35 2.0 CRDi new",
+        "796017-9008S = GTB1752VKL Sportage Original Reman"
+      ],
+      "status": "available",
+      "limitations": "Manufacturer list is not VIN-specific Hyundai EPC."
+    },
+    {
+      "source_id": "SRC-006",
+      "title": "BTS Turbo T917217 — OE references and used-in applications",
+      "publisher": "K MOTORSHOP",
+      "source_type": "aftermarket_reman_catalog",
+      "url": "https://www.kmotorshop.com/en/article-detail/view/395888/turbocharger-t917217-bts-turbo-282312f700-28231-2f700-282312f701",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "T917217 marked remanufactured",
+        "OE refs 2F700/2F701",
+        "Lists ix35, Santa Fe DM/DMA 150 hp to 2015/04, Tucson TL/TLE, Sportage QL/QLE"
+      ],
+      "status": "available",
+      "limitations": "Reman cross; not new NOMPARTS; no Sorento XM in list."
+    },
+    {
+      "source_id": "SRC-007",
+      "title": "BTS Turbo T917217 — detailed vehicle compatibility table",
+      "publisher": "AUTODOC",
+      "source_type": "aftermarket_catalog_summary",
+      "url": "https://www.autodoc.parts/bts-turbo/12191297",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "BTS T917217 is marked remanufactured and cross-references OE 28231-2F700/2F701",
+        "The vehicle table includes both 136 hp and 185 hp Tucson TL/Sportage QL entries",
+        "The 136 hp Euro 6 Tucson/Sportage entries conflict with separate BV40 28231-2F670 catalog records"
+      ],
+      "status": "available",
+      "limitations": "TecDoc-style aftermarket fitment table; broad application data does not replace VIN/EPC. Its 136 hp entries conflict with separate 2F670/BV40 references."
+    },
+    {
+      "source_id": "SRC-008",
+      "title": "NOMPARTS 28231-2F700 turbocharger product listing",
+      "publisher": "DVS / Global Auto",
+      "source_type": "supplier_product_listing",
+      "url": "https://www.dvsavto.ru/catalog/turbiny_/turbiny_i_kartridzhi_nomparts/turbokompressory_nomparts/turbina_28231_2f700_sorento_santa_fe_tucson_ix35_sportage_d4ha_c_aktuatorom_nomparts_yu_koreya/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "NOMPARTS SKU 282312F700N",
+        "Supplier title claims Sorento/Santa Fe/Tucson/ix35/Sportage D4HA with actuator",
+        "External product image available"
+      ],
+      "status": "available",
+      "limitations": "Broad seller claim, not OEM fitment; country of origin seller-provided; price/stock ignored."
+    },
+    {
+      "source_id": "SRC-009",
+      "title": "Turbo D4HA R2.0L 28231-2F700 — technical description",
+      "publisher": "Diesel-OK",
+      "source_type": "supplier_technical_listing",
+      "url": "https://diesel-ok.ru/turbina-d4ha-r2.0l-28231-2f700-santa-fe",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "VGT; oil and water cooling; 3+3 exhaust flange; 4-contact electromechanical actuator per supplier",
+        "Analog list includes 2F700/2F701/796017 refs"
+      ],
+      "status": "available",
+      "limitations": "Supplier data, not factory drawing; physical check required."
+    },
+    {
+      "source_id": "SRC-010",
+      "title": "28231-2F700 turbocharger for D4HA R2.0 — RIVTRON",
+      "publisher": "RIVTRON",
+      "source_type": "aftermarket_manufacturer_catalog",
+      "url": "https://www.rivtron.com/products/28231-2f700-turbocharger-d4ha-r2-0-hyundai-santa-fe-iii-dm/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Lists GTB1752VLK, GT17, GTB1752V; OE 2F700/2F701; aftermarket 796017 family",
+        "States oil-cooled and broad five-model applications"
+      ],
+      "status": "available",
+      "limitations": "Aftermarket page; GTB1752VLK conflicts with Garrett 796017 GTB1752VKL; oil-only conflicts with other sources."
+    },
+    {
+      "source_id": "SRC-011",
+      "title": "28231-2F701 turbocharger for D4HA R-engine 2.0 — RIVTRON",
+      "publisher": "RIVTRON",
+      "source_type": "aftermarket_manufacturer_catalog",
+      "url": "https://www.rivtron.com/products/28231-2f701-turbocharger-d4ha-r-engine-2-0-hyundai-ix35/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Lists 2F701 and 2F700; GTB1752VLK/VKL; water and oil cooling; broad applications"
+      ],
+      "status": "available",
+      "limitations": "Broad aftermarket claim; no VIN-specific OEM record."
+    },
+    {
+      "source_id": "SRC-012",
+      "title": "28231-2F001 turbocharger for D4HA R-engine",
+      "publisher": "RIVTRON",
+      "source_type": "aftermarket_manufacturer_catalog",
+      "url": "https://www.rivtron.com/products/28231-2f001-turbocharger-d4ha-r-engine/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "2F000/2F001 linked to Garrett 784114 and GTB1752VK/GTB1751VK"
+      ],
+      "status": "available",
+      "limitations": "Separate 784114 family; not direct cross to 2F700."
+    },
+    {
+      "source_id": "SRC-013",
+      "title": "Electronic actuator for Hyundai ix35 D4HA 2.0L 2009–2015",
+      "publisher": "Turbo Pros",
+      "source_type": "aftermarket_actuator_catalog",
+      "url": "https://turbopros.com.au/products/turbo-charger-electronic-actuator-for-hyundai-ix35-d4ha-2-0l-2009-2015",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Actuator refs 28235-2F250C/2F250/2F200 associated with 2F000/2F001 and 784114"
+      ],
+      "status": "available",
+      "limitations": "Aftermarket actuator listing; not universal for 2F700."
+    },
+    {
+      "source_id": "SRC-014",
+      "title": "Electronic Actuator List",
+      "publisher": "HL Turbocharger",
+      "source_type": "supplier_technical_catalog_pdf",
+      "url": "https://www.hlturbocharger.com/Uploads/file/20240401/1711938475881679.pdf",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Lists 784114-2/3, 28231-2F000 and 28235-2F200/2F250C actuator group for ix35/Tucson 2.0 CRDi",
+        "Separately lists BV40, 59001107607, actuator 28235-2F700 and turbo reference 28231-2F670 for Tucson/Sportage 2.0 CRDi"
+      ],
+      "status": "available",
+      "limitations": "Supplier actuator list; the similar suffix 2F700 belongs to actuator 28235-2F700 in the BV40 row, not to turbo 28231-2F700."
+    },
+    {
+      "source_id": "SRC-015",
+      "title": "KIA Sportage D4HA 2.0 CRDI 2011 — Работа Турбины",
+      "publisher": "CarMasters forum",
+      "source_type": "owner_technician_forum_thread",
+      "url": "https://carmasters.org/topic/42574-kia-sportage-d4ha-20-crdi-2011-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D1%8B/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "P0299, недостаток зарядки, электроактуатор and actuator behaviour"
+      ],
+      "status": "available",
+      "limitations": "No exact 2F700 number; older Sportage may use 784114 family."
+    },
+    {
+      "source_id": "SRC-016",
+      "title": "Hyundai & Kia GDS VCI — post #2147, Kia Sorento XM II",
+      "publisher": "Autoprogs forum",
+      "source_type": "owner_forum_thread",
+      "url": "https://autoprogs.ru/diagnostika-kia-hyundai-remont-elektroniki-266/hyundai-kia-gds-vci-1438/index215.html",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Owner reports Sorento XM II D4HA turbo failure, two replacements, persistent P0299; hypothesizes actuator learning"
+      ],
+      "status": "available",
+      "limitations": "Owner report and hypothesis; no turbo OE number."
+    },
+    {
+      "source_id": "SRC-017",
+      "title": "Sorento XM FL 2012 2.0 D4HA 184 hp — high city fuel consumption",
+      "publisher": "Dieselirk forum",
+      "source_type": "owner_forum_thread",
+      "url": "https://forum.dieselirk.ru/index.php?topic=21182.30",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "75 replies and about 7.7k views in indexed snapshots; boost/airflow/DPF discussion"
+      ],
+      "status": "available",
+      "limitations": "Adjacent system discussion, not exact turbo replacement or part-number demand."
+    },
+    {
+      "source_id": "SRC-018",
+      "title": "D4HA engine Hyundai Tucson — turbocharger replacement",
+      "publisher": "OEM-ZAP YouTube",
+      "source_type": "professional_service_video",
+      "url": "https://www.youtube.com/watch?v=QsdzebR6XfA",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Published 2021-06-17; 15,656 views/235 likes in indexed snapshot",
+        "2012 Tucson D4HA; actuator failure and oil feed pipe note"
+      ],
+      "status": "available",
+      "limitations": "No exact OEM number; earlier generation may use 784114 family."
+    },
+    {
+      "source_id": "SRC-019",
+      "title": "Turbo 282312F700 — Drom OEM search page",
+      "publisher": "Drom",
+      "source_type": "marketplace_aggregate",
+      "url": "https://baza.drom.ru/oem/282312F700/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "63 offers, 37 with photos; mixed complete turbos, cartridges, actuators and analogues"
+      ],
+      "status": "available",
+      "limitations": "Supply-side count only; not sales or exact NOMPARTS units; prices ignored."
+    },
+    {
+      "source_id": "SRC-020",
+      "title": "Turbo 282312F700 — FarPost OEM search page",
+      "publisher": "FarPost",
+      "source_type": "marketplace_aggregate",
+      "url": "https://www.farpost.ru/oem/282312F700/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "62 mixed offers"
+      ],
+      "status": "available",
+      "limitations": "Supply-side count only; prices ignored."
+    },
+    {
+      "source_id": "SRC-021",
+      "title": "2013 Hyundai Santa Fe — exterior reference image",
+      "publisher": "CarsInvasion",
+      "source_type": "vehicle_image_reference",
+      "url": "https://www.carsinvasion.com/hyundai/2013-santa-fe/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Santa Fe DM generation visual"
+      ],
+      "status": "available",
+      "limitations": "Visual only; not fitment evidence."
+    },
+    {
+      "source_id": "SRC-022",
+      "title": "2013 Hyundai ix35 — exterior reference image",
+      "publisher": "La Revue Automobile",
+      "source_type": "vehicle_image_reference",
+      "url": "https://www.larevueautomobile.com/fiche-technique-auto/Caracteristique-Hyundai_ix35_11218.2013",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "ix35 LM generation visual"
+      ],
+      "status": "available",
+      "limitations": "Visual only; not fitment evidence."
+    },
+    {
+      "source_id": "SRC-023",
+      "title": "2016 Hyundai Tucson — exterior reference image",
+      "publisher": "AutomobilesReview",
+      "source_type": "vehicle_image_reference",
+      "url": "https://www.automobilesreview.com/auto-news/hyundai-exclusively-reveals-tucson/101441/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Tucson TL generation visual"
+      ],
+      "status": "available",
+      "limitations": "Visual only; not fitment evidence."
+    },
+    {
+      "source_id": "SRC-024",
+      "title": "2013 Kia Sportage — exterior reference image",
+      "publisher": "Jejak Jalan Raya",
+      "source_type": "vehicle_image_reference",
+      "url": "https://jejakjalanraya.blogspot.com/2013/06/kia-sportage-2013-berkonsep-crossover.html",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Sportage SL generation visual"
+      ],
+      "status": "available",
+      "limitations": "Visual only; not fitment evidence."
+    },
+    {
+      "source_id": "SRC-025",
+      "title": "2013 Kia Sorento — exterior reference image",
+      "publisher": "Carsales",
+      "source_type": "vehicle_image_reference",
+      "url": "https://www.carsales.com.au/editorial/details/kia-lifts-lid-on-all-new-sorento-30856/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Sorento XM generation visual"
+      ],
+      "status": "available",
+      "limitations": "Visual only; not fitment evidence."
+    },
+    {
+      "source_id": "SRC-026",
+      "title": "28235-2F250C Actuator Fits KIA & Hyundai Turbo Models",
+      "publisher": "RIVTRON",
+      "source_type": "aftermarket_actuator_catalog",
+      "url": "https://www.rivtron.com/products/28235-2f250c-actuator-compatibility/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Lists actuator 28235-2F250C/2F250/2F200 and turbo OEM 28231-2F000/2F001/2F700/2F701",
+        "Supplier claims broad 2.0/2.2 CRDI R-engine applications"
+      ],
+      "status": "available",
+      "limitations": "Broad aftermarket actuator cross; conflicts with other actuator-family catalogues and does not establish VIN-specific OEM fitment.",
+      "independence_group": "aftermarket_actuator_cluster"
+    },
+    {
+      "source_id": "SRC-027",
+      "title": "BV40 electric actuator / 28231-2F670 application",
+      "publisher": "Levego Autoparts",
+      "source_type": "aftermarket_actuator_catalog",
+      "url": "https://www.levegoautoparts.com/products/new-bv40-turbo-electric-actuator-for-hyundai-tucson-20-54409700030-28231-2f670",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Associates BV40, 54409700030/54409880030 and OE 28231-2F670",
+        "Lists Hyundai Tucson and Kia Sportage 2.0 CRDi 100 kW / 136 hp D4HA Euro 6"
+      ],
+      "status": "available",
+      "limitations": "Aftermarket supplier listing; not OEM EPC, but provides a distinct turbo/actuator branch for the 136 hp Euro 6 variants.",
+      "independence_group": "bv40_aftermarket_cluster"
+    },
+    {
+      "source_id": "SRC-028",
+      "title": "BV40 CHRA for Hyundai Tucson / Kia Sportage IV 2.0 CRDi D4HA 100 kW",
+      "publisher": "MaXpeedingRods",
+      "source_type": "aftermarket_chra_catalog",
+      "url": "https://www.maxpeedingrods.nl/en/products/billet-turbo-cartridge-chra-bv40-compatible-with-hyundai-tucson-kia-sportage-iv-2-0-crdi-d4ha-2015",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Lists BV40 and OE 28231-2F670 / BorgWarner 54409700030",
+        "Lists Tucson TL/TLE D4HA 100 kW 2015–2021 and Sportage QL/QLE D4HA 100 kW 2015–2022"
+      ],
+      "status": "available",
+      "limitations": "This is a CHRA listing, not a complete turbo; fitment remains VIN-specific.",
+      "independence_group": "bv40_aftermarket_cluster"
+    },
+    {
+      "source_id": "SRC-029",
+      "title": "BTS T917217 for Hyundai Tucson TL/TLE 2.0 CRDi AWD 185 hp",
+      "publisher": "AUTODOC",
+      "source_type": "aftermarket_reman_vehicle_listing",
+      "url": "https://www.autodoc.co.uk/car-parts/turbocharger-10972/hyundai/tucson/tucson-2015/115220-2-0-crdi-all-wheel-drive",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "T917217 product is listed for Tucson TL/TLE 2.0 CRDi AWD 185 hp D4HA 2015–2020",
+        "Product specifications list OE 28231-2F700/2F701 and remanufactured condition"
+      ],
+      "status": "available",
+      "limitations": "Aftermarket reman listing; not OEM EPC proof for every 185 hp VIN.",
+      "independence_group": "aftermarket_tecdoc_cluster"
+    },
+    {
+      "source_id": "SRC-030",
+      "title": "Hyundai 2.0 BV40-0030 — 28231-2F670",
+      "publisher": "Turbocentre Ireland",
+      "source_type": "aftermarket_reman_catalog",
+      "url": "https://www.turbocentre.ie/product/hyundai-2-0-bv40-0030/",
+      "accessed_at": "2026-11-28T03:02:45Z",
+      "supports": [
+        "Lists OEM 28231-2F670 and BorgWarner 54409700030/54409880030",
+        "Lists Tucson and Sportage 2.0 D4HA Euro 6, 134/136 hp, production 2015 onward"
+      ],
+      "status": "available",
+      "limitations": "Remanufacturer catalogue, not OEM EPC; supports separation of the 136 hp BV40 branch.",
+      "independence_group": "bv40_aftermarket_cluster"
+    }
+  ]
+}

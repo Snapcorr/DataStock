@@ -1,0 +1,213 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fullstocksp.local/schema/part-dossier-1.0-turbo.json",
+  "title": "FULLSTOCKSP PART-DOSSIER data schema — turbocharger",
+  "type": "object",
+  "required": [
+    "dossier_id",
+    "build_id",
+    "catalog_number_original",
+    "catalog_number_slug",
+    "catalog_number_normalized",
+    "dossier_version",
+    "generated_at",
+    "schema_version",
+    "identity",
+    "numbers",
+    "technical",
+    "applications",
+    "application_status",
+    "community_frequency",
+    "user_language",
+    "seo",
+    "assets",
+    "source_ids",
+    "status"
+  ],
+  "properties": {
+    "dossier_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "build_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "catalog_number_original": {
+      "const": "28231-2F700"
+    },
+    "catalog_number_slug": {
+      "const": "28231-2f700"
+    },
+    "catalog_number_normalized": {
+      "const": "282312F700"
+    },
+    "dossier_version": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "brand",
+        "part_name_original",
+        "part_name_ru",
+        "part_type",
+        "identity_status"
+      ],
+      "properties": {
+        "brand": {
+          "type": "string"
+        },
+        "part_name_original": {
+          "type": "string"
+        },
+        "part_name_ru": {
+          "type": "string"
+        },
+        "part_type": {
+          "type": "string"
+        },
+        "identity_status": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "numbers": {
+      "type": "object",
+      "required": [
+        "original_number",
+        "format_variants",
+        "cross_numbers",
+        "supersessions",
+        "neighboring_catalog_entries"
+      ],
+      "properties": {
+        "original_number": {
+          "type": "string"
+        },
+        "format_variants": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "cross_numbers": {
+          "type": "array"
+        },
+        "supersessions": {
+          "type": "array"
+        },
+        "neighboring_catalog_entries": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "technical": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "application_status": {
+      "type": "string"
+    },
+    "market_presence": {
+      "type": "object"
+    },
+    "community_frequency": {
+      "type": "object",
+      "required": [
+        "status",
+        "model_ranking",
+        "reason"
+      ],
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "model_ranking": {
+          "type": "array"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "user_language": {
+      "type": "object"
+    },
+    "seo": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "asset_id",
+          "relative_path",
+          "asset_type",
+          "caption",
+          "source_id"
+        ]
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "object",
+      "required": [
+        "research_status",
+        "operator_approval",
+        "package_status"
+      ],
+      "properties": {
+        "research_status": {
+          "enum": [
+            "complete",
+            "complete_with_gaps",
+            "incomplete",
+            "blocked"
+          ]
+        },
+        "operator_approval": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "package_status": {
+          "enum": [
+            "validated",
+            "validated_with_warnings",
+            "failed",
+            "draft"
+          ]
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

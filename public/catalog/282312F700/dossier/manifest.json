@@ -1,0 +1,176 @@
+{
+  "manifest_version": "1.0",
+  "dossier": {
+    "dossier_id": "ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a",
+    "build_id": "92f5b825-591b-47cc-943a-9ec1853a3597",
+    "catalog_number_original": "28231-2F700",
+    "catalog_number_slug": "28231-2f700",
+    "catalog_number_normalized": "282312F700",
+    "aftermarket_sku": "282312F700N",
+    "dossier_version": "1.0",
+    "generated_at": "2026-11-28T03:02:45Z",
+    "research_status": "complete_with_gaps",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  },
+  "hashing": {
+    "algorithm": "SHA-256",
+    "checksum_file": "checksums/sha256sums.txt",
+    "zip_hash_location": "external_delivery_receipt"
+  },
+  "content_fingerprint": "797ac1f59d6caf68ae87905c52e5afa7d2d06711952d0f945054a3811ee86cb3",
+  "directory_entries": [
+    "assets/",
+    "assets/parts/",
+    "assets/vehicles/",
+    "assets/technical/",
+    "pdf/",
+    "research/",
+    "checksums/"
+  ],
+  "file_count": 20,
+  "files": [
+    {
+      "path": "README.md",
+      "role": "package_readme",
+      "required": true,
+      "size_bytes": 4123,
+      "sha256": "f2dd95d6be16259cde01e051d54a19276c6a109654d7c0384eee26441e4fb943"
+    },
+    {
+      "path": "bundle.jsonl",
+      "role": "bundle_jsonl",
+      "required": true,
+      "size_bytes": 20430,
+      "sha256": "9c4c442603031ec6fde5e01216993445f111d69ecde47f72cbf843d19a62d4fa"
+    },
+    {
+      "path": "checksums/sha256sums.txt",
+      "role": "checksums",
+      "required": true,
+      "size_bytes": null,
+      "sha256": null,
+      "integrity_note": "excluded from its own checksum list"
+    },
+    {
+      "path": "checksums/validation-report.json",
+      "role": "validation_report",
+      "required": true,
+      "size_bytes": 3605,
+      "sha256": "93ded741fa7222f6d8d8804a6a531d3ccda9a68650f4aeeffc90e0e493e2c908"
+    },
+    {
+      "path": "compendium.md",
+      "role": "human_readable_dossier",
+      "required": true,
+      "size_bytes": 46480,
+      "sha256": "7addf681bfa4d94226aa703d0577aa7548856dc7c1e6b054b90cbcca58fb6dda"
+    },
+    {
+      "path": "crosscheck.md",
+      "role": "crosscheck",
+      "required": true,
+      "size_bytes": 5041,
+      "sha256": "c1f42ae9b2e114e4df300011bad645623e598b7429270fc8488fc78a103dafe8"
+    },
+    {
+      "path": "data.json",
+      "role": "machine_readable_data",
+      "required": true,
+      "size_bytes": 26195,
+      "sha256": "cb5d797d6799dd87aa012ca5bdc5b963370d8567fc8b74fef30a54036be65fb3"
+    },
+    {
+      "path": "deviations.json",
+      "role": "deviations",
+      "required": true,
+      "size_bytes": 2277,
+      "sha256": "fc58c7a14d912395d7e72cbdee053de3111749a86a8fdcd58e8c9ad1098d3d38"
+    },
+    {
+      "path": "manifest.json",
+      "role": "manifest",
+      "required": true,
+      "size_bytes": null,
+      "sha256": null,
+      "integrity_note": "self-reference; hash listed in sha256sums"
+    },
+    {
+      "path": "meta.yaml",
+      "role": "metadata",
+      "required": true,
+      "size_bytes": 1117,
+      "sha256": "f81ac3620ad2e0b9bed515fac25de8418dd52540bc58c24fd3c4654f90c60fe8"
+    },
+    {
+      "path": "pdf/28231-2f700.pdf",
+      "role": "human_readable_pdf",
+      "required": true,
+      "size_bytes": 121308,
+      "sha256": "5f93a54862d187ee703cbb7b0c7a3550529376a34d84f2f773cbce8f895d226e"
+    },
+    {
+      "path": "prompt.txt",
+      "role": "assistant_handoff",
+      "required": true,
+      "size_bytes": 2917,
+      "sha256": "d0c52998d59788bc4c9e0fc3bafbc754b332c458cc845454680b20b3466b67b6"
+    },
+    {
+      "path": "provenance.json",
+      "role": "provenance",
+      "required": true,
+      "size_bytes": 6773,
+      "sha256": "85c2aa1031a09b1ff852c05d0925474fccfaa5848d6a94a209c862d470164d70"
+    },
+    {
+      "path": "research/application-matrix.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 2525,
+      "sha256": "fd17f5f9d7927b6bc3e38e415c2f09dfc0e1abd5aac475395196453d7b72f87b"
+    },
+    {
+      "path": "research/community-frequency.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 1022,
+      "sha256": "490dcb4bd8d6b829c86ad5ddd821c0ce1fe9d665cecb2c1d62cadb4a88da68be"
+    },
+    {
+      "path": "research/image-register.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 1454,
+      "sha256": "6f261e895f7292a0821083fb0bf53d6cb2489668bd5e24beeb51c8a628568bc6"
+    },
+    {
+      "path": "research/number-matrix.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 4173,
+      "sha256": "a38593010bf8bcac846b559210d8b9dbf43d81b244c4f12bc321db748c2604db"
+    },
+    {
+      "path": "research/search-log.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 6870,
+      "sha256": "768b5fe773702df0c3b730fdf8e3a3c670237f28048bc76435e99b99487fef22"
+    },
+    {
+      "path": "schema.json",
+      "role": "json_schema",
+      "required": true,
+      "size_bytes": 4377,
+      "sha256": "5f83a747a4e7253b4306f752cd283915eec9107b64edadecf3b2af9a0fc9e696"
+    },
+    {
+      "path": "sources.json",
+      "role": "source_registry",
+      "required": true,
+      "size_bytes": 20129,
+      "sha256": "2f9e25bc9e81cf24d867ed2a99c8e23969076fc167e883c1266d160d13112ee3"
+    }
+  ]
+}

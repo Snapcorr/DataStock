@@ -1,0 +1,110 @@
+{
+  "dossier_id": "ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a",
+  "build_id": "92f5b825-591b-47cc-943a-9ec1853a3597",
+  "generated_at": "2026-11-28T03:02:45Z",
+  "research_status": "complete_with_gaps",
+  "operator_approval": "pending",
+  "package_status": "draft",
+  "checks": [
+    {
+      "check": "json_parse",
+      "status": "PASS",
+      "detail": "All JSON artefacts parse."
+    },
+    {
+      "check": "json_schema_validation",
+      "status": "PASS",
+      "detail": "data.json validates against adapted EPIS v1.0 schema."
+    },
+    {
+      "check": "jsonl_syntax_and_semantics",
+      "status": "PASS",
+      "detail": "9 JSONL records parse and payloads match data.json projections."
+    },
+    {
+      "check": "yaml_parse",
+      "status": "PASS",
+      "detail": "meta.yaml parses."
+    },
+    {
+      "check": "csv_parse",
+      "status": "PASS",
+      "detail": "All five research CSV files parse."
+    },
+    {
+      "check": "source_registry_integrity",
+      "status": "PASS",
+      "detail": "30 sources registered; all data/provenance source IDs resolve."
+    },
+    {
+      "check": "pdf_readability",
+      "status": "PASS",
+      "detail": "10 pages; searchable text verified; Cyrillic text in code spans rendered with Unicode font."
+    },
+    {
+      "check": "local_assets",
+      "status": "WARN",
+      "detail": "No local product/vehicle images or technical drawing; external references recorded; no synthetic substitutes inserted."
+    },
+    {
+      "check": "application_scope",
+      "status": "WARN",
+      "detail": "Exact 2F700 OEM configuration confirmed for Santa Fe DM 2WD. Conditional and separate-family applications are clearly distinguished."
+    },
+    {
+      "check": "technical_conflicts",
+      "status": "WARN",
+      "detail": "Cooling and actuator mapping remain conflicted; supplier claims are not promoted to OEM facts."
+    },
+    {
+      "check": "bv40_2f670_branch",
+      "status": "PASS",
+      "detail": "Tucson/Sportage 136 hp Euro6 BV40 / 28231-2F670 branch is separated from 28231-2F700; actuator 28235-2F700 classified as component."
+    },
+    {
+      "check": "bts_t917217_power_fitment_conflict",
+      "status": "WARN",
+      "detail": "BTS reman catalogue includes 136 hp entries also mapped to BV40/2F670 elsewhere; VIN and turbo ID required."
+    },
+    {
+      "check": "readme_case_rule",
+      "status": "WARN",
+      "detail": "README.md follows explicit EPIS v1.0 canonical filename; EPIS also contains lowercase-only path rule."
+    },
+    {
+      "check": "ascii_safe_paths",
+      "status": "PASS",
+      "detail": "All paths ASCII; no absolute paths, traversal segments or backslashes."
+    },
+    {
+      "check": "manifest_coverage",
+      "status": "PASS",
+      "detail": "20 files exactly covered by manifest."
+    },
+    {
+      "check": "manifest_hashes",
+      "status": "PASS",
+      "detail": "All manifest sizes and SHA-256 hashes verified."
+    },
+    {
+      "check": "sha256sums",
+      "status": "PASS",
+      "detail": "Every checksum entry verified; checksum file excluded from itself."
+    },
+    {
+      "check": "zip_crc_test",
+      "status": "PASS",
+      "detail": "Temporary ZIP CRC test returned no damaged entries."
+    },
+    {
+      "check": "controlled_extraction",
+      "status": "PASS",
+      "detail": "20 files extracted to canonical path and matched staging bytes byte-for-byte."
+    },
+    {
+      "check": "pdf_cyrillic_code_spans",
+      "status": "PASS",
+      "detail": "Russian text inside inline-code title examples is rendered with a Unicode-capable DejaVu Sans Mono font."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+﻿make;model;generation;engine_code;displacement;power;years;drive;transmission;market;MD_or_VIN_restriction;part_number;source_ids;fitment_status
+Hyundai;Santa Fe III;DM/DMA;D4HA;1995 cc;110 kW / 150 hp;2012/09–2015/04 cited config;2WD;Auto 6;DOM Euro 5;PartSouq exact vehicle record;28231-2F700;"SRC-001;SRC-002;SRC-006";CONFIRMED_FOR_EXACT_CONFIGURATION
+Hyundai;Santa Fe III;DM/DMA;D4HA;1995 cc;110 kW / 150 hp;2012/09–2015/04 cited config;4WD;Auto 6;DOM Euro 5;Separate PartSouq record;28231-2F701;"SRC-001;SRC-006";RELATED_OE_VARIANT_NOT_SUBJECT_NUMBER
+Hyundai;Santa Fe III;DM/DMA;D4HA;1995 cc;136 kW / 185 hp;2015–2018;2WD/4WD;varies;Euro 6 variants;"BTS reman table only; exact EPC needed";BTS T917217 / OE 2F700-2F701 claim;"SRC-006;SRC-007";CONDITIONAL_AFTER_EPC_CHECK
+Hyundai;ix35;LM/EL/ELH;D4HA;1995 cc;135 kW / 184 hp;2010–2015;2WD/4WD;varies;varies;"Garrett 796017; compare ID plate";796017-5008S / GTB1752VKL;"SRC-005;SRC-006;SRC-007";CONDITIONAL_BY_TURBO_ID
+Hyundai;ix35;LM/EL/ELH;D4HA;1995 cc;100 kW / 136 hp;2010–2015;2WD/4WD;varies;varies;Garrett separately lists 784114;784114-5003S / GTB1752VLK;"SRC-005;SRC-012;SRC-013;SRC-014";SEPARATE_FAMILY_NOT_SUBJECT_NUMBER
+Hyundai;Tucson;TL/TLE;D4HA;1995 cc;136 kW / 185 hp;2015–2020;2WD/AWD;varies;varies;"BTS T917217 reman / Garrett application; VIN required";OE 2F700/2F701 cross;"SRC-005;SRC-006;SRC-007;SRC-029";CONDITIONAL_BY_VIN
+Hyundai;Tucson;TL/TLE;D4HA;1995 cc;100 kW / 136 hp;2015–2021;2WD/AWD;varies;Euro 6;BV40 family and 2F670;28231-2F670 / 54409700030;"SRC-014;SRC-027;SRC-028;SRC-030";SEPARATE_BV40_NOT_SUBJECT_NUMBER
+Kia;Sportage IV;QL/QLE;D4HA;1995 cc;136 kW / 185 hp;2015–2022;2WD/AWD;varies;varies;"BTS T917217 reman / Garrett Sportage reman; VIN required";OE 2F700/2F701 cross;"SRC-005;SRC-006;SRC-007";CONDITIONAL_AFTER_VIN_CHECK
+Kia;Sportage IV;QL/QLE;D4HA;1995 cc;100 kW / 136 hp;2015–2022;2WD/AWD;varies;Euro 6;BV40 family and 2F670;28231-2F670 / 54409700030;"SRC-014;SRC-027;SRC-028;SRC-030";SEPARATE_BV40_NOT_SUBJECT_NUMBER
+Kia;Sportage III;SL;D4HA;1995 cc;100–135 kW / 136–184 hp;2010–2015;2WD/4WD;varies;varies;"Separate 2F000/2F001 / 784114 family; Garrett also lists Sportage reman";not established for new 2F700;"SRC-005;SRC-012;SRC-015";NOT_CONFIRMED_FOR_NEW_2F700
+Kia;Sorento II;XM;D4HA;1995 cc;up to 184 hp claimed;2012–2018 claimed;unknown;unknown;unknown;"Seller claim only; exact EPC not obtained";not established;"SRC-008;SRC-010;SRC-011;SRC-016;SRC-017";UNVERIFIED_SUPPLIER_CLAIM_ONLY

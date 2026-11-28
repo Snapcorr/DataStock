@@ -1,0 +1,28 @@
+﻿search_id;branch;query;result_summary;next_action;status
+Q-001;exact_number;"""1-37151-897-1"" Isuzu";"Exact supplier catalog listing SRC-001; no model/fitment details.";Capture catalog descriptor and branch to normalized forms.;completed
+Q-002;exact_number;"""1371518971"" Isuzu";"Same exact catalog listing and formatting variants; no independent fitment record.";Search catalog interfaces and OEM portal.;completed
+Q-003;exact_number;"""1-37151-897-1"" ""Shaft; Prop""";Exact name-number pairing in SRC-001.;Check official EQ-HIT route.;completed
+Q-004;exact_number;"site:partsouq.com ""1-37151-897-1""";No indexed exact-number record surfaced.;Check alternative catalog interface.;completed_no_match
+Q-005;exact_number;"site:isuzu.partsinn.com ""1-37151-897-1"" OR ""1371518971""";No indexed exact-number record surfaced.;Use official Isuzu catalog guidance.;completed_no_match
+Q-006;exact_number;"""1-37151-897-1"" Isuzu propeller shaft application";No independent model application surfaced.;Keep application unconfirmed.;completed_no_match
+Q-007;exact_number;"""1-37151-897-1"" Isuzu truck model";No model-specific exact-number result surfaced.;Check model catalog and manual.;completed_no_match
+Q-008;number_variant;"""137151-8971"" Isuzu";Variant appears in same catalog entry SRC-001.;Treat as same-number formatting variant.;completed
+Q-009;number_variant;"""1-37151897-1"" Isuzu";Variant appears in same catalog entry SRC-001.;Treat as same-number formatting variant.;completed
+Q-010;neighboring_number;"""1-37151-893-0"" Isuzu Shaft Prop";"Separate Shaft; Prop entry found.";Record as separate number, not cross.;completed
+Q-011;neighboring_number;"""1-37151-896-0"" Isuzu Shaft Prop";"Separate Shaft; Prop entry found.";Record as separate number, not cross.;completed
+Q-012;neighboring_number;"""1-37151-634-0"" Isuzu Shaft Prop";"Separate Shaft; Prop entry found.";Record as separate number, not cross.;completed
+Q-013;oem_epc;Isuzu EQ-HIT parts catalog part number search;"Official FAQ/manual found; exact logged-in part lookup not completed.";Requires EQ-HIT access and vehicle ID where applicable.;limited_access
+Q-014;model_catalog;Isuzu FRR 2011 parts catalog exact number;"Exact subject number not found in searchable text; separate Shaft: Prop group exists.";Negative result limited to this catalog copy.;completed_no_match
+Q-015;technical_context;Isuzu N-Series propeller shaft service manual NHR NKR NPR NQR NPS;"Category-level manual pages found; no subject-number link.";Keep as generic context only.;completed
+Q-016;russian_market;Isuzu карданный вал / карданная передача / Isuzu N-Series;Russian technical pages and supplier catalogs found for other numbers/components.;Extract wording separately from fitment.;completed
+Q-017;russian_market;"""крестовина кардана Isuzu""";Supplier pages for universal-joint components found.;Classify as component terminology.;completed
+Q-018;russian_market;"""шарнир, продольный вал"" Isuzu";Supplier wording found for other component references.;Retain as component wording only.;completed
+Q-019;community;site:drive2.ru Isuzu карданный вал;"Drive2 search access blocked; no page content inspected.";Mark access limitation.;blocked
+Q-020;community;site:drom.ru Isuzu карданный вал / Isuzu NPR NQR кардан;No directly relevant exact-number thread surfaced.;No model frequency without confirmed fitment.;completed_no_match
+Q-021;community;Isuzu Forward/Elf/NPR/NQR карданный вал форум ремонт;Search surfaced manuals/supplier pages, not verified owner threads tied to this number.;Do not count suppliers as forum discussions.;completed_no_match
+Q-022;frequency;RU community frequency by confirmed applications;"No confirmed applications; ranking cannot be computed.";Record as not rankable, not zero demand.;not_rankable
+Q-023;user_language;Isuzu propeller shaft Russian terms;Terms found in technical pages and supplier listings.;Store with category/component scope.;completed
+Q-024;visual;Isuzu NPR NQR NRR drive shaft photo different OEM;"Supplier page SRC-009 found; different OEM numbers.";External reference only.;completed
+Q-025;visual;Isuzu propeller shaft front NPR NQR different OEM;"Supplier page SRC-010 found; different OEM number.";External reference only.;completed
+Q-026;visual;"""1-37151-897-1"" photo / image / marking";No exact part photo surfaced.;Use clearly labelled category illustration and record gap.;completed_no_match
+Q-027;technical_checklist;Isuzu propeller shaft front rear length flange spline wheelbase;"Generic manuals show configuration sensitivity; no exact subject values.";Leave part-specific values unknown.;completed

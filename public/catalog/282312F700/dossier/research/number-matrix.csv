@@ -1,0 +1,28 @@
+﻿number;relation_type;brand;catalog_name;source_id;basis;restriction;source_strength
+28231-2F700;original_oem_reference;Hyundai/Kia;Turbocharger;"SRC-001;SRC-002";Exact OEM record for cited Santa Fe configuration;Configuration-specific;OEM
+282312F700;same_number_format_variant;Hyundai/Kia;Turbocharger;"SRC-001;SRC-002";Same digit sequence without separators;Search form only;format variant
+282312F700N;aftermarket_sku;NOMPARTS;Turbocharger;SRC-008;Aftermarket manufacturer SKU;Not OEM or formatting variant;aftermarket SKU
+28231-2F701;related_oem_reference;Hyundai/Kia;Turbocharger;"SRC-001;SRC-003;SRC-004;SRC-006";"Separate OE reference; no supersession proven";Do not assume interchangeability;related OE
+796017-5008S;garrett_new_reference;Garrett;GTB1752VKL;"SRC-005;SRC-006";Garrett official list and BTS cross list;VIN/tag required;manufacturer reference
+796017-9008S;garrett_original_reman;Garrett;GTB1752VKL;SRC-005;Garrett Original Reman for Sportage;Reman, not new;reman reference
+796017-0002/-0003/-0007/-0008;family_reference;Garrett;796017 family;SRC-006;BTS reference list;Not individually verified;aftermarket cross family
+796017-5002S/-5003S/-5007S;family_reference;Garrett;796017 family;SRC-006;BTS reference list;Not individually verified;aftermarket cross family
+784114-5003S;separate_turbo_family;Garrett;GTB1752VLK;"SRC-005;SRC-012";Garrett official ix35 line and 2F001 family;Not direct 796017 cross;separate family
+784114-5002S/-0002/-0003;separate_turbo_family;Garrett;GTB1752VK;"SRC-012;SRC-013;SRC-014";2F000/2F001 family references;Not direct 796017 cross;separate family
+28231-2F000/2F001;separate_oem_turbo;Hyundai/Kia;Turbocharger;"SRC-005;SRC-012;SRC-013;SRC-014";Separate full-turbo OE numbers associated with 784114;Not merely CHRA;separate family
+28231-2F750;separate_oem_turbo;Hyundai/Kia;Turbocharger;SRC-001;2.2 R configuration;Not D4HA 2.0;separate application
+28231-2F770;separate_oem_turbo;Hyundai/Kia;Turbocharger;SRC-001;Separate 2.0 R / Euro 6 configuration;No interchangeability proven;separate application
+28235-2F250/2F200;actuator_reference;Hyundai/Kia;Turbo actuator;"SRC-003;SRC-004;SRC-013;SRC-014";Actuator references, not full turbo;Variant-specific;component, not turbo
+282132F700;actuator_rod;Hyundai/Kia;Rod-actuator;"SRC-003;SRC-004";PartSouq ROD-ACTUATOR;Not full turbo;component, not turbo
+BTS T917217;reman_aftermarket;BTS Turbo;Turbocharger;"SRC-006;SRC-007";Remanufactured unit cross-referencing 2F700/2F701;Not new NOMPARTS;reman
+BE TURBO 131308;aftermarket_cross;BE TURBO;Turbocharger;SRC-006;BTS reference list;Confirm condition and fitment;aftermarket
+SCHLÜTTER 172-03617;aftermarket_cross;SCHLÜTTER;Turbocharger;SRC-006;BTS reference list;Confirm condition and fitment;aftermarket
+FEBI 186923;aftermarket_cross;FEBI;Turbocharger;SRC-006;BTS reference list;Confirm condition and fitment;aftermarket
+MOTAIR 337197;aftermarket_cross;MOTAIR;Turbocharger;SRC-006;BTS reference list;Confirm condition and fitment;aftermarket
+BMTS 40009631;aftermarket_cross;BMTS;Turbocharger;SRC-006;BTS reference list;Confirm condition and fitment;aftermarket
+TURBO-MOT 680313;aftermarket_cross;TURBO-MOT;Turbocharger;SRC-006;BTS reference list;Confirm condition and fitment;aftermarket
+796027-5002;unverified_supplier_anomaly;unknown;unknown;prior_card_only;Appeared in previous seller-derived list;Independent confirmation not found;unverified
+28231-2F670;separate_oem_turbo_family;Hyundai/Kia;BV40 turbocharger;"SRC-014;SRC-027;SRC-028;SRC-030";"Tucson/Sportage 2.0 D4HA 100 kW / 136 hp Euro6; BorgWarner 54409700030";Not 28231-2F700;separate family
+54409700030 / 54409880030;borgwarner_turbo_reference;BorgWarner;BV40;"SRC-027;SRC-028;SRC-030";Separate 2F670 family;Not direct 796017 cross;separate family
+28235-2F700;actuator_reference;Hyundai/Kia;BV40 electronic actuator;"SRC-014;SRC-027";Actuator for BV40 / 28231-2F670 branch;Not turbo 28231-2F700;component, not turbo
+28235-2F250C;actuator_reference;Hyundai/Kia;Electronic actuator;"SRC-013;SRC-014;SRC-026";Supplier cross maps to 2F000/001 and broadly to 2F700/701;"Mapping conflict; verify by VIN and connector";component, not turbo

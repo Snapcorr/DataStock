@@ -2,6 +2,20 @@ import { useState } from "react";
 import { Check, Copy, Download, ExternalLink, ImageOff } from "lucide-react";
 import type { PartRecord } from "@/catalog/types";
 
+function archiveFiles(payload: unknown): { path: string; href: string }[] {
+  if (!payload || typeof payload !== "object") return [];
+  const archive = (payload as { archive?: unknown }).archive;
+  if (!Array.isArray(archive)) return [];
+  const files: { path: string; href: string }[] = [];
+  for (const item of archive) {
+    if (!item || typeof item !== "object") continue;
+    const path = (item as { path?: unknown }).path;
+    const href = (item as { href?: unknown }).href;
+    if (typeof path === "string" && typeof href === "string") files.push({ path, href });
+  }
+  return files;
+}
+
 function PhotoFrame({ src, alt }: { src: string; alt: string }) {
   const [failed, setFailed] = useState(false);
   if (failed) {
@@ -33,6 +47,7 @@ export function PartView({
   onCopied: () => void;
   onExported: () => void;
 }) {
+  const files = archiveFiles(part.payload);
   const [copied, setCopied] = useState(false);
 
   async function copyNumber() {
@@ -150,6 +165,27 @@ export function PartView({
           <p className="text-sm text-muted">Ссылок в карточке нет.</p>
         )}
       </section>
+
+      {files.length > 0 ? (
+        <section className="flex flex-col gap-2">
+          <h2 className="text-xs font-medium tracking-wide text-muted uppercase">Файлы архива</h2>
+          <ul className="flex flex-col gap-2">
+            {files.map((file) => (
+              <li key={file.href}>
+                <a
+                  href={file.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex min-h-11 items-center gap-2 font-mono text-sm text-terra underline-offset-4 hover:underline"
+                >
+                  <ExternalLink className="size-4 shrink-0" aria-hidden="true" />
+                  {file.path}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
     </article>
   );
 }

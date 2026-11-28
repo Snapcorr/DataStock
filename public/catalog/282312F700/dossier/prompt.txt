@@ -1,0 +1,48 @@
+FULLSTOCKSP PART-DOSSIER — NEXT ASSISTANT HANDOFF
+Dossier: ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a
+Build: 92f5b825-591b-47cc-943a-9ec1853a3597
+Catalog number (original): 28231-2F700
+Aftermarket SKU: 282312F700N
+Slug: 28231-2f700
+Version: 1.0
+Research status: complete_with_gaps
+Operator approval: pending
+Package status: draft
+
+READ ORDER
+1. README.md
+2. manifest.json
+3. schema.json
+4. data.json
+5. compendium.md or pdf/28231-2f700.pdf
+6. sources.json and provenance.json
+7. assets/
+8. research/
+9. crosscheck.md and checksums/validation-report.json
+10. this prompt.txt
+
+NON-NEGOTIABLE FACTUAL LIMITS
+- Preserve OEM number 28231-2F700 exactly.
+- 282312F700 is a search-format variant; 282312F700N is NOMPARTS aftermarket SKU.
+- NOMPARTS is aftermarket; do not call it a genuine Hyundai/Kia turbocharger.
+- 28231-2F701 is a separate OEM reference. No official supersession chain 2F700 -> 2F701 has been proven.
+- Garrett 796017-5008S / GTB1752VKL and 784114-5003S / GTB1752VLK are separate families. Do not confuse the K/L order.
+- 28231-2F000 / 2F001 are separate complete-turbo OE numbers in the 784114 family; they are not just CHRA numbers.
+- BTS T917217 is remanufactured, not new NOMPARTS.
+- Santa Fe DM 2.0 R Auto6 2WD Euro5 is the exact 2F700 OEM configuration found. 4WD is listed as 2F701.
+- ix35 184 hp, Tucson TL 185 hp and Sportage QL 185 hp remain conditional by VIN and turbo ID plate.
+- Tucson/Sportage 136 hp Euro 6 D4HA use separate BV40 / 28231-2F670 family; do not list as 2F700.
+- 28235-2F700 is the actuator reference for the BV40 / 2F670 branch, not the turbocharger 28231-2F700.
+- Sorento XM and Sportage III SL are not confirmed applications of 2F700.
+- Cooling, actuator and connector specifications remain conflicted or supplier-derived. Do not convert them to factory facts. RIVTRON broadly cross-lists 28235-2F250C to 2F700/2F701, while HLTurbo lists a separate 28235-2F700 actuator for BV40/2F670; verify by VIN and connector.
+- No exact compressor/turbine wheel dimensions or actuator calibration data were found.
+- Forum and video cases are D4HA turbo-system signals, not exact-number fitment proof.
+- Drom/FarPost listing counts are supply-side only; they are not sales or buyer demand. Do not add price analysis.
+- No local product or vehicle image is embedded. External image links are references only; do not invent assets.
+- Operator approval remains pending.
+
+NEXT TECHNICAL ACTION
+Obtain a physical photo of the actual NOMPARTS unit and its label, vehicle VIN, old turbo ID plate, actuator connector and oil/coolant port arrangement. Check the OEM EPC for that VIN and compare the Garrett family before publishing any conditional model as confirmed.
+
+SOURCE HANDLING
+Use source IDs in sources.json. Keep supplier claims, OEM catalog records, Garrett manufacturer data, forum reports and owner hypotheses separated. Do not use the originating chat as an external evidence source.

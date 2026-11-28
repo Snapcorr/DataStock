@@ -1,0 +1,35 @@
+dossier_id: ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a
+build_id: 92f5b825-591b-47cc-943a-9ec1853a3597
+catalog_number_original: 28231-2F700
+catalog_number_slug: 28231-2f700
+catalog_number_normalized: 282312F700
+aftermarket_sku: 282312F700N
+dossier_version: '1.0'
+generated_at: '2026-11-28T03:02:45Z'
+research_status: complete_with_gaps
+operator_approval: pending
+package_status: draft
+schema_version: '1.0'
+hash_algorithm: SHA-256
+builder:
+  name: fullstocksp-part-dossier-builder
+  version: 1.0.0
+  python: 3.13.5
+  reportlab: 4.4.9
+  jsonschema: 4.26.0
+  pyyaml: 6.0.3
+reproducibility:
+  content: not_independently_rebuilt
+  byte_reproducible: not_verified
+  zip_parameters:
+    compression: DEFLATED
+    compresslevel: 8
+    entry_order: sorted_relative_path
+    zip_timestamp: '2026-11-28T00:00:00Z'
+archive_path: data/dossiers/28231-2f700/
+content_fingerprint: 797ac1f59d6caf68ae87905c52e5afa7d2d06711952d0f945054a3811ee86cb3
+archive_name: part-dossier-28231-2f700-v1.0.zip
+source_count: 30
+application_record_count: 11
+revision_note: Added BV40 / 28231-2F670 Euro 6 136 hp branch and clarified actuator
+  28235-2F700.

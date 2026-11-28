@@ -1,0 +1,179 @@
+{
+  "manifest_version": "1.0",
+  "dossier": {
+    "dossier_id": "8a78690d-9160-4c73-b9ef-76caf61ae77d",
+    "build_id": "b9ff0fa9-ca84-4a0b-97e3-52ef72bcbe68",
+    "catalog_number_original": "1-37151-897-1",
+    "catalog_number_slug": "1-37151-897-1",
+    "dossier_version": "1.0",
+    "generated_at": "2026-11-28T01:29:40Z",
+    "research_status": "complete_with_gaps",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  },
+  "hashing": {
+    "algorithm": "SHA-256",
+    "checksum_file": "checksums/sha256sums.txt",
+    "zip_hash_location": "external_delivery_receipt"
+  },
+  "content_fingerprint": "0f613d29274b740f3343e769609077a029f983a164c239acca9f3103280f7de2",
+  "file_count": 22,
+  "files": [
+    {
+      "path": "README.md",
+      "role": "package_readme",
+      "required": true,
+      "size_bytes": 2209,
+      "sha256": "f53d64d963864d909aba3d7b503cbf99c3a3a0b562a86d9ebb80f863a4c7babb"
+    },
+    {
+      "path": "assets/parts/part-01-generic-propeller-shaft-reference.png",
+      "role": "asset",
+      "required": true,
+      "size_bytes": 1722450,
+      "sha256": "7bd3889662c6b766c5c4b10cbc22adf8443b9b01e5a90a5d36cb3696b8313dff"
+    },
+    {
+      "path": "assets/technical/propeller-shaft-generic-schematic-01.png",
+      "role": "asset",
+      "required": true,
+      "size_bytes": 56523,
+      "sha256": "3e7f34bde23050a4012fb9cc3ee35038b9cbd32bf03e44a84d32477ea646f878"
+    },
+    {
+      "path": "bundle.jsonl",
+      "role": "bundle_jsonl",
+      "required": true,
+      "size_bytes": 5991,
+      "sha256": "8beedce72a97ee0077db4aa27ff0167c22bf273c1beba1aef4083ee0c3c8ecf8"
+    },
+    {
+      "path": "checksums/sha256sums.txt",
+      "role": "checksums",
+      "required": true,
+      "size_bytes": null,
+      "sha256": null,
+      "integrity_note": "excluded from its own checksum list"
+    },
+    {
+      "path": "checksums/validation-report.json",
+      "role": "validation_report",
+      "required": true,
+      "size_bytes": 3772,
+      "sha256": "9b02781f44fcce9776af8b114b8a1523e32b0d6d97d7197d7d14d4ed00ccaacd"
+    },
+    {
+      "path": "compendium.md",
+      "role": "human_readable_dossier",
+      "required": true,
+      "size_bytes": 24179,
+      "sha256": "50adbb8bc980a7b6c70c63a34b88ff14d0fb1c247142ae1661a3d67150f75bdf"
+    },
+    {
+      "path": "crosscheck.md",
+      "role": "crosscheck",
+      "required": true,
+      "size_bytes": 4991,
+      "sha256": "bc087d2c7e0e2679435b0fd631e44b18e2d89da68a789df857f467c266ee342d"
+    },
+    {
+      "path": "data.json",
+      "role": "machine_readable_data",
+      "required": true,
+      "size_bytes": 9743,
+      "sha256": "ca47409f22032994c95e6d01690bf10e8504c8ad4644c47de43102c016de17b0"
+    },
+    {
+      "path": "deviations.json",
+      "role": "deviations",
+      "required": true,
+      "size_bytes": 2291,
+      "sha256": "c02ccea6326b4640385c042d3aa773b9332b323e474cb35179687d07656f4e37"
+    },
+    {
+      "path": "manifest.json",
+      "role": "manifest",
+      "required": true,
+      "size_bytes": null,
+      "sha256": null,
+      "integrity_note": "self-reference; hash is in checksums/sha256sums.txt"
+    },
+    {
+      "path": "meta.yaml",
+      "role": "metadata",
+      "required": true,
+      "size_bytes": 930,
+      "sha256": "ddf63910da44f82c0e0fab46500e2a8b8d3f28d5437ffb01c2ef5b97cf09b414"
+    },
+    {
+      "path": "pdf/1-37151-897-1.pdf",
+      "role": "human_readable_pdf",
+      "required": true,
+      "size_bytes": 2139066,
+      "sha256": "2930a9451402ac2e3c7be414983a8279cc4f4766934254991d7b052a18fb6821"
+    },
+    {
+      "path": "prompt.txt",
+      "role": "assistant_handoff",
+      "required": true,
+      "size_bytes": 2694,
+      "sha256": "176512850de0effe94e34c7a812edc9ab9041d953360a861ad97a7af309ca129"
+    },
+    {
+      "path": "provenance.json",
+      "role": "provenance",
+      "required": true,
+      "size_bytes": 4938,
+      "sha256": "6644766d1221d43ed281fb8e49753855d238f7c8f15e2838f85e561ee4ba48e1"
+    },
+    {
+      "path": "research/application-matrix.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 174,
+      "sha256": "350483ced0caae5927070e6c446c6f4fc12c84ffe975462ec6bdd33f60b574a0"
+    },
+    {
+      "path": "research/community-frequency.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 347,
+      "sha256": "a248a50db0b114f5b87948cbe34f31b139c94110107371b37caadb72729c6f49"
+    },
+    {
+      "path": "research/image-register.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 1107,
+      "sha256": "b78bef8dc9d575b7a6ff10c479a7e02a0185112deaa7536197fed87f350cf19e"
+    },
+    {
+      "path": "research/number-matrix.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 1002,
+      "sha256": "39eee063541ecb9986747772030bd546cdea358043dbcf481373ad1bbc515811"
+    },
+    {
+      "path": "research/search-log.csv",
+      "role": "research_log_or_matrix",
+      "required": true,
+      "size_bytes": 4766,
+      "sha256": "e4cb6f69f22b15e7277c61bb12893d3edbf68d8ba857c544ceca2db6a1a2fc5e"
+    },
+    {
+      "path": "schema.json",
+      "role": "json_schema",
+      "required": true,
+      "size_bytes": 4358,
+      "sha256": "8ff2fe00d6cbb7efc24cecd8fd361d9b02e2bf49296ab8889455a07276712b0b"
+    },
+    {
+      "path": "sources.json",
+      "role": "source_registry",
+      "required": true,
+      "size_bytes": 11334,
+      "sha256": "fcac126429e84fdc562db4154620f3de9b26805779dc28220b89a7f5cf90fbf8"
+    }
+  ]
+}
