@@ -1794,75 +1794,1401 @@
     "quantity": 1,
     "quantityNote": "1 шт.",
     "status": "dossier",
-    "title": "Турбокомпрессор в сборе с электронным актуатором",
-    "summary": "NOMPARTS 282312F700N · OEM 28231-2F700 · Garrett 796017-5008S / GTB1752VKL · D4HA 2.0 CRDi.",
-    "body": "Разведкарточка № 001 от 27.11.2026. NOMPARTS / NOM PARTS, артикул продавца 282312F700N, страна по карточке DVS — Южная Корея. Это выхлопной турбокомпрессор с электронным актуатором для Hyundai/Kia D4HA 2.0 CRDi / R-engine, 1995 см³, дизель. Геометрия VGT / VNT / VTG. Управление электрическое. Комплектность по карточке продавца: турбина с актуатором. Прокладки и крепёж одной карточкой NOMPARTS не подтверждены. Цены не анализировались.\nНомерная связка. Основной OEM 28231-2F700 (запись без дефисов 282312F700). Связанный OEM-вариант 28231-2F701 — отдельное исполнение, не безусловная замена 2F700. В примере PartSouq для Santa Fe DM 2.0 R Euro 5: 2F700 — АКПП 6-speed, 2WD; 2F701 — АКПП 6-speed, 4WD. Основной Garrett 796017-5008S, модель GTB1752VKL. В каталогах семейства 796017 встречаются суффиксы 0002, 0003, 0007, 0008, 5002S, 5003S, 5007S, 5008S, 9008S. Это набор обозначений семейства, не заявление, что любые два суффикса взаимозаменяемы.\nAftermarket полных и восстановленных турбин, собранный из карточек K-Motorshop, Spareto и AUTODOC: BTS T917217 и T917217BL, BE TURBO 131308, SCHLÜTTER 172-03617 и 172-03617EOL, FEBI 186923, MOTAIR 337197, BMTS 40009631, TURBO-MOT 680313, JRONE 8G17-300-N56, NRF 90010348. Внутри группы есть новые, восстановленные и обменные позиции. Состояние и монтажный комплект проверять по конкретному артикулу.\nКомпоненты, не кроссы полной турбины: актуатор 28235-2F250, тяга 28213-2F700, стопорное кольцо 28216-2F700, маслоподающая трубка 28240-2F700, масляная трубка 28246-2F700, патрубки воды 25660-2F000 и 25670-2F700. Diesel-OK для описанной конфигурации указывает актуатор на 4 контакта, выпускной фланец 3+3, вход EGR с двухболтовым фланцем, масло и воду. Это описание той карточки, не осмотр данного экземпляра NOMPARTS. Суффикс актуатора 28235-2F250C на эту позицию автоматически не переносить.\nПодтверждённая применимость. Hyundai Santa Fe III DM/DMA 2.0 CRDi D4HA — OEM-каталог, Euro 5; у BTS для отдельных строк ограничение года постройки до 2015/04, его сохранять. Kia Sorento II XM 2.0 CRDi D4HA — OEM-запись 2013 и каталоги 2009–2015, 184 л.с. Hyundai Tucson III TL/TLE 2.0 CRDi D4HA — aftermarket-каталоги, 2015–2020, 136 и 185 л.с. Kia Sportage IV QL/QLE 2.0 CRDi D4HA — aftermarket-каталоги, 2015–2022, 136 и 185 л.с. Для всех четырёх обязательны VIN, дата, привод, коробка, рынок и номер старой турбины.\nНе заявлять без сверки старого номера. Hyundai ix35 LM: aftermarket включает модель, но отдельные EPC-записи PartSouq показывают 28231-2F001, а не 2F700. Kia Sportage III SL: PartSouq и JRONE связывают D4HA Euro 5 с 28231-2F001 и Garrett 784114, это другая семья. Сам двигатель D4HA недостаточен.\nНе включать в прямые кроссы: 28231-2F000 и 28231-2F001 (Garrett 784114, GTB1752VK, BTS T916582); 28231-2F770 (VGT Low Power Euro 6); 28231-2F750 (2.2 R / D4HB); 796027-5002 (у DVS как аналог, независимого подтверждения нет); GT17-095 — картридж CHRA, не турбина в сборе. Не смешивать с D4HB 2.2 CRDi и с бензиновыми моторами.\nЗаголовок для объявления: «Турбина NOMPARTS 28231-2F700 D4HA 2.0 CRDi Hyundai Santa Fe Kia Sorento». Tucson TL и Sportage QL — в тексте, не как безусловная шапка. ix35 и Sportage III в шапку не ставить.\nФото в архиве — прямые ссылки, файлов внутри ZIP нет. Снимки GEERIN, Garrett и EXIST — сравнительные референсы других брендов, не фотография этого экземпляра NOMPARTS. Превью автомобилей в карточку не клались: это кузов, не доказательство мотора.",
+    "title": "Турбокомпрессор",
+    "summary": "NOMPARTS 282312F700N, OEM 28231-2F700. Подтверждён Santa Fe DM 2.0 R 2WD Euro 5. Остальное только после VIN и номера старой турбины.",
+    "body": "Досье 1.0 от 2026-11-28 заменяет прежний текст этого слота. NOMPARTS, артикул 282312F700N — aftermarket, не оригинальная турбина Hyundai/Kia. OEM reference 28231-2F700. Поисковая форма без разделителей 282312F700 — тот же OEM, а 282312F700N — отдельный артикул продавца. Статус исследования: complete_with_gaps. Согласование оператора: pending. Упаковка: draft.\nПодтверждённая конфигурация одна. Hyundai Santa Fe III DM/DMA, D4HA 2.0 R, 1995 см³, 150 л.с., автомат 6-ступенчатый, 2WD, DOM Euro 5. В каталоге для этой строки указан 28231-2F700. Годы цитируемой конфигурации 2012/09–2015/04. Это не все Santa Fe DM, не 185 л.с. Euro 6 и не 4WD.\nТа же Santa Fe в 4WD в каталоге идёт как отдельный номер 28231-2F701. Официальной замены 2F700 на 2F701 нет. Garrett этой позиции: 796017-5008S, модель GTB1752VKL. Семейство 784114-5003S / GTB1752VLK — другое. Номера 28231-2F000 и 28231-2F001 относятся к семейству 784114 и в ряде каталогов являются полной турбиной, а не только картриджем.\nBTS T917217 — восстановленная турбина, не новый NOMPARTS. ix35, Tucson TL 185 л.с. и Sportage IV QL по Garrett и BTS только условные: нужны VIN и номер на старой турбине. Tucson и Sportage 136 л.с. Euro 6 — отдельная ветка BV40 / 28231-2F670. Актуатор 28235-2F700 относится к этой ветке BV40, а не к турбине 28231-2F700.\nSorento II XM и Sportage III как подтверждённую применимость 2F700 не ставить. У Sorento в этом пакете нет точной OEM-записи, только заявление продавца. У Sportage III рядом живёт другое семейство 2F000/2F001.\nОхлаждение не сведено: в схеме EPC есть водяной патрубок, Diesel-OK пишет масло и воду, отдельная карточка 2F700 пишет только масло, а воду относит к 2F701. Осмотр этой поставки охлаждение не подтвердил. Четыре контакта актуатора заявлены продавцом и заводским чертежом этой поставки не подтверждены.\nФайлов фото в архиве нет. Ссылка на снимок карточки DVS — чужое фото продавца, не этот экземпляр. Количество в описи оставлено прежним: 1 шт.",
     "photos": [
       {
-        "src": "https://img.waimaoniu.net/2446/2446-202403250802444578.jpg?x-oss-process=image%2Fformat%2Cwebp",
-        "alt": "GEERIN GTB1752V, референс к 28231-2F700, не экземпляр NOMPARTS",
-        "role": "reference"
-      },
-      {
-        "src": "https://img.waimaoniu.net/2446/2446-202403250802433185.jpg?x-oss-process=image%2Fformat%2Cwebp",
-        "alt": "GEERIN GTB1752V, второй ракурс",
-        "role": "reference"
-      },
-      {
-        "src": "https://img.waimaoniu.net/2446/2446-202403250802431960.jpg?x-oss-process=image%2Fformat%2Cwebp",
-        "alt": "GEERIN GTB1752V, третий ракурс",
-        "role": "reference"
-      },
-      {
-        "src": "https://www.fgautomocion.com/images/productos/796017X5008SX12X.jpg",
-        "alt": "Garrett 796017, восстановленная турбина FG Automoción",
-        "role": "reference"
-      },
-      {
-        "src": "https://images2.exist.ua/media/images/products/2022/02/2022-01-02_20-33-07_11437061.jpg",
-        "alt": "Garrett 796017-5008S, карточка EXIST.UA",
+        "src": "https://www.dvsavto.ru/upload/iblock/e7f/01lop18bycpoawgnuuyqp04pb0w5qzzd.jpeg",
+        "alt": "Фото карточки DVS для NOMPARTS 282312F700N, не этот экземпляр",
         "role": "reference"
       }
     ],
     "links": [
       {
-        "label": "DVS — NOMPARTS 282312F700N",
-        "href": "https://www.dvsavto.ru/catalog/turbiny_/turbiny_i_kartridzhi_nomparts/turbokompressory_nomparts/turbina_28231_2f700_sorento_santa_fe_tucson_ix35_sportage_d4ha_c_aktuatorom_nomparts_yu_koreya/"
+        "label": "PartSouq — Santa Fe, номера по конфигурации",
+        "href": "https://partsouq.com/en/catalog/genuine/parts?c=HYUNDAI202404&gid=25&q=&ssd=%24%2AKwHV6NXEsdSClJ-mmsHdkpbFraWvqralro-CjsvEhMLdxKm66_7opq_T0NXS0decnI6UxNvCt8ScneHw6dS8sYSPqKSr7-mNmbm-oNHe09LA79yUkqG1qa2vrOn-0riWkpansai5_-Lo1dyygYmSgMP41QAAAABtfcuS%24&vid=496755400"
       },
       {
-        "label": "Diesel-OK — D4HA 28231-2F700",
-        "href": "https://diesel-ok.ru/turbina-d4ha-r2.0l-28231-2f700-santa-fe"
+        "label": "PartSouq — Santa Fe 07.02.2013, схема выпускного коллектора",
+        "href": "https://partsouq.com/en/catalog/genuine/unit?c=Hyundai&cid=998532117&q=KMHSW81UBDU125141&ssd=%24%2AKwHnyuvyobGhhLS4oIe-wsWIqp2zo4Lhsvj63q72sPDv9pafrq68pvbp8Jv2rq_Z7PehguGxoayTqq7xvO_24ern7OaQvbO8qKqFt72C4bL4-t6u9rDw7_aYlcPPzpGZ4uD3-PG0rri8nY2GnJGVmuO8sKrl4PH-97nx667G04Lh4ZeW4ZXzoKDt9-7xlPf48aeuuLyemZuBguzihM7Gy-Tm5uPh5fGs8t3eoYPnsJ2Vn7nUyvH0qoyNleLr4738waWnp5KDkZuYz87bnJCWnIGHh4PFzNmri6Oho5SYnMTRye3lhpCRgeLjubOq5Kq6v7KBob3asN62taf95_ub_sfG0ZiEl5_k5vzjtK-s7eGS4-QAAAAAzPNTnw%3D%3D%24&uid=695907841&vid=1992256986"
       },
       {
-        "label": "K-Motorshop — BTS T917217",
+        "label": "Garrett — перечень применений",
+        "href": "https://mkto.garrettmotion.com/PV-NA-applications.html"
+      },
+      {
+        "label": "BTS T917217 — восстановленная, не новый NOMPARTS",
         "href": "https://www.kmotorshop.com/en/article-detail/view/395888/turbocharger-t917217-bts-turbo-282312f700-28231-2f700-282312f701"
       },
       {
-        "label": "PartSouq — Santa Fe 2013, VIN KMHSU81UBDU107549",
-        "href": "https://partsouq.com/en/catalog/genuine/unit?c=Hyundai&cid=895585271&q=KMHSU81UBDU107549&uid=2065971416&vid=1554041944"
+        "label": "DVS — карточка NOMPARTS 282312F700N",
+        "href": "https://www.dvsavto.ru/catalog/turbiny_/turbiny_i_kartridzhi_nomparts/turbokompressory_nomparts/turbina_28231_2f700_sorento_santa_fe_tucson_ix35_sportage_d4ha_c_aktuatorom_nomparts_yu_koreya/"
       },
       {
-        "label": "K-Spare — 282312F700",
-        "href": "https://k-spare.com/hyundai-kia-turbocharger-282312f700.html"
+        "label": "Diesel-OK — описание 28231-2F700",
+        "href": "https://diesel-ok.ru/turbina-d4ha-r2.0l-28231-2f700-santa-fe"
       },
       {
-        "label": "AUTODOC — Garrett 796017-5008S",
-        "href": "https://www.autodoc.parts/garrett/13268725"
-      },
-      {
-        "label": "Geerin — GTB1752V / 2F700",
-        "href": "https://www.geerinturbo.com/product-gtb1752v-28231-2f700-28231-2f701-796017-5008s-796017-5003s-796017-5002s-electric-turbocharger-kit-for-kia-sorento-r.html"
-      },
-      {
-        "label": "Drom — выдача OEM 282312F700",
-        "href": "https://baza.drom.ru/oem/282312F700/"
-      },
-      {
-        "label": "FarPost — выдача OEM 282312F700",
-        "href": "https://www.farpost.ru/oem/282312F700/"
+        "label": "PDF досье",
+        "href": "/catalog/282312F700/28231-2f700.pdf"
       }
     ],
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-11-28",
+    "payload": {
+      "package": "part-dossier-28231-2f700-v1.0",
+      "dossier_id": "ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a",
+      "build_id": "92f5b825-591b-47cc-943a-9ec1853a3597",
+      "dossier_version": "1.0",
+      "generated_at": "2026-11-28T03:02:45Z",
+      "research_status": "complete_with_gaps",
+      "operator_approval": "pending",
+      "package_status": "draft",
+      "content_fingerprint": "797ac1f59d6caf68ae87905c52e5afa7d2d06711952d0f945054a3811ee86cb3",
+      "data": {
+        "dossier_id": "ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a",
+        "build_id": "92f5b825-591b-47cc-943a-9ec1853a3597",
+        "catalog_number_original": "28231-2F700",
+        "catalog_number_slug": "28231-2f700",
+        "catalog_number_normalized": "282312F700",
+        "dossier_version": "1.0",
+        "generated_at": "2026-11-28T03:02:45Z",
+        "schema_version": "1.0",
+        "identity": {
+          "brand": "Hyundai / Kia",
+          "part_name_original": "Turbocharger",
+          "part_name_ru": "Турбокомпрессор",
+          "part_type": "exhaust_turbocharger_vgt",
+          "identity_status": "NOMPARTS aftermarket turbocharger SKU 282312F700N with OEM reference 28231-2F700; exact application is configuration-specific",
+          "aftermarket_manufacturer": "NOMPARTS",
+          "aftermarket_sku": "282312F700N",
+          "oem_reference": "28231-2F700",
+          "brand_basis": "OEM catalog and supplier listings",
+          "description": "Complete turbocharger listing with electronic actuator claimed by supplier; NOMPARTS is aftermarket, not Hyundai/Kia OEM.",
+          "source_ids": [
+            "SRC-001",
+            "SRC-002",
+            "SRC-005",
+            "SRC-008"
+          ]
+        },
+        "numbers": {
+          "original_number": "28231-2F700",
+          "format_variants": [
+            {
+              "number": "282312F700",
+              "relation": "same OEM digit sequence without separators",
+              "source_ids": [
+                "SRC-001",
+                "SRC-002",
+                "SRC-008"
+              ]
+            },
+            {
+              "number": "28231 2F700",
+              "relation": "search formatting variant",
+              "source_ids": [
+                "SRC-001",
+                "SRC-008"
+              ]
+            }
+          ],
+          "aftermarket_skus": [
+            {
+              "number": "282312F700N",
+              "brand": "NOMPARTS",
+              "relation": "aftermarket manufacturer SKU, not OEM formatting variant",
+              "source_ids": [
+                "SRC-008"
+              ]
+            }
+          ],
+          "cross_numbers": [
+            {
+              "number": "28231-2F701",
+              "relation": "related OEM reference; separate configuration-specific OE number",
+              "status": "not_confirmed_supersession",
+              "source_ids": [
+                "SRC-001",
+                "SRC-003",
+                "SRC-004",
+                "SRC-006",
+                "SRC-011"
+              ]
+            },
+            {
+              "number": "796017-5008S",
+              "relation": "Garrett manufacturer reference for GTB1752VKL 2.0 CRDi applications",
+              "status": "manufacturer_application_reference; VIN check required",
+              "source_ids": [
+                "SRC-005",
+                "SRC-006"
+              ]
+            },
+            {
+              "number": "796017-0008 / 796017-0002 / 796017-0003 / 796017-0007",
+              "relation": "catalog family references in BTS reman cross list",
+              "status": "not individually verified as direct replacement",
+              "source_ids": [
+                "SRC-006"
+              ]
+            },
+            {
+              "number": "796017-5002S / 796017-5003S / 796017-5007S",
+              "relation": "catalog family references in BTS reman cross list",
+              "status": "not individually verified as direct replacement",
+              "source_ids": [
+                "SRC-006"
+              ]
+            },
+            {
+              "number": "796017-9008S",
+              "relation": "Garrett Original Reman reference listed for Sportage",
+              "status": "remanufactured reference, not new 5008S",
+              "source_ids": [
+                "SRC-005"
+              ]
+            },
+            {
+              "number": "BTS T917217",
+              "relation": "aftermarket reman turbocharger cross-referencing OE 2F700/2F701",
+              "status": "remanufactured product",
+              "source_ids": [
+                "SRC-006",
+                "SRC-007"
+              ]
+            },
+            {
+              "number": "BE TURBO 131308; SCHLÜTTER 172-03617; FEBI 186923; MOTAIR 337197; BMTS 40009631; TURBO-MOT 680313",
+              "relation": "aftermarket cross references for BTS T917217",
+              "status": "not OEM; confirm condition and exact configuration",
+              "source_ids": [
+                "SRC-006"
+              ]
+            }
+          ],
+          "supersessions": [],
+          "neighboring_catalog_entries": [
+            {
+              "number": "28231-2F000 / 28231-2F001",
+              "catalog_name": "Turbocharger",
+              "relation": "separate Garrett 784114 / GTB1752VK family",
+              "source_ids": [
+                "SRC-005",
+                "SRC-012",
+                "SRC-013",
+                "SRC-014"
+              ],
+              "interchangeability": "not established; do not cross to 2F700"
+            },
+            {
+              "number": "28231-2F750",
+              "catalog_name": "Turbocharger",
+              "relation": "separate 2.2 R configuration",
+              "source_ids": [
+                "SRC-001"
+              ],
+              "interchangeability": "not applicable to D4HA 2.0 without direct EPC evidence"
+            },
+            {
+              "number": "28231-2F770",
+              "catalog_name": "Turbocharger",
+              "relation": "separate 2.0 R / Euro 6 catalog configuration",
+              "source_ids": [
+                "SRC-001"
+              ],
+              "interchangeability": "not established"
+            },
+            {
+              "number": "28235-2F250 / 28235-2F200",
+              "catalog_name": "Turbo actuator",
+              "relation": "actuator references, not complete turbocharger numbers",
+              "source_ids": [
+                "SRC-003",
+                "SRC-004",
+                "SRC-013",
+                "SRC-014"
+              ],
+              "interchangeability": "not a complete turbo cross"
+            },
+            {
+              "number": "282132F700",
+              "catalog_name": "Rod-actuator",
+              "relation": "actuator rod, not complete turbocharger",
+              "source_ids": [
+                "SRC-003",
+                "SRC-004"
+              ],
+              "interchangeability": "not a complete turbo cross"
+            },
+            {
+              "number": "28231-2F670",
+              "catalog_name": "Turbocharger",
+              "relation": "separate BV40 / BorgWarner 54409700030 family for Tucson TL and Sportage QL 2.0 D4HA 100 kW / 136 hp Euro 6",
+              "source_ids": [
+                "SRC-014",
+                "SRC-027",
+                "SRC-028",
+                "SRC-030"
+              ],
+              "interchangeability": "not a cross to 28231-2F700"
+            },
+            {
+              "number": "28235-2F700",
+              "catalog_name": "Turbo actuator",
+              "relation": "actuator reference for BV40 / 28231-2F670 branch; not the turbocharger 28231-2F700",
+              "source_ids": [
+                "SRC-014",
+                "SRC-027"
+              ],
+              "interchangeability": "component number only; do not confuse with 28231-2F700"
+            }
+          ]
+        },
+        "technical": {
+          "functional_category": "exhaust turbocharger with variable turbine geometry",
+          "turbo_type": "VGT",
+          "turbo_model_garrett_primary": "GTB1752VKL",
+          "garrett_primary_reference": "796017-5008S",
+          "engine_code": "D4HA",
+          "engine_family": "R 2.0 CRDi",
+          "displacement_cc": 1995,
+          "power_range_kw_hp_catalogue": "110–136 kW / 150–185 hp across broad aftermarket references; not universal for each application",
+          "actuator_type": "electromechanical actuator; supplier states 4 contacts",
+          "actuator_pin_count": 4,
+          "actuator_pin_count_status": "supplier claim; not verified against OEM drawing or physical NOMPARTS unit",
+          "cooling": {
+            "status": "conflicting",
+            "evidence": [
+              {
+                "claim": "water inlet hose appears in PartSouq EPC parts diagram for a 2F700 configuration",
+                "source_ids": [
+                  "SRC-002"
+                ]
+              },
+              {
+                "claim": "oil plus one-sided water cooling",
+                "source_ids": [
+                  "SRC-009"
+                ]
+              },
+              {
+                "claim": "oil cooled only for 2F700",
+                "source_ids": [
+                  "SRC-010"
+                ]
+              },
+              {
+                "claim": "water and oil cooled for 2F701",
+                "source_ids": [
+                  "SRC-011"
+                ]
+              }
+            ],
+            "conclusion": "do not finalize cooling specification without physical comparison of supplied unit and VIN-specific EPC"
+          },
+          "supplier_geometry_claims": {
+            "exhaust_flange": "3+3 bolts",
+            "intake": "two rubber hoses plus EGR two-bolt flange",
+            "source_ids": [
+              "SRC-009"
+            ],
+            "status": "supplier listing; measure before fitment"
+          },
+          "dimensions": {
+            "compressor_wheel_diameter_mm": null,
+            "turbine_wheel_diameter_mm": null,
+            "ar_ratio": null,
+            "overall_length_mm": null,
+            "flange_dimensions": null,
+            "reason": "not found in reliable exact-number sources"
+          },
+          "related_parts": [
+            {
+              "number": "282402F700",
+              "name": "oil feed pipe assembly",
+              "source_ids": [
+                "SRC-002"
+              ]
+            },
+            {
+              "number": "256602F000",
+              "name": "water inlet hose for turbocharger",
+              "source_ids": [
+                "SRC-002"
+              ]
+            },
+            {
+              "number": "282422A000",
+              "name": "turbo oil drain gasket",
+              "source_ids": [
+                "SRC-002"
+              ]
+            },
+            {
+              "number": "282132F700",
+              "name": "actuator rod",
+              "source_ids": [
+                "SRC-003",
+                "SRC-004"
+              ]
+            },
+            {
+              "number": "28235-2F250",
+              "name": "actuator reference in some catalogs",
+              "source_ids": [
+                "SRC-003",
+                "SRC-004",
+                "SRC-013"
+              ]
+            },
+            {
+              "number": "28231-2F670",
+              "name": "separate BV40 turbocharger OE reference for Tucson/Sportage 136 hp Euro 6",
+              "source_ids": [
+                "SRC-014",
+                "SRC-027",
+                "SRC-028",
+                "SRC-030"
+              ]
+            },
+            {
+              "number": "54409700030 / 54409880030",
+              "name": "BorgWarner BV40 turbo family references",
+              "source_ids": [
+                "SRC-027",
+                "SRC-028",
+                "SRC-030"
+              ]
+            },
+            {
+              "number": "28235-2F700",
+              "name": "electronic actuator for BV40 / 2F670 branch",
+              "source_ids": [
+                "SRC-014",
+                "SRC-027"
+              ]
+            }
+          ],
+          "technical_note": "No exact factory dimensional drawing or calibration data for NOMPARTS 282312F700N was obtained. Cooling and actuator variants remain unresolved. Tucson/Sportage 136 hp Euro 6 D4HA versions have a separate BV40 / 28231-2F670 branch and must not be included as 2F700.",
+          "actuator_mapping_conflicts": [
+            {
+              "claim": "28235-2F250 / 2F200 / 2F250C are linked to 2F000/2F001 and 784114 family",
+              "source_ids": [
+                "SRC-013",
+                "SRC-014"
+              ]
+            },
+            {
+              "claim": "RIVTRON broadly cross-lists 28235-2F250C/2F250/2F200 with turbo OEM 2F000/2F001/2F700/2F701",
+              "source_ids": [
+                "SRC-026"
+              ]
+            },
+            {
+              "claim": "28235-2F700 is listed as actuator for BV40 / turbo OE 28231-2F670",
+              "source_ids": [
+                "SRC-014",
+                "SRC-027"
+              ]
+            }
+          ]
+        },
+        "applications": [
+          {
+            "make": "Hyundai",
+            "model": "Santa Fe III",
+            "generation": "DM/DMA",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": 110,
+            "power_hp": 150,
+            "years": "2012/09–2015/04 cited config",
+            "drive": "2WD",
+            "transmission": "6-speed automatic",
+            "market": "DOM Euro 5",
+            "part_number": "28231-2F700",
+            "fitment_status": "confirmed_for_exact_catalog_configuration",
+            "source_ids": [
+              "SRC-001",
+              "SRC-002",
+              "SRC-006"
+            ],
+            "restriction": "Does not establish all Santa Fe DM markets, later 185 hp Euro 6 variants, or 4WD."
+          },
+          {
+            "make": "Hyundai",
+            "model": "Santa Fe III",
+            "generation": "DM/DMA",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": 110,
+            "power_hp": 150,
+            "years": "2012/09–2015/04 cited config",
+            "drive": "4WD",
+            "transmission": "6-speed automatic",
+            "market": "DOM Euro 5",
+            "part_number": "28231-2F701",
+            "fitment_status": "related_oem_variant_not_subject_number",
+            "source_ids": [
+              "SRC-001",
+              "SRC-006"
+            ],
+            "restriction": "Separate OE reference; not an official replacement for 2F700."
+          },
+          {
+            "make": "Hyundai",
+            "model": "Santa Fe III",
+            "generation": "DM/DMA",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": 136,
+            "power_hp": 185,
+            "years": "2015–2018",
+            "drive": "2WD/4WD",
+            "transmission": null,
+            "market": "Euro 6 variants",
+            "part_number": "BTS T917217 / OE 2F700-2F701 per aftermarket catalogue",
+            "fitment_status": "conditional_after_vin_and_epc_check",
+            "source_ids": [
+              "SRC-006",
+              "SRC-007"
+            ],
+            "restriction": "Aftermarket reman application table only; exact OEM EPC number for each VIN not confirmed; check whether 2F770 or another variant applies."
+          },
+          {
+            "make": "Hyundai",
+            "model": "ix35",
+            "generation": "LM/EL/ELH",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": 135,
+            "power_hp": 184,
+            "years": "2010–2015",
+            "drive": "2WD/4WD",
+            "transmission": null,
+            "market": null,
+            "part_number": "796017-5008S / GTB1752VKL; BTS T917217 reman cross",
+            "fitment_status": "conditional_by_turbo_id",
+            "source_ids": [
+              "SRC-005",
+              "SRC-006",
+              "SRC-007"
+            ],
+            "restriction": "Garrett separately lists 784114-5003S for other ix35 configurations; tag required."
+          },
+          {
+            "make": "Hyundai",
+            "model": "ix35",
+            "generation": "LM/EL/ELH",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": 100,
+            "power_hp": 136,
+            "years": "2010–2015",
+            "drive": "2WD/4WD",
+            "transmission": null,
+            "market": null,
+            "part_number": "784114-5003S / GTB1752VLK",
+            "fitment_status": "separate_784114_family_not_subject_number",
+            "source_ids": [
+              "SRC-005",
+              "SRC-012",
+              "SRC-013",
+              "SRC-014"
+            ],
+            "restriction": "Do not treat as 2F700/796017 without exact old turbo tag."
+          },
+          {
+            "make": "Hyundai",
+            "model": "Tucson",
+            "generation": "TL/TLE",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": 136,
+            "power_hp": 185,
+            "years": "2015–2020",
+            "drive": "2WD/AWD",
+            "transmission": null,
+            "market": null,
+            "part_number": "BTS T917217 reman / OE 2F700-2F701; Garrett 796017-5008S",
+            "fitment_status": "conditional_by_vin",
+            "source_ids": [
+              "SRC-005",
+              "SRC-006",
+              "SRC-007",
+              "SRC-029"
+            ],
+            "restriction": "Aftermarket reman and Garrett application; exact NOMPARTS OEM fitment requires VIN and old turbo ID."
+          },
+          {
+            "make": "Hyundai",
+            "model": "Tucson",
+            "generation": "TL/TLE",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": 100,
+            "power_hp": 136,
+            "years": "2015–2021",
+            "drive": "2WD/AWD",
+            "transmission": null,
+            "market": "Euro 6",
+            "part_number": "28231-2F670 / BV40 / 54409700030",
+            "fitment_status": "separate_bv40_family_not_subject_number",
+            "source_ids": [
+              "SRC-014",
+              "SRC-027",
+              "SRC-028",
+              "SRC-030"
+            ],
+            "restriction": "Not 28231-2F700; separate 136 hp Euro 6 turbo family."
+          },
+          {
+            "make": "Kia",
+            "model": "Sportage IV",
+            "generation": "QL/QLE",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": 136,
+            "power_hp": 185,
+            "years": "2015–2022",
+            "drive": "2WD/AWD",
+            "transmission": null,
+            "market": null,
+            "part_number": "BTS T917217 reman / OE 2F700-2F701; Garrett 796017-9008S reman",
+            "fitment_status": "conditional_after_vin_check",
+            "source_ids": [
+              "SRC-005",
+              "SRC-006",
+              "SRC-007"
+            ],
+            "restriction": "T917217 is reman; Garrett lists Sportage 796017-9008S as Original Reman; new NOMPARTS still requires VIN check."
+          },
+          {
+            "make": "Kia",
+            "model": "Sportage IV",
+            "generation": "QL/QLE",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": 100,
+            "power_hp": 136,
+            "years": "2015–2022",
+            "drive": "2WD/AWD",
+            "transmission": null,
+            "market": "Euro 6",
+            "part_number": "28231-2F670 / BV40 / 54409700030",
+            "fitment_status": "separate_bv40_family_not_subject_number",
+            "source_ids": [
+              "SRC-014",
+              "SRC-027",
+              "SRC-028",
+              "SRC-030"
+            ],
+            "restriction": "Not 28231-2F700; separate 136 hp Euro 6 turbo family."
+          },
+          {
+            "make": "Kia",
+            "model": "Sportage III",
+            "generation": "SL",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": "100–135",
+            "power_hp": "136–184",
+            "years": "2010–2015",
+            "drive": "2WD/4WD",
+            "transmission": null,
+            "market": null,
+            "part_number": "not established for subject number",
+            "fitment_status": "not_confirmed_for_2F700",
+            "source_ids": [
+              "SRC-005",
+              "SRC-012",
+              "SRC-015"
+            ],
+            "restriction": "Separate 2F000/2F001 / 784114 family exists; Garrett also lists Sportage 796017 reman; exact old turbo tag required."
+          },
+          {
+            "make": "Kia",
+            "model": "Sorento II",
+            "generation": "XM",
+            "engine_code": "D4HA",
+            "displacement_cc": 1995,
+            "power_kw": null,
+            "power_hp": 184,
+            "years": "2012–2018 claimed by supplier",
+            "drive": null,
+            "transmission": null,
+            "market": null,
+            "part_number": "not established",
+            "fitment_status": "unverified_supplier_claim_only",
+            "source_ids": [
+              "SRC-008",
+              "SRC-010",
+              "SRC-011",
+              "SRC-016",
+              "SRC-017"
+            ],
+            "restriction": "No exact OEM/Garrett/BTS fitment record for 2F700 obtained; do not advertise as confirmed."
+          }
+        ],
+        "application_status": "partially_confirmed; exact 2F700 fitment confirmed for one Santa Fe DM configuration; 185 hp and some ix35 variants are conditional; 136 hp Euro 6 Tucson/Sportage use separate BV40 / 2F670 family.",
+        "market_presence": {
+          "exact_product_listing": "DVS lists NOMPARTS 282312F700N",
+          "drom_oem_page_offers": 63,
+          "drom_offers_with_photos": 37,
+          "farpost_oem_page_offers": 62,
+          "avito_indexed_exact_results": "none surfaced in this search pass",
+          "interpretation": "Marketplace counts mix full turbos, cartridges, actuators, remanufactured units and analogous parts; supply presence only, not sales or demand.",
+          "source_ids": [
+            "SRC-008",
+            "SRC-019",
+            "SRC-020"
+          ]
+        },
+        "community_frequency": {
+          "status": "limited_signal_not_rankable_for_exact_number",
+          "model_ranking": [
+            {
+              "make": "Kia",
+              "model": "Sportage III",
+              "unique_relevant_threads": 1,
+              "signal": "D4HA turbo/P0299/electronic actuator discussion",
+              "exact_number_mentions": 0,
+              "confidence": "low",
+              "source_ids": [
+                "SRC-015"
+              ]
+            },
+            {
+              "make": "Kia",
+              "model": "Sorento XM",
+              "unique_relevant_threads": 1,
+              "signal": "owner reports turbo failure and two replacements; P0299 remains",
+              "exact_number_mentions": 0,
+              "confidence": "low",
+              "source_ids": [
+                "SRC-016"
+              ]
+            },
+            {
+              "make": "Hyundai",
+              "model": "Tucson",
+              "unique_relevant_media": 1,
+              "signal": "service video on D4HA turbo replacement and actuator failure",
+              "exact_number_mentions": 0,
+              "confidence": "low",
+              "source_ids": [
+                "SRC-018"
+              ]
+            },
+            {
+              "make": "Kia",
+              "model": "Sorento XM FL",
+              "unique_relevant_threads": 1,
+              "signal": "boost/airflow/DPF adjacent discussion",
+              "exact_number_mentions": 0,
+              "confidence": "very_low",
+              "source_ids": [
+                "SRC-017"
+              ]
+            }
+          ],
+          "reason": "No direct exact-number user discussion surfaced. Some older model-year vehicles may use separate 784114 family.",
+          "search_volume_metrics": null,
+          "access_limitations": [
+            "No Wordstat/Google Trends numerical series obtained",
+            "No indexed exact-number Avito result surfaced",
+            "Drive2 exact-number search did not yield a verifiable page in this pass"
+          ]
+        },
+        "user_language": {
+          "phrases": [
+            {
+              "phrase": "Работа Турбины",
+              "scope": "forum topic title",
+              "source_ids": [
+                "SRC-015"
+              ],
+              "status": "verbatim forum wording"
+            },
+            {
+              "phrase": "Недостаток зарядки",
+              "scope": "P0299 description",
+              "source_ids": [
+                "SRC-015"
+              ],
+              "status": "verbatim forum wording"
+            },
+            {
+              "phrase": "Турбина с электроактуатором",
+              "scope": "turbo configuration",
+              "source_ids": [
+                "SRC-015"
+              ],
+              "status": "verbatim forum wording"
+            },
+            {
+              "phrase": "работа актуатора турбины",
+              "scope": "actuator behaviour",
+              "source_ids": [
+                "SRC-015"
+              ],
+              "status": "verbatim forum wording"
+            },
+            {
+              "phrase": "ошибка 0299 / P0299",
+              "scope": "diagnostic code",
+              "source_ids": [
+                "SRC-015",
+                "SRC-016"
+              ],
+              "status": "verbatim diagnostic wording"
+            },
+            {
+              "phrase": "развалился турбокомпрессор",
+              "scope": "failure description",
+              "source_ids": [
+                "SRC-016"
+              ],
+              "status": "verbatim owner wording"
+            },
+            {
+              "phrase": "замена турбокомпрессора",
+              "scope": "service content title",
+              "source_ids": [
+                "SRC-018"
+              ],
+              "status": "source-derived service wording"
+            },
+            {
+              "phrase": "трубка подачи масла",
+              "scope": "installation/maintenance",
+              "source_ids": [
+                "SRC-018"
+              ],
+              "status": "source-derived service wording"
+            },
+            {
+              "phrase": "обучение через электронный актуатор",
+              "scope": "owner hypothesis",
+              "source_ids": [
+                "SRC-016"
+              ],
+              "status": "verbatim owner hypothesis; not established repair rule"
+            }
+          ],
+          "note": "Forum wording is separated from OEM catalog terms and supplier marketing terms. It does not prove exact-number fitment."
+        },
+        "seo": {
+          "base_terms": [
+            "турбина 28231-2F700",
+            "турбокомпрессор 28231-2F700",
+            "NOMPARTS 282312F700N",
+            "D4HA 2.0 CRDi турбина",
+            "Garrett 796017-5008S",
+            "GTB1752VKL",
+            "турбина с электронным актуатором",
+            "VGT турбокомпрессор"
+          ],
+          "related_terms": [
+            "28231-2F701",
+            "796017-0008",
+            "BTS T917217",
+            "BE TURBO 131308",
+            "актуатор турбины D4HA",
+            "P0299 недостаток наддува"
+          ],
+          "model_specific_terms": [
+            {
+              "term": "Hyundai Santa Fe III DM 2.0 CRDi D4HA 150 hp 2WD",
+              "priority": "primary",
+              "restriction": "exact OEM catalog configuration"
+            },
+            {
+              "term": "Hyundai ix35 LM 2.0 CRDi D4HA 184 hp",
+              "priority": "conditional",
+              "restriction": "check 796017 vs 784114 ID"
+            },
+            {
+              "term": "Hyundai Tucson TL 2.0 CRDi D4HA 185 hp",
+              "priority": "conditional",
+              "restriction": "BTS reman/Garrett cross; VIN required"
+            },
+            {
+              "term": "Kia Sportage QL 2.0 CRDi D4HA 185 hp",
+              "priority": "conditional",
+              "restriction": "BTS reman/Garrett reman cross; VIN required"
+            },
+            {
+              "term": "Hyundai Tucson TL 2.0 CRDi D4HA 136 hp Euro 6",
+              "priority": "exclude_from_2F700",
+              "restriction": "separate BV40 / 28231-2F670"
+            },
+            {
+              "term": "Kia Sportage QL 2.0 CRDi D4HA 136 hp Euro 6",
+              "priority": "exclude_from_2F700",
+              "restriction": "separate BV40 / 28231-2F670"
+            },
+            {
+              "term": "Kia Sorento XM 2.0 D4HA",
+              "priority": "do_not_use_as_confirmed",
+              "restriction": "seller claim only; exact OEM not confirmed"
+            },
+            {
+              "term": "Kia Sportage SL 2.0 D4HA",
+              "priority": "do_not_use_as_confirmed",
+              "restriction": "separate 784114 family exists"
+            }
+          ],
+          "priority_models": [
+            "Santa Fe DM 150 hp 2WD exact",
+            "ix35 LM 184 hp conditional",
+            "Tucson TL 185 hp conditional",
+            "Sportage QL 185 hp conditional"
+          ],
+          "recommended_neutral_title": "Турбина NOMPARTS 28231-2F700 D4HA 2.0 CRDi Garrett 796017-5008S",
+          "recommended_avito_short_title": "Турбина 28231-2F700 D4HA 2.0 CRDi NOMPARTS",
+          "restriction": "Do not put Sorento XM, Sportage III SL, or Tucson/Sportage 136 hp Euro 6 BV40/2F670 in title as confirmed applications. State VIN/old-turbo-number check for conditional models."
+        },
+        "assets": [],
+        "source_ids": [
+          "SRC-001",
+          "SRC-002",
+          "SRC-003",
+          "SRC-004",
+          "SRC-005",
+          "SRC-006",
+          "SRC-007",
+          "SRC-008",
+          "SRC-009",
+          "SRC-010",
+          "SRC-011",
+          "SRC-012",
+          "SRC-013",
+          "SRC-014",
+          "SRC-015",
+          "SRC-016",
+          "SRC-017",
+          "SRC-018",
+          "SRC-019",
+          "SRC-020",
+          "SRC-021",
+          "SRC-022",
+          "SRC-023",
+          "SRC-024",
+          "SRC-025",
+          "SRC-026",
+          "SRC-027",
+          "SRC-028",
+          "SRC-029",
+          "SRC-030"
+        ],
+        "status": {
+          "research_status": "complete_with_gaps",
+          "operator_approval": "pending",
+          "package_status": "draft"
+        },
+        "visual_search_brief": {
+          "status": "external_references_found_not_embedded",
+          "product_image_external_url": "https://www.dvsavto.ru/upload/iblock/e7f/01lop18bycpoawgnuuyqp04pb0w5qzzd.jpeg",
+          "required_evidence": [
+            "Local original product photo tied to NOMPARTS SKU",
+            "Readable Garrett/OEM ID plate",
+            "Full turbo and actuator views",
+            "Connector close-up",
+            "Oil/coolant port close-ups",
+            "Exhaust flange, intake and EGR-port views",
+            "Package/label photo"
+          ],
+          "restriction": "External product image and model preview URLs are references only. No generated or generic substitute inserted."
+        }
+      },
+      "sources": {
+        "sources": [
+          {
+            "source_id": "SRC-001",
+            "title": "Hyundai Santa Fe 2012–2015 genuine parts catalogue — turbocharger numbers by configuration",
+            "publisher": "PartSouq",
+            "source_type": "oem_epc_catalog_mirror",
+            "url": "https://partsouq.com/en/catalog/genuine/parts?c=HYUNDAI202404&gid=25&q=&ssd=%24%2AKwHV6NXEsdSClJ-mmsHdkpbFraWvqralro-CjsvEhMLdxKm66_7opq_T0NXS0decnI6UxNvCt8ScneHw6dS8sYSPqKSr7-mNmbm-oNHe09LA79yUkqG1qa2vrOn-0riWkpansai5_-Lo1dyygYmSgMP41QAAAABtfcuS%24&vid=496755400",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "2F700 for 2WD Auto6 Euro5",
+              "2F701 for 4WD Auto6 Euro5",
+              "2F750 is separate 2.2 R"
+            ],
+            "status": "available",
+            "limitations": "PartSouq is a genuine-parts catalogue mirror, not live Hyundai Mobis EPC; records are configuration-specific."
+          },
+          {
+            "source_id": "SRC-002",
+            "title": "Hyundai Santa Fe 07.02.2013 — EXHAUST MANIFOLD; 1",
+            "publisher": "PartSouq",
+            "source_type": "oem_epc_vehicle_record",
+            "url": "https://partsouq.com/en/catalog/genuine/unit?c=Hyundai&cid=998532117&q=KMHSW81UBDU125141&ssd=%24%2AKwHnyuvyobGhhLS4oIe-wsWIqp2zo4Lhsvj63q72sPDv9pafrq68pvbp8Jv2rq_Z7PehguGxoayTqq7xvO_24ern7OaQvbO8qKqFt72C4bL4-t6u9rDw7_aYlcPPzpGZ4uD3-PG0rri8nY2GnJGVmuO8sKrl4PH-97nx667G04Lh4ZeW4ZXzoKDt9-7xlPf48aeuuLyemZuBguzihM7Gy-Tm5uPh5fGs8t3eoYPnsJ2Vn7nUyvH0qoyNleLr4738waWnp5KDkZuYz87bnJCWnIGHh4PFzNmri6Oho5SYnMTRye3lhpCRgeLjubOq5Kq6v7KBob3asN62taf95_ub_sfG0ZiEl5_k5vzjtK-s7eGS4-QAAAAAzPNTnw%3D%3D%24&uid=695907841&vid=1992256986",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Exact 2013 Santa Fe 2WD record lists 282312F700",
+              "EPC diagram lists oil feed pipe and water inlet hose"
+            ],
+            "status": "available",
+            "limitations": "Vehicle-specific record; not every market or drivetrain."
+          },
+          {
+            "source_id": "SRC-003",
+            "title": "Kia Sportage 2014 — 282312F701 turbocharger, 2WD record",
+            "publisher": "PartSouq",
+            "source_type": "oem_epc_vehicle_record",
+            "url": "https://partsouq.com/en/catalog/genuine/parts?c=Kia&gid=58&q=KNAPE813BEK651392&ssd=%24%2AKwGfop-O-57I3tXs0IuX2NyP5-_l4Pz45cXOxIGOzoiXjuDgtcjWn5ibno-AicTWwMT-4Pyfn-nonLLYyo_fiZCP6omF1ozEl47g5Oz87pHFyaTo552fnJ-Sm9aHmPLs5dPU_4bjoq2v9N-K1PLz65_MyNfT89vZ2ez97LyzpeHp4u7o4v_6oKiv4-vV9d3f3em_tKf96ZObnu7u4sLP156VmQAAAAC9bLED%24&vid=896647580",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Specific 2014 Sportage record lists 282312F701",
+              "Lists related actuator rod 282132F700"
+            ],
+            "status": "available",
+            "limitations": "Does not establish all Sportage III configurations."
+          },
+          {
+            "source_id": "SRC-004",
+            "title": "Kia Sportage 2014 — 282312F701 turbocharger, 4WD record",
+            "publisher": "PartSouq",
+            "source_type": "oem_epc_vehicle_record",
+            "url": "https://partsouq.com/en/catalog/genuine/unit?c=Kia&cid=1576672933&q=KNAPE813DEK596378&ssd=%24%2AKwELJgceTV1NaFhUTGtSLilkRnFfT24NXhQWMkIaXBwDGnpzQkJQShoFHHcaQkM1ABtNbg1dTUB_RkIdUAMaDQYLAAp_UVxQREZpW1FuDV4UFjJCGlwcAxp0eS8jImp0DgobFB1YQlRQcnF-DAkKCw1UTF4bWkw0GxQdSBsCHXYuLyJ8AA4NfX10CFlYQQ4AHUNHZ38IUwkTeHlqf0t6bhweMS15DgcMCEZgTRMaMm99d3d6dHp0JCs8bWtrbHB2eEM_HgFPeHRweGh6BVFdNnxzCgcPCwgFHgcfXm1NUm8Kf14BGl0LF3QRcnxwcDA9PggMEAwBFQ0FVSxDCwAAAAARGlPk%24&uid=273342888&vid=998799528",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Specific 2014 Sportage 4WD record lists 282312F701",
+              "Lists actuator rod 282132F700"
+            ],
+            "status": "available",
+            "limitations": "Vehicle-specific record; not universal."
+          },
+          {
+            "source_id": "SRC-005",
+            "title": "Garrett Motion passenger vehicle applications list",
+            "publisher": "Garrett Motion",
+            "source_type": "manufacturer_application_list",
+            "url": "https://mkto.garrettmotion.com/PV-NA-applications.html",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "796017-5008S = GTB1752VKL for Santa Fe/ix35/Tucson 2.0 CRDi new",
+              "784114-5003S = GTB1752VLK for ix35 2.0 CRDi new",
+              "796017-9008S = GTB1752VKL Sportage Original Reman"
+            ],
+            "status": "available",
+            "limitations": "Manufacturer list is not VIN-specific Hyundai EPC."
+          },
+          {
+            "source_id": "SRC-006",
+            "title": "BTS Turbo T917217 — OE references and used-in applications",
+            "publisher": "K MOTORSHOP",
+            "source_type": "aftermarket_reman_catalog",
+            "url": "https://www.kmotorshop.com/en/article-detail/view/395888/turbocharger-t917217-bts-turbo-282312f700-28231-2f700-282312f701",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "T917217 marked remanufactured",
+              "OE refs 2F700/2F701",
+              "Lists ix35, Santa Fe DM/DMA 150 hp to 2015/04, Tucson TL/TLE, Sportage QL/QLE"
+            ],
+            "status": "available",
+            "limitations": "Reman cross; not new NOMPARTS; no Sorento XM in list."
+          },
+          {
+            "source_id": "SRC-007",
+            "title": "BTS Turbo T917217 — detailed vehicle compatibility table",
+            "publisher": "AUTODOC",
+            "source_type": "aftermarket_catalog_summary",
+            "url": "https://www.autodoc.parts/bts-turbo/12191297",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "BTS T917217 is marked remanufactured and cross-references OE 28231-2F700/2F701",
+              "The vehicle table includes both 136 hp and 185 hp Tucson TL/Sportage QL entries",
+              "The 136 hp Euro 6 Tucson/Sportage entries conflict with separate BV40 28231-2F670 catalog records"
+            ],
+            "status": "available",
+            "limitations": "TecDoc-style aftermarket fitment table; broad application data does not replace VIN/EPC. Its 136 hp entries conflict with separate 2F670/BV40 references."
+          },
+          {
+            "source_id": "SRC-008",
+            "title": "NOMPARTS 28231-2F700 turbocharger product listing",
+            "publisher": "DVS / Global Auto",
+            "source_type": "supplier_product_listing",
+            "url": "https://www.dvsavto.ru/catalog/turbiny_/turbiny_i_kartridzhi_nomparts/turbokompressory_nomparts/turbina_28231_2f700_sorento_santa_fe_tucson_ix35_sportage_d4ha_c_aktuatorom_nomparts_yu_koreya/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "NOMPARTS SKU 282312F700N",
+              "Supplier title claims Sorento/Santa Fe/Tucson/ix35/Sportage D4HA with actuator",
+              "External product image available"
+            ],
+            "status": "available",
+            "limitations": "Broad seller claim, not OEM fitment; country of origin seller-provided; price/stock ignored."
+          },
+          {
+            "source_id": "SRC-009",
+            "title": "Turbo D4HA R2.0L 28231-2F700 — technical description",
+            "publisher": "Diesel-OK",
+            "source_type": "supplier_technical_listing",
+            "url": "https://diesel-ok.ru/turbina-d4ha-r2.0l-28231-2f700-santa-fe",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "VGT; oil and water cooling; 3+3 exhaust flange; 4-contact electromechanical actuator per supplier",
+              "Analog list includes 2F700/2F701/796017 refs"
+            ],
+            "status": "available",
+            "limitations": "Supplier data, not factory drawing; physical check required."
+          },
+          {
+            "source_id": "SRC-010",
+            "title": "28231-2F700 turbocharger for D4HA R2.0 — RIVTRON",
+            "publisher": "RIVTRON",
+            "source_type": "aftermarket_manufacturer_catalog",
+            "url": "https://www.rivtron.com/products/28231-2f700-turbocharger-d4ha-r2-0-hyundai-santa-fe-iii-dm/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Lists GTB1752VLK, GT17, GTB1752V; OE 2F700/2F701; aftermarket 796017 family",
+              "States oil-cooled and broad five-model applications"
+            ],
+            "status": "available",
+            "limitations": "Aftermarket page; GTB1752VLK conflicts with Garrett 796017 GTB1752VKL; oil-only conflicts with other sources."
+          },
+          {
+            "source_id": "SRC-011",
+            "title": "28231-2F701 turbocharger for D4HA R-engine 2.0 — RIVTRON",
+            "publisher": "RIVTRON",
+            "source_type": "aftermarket_manufacturer_catalog",
+            "url": "https://www.rivtron.com/products/28231-2f701-turbocharger-d4ha-r-engine-2-0-hyundai-ix35/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Lists 2F701 and 2F700; GTB1752VLK/VKL; water and oil cooling; broad applications"
+            ],
+            "status": "available",
+            "limitations": "Broad aftermarket claim; no VIN-specific OEM record."
+          },
+          {
+            "source_id": "SRC-012",
+            "title": "28231-2F001 turbocharger for D4HA R-engine",
+            "publisher": "RIVTRON",
+            "source_type": "aftermarket_manufacturer_catalog",
+            "url": "https://www.rivtron.com/products/28231-2f001-turbocharger-d4ha-r-engine/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "2F000/2F001 linked to Garrett 784114 and GTB1752VK/GTB1751VK"
+            ],
+            "status": "available",
+            "limitations": "Separate 784114 family; not direct cross to 2F700."
+          },
+          {
+            "source_id": "SRC-013",
+            "title": "Electronic actuator for Hyundai ix35 D4HA 2.0L 2009–2015",
+            "publisher": "Turbo Pros",
+            "source_type": "aftermarket_actuator_catalog",
+            "url": "https://turbopros.com.au/products/turbo-charger-electronic-actuator-for-hyundai-ix35-d4ha-2-0l-2009-2015",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Actuator refs 28235-2F250C/2F250/2F200 associated with 2F000/2F001 and 784114"
+            ],
+            "status": "available",
+            "limitations": "Aftermarket actuator listing; not universal for 2F700."
+          },
+          {
+            "source_id": "SRC-014",
+            "title": "Electronic Actuator List",
+            "publisher": "HL Turbocharger",
+            "source_type": "supplier_technical_catalog_pdf",
+            "url": "https://www.hlturbocharger.com/Uploads/file/20240401/1711938475881679.pdf",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Lists 784114-2/3, 28231-2F000 and 28235-2F200/2F250C actuator group for ix35/Tucson 2.0 CRDi",
+              "Separately lists BV40, 59001107607, actuator 28235-2F700 and turbo reference 28231-2F670 for Tucson/Sportage 2.0 CRDi"
+            ],
+            "status": "available",
+            "limitations": "Supplier actuator list; the similar suffix 2F700 belongs to actuator 28235-2F700 in the BV40 row, not to turbo 28231-2F700."
+          },
+          {
+            "source_id": "SRC-015",
+            "title": "KIA Sportage D4HA 2.0 CRDI 2011 — Работа Турбины",
+            "publisher": "CarMasters forum",
+            "source_type": "owner_technician_forum_thread",
+            "url": "https://carmasters.org/topic/42574-kia-sportage-d4ha-20-crdi-2011-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D1%8B/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "P0299, недостаток зарядки, электроактуатор and actuator behaviour"
+            ],
+            "status": "available",
+            "limitations": "No exact 2F700 number; older Sportage may use 784114 family."
+          },
+          {
+            "source_id": "SRC-016",
+            "title": "Hyundai & Kia GDS VCI — post #2147, Kia Sorento XM II",
+            "publisher": "Autoprogs forum",
+            "source_type": "owner_forum_thread",
+            "url": "https://autoprogs.ru/diagnostika-kia-hyundai-remont-elektroniki-266/hyundai-kia-gds-vci-1438/index215.html",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Owner reports Sorento XM II D4HA turbo failure, two replacements, persistent P0299; hypothesizes actuator learning"
+            ],
+            "status": "available",
+            "limitations": "Owner report and hypothesis; no turbo OE number."
+          },
+          {
+            "source_id": "SRC-017",
+            "title": "Sorento XM FL 2012 2.0 D4HA 184 hp — high city fuel consumption",
+            "publisher": "Dieselirk forum",
+            "source_type": "owner_forum_thread",
+            "url": "https://forum.dieselirk.ru/index.php?topic=21182.30",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "75 replies and about 7.7k views in indexed snapshots; boost/airflow/DPF discussion"
+            ],
+            "status": "available",
+            "limitations": "Adjacent system discussion, not exact turbo replacement or part-number demand."
+          },
+          {
+            "source_id": "SRC-018",
+            "title": "D4HA engine Hyundai Tucson — turbocharger replacement",
+            "publisher": "OEM-ZAP YouTube",
+            "source_type": "professional_service_video",
+            "url": "https://www.youtube.com/watch?v=QsdzebR6XfA",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Published 2021-06-17; 15,656 views/235 likes in indexed snapshot",
+              "2012 Tucson D4HA; actuator failure and oil feed pipe note"
+            ],
+            "status": "available",
+            "limitations": "No exact OEM number; earlier generation may use 784114 family."
+          },
+          {
+            "source_id": "SRC-019",
+            "title": "Turbo 282312F700 — Drom OEM search page",
+            "publisher": "Drom",
+            "source_type": "marketplace_aggregate",
+            "url": "https://baza.drom.ru/oem/282312F700/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "63 offers, 37 with photos; mixed complete turbos, cartridges, actuators and analogues"
+            ],
+            "status": "available",
+            "limitations": "Supply-side count only; not sales or exact NOMPARTS units; prices ignored."
+          },
+          {
+            "source_id": "SRC-020",
+            "title": "Turbo 282312F700 — FarPost OEM search page",
+            "publisher": "FarPost",
+            "source_type": "marketplace_aggregate",
+            "url": "https://www.farpost.ru/oem/282312F700/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "62 mixed offers"
+            ],
+            "status": "available",
+            "limitations": "Supply-side count only; prices ignored."
+          },
+          {
+            "source_id": "SRC-021",
+            "title": "2013 Hyundai Santa Fe — exterior reference image",
+            "publisher": "CarsInvasion",
+            "source_type": "vehicle_image_reference",
+            "url": "https://www.carsinvasion.com/hyundai/2013-santa-fe/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Santa Fe DM generation visual"
+            ],
+            "status": "available",
+            "limitations": "Visual only; not fitment evidence."
+          },
+          {
+            "source_id": "SRC-022",
+            "title": "2013 Hyundai ix35 — exterior reference image",
+            "publisher": "La Revue Automobile",
+            "source_type": "vehicle_image_reference",
+            "url": "https://www.larevueautomobile.com/fiche-technique-auto/Caracteristique-Hyundai_ix35_11218.2013",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "ix35 LM generation visual"
+            ],
+            "status": "available",
+            "limitations": "Visual only; not fitment evidence."
+          },
+          {
+            "source_id": "SRC-023",
+            "title": "2016 Hyundai Tucson — exterior reference image",
+            "publisher": "AutomobilesReview",
+            "source_type": "vehicle_image_reference",
+            "url": "https://www.automobilesreview.com/auto-news/hyundai-exclusively-reveals-tucson/101441/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Tucson TL generation visual"
+            ],
+            "status": "available",
+            "limitations": "Visual only; not fitment evidence."
+          },
+          {
+            "source_id": "SRC-024",
+            "title": "2013 Kia Sportage — exterior reference image",
+            "publisher": "Jejak Jalan Raya",
+            "source_type": "vehicle_image_reference",
+            "url": "https://jejakjalanraya.blogspot.com/2013/06/kia-sportage-2013-berkonsep-crossover.html",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Sportage SL generation visual"
+            ],
+            "status": "available",
+            "limitations": "Visual only; not fitment evidence."
+          },
+          {
+            "source_id": "SRC-025",
+            "title": "2013 Kia Sorento — exterior reference image",
+            "publisher": "Carsales",
+            "source_type": "vehicle_image_reference",
+            "url": "https://www.carsales.com.au/editorial/details/kia-lifts-lid-on-all-new-sorento-30856/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Sorento XM generation visual"
+            ],
+            "status": "available",
+            "limitations": "Visual only; not fitment evidence."
+          },
+          {
+            "source_id": "SRC-026",
+            "title": "28235-2F250C Actuator Fits KIA & Hyundai Turbo Models",
+            "publisher": "RIVTRON",
+            "source_type": "aftermarket_actuator_catalog",
+            "url": "https://www.rivtron.com/products/28235-2f250c-actuator-compatibility/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Lists actuator 28235-2F250C/2F250/2F200 and turbo OEM 28231-2F000/2F001/2F700/2F701",
+              "Supplier claims broad 2.0/2.2 CRDI R-engine applications"
+            ],
+            "status": "available",
+            "limitations": "Broad aftermarket actuator cross; conflicts with other actuator-family catalogues and does not establish VIN-specific OEM fitment.",
+            "independence_group": "aftermarket_actuator_cluster"
+          },
+          {
+            "source_id": "SRC-027",
+            "title": "BV40 electric actuator / 28231-2F670 application",
+            "publisher": "Levego Autoparts",
+            "source_type": "aftermarket_actuator_catalog",
+            "url": "https://www.levegoautoparts.com/products/new-bv40-turbo-electric-actuator-for-hyundai-tucson-20-54409700030-28231-2f670",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Associates BV40, 54409700030/54409880030 and OE 28231-2F670",
+              "Lists Hyundai Tucson and Kia Sportage 2.0 CRDi 100 kW / 136 hp D4HA Euro 6"
+            ],
+            "status": "available",
+            "limitations": "Aftermarket supplier listing; not OEM EPC, but provides a distinct turbo/actuator branch for the 136 hp Euro 6 variants.",
+            "independence_group": "bv40_aftermarket_cluster"
+          },
+          {
+            "source_id": "SRC-028",
+            "title": "BV40 CHRA for Hyundai Tucson / Kia Sportage IV 2.0 CRDi D4HA 100 kW",
+            "publisher": "MaXpeedingRods",
+            "source_type": "aftermarket_chra_catalog",
+            "url": "https://www.maxpeedingrods.nl/en/products/billet-turbo-cartridge-chra-bv40-compatible-with-hyundai-tucson-kia-sportage-iv-2-0-crdi-d4ha-2015",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Lists BV40 and OE 28231-2F670 / BorgWarner 54409700030",
+              "Lists Tucson TL/TLE D4HA 100 kW 2015–2021 and Sportage QL/QLE D4HA 100 kW 2015–2022"
+            ],
+            "status": "available",
+            "limitations": "This is a CHRA listing, not a complete turbo; fitment remains VIN-specific.",
+            "independence_group": "bv40_aftermarket_cluster"
+          },
+          {
+            "source_id": "SRC-029",
+            "title": "BTS T917217 for Hyundai Tucson TL/TLE 2.0 CRDi AWD 185 hp",
+            "publisher": "AUTODOC",
+            "source_type": "aftermarket_reman_vehicle_listing",
+            "url": "https://www.autodoc.co.uk/car-parts/turbocharger-10972/hyundai/tucson/tucson-2015/115220-2-0-crdi-all-wheel-drive",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "T917217 product is listed for Tucson TL/TLE 2.0 CRDi AWD 185 hp D4HA 2015–2020",
+              "Product specifications list OE 28231-2F700/2F701 and remanufactured condition"
+            ],
+            "status": "available",
+            "limitations": "Aftermarket reman listing; not OEM EPC proof for every 185 hp VIN.",
+            "independence_group": "aftermarket_tecdoc_cluster"
+          },
+          {
+            "source_id": "SRC-030",
+            "title": "Hyundai 2.0 BV40-0030 — 28231-2F670",
+            "publisher": "Turbocentre Ireland",
+            "source_type": "aftermarket_reman_catalog",
+            "url": "https://www.turbocentre.ie/product/hyundai-2-0-bv40-0030/",
+            "accessed_at": "2026-11-28T03:02:45Z",
+            "supports": [
+              "Lists OEM 28231-2F670 and BorgWarner 54409700030/54409880030",
+              "Lists Tucson and Sportage 2.0 D4HA Euro 6, 134/136 hp, production 2015 onward"
+            ],
+            "status": "available",
+            "limitations": "Remanufacturer catalogue, not OEM EPC; supports separation of the 136 hp BV40 branch.",
+            "independence_group": "bv40_aftermarket_cluster"
+          }
+        ]
+      },
+      "compendium": "# Исследовательское досье — NOMPARTS 28231-2F700\n\n**Dossier ID:** `ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a`  \n**Build ID:** `92f5b825-591b-47cc-943a-9ec1853a3597`  \n**Исходный номер:** `28231-2F700`  \n**Номер NOMPARTS:** `282312F700N`  \n**Версия досье:** `1.0`  \n**Дата фиксации:** `2026-11-28`  \n**Research status:** `complete_with_gaps`  \n**Operator approval:** `pending`  \n**Package status:** `draft`\n\n---\n\n## 1. Краткий результат\n\nИсследуемая позиция — турбокомпрессор NOMPARTS с товарным артикулом `282312F700N`, заявленный продавцом как турбина Hyundai/Kia для двигателя D4HA 2.0 CRDi. Основной OEM reference — `28231-2F700`. В каталогах также встречается связанный OEM-номер `28231-2F701`, но официальная последовательность замены `2F700 → 2F701` не установлена. Номера следует рассматривать как отдельные исполнения до проверки VIN и маркировки старого агрегата. [SRC-001] [SRC-002] [SRC-008]\n\n**Главный подтверждённый случай:** Hyundai Santa Fe III (DM/DMA), двигатель 2.0 R, автоматическая 6-ступенчатая трансмиссия, Euro 5: PartSouq показывает `28231-2F700` для 2WD и отдельный `28231-2F701` для 4WD. Это не позволяет автоматически распространить 2F700 на все Santa Fe DM. [SRC-001] [SRC-002]\n\n**Основной Garrett reference:** `796017-5008S`, модель Garrett `GTB1752VKL`, указана в официальном перечне Garrett для Hyundai Santa Fe, ix35 и Tucson 2.0 CRDi. В том же перечне отдельно указана `784114-5003S / GTB1752VLK` для ix35 2.0 CRDi и `796017-9008S` как Original Reman для Sportage. Это разные строки и разные номера; `GTB1752VKL` и `GTB1752VLK` нельзя считать взаимозаменяемыми только по сходству написания. [SRC-005]\n\n**Критические ограничения:**\n- `28231-2F000 / 2F001` относятся к отдельному семейству Garrett `784114` / `GTB1752VK`; прежнее обозначение этих номеров как просто картриджных номеров было ошибочным. Это номера полной турбины в ряде каталогов. [SRC-005] [SRC-012] [SRC-013]\n- `BTS T917217` — восстановленный турбокомпрессор, а не новый NOMPARTS. Его каталог применимости перечисляет ix35 LM, Santa Fe DM/DMA, Tucson TL/TLE и Sportage QL/QLE; Sorento XM в этой карточке не указан. [SRC-006]\n- Для охлаждения есть конфликт: OEM-каталог показывает водяной патрубок в схеме 2F700; Diesel-OK описывает масляное и водяное охлаждение; RIVTRON для 2F700 пишет только oil-cooled, а для 2F701 — water and oil cooled. Итоговое исполнение охлаждения конкретной поставки NOMPARTS не подтверждено физическим осмотром. [SRC-002] [SRC-009] [SRC-010] [SRC-011]\n- Указание продавца на 4-контактный электромеханический актуатор не подтверждено заводским чертежом именно этой поставки. Номер актуатора, разъём и калибровка должны проверяться отдельно. [SRC-009] [SRC-013] [SRC-014]\n- В русскоязычных обсуждениях найдены случаи проблем с наддувом/актуатором на D4HA, но прямых упоминаний номера `28231-2F700` в найденных пользовательских темах нет. [SRC-015] [SRC-016] [SRC-017] [SRC-018]\n\n**Итоговая позиция:** технически подтверждённый базовый якорь — Santa Fe DM 2.0 R 2WD Euro 5 с OEM `28231-2F700`. ix35, Tucson TL и Sportage QL — условные применения по Garrett/BTS-кроссам, требующие сверки номера на старой турбине и VIN. Sorento XM и Sportage III нельзя публиковать как безусловно подтверждённые применения только на основании общих страниц продавцов.\n\n## 2. Идентификация номера\n\n| Поле | Значение | Статус |\n|---|---|---|\n| Категория | Exhaust turbocharger / турбокомпрессор | Подтверждено каталогами |\n| Бренд автомобиля / OE | Hyundai / Kia | OEM reference |\n| Производитель исследуемой aftermarket-позиции | NOMPARTS | Указан в карточке поставщика |\n| Артикул NOMPARTS | `282312F700N` | Карточка DVS |\n| Основной OEM reference | `28231-2F700` | Подтверждён PartSouq |\n| Связанный OEM reference | `28231-2F701` | Отдельная OEM-позиция; не доказана официальная замена |\n| Двигатель | D4HA / R 2.0 CRDi | Для применений, подтверждаемых источниками |\n| Объём | 1995 см³ / 2.0 л | Garrett/BTS/DVS каталоги |\n| Тип наддува | VGT, изменяемая геометрия | Diesel-OK и EPC-контекст |\n| Управление | Электромеханический актуатор | Поставщик; исполнение разъёма требует проверки |\n\n**Важное разграничение:** `28231-2F700` — OEM-номер, а `282312F700N` — артикул aftermarket-продукта NOMPARTS. Это не оригинальная турбина Hyundai/Kia только потому, что на карточке указан OEM reference. Продавец заявляет комплектность с актуатором; физическая комплектность конкретного экземпляра проверяется по фото/осмотру. [SRC-008] [SRC-009]\n\n### 2.1. Форматы номера\n\n- `28231-2F700` — исходное написание OEM.\n- `282312F700` — та же последовательность без разделителей.\n- `28231 2F700` — поисковая форма с пробелом.\n- `282312F700N` — отдельный артикул NOMPARTS, не форматная запись OEM.\n- `28231-2F701` / `282312F701` — отдельный связанный OEM-номер, не форматная запись 2F700.\n\n### 2.2. Идентификационный вывод\n\nВ объявлении и в структурированных данных нельзя заменять OEM `28231-2F700` на артикул `282312F700N` или наоборот. Оба значения нужны, но относятся к разным уровням номенклатуры: OE и aftermarket manufacturer SKU.\n\n## 3. OEM/EPC и заводская номенклатура\n\n### 3.1. Hyundai Santa Fe III DM/DMA\n\nКаталог PartSouq для Santa Fe 2012–2015 показывает отдельные номера по конфигурации:\n- `28231-2F700` — двигатель 2000 CC-R, автомат 6-speed, 2WD, VGT regular engine, DOM Euro 5.\n- `28231-2F701` — двигатель 2000 CC-R, автомат 6-speed, 4WD, VGT regular engine, DOM Euro 5.\n- `28231-2F750` — 2200 CC-R, отдельная конфигурация 2.2 R. [SRC-001]\n\nВ индивидуальной записи Santa Fe 07.02.2013 номер `282312F700` указан как TURBOCHARGER. В той же схеме перечислены `282402F700` (маслоподающая трубка), `256602F000` (водяной патрубок турбокомпрессора, вход) и `282422A000` (прокладка сливной линии масла). Это подтверждает наличие связанных водяных/масляных компонентов в EPC-схеме, но само по себе не раскрывает полный внутренний контур охлаждения турбины. [SRC-002]\n\n### 3.2. Kia Sportage III\n\nВ конкретных каталоговых записях Sportage 2014 встречается `28231-2F701` как для 2WD, так и для 4WD, в зависимости от выбранной vehicle record. Это не доказывает универсальную применимость `2F701` ко всем Sportage III. Для другого поколения/рынка/производственной даты может встречаться иное исполнение. [SRC-003] [SRC-004]\n\n### 3.3. Заводская замена\n\nВ проверенных источниках не обнаружена заводская цепочка supersession вида `28231-2F700 → 28231-2F701` или обратная. Каталоги показывают оба номера в качестве OE references для одной восстановленной aftermarket-позиции BTS, а также в карточках поставщиков. Это не является доказательством официальной замены Hyundai/Kia. [SRC-001] [SRC-006] [SRC-010] [SRC-011]\n\n## 4. Кросс-номера и замены\n\n### 4.1. Номера, связанные с исследуемым семейством\n\n| Номер | Классификация | Основание | Ограничение |\n|---|---|---|---|\n| `28231-2F700` | Основной OE | PartSouq | Конфигурационно-зависимый |\n| `28231-2F701` | Связанный OE | PartSouq / BTS / supplier catalogs | Не доказана официальная замена 2F700 |\n| `796017-5008S` | Garrett new reference | Garrett official list | GTB1752VKL; проверить конкретную табличку |\n| `796017-9008S` | Garrett Original Reman | Garrett official list, Sportage | Восстановленное исполнение, не новая 5008S |\n| `796017-0002/-0003/-0007/-0008` | Семейные/каталожные ссылки | BTS reference list | Не подтверждать взаимозаменяемость каждого суффикса отдельно |\n| `796017-5002S/-5003S/-5007S` | Семейные/каталожные ссылки | BTS reference list | Нужна проверка по Garrett ID и OEM |\n| `BTS T917217` | Aftermarket reman | K MOTORSHOP | Восстановленная турбина |\n| `BE TURBO 131308` | Aftermarket cross | BTS reference list | Не OEM; состояние/комплектность уточнять |\n| `SCHLÜTTER 172-03617` | Aftermarket cross | BTS reference list | Не OEM |\n| `FEBI 186923` | Aftermarket cross | BTS reference list | Не OEM |\n| `MOTAIR 337197` | Aftermarket cross | BTS reference list | Не OEM |\n| `BMTS 40009631` | Aftermarket cross | BTS reference list | Не OEM |\n| `TURBO-MOT 680313` | Aftermarket cross | BTS reference list | Не OEM |\n\n[SRC-005] [SRC-006]\n\n### 4.2. Отдельное семейство 784114 — не прямой кросс 796017\n\nGarrett отдельно указывает:\n- `784114-5003S` — `GTB1752VLK`, ix35 2.0 CRDi, new.\n- `784114-9003S` — `GTB1752VK`, ix35 2.0 CRDi, Original Reman.\n- `796017-5008S` — `GTB1752VKL`, Santa Fe / ix35 / Tucson 2.0 CRDi, new.\n- `796017-9008S` — `GTB1752VKL`, Sportage 2.0, Original Reman. [SRC-005]\n\nСледовательно, `GTB1752VKL` и `GTB1752VLK` — не просто варианты перестановки букв, которые можно считать одним обозначением. В перечне Garrett они привязаны к разным заводским номерам: 796017 и 784114.\n\nКаталоги RIVTRON иногда объединяют оба написания на одной странице и приводят перекрёстные OE-номера. Эти записи фиксируются как противоречивые aftermarket-данные, а не как основание для прямой замены. [SRC-010] [SRC-011] [SRC-012]\n\n### 4.3. Номера, которые нельзя подставлять вместо 2F700\n\n- `28231-2F000 / 28231-2F001` — отдельные OE-номера семейства Garrett `784114`, GTB1752VK/GTB1751VK. Это номера полной турбины в каталогах, а не просто номера картриджа. [SRC-012] [SRC-013] [SRC-014]\n- `28231-2F750` — отдельное исполнение для 2.2 R; не кросс D4HA 2.0. [SRC-001]\n- `28231-2F770` — отдельная запись для иной конфигурации 2.0 R/Euro 6; не включать в кроссы 2F700 без VIN/EPC. [SRC-001]\n- `28235-2F250` — номер актуатора в некоторых каталогах, а не номер полной турбины.\n- `282132F700` — тяга актуатора (ROD-ACTUATOR) в EPC, а не турбокомпрессор. [SRC-003] [SRC-004]\n- `796027-5002` — встречался в прежней карточке продавца, но независимое подтверждение не получено; исключён из прямых кроссов.\n\n### 4.4. Supersession\n\nПодтверждённая официальная последовательность замен не установлена. В `data.json` массив `supersessions` оставлен пустым. Связанные номера хранятся в `cross_numbers` с ограничениями и не превращаются в утверждение «заменяет».\n\n## 5. Техническая идентификация и параметры\n\n### 5.1. Подтверждаемый технический профиль\n\n| Параметр | Данные | Статус |\n|---|---|---|\n| Тип | Турбокомпрессор выхлопных газов | Подтверждено |\n| Геометрия | VGT / изменяемая геометрия | Каталог поставщика |\n| Двигатель | Hyundai/Kia R-engine D4HA | Подтверждено для соответствующих применений |\n| Объём | 1995 см³ / 2.0 л | Каталоги |\n| Мощность | 110–136 кВт / 150–185 hp в широких aftermarket-кроссах | Не переносить на каждую конфигурацию |\n| Garrett family | 796017-5008S / GTB1752VKL | Manufacturer application list |\n| Управление | Электромеханический актуатор | Поставщик; сверить физически |\n| Контакты актуатора | 4 контакта по Diesel-OK | Не подтверждено OEM-чертежом |\n| Охлаждение | Масло + вода / только масло — противоречие источников | Не закрыто |\n| Выпускные фланцы | 3+3 болта по Diesel-OK | Поставщик; измерить |\n| Впуск | 2 резиновых патрубка + фланец EGR на 2 болта по Diesel-OK | Поставщик; измерить |\n| Диаметр колёс, A/R, длина корпуса | Не установлены | Не найдены в проверенных источниках |\n\n[SRC-005] [SRC-009] [SRC-010] [SRC-011]\n\n### 5.2. Конфликт охлаждения\n\nВ доступных данных три разных формулировки:\n1. PartSouq EPC для Santa Fe 2F700 включает водяной патрубок турбокомпрессора на входе. [SRC-002]\n2. Diesel-OK указывает масляное двухстороннее и водяное одностороннее охлаждение. [SRC-009]\n3. RIVTRON на странице 2F700 пишет `Oil Cooled`, а на странице 2F701 — `Water and Oil Cooled`. [SRC-010] [SRC-011]\n\nВывод: нельзя без осмотра конкретного корпуса NOMPARTS объявить систему охлаждения только масляной или безусловно одинаковой для 2F700 и 2F701. Перед заказом сравнить количество и расположение штуцеров, линии масла/ОЖ и маркировку старого агрегата.\n\n### 5.3. Актуатор\n\nDiesel-OK указывает электромеханический актуатор с четырьмя контактами. PartSouq в EPC показывает отдельные детали: актуатор, тягу актуатора и фиксирующее кольцо; номера деталей не следует путать с номером турбины. [SRC-009] [SRC-003] [SRC-004]\n\nTurbo Pros связывает `28235-2F250 / 2F200` с турбинами 2F000/2F001 и Garrett 784114. HLTurbo отдельно показывает: актуатор `28235-2F700` для BV40 / турбо-номера `28231-2F670` на Tucson/Sportage 2.0 CRDi. RIVTRON, напротив, широко кроссирует `28235-2F250C/2F250/2F200` с OEM 2F000/001/2F700/2F701. Это не позволяет считать один номер актуатора универсальным: требуется VIN/EPC и сравнение корпуса/разъёма. [SRC-013] [SRC-014] [SRC-026] [SRC-027]\n\n### 5.4. Комплектность\n\nDVS описывает продукт NOMPARTS как турбину с актуатором. Фактический комплект конкретного экземпляра должен быть осмотрен: турбина в сборе, актуатор, тяга, крепёж, прокладки и монтажный комплект не предполагаются автоматически. [SRC-008]\n\n## 6. Матрица применимости\n\n| Автомобиль | Поколение / код | Двигатель | Период / мощность | Основание | Статус для 28231-2F700 |\n|---|---|---|---|---|---|\n| Hyundai Santa Fe | III DM/DMA | D4HA 2.0 R | 2012/09–2015/04; 150 hp | PartSouq: 2F700 для 2WD Auto 6 Euro 5 | **Подтверждено для указанной конфигурации** |\n| Hyundai Santa Fe | III DM/DMA | D4HA 2.0 R | 2012/09–2015/04; 150 hp; 4WD | PartSouq: 2F701 для 4WD Auto 6 Euro 5 | Отдельный связанный OEM вариант; не считать тем же номером |\n| Hyundai ix35 | LM/EL/ELH | D4HA 2.0 CRDi | 2010–2015; 184 hp / 135 kW | Garrett 796017-5008S / GTB1752VKL; BTS T917217 reman | **Условно**: сверить ID турбины |\n| Hyundai ix35 | LM/EL/ELH | D4HA 2.0 CRDi | 2010–2015; 136 hp / 100 kW | Garrett отдельно указывает 784114-5003S / GTB1752VLK | **Отдельная 784114-ветка**, не считать 2F700 без таблички |\n| Hyundai Tucson | TL/TLE | D4HA 2.0 CRDi | 2015–2020; 185 hp / 136 kW | AUTODOC BTS T917217, OE 2F700/2F701; Garrett 796017-5008S | **Условно**: VIN и номер старой турбины |\n| Hyundai Tucson | TL/TLE | D4HA 2.0 CRDi Euro 6 | 2015–2021; 136 hp / 100 kW | BV40, 28231-2F670, BorgWarner 54409700030 | **Не 2F700**; отдельная турбина |\n| Kia Sportage | IV QL/QLE | D4HA 2.0 CRDi | 2015–2022; 185 hp / 136 kW | BTS T917217 reman; Garrett Sportage 796017-9008S Original Reman | **Условно**: cross по reman, VIN проверить |\n| Kia Sportage | IV QL/QLE | D4HA 2.0 CRDi Euro 6 | 2015–2022; 136 hp / 100 kW | BV40, 28231-2F670, BorgWarner 54409700030 | **Не 2F700**; отдельная турбина |\n| Kia Sportage | III SL | D4HA 2.0 CRDi | 2010–2015; 136/184 hp | Есть отдельное семейство 2F000/001 / 784114; Garrett также показывает Sportage 796017 reman | **Не подтверждено как новый 2F700**; номер старого агрегата обязателен |\n| Kia Sorento | II XM | D4HA 2.0 CRDi | 2012–2018; 184 hp в части версий | DVS/RIVTRON broad seller claims; форумный случай D4HA, но нет exact OEM; нет в BTS T917217 list | **Не подтверждено**; только VIN/EPC |\n\n[SRC-001] [SRC-002] [SRC-003] [SRC-004] [SRC-005] [SRC-006] [SRC-008] [SRC-010] [SRC-011] [SRC-015] [SRC-016]\n\n**Правило матрицы:** совпадение двигателя D4HA не равно совпадению турбокомпрессора. Для ix35/Sportage особенно важно различать 796017 и 784114. Для Santa Fe — учитывать 2WD/4WD и отдельные OEM-номера.\n\n## 7. Российская представленность и приоритет моделей для Avito\n\n### 7.1. Представленность в каталогах и объявлениях\n\n- DVS размещает конкретный продукт NOMPARTS `282312F700N` с заявленной широкой применимостью к Santa Fe, Tucson, ix35, Sorento и Sportage. Это коммерческая карточка поставщика, не EPC. [SRC-008]\n- Drom показывает 63 предложения по OEM-странице `282312F700`; внутри выдачи смешаны полные турбины, картриджи, актуаторы, восстановленные агрегаты и аналоги. 37 предложений отмечены как имеющие фото. [SRC-019]\n- FarPost показывает 62 предложения, также с разными типами товара и аналогами. [SRC-020]\n- По точному запросу Avito индексируемая выдача в текущем поисковом проходе не обнаружена. Это не доказывает отсутствие объявлений внутри площадки.\n\nКоличество предложений — показатель предложения/представленности, а не число продаж, спроса или покупателей. Ценовой анализ в настоящем досье не проводился.\n\n### 7.2. Рекомендуемый порядок моделей для объявления\n\n| Приоритет | Модель | Почему | Как публиковать |\n|---|---|---|---|\n| 1 | Santa Fe III DM/DMA 2.0 CRDi 150 hp 2WD | Есть точная OEM-запись 2F700 для Auto 6 Euro 5 | Можно ставить в основное описание с ограничением по конфигурации |\n| 2 | ix35 LM 2.0 CRDi 184 hp | Garrett показывает 796017-5008S; для 136 hp отдельно указан 784114 | Только с проверкой старого Garrett/OE номера |\n| 3 | Tucson TL/TLE 2.0 CRDi 185 hp | AUTODOC BTS T917217 указывает OE 2F700/2F701; Garrett 796017-5008S | Условная применимость по VIN и ID-табличке |\n| 4 | Sportage IV QL/QLE 2.0 CRDi 185 hp | BTS T917217 reman и Garrett 796017-9008S Original Reman | Не заявлять как прямой OEM без VIN |\n| 5 | Sorento XM 2.0 D4HA | Продавцы заявляют, форумы показывают turbo-related issues, но независимый OEM-кросс не получен | Не ставить в заголовок; проверка по VIN и табличке |\n| 6 | Sportage III SL 2.0 D4HA | Есть отдельная 784114/2F000-2F001 ветка; новый 2F700 не подтверждён | Не ставить в заголовок без прямого номера |\n\n**Исключение из списка 2F700:** Tucson TL/TLE и Sportage QL/QLE 2.0 CRDi 136 hp / 100 kW Euro 6 2015+ относятся к BV40 / OEM `28231-2F670` / BorgWarner `54409700030`. Их нельзя рекламировать как применимость 2F700. [SRC-014] [SRC-027] [SRC-028] [SRC-030]\n\nПорядок — не рейтинг продаж. Для Tucson TL и Sportage QL в условную применимость 2F700 включаются только 185-сильные исполнения, которые aftermarket-каталог T917217 связывает с 2F700/2F701. Каталог T917217 одновременно показывает и 136-сильные строки, поэтому требуется проверка по VIN и табличке, а не только по модели/двигателю. [SRC-007] [SRC-029]\n\n## 8. Русскоязычные сообщества и Demand Intelligence\n\n### 8.1. Найденные обсуждения\n\n| Источник | Объект | Содержание | Классификация |\n|---|---|---|---|\n| CarMasters, 14.12.2020 | Sportage III 2011 D4HA 2.0 CRDi | P0299, «Недостаток зарядки», турбина с электроактуатором, поведение актуатора | Прямой разговор о системе наддува D4HA, но без номера 2F700 |\n| Autoprogs, пост #2147, 23.10.2025 | Sorento XM II 2.0 D4HA | Владелец сообщает о разрушении турбокомпрессора, двух заменах и сохранении P0299; предполагает проблему обучения актуатора | Пользовательский случай, диагноз владельца не подтверждён, OEM-номер не указан |\n| Dieselirk, 2022 | Sorento XM FL 2012 D4HA 184 hp | 75 ответов, около 7.7 тыс. просмотров в индексируемых снимках; обсуждаются наддув, расход воздуха, DPF и впуск | Соседняя тема по двигателю/наддуву, не тема продажи/замены 2F700 |\n| OEM-ZAP YouTube, 17.06.2021 | Tucson 2012 D4HA | 15 656 просмотров, 235 likes в индексируемом снимке; сервисный ролик о замене турбины, отказе актуатора и проверке маслоподающей трубки | Профессиональный сервисный контент, номер турбины не указан |\n\n[SRC-015] [SRC-016] [SRC-017] [SRC-018]\n\n### 8.2. Частотность и ограничения\n\n- Прямых пользовательских упоминаний именно `28231-2F700`, `28231-2F701` или `282312F700N` в найденных обсуждениях не обнаружено.\n- Нельзя считать четыре найденных материала четырьмя подтверждёнными случаями установки исследуемой турбины.\n- CarMasters по Sportage 2011 и YouTube по Tucson 2012 могут относиться к более ранней 784114/2F000/2F001 ветке; точные номера в материалах отсутствуют.\n- Autoprogs — один пользовательский кейс; версия о необходимости обучения актуатора является предположением автора сообщения, а не установленным диагнозом.\n- Dieselirk — тема о расходе топлива, в которой затрагивается наддув; не следует считать её прямым спросом на турбину.\n- Поисковые объёмы Wordstat/Google Trends не получены. Drive2 и внутренние результаты Avito не дали проверяемого корпуса.\n- Каталог BTS T917217 включает 136 hp Tucson/Sportage, но отдельные каталоги связывают именно эти 136 hp Euro 6 версии с BV40 / 2F670. Поэтому 136 hp нельзя автоматически включать в применимость 2F700 только по BTS-листингу. [SRC-007] [SRC-014] [SRC-027] [SRC-028]\n\n**Вывод Demand Intelligence:** общий интерес к проблемам турбины/актуатора D4HA заметен по Sportage, Sorento и Tucson. Но статистически обоснованный рейтинг спроса на точный номер 28231-2F700 построить нельзя. Наиболее безопасный модельный якорь для объявления остаётся Santa Fe DM 2.0 CRDi 150 hp с конфигурацией 2WD.\n\n## 9. Пользовательские формулировки и SEO\n\n### 9.1. Реальные формулировки из обсуждений\n\n| Фраза | Источник | Тип |\n|---|---|---|\n| «Работа Турбины» | CarMasters title | Пользовательская формулировка темы |\n| «Недостаток зарядки» | CarMasters post | Описание P0299 |\n| «Турбина с электроактуатором» | CarMasters post | Конструктивный термин |\n| «работа актуатора турбины» | CarMasters post | Пользовательская формулировка |\n| «ошибка 0299» / `P0299` | Autoprogs, CarMasters | Диагностическая формулировка |\n| «развалился турбокомпрессор» | Autoprogs post | Пользовательское описание отказа |\n| «замена турбокомпрессора» | OEM-ZAP title | Сервисный поисковый термин |\n| «трубка подачи масла» / «маслоподающая трубка» | OEM-ZAP description | Сервисный термин |\n| «обучение через электронный актуатор» | Autoprogs post | Гипотеза владельца, не технический факт |\n\n[SRC-015] [SRC-016] [SRC-018]\n\n### 9.2. Каталожные и торговые термины\n\n- турбокомпрессор / turbocharger;\n- турбина D4HA R2.0;\n- турбина 28231-2F700;\n- NOMPARTS 282312F700N;\n- Garrett 796017-5008S;\n- GTB1752VKL;\n- VGT / турбина с изменяемой геометрией;\n- электронный актуатор турбины;\n- 28231-2F701 — связанный OEM reference, не автоматическая замена.\n\nТермины поставщиков «для Sorento / Sportage / Tucson / ix35» нельзя переносить в блок подтверждённой применимости без VIN/EPC.\n\n### 9.3. Рекомендуемый заголовок\n\n**Безопасный основной заголовок:**\n\n`Турбина NOMPARTS 28231-2F700 D4HA 2.0 CRDi Garrett 796017-5008S`\n\n**Короткий вариант для Avito:**\n\n`Турбина 28231-2F700 D4HA 2.0 CRDi NOMPARTS`\n\n**Модельное уточнение в описании:**\n\n`Для Hyundai Santa Fe III DM 2.0 CRDi — подтверждённая конфигурация 2WD, 6-ступенчатый автомат, Euro 5. Другие модели и 2F701 проверяются по VIN и номеру на старой турбине. Не путать с Garrett 784114 / OEM 28231-2F000/2F001.`\n\n## 10. Визуальные материалы\n\n### 10.1. Точная фотография турбины\n\nВ карточке DVS присутствует изображение продукта NOMPARTS `282312F700N`. Прямая ссылка на изображение:\n\n[Открыть изображение NOMPARTS 282312F700N](https://www.dvsavto.ru/upload/iblock/e7f/01lop18bycpoawgnuuyqp04pb0w5qzzd.jpeg)\n\nСтраница товара: [DVS — турбина NOMPARTS 28231-2F700](https://www.dvsavto.ru/catalog/turbiny_/turbiny_i_kartridzhi_nomparts/turbokompressory_nomparts/turbina_28231_2f700_sorento_santa_fe_tucson_ix35_sportage_d4ha_c_aktuatorom_nomparts_yu_koreya/).\n\nИзображение найдено, но не удалось получить локальный файл в текущей среде сборки. Поэтому оно оставлено внешней ссылкой и не встроено в PDF/ZIP. Оно не должно автоматически считаться фотографией конкретного экземпляра, который будет выставлен на продажу.\n\n### 10.2. Превью автомобилей\n\nНайдены внешние изображения поколений:\n- [Hyundai Santa Fe DM 2013](https://www.carsinvasion.com/hyundai/2013-santa-fe/) — SRC-021.\n- [Hyundai ix35 LM 2013](https://www.larevueautomobile.com/fiche-technique-auto/Caracteristique-Hyundai_ix35_11218.2013) — SRC-022.\n- [Hyundai Tucson TL 2016](https://www.automobilesreview.com/auto-news/hyundai-exclusively-reveals-tucson/101441/) — SRC-023.\n- [Kia Sportage SL 2013](https://jejakjalanraya.blogspot.com/2013/06/kia-sportage-2013-berkonsep-crossover.html) — SRC-024.\n- [Kia Sorento XM 2013](https://www.carsales.com.au/editorial/details/kia-lifts-lid-on-all-new-sorento-30856/) — SRC-025.\n\nПревью автомобилей не встроены в архив: прямые файлы не были локально получены. Внешние изображения — только визуальная идентификация поколений, не доказательство применимости турбины.\n\n### 10.3. Техническая схема\n\nТочный OEM-чертёж, который однозначно связывает внутренние размеры и расположение всех штуцеров с конкретной поставкой NOMPARTS `282312F700N`, не получен. Генерированная или типовая схема в архив не добавлялась, чтобы не подменять физическую конструкцию иллюстрацией.\n\n## 11. Что необходимо для окончательного закрытия применимости\n\nПеред продажей/установкой запросить:\n1. VIN автомобиля и дату производства.\n2. Фото заводской таблички старой турбины с читаемыми OEM/Garrett номерами.\n3. Фото турбины целиком с четырёх ракурсов, отдельно актуатор и его разъём.\n4. Подтверждение двигателя D4HA, мощности, рынка, трансмиссии, привода и экологического исполнения.\n5. Сравнение корпуса, фланцев, масляных и водяных соединений, впускных патрубков и EGR-порта.\n6. Сверку OEM-номера в PartSouq/Hyundai-Kia EPC по VIN.\n7. Уточнение, что покупается: полный турбокомпрессор с актуатором, восстановленный агрегат, картридж или отдельный актуатор.\n8. Проверку причины отказа старой турбины и состояния маслоподающей трубки; сервисный материал OEM-ZAP отдельно обращает на неё внимание. [SRC-018]\n9. Проверку необходимости процедуры адаптации/обучения актуатора по сервисной документации конкретного VIN. Форумные сообщения сами по себе такую процедуру не устанавливают. [SRC-015] [SRC-016]\n10. Для Tucson/Sportage 2015+ отдельно проверить мощность: 100 кВт / 136 hp Euro 6 может означать BV40 / 2F670, а не 2F700; также не путать актуатор 28235-2F700 с турбиной 28231-2F700. [SRC-014] [SRC-027] [SRC-028] [SRC-030]\n\n## 12. Итог\n\n**Идентификация:** NOMPARTS `282312F700N`, aftermarket-турбокомпрессор с OEM reference `28231-2F700`.\n\n**Основной Garrett reference:** `796017-5008S`, `GTB1752VKL` по официальному списку Garrett. `GTB1752VLK / 784114-5003S` — отдельное семейство; не смешивать. Для Tucson/Sportage 136 hp Euro 6 есть отдельная BV40 / `28231-2F670` ветка.\n\n**Подтверждённая конфигурация:** Hyundai Santa Fe III DM/DMA 2.0 R, Auto 6, 2WD, DOM Euro 5 — `28231-2F700`. Для 4WD PartSouq указывает отдельный `28231-2F701`.\n\n**Условные применения:** ix35 LM 184 hp; Tucson TL/TLE и Sportage QL 185 hp — по Garrett/BTS-кроссам, но требуют VIN и проверки ID-таблички. Tucson/Sportage 136 hp Euro 6 с BV40 / `28231-2F670` исключаются из 2F700.\n\n**Не подтверждены как прямое применение 2F700:** Sorento XM и Sportage III SL. Общие карточки продавцов и обсуждения неисправностей D4HA не заменяют OEM/EPC-проверку.\n\n**Технические разногласия:** GTB1752VKL/VLK; 796017/784114; 2F700/2F701; масляное против масляно-водяного охлаждения; исполнение актуатора/разъёма.\n\n**Research status:** `complete_with_gaps`.  \n**Operator approval:** `pending`.  \n**Package status:** `draft`.\n\nПакет технически собран и проверен, но не является утверждённой карточкой до рецензии Оператора.\n\n## 13. Ссылки на источники\n\n- **SRC-001** — [PartSouq: Hyundai Santa Fe 2012–2015 genuine parts catalogue](https://partsouq.com/en/catalog/genuine/parts?c=HYUNDAI202404&gid=25&q=&ssd=%24%2AKwHV6NXEsdSClJ-mmsHdkpbFraWvqralro-CjsvEhMLdxKm66_7opq_T0NXS0decnI6UxNvCt8ScneHw6dS8sYSPqKSr7-mNmbm-oNHe09LA79yUkqG1qa2vrOn-0riWkpansai5_-Lo1dyygYmSgMP41QAAAABtfcuS%24&vid=496755400) — 2F700 2WD, 2F701 4WD, 2F750 2.2 R.\n- **SRC-002** — [PartSouq: Hyundai Santa Fe 07.02.2013](https://partsouq.com/en/catalog/genuine/unit?c=Hyundai&cid=998532117&q=KMHSW81UBDU125141&ssd=%24%2AKwHnyuvyobGhhLS4oIe-wsWIqp2zo4Lhsvj63q72sPDv9pafrq68pvbp8Jv2rq_Z7PehguGxoayTqq7xvO_24ern7OaQvbO8qKqFt72C4bL4-t6u9rDw7_aYlcPPzpGZ4uD3-PG0rri8nY2GnJGVmuO8sKrl4PH-97nx667G04Lh4ZeW4ZXzoKDt9-7xlPf48aeuuLyemZuBguzihM7Gy-Tm5uPh5fGs8t3eoYPnsJ2Vn7nUyvH0qoyNleLr4738waWnp5KDkZuYz87bnJCWnIGHh4PFzNmri6Oho5SYnMTRye3lhpCRgeLjubOq5Kq6v7KBob3asN62taf95_ub_sfG0ZiEl5_k5vzjtK-s7eGS4-QAAAAAzPNTnw%3D%3D%24&uid=695907841&vid=1992256986) — exact vehicle record and associated water/oil lines.\n- **SRC-003** — [PartSouq: Kia Sportage 2014, 2F701 2WD](https://partsouq.com/en/catalog/genuine/parts?c=Kia&gid=58&q=KNAPE813BEK651392&ssd=%24%2AKwGfop-O-57I3tXs0IuX2NyP5-_l4Pz45cXOxIGOzoiXjuDgtcjWn5ibno-AicTWwMT-4Pyfn-nonLLYyo_fiZCP6omF1ozEl47g5Oz87pHFyaTo552fnJ-Sm9aHmPLs5dPU_4bjoq2v9N-K1PLz65_MyNfT89vZ2ez97LyzpeHp4u7o4v_6oKiv4-vV9d3f3em_tKf96ZObnu7u4sLP156VmQAAAAC9bLED%24&vid=896647580) — vehicle-specific OEM record.\n- **SRC-004** — [PartSouq: Kia Sportage 2014, 2F701 4WD](https://partsouq.com/en/catalog/genuine/unit?c=Kia&cid=1576672933&q=KNAPE813DEK596378&ssd=%24%2AKwELJgceTV1NaFhUTGtSLilkRnFfT24NXhQWMkIaXBwDGnpzQkJQShoFHHcaQkM1ABtNbg1dTUB_RkIdUAMaDQYLAAp_UVxQREZpW1FuDV4UFjJCGlwcAxp0eS8jImp0DgobFB1YQlRQcnF-DAkKCw1UTF4bWkw0GxQdSBsCHXYuLyJ8AA4NfX10CFlYQQ4AHUNHZ38IUwkTeHlqf0t6bhweMS15DgcMCEZgTRMaMm99d3d6dHp0JCs8bWtrbHB2eEM_HgFPeHRweGh6BVFdNnxzCgcPCwgFHgcfXm1NUm8Kf14BGl0LF3QRcnxwcDA9PggMEAwBFQ0FVSxDCwAAAAARGlPk%24&uid=273342888&vid=998799528) — vehicle-specific OEM record.\n- **SRC-005** — [Garrett Motion passenger vehicle applications](https://mkto.garrettmotion.com/PV-NA-applications.html) — 796017/GTB1752VKL and 784114/GTB1752VLK.\n- **SRC-006** — [K MOTORSHOP: BTS T917217](https://www.kmotorshop.com/en/article-detail/view/395888/turbocharger-t917217-bts-turbo-282312f700-28231-2f700-282312f701) — reman unit, OE references and application list.\n- **SRC-007** — [AUTODOC: BTS Turbo T917217](https://www.auto-doc.ie/bts-turbo/12191297) — aftermarket catalogue summary.\n- **SRC-008** — [DVS: NOMPARTS 282312F700N](https://www.dvsavto.ru/catalog/turbiny_/turbiny_i_kartridzhi_nomparts/turbokompressory_nomparts/turbina_28231_2f700_sorento_santa_fe_tucson_ix35_sportage_d4ha_c_aktuatorom_nomparts_yu_koreya/) — product listing and external image.\n- **SRC-009** — [Diesel-OK: D4HA R2.0L 28231-2F700](https://diesel-ok.ru/turbina-d4ha-r2.0l-28231-2f700-santa-fe) — supplier technical data.\n- **SRC-010** — [RIVTRON: 28231-2F700](https://www.rivtron.com/products/28231-2f700-turbocharger-d4ha-r2-0-hyundai-santa-fe-iii-dm/) — aftermarket page; spelling and cooling conflict.\n- **SRC-011** — [RIVTRON: 28231-2F701](https://www.rivtron.com/products/28231-2f701-turbocharger-d4ha-r-engine-2-0-hyundai-ix35/) — aftermarket page; broad cross and cooling claim.\n- **SRC-012** — [RIVTRON: 28231-2F001](https://www.rivtron.com/products/28231-2f001-turbocharger-d4ha-r-engine/) — separate 784114 family.\n- **SRC-013** — [Turbo Pros: electronic actuator for D4HA ix35](https://turbopros.com.au/products/turbo-charger-electronic-actuator-for-hyundai-ix35-d4ha-2-0l-2009-2015) — actuator references.\n- **SRC-014** — [HL Turbocharger: Electronic Actuator List (PDF)](https://www.hlturbocharger.com/Uploads/file/20240401/1711938475881679.pdf) — supplier actuator-family table.\n- **SRC-015** — [CarMasters: KIA Sportage D4HA 2.0 CRDI 2011](https://carmasters.org/topic/42574-kia-sportage-d4ha-20-crdi-2011-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%82%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D1%8B/) — forum discussion, no exact 2F700.\n- **SRC-016** — [Autoprogs: Hyundai & Kia GDS VCI, post #2147](https://autoprogs.ru/diagnostika-kia-hyundai-remont-elektroniki-266/hyundai-kia-gds-vci-1438/index215.html) — Sorento XM II D4HA/P0299 owner report.\n- **SRC-017** — [Dieselirk: Sorento XM FL 2012 2.0 D4HA](https://forum.dieselirk.ru/index.php?topic=21182.30) — adjacent boost/DPF discussion.\n- **SRC-018** — [OEM-ZAP: D4HA engine Hyundai Tucson — turbocharger replacement](https://www.youtube.com/watch?v=QsdzebR6XfA) — service video.\n- **SRC-019** — [Drom: OEM 282312F700](https://baza.drom.ru/oem/282312F700/) — 63 mixed offers; supply only.\n- **SRC-020** — [FarPost: OEM 282312F700](https://www.farpost.ru/oem/282312F700/) — 62 mixed offers; supply only.\n- **SRC-021** — [2013 Hyundai Santa Fe](https://www.carsinvasion.com/hyundai/2013-santa-fe/) — body-generation visual only.\n- **SRC-022** — [2013 Hyundai ix35](https://www.larevueautomobile.com/fiche-technique-auto/Caracteristique-Hyundai_ix35_11218.2013) — body-generation visual only.\n- **SRC-023** — [2016 Hyundai Tucson](https://www.automobilesreview.com/auto-news/hyundai-exclusively-reveals-tucson/101441/) — body-generation visual only.\n- **SRC-024** — [2013 Kia Sportage](https://jejakjalanraya.blogspot.com/2013/06/kia-sportage-2013-berkonsep-crossover.html) — body-generation visual only.\n- **SRC-025** — [2013 Kia Sorento](https://www.carsales.com.au/editorial/details/kia-lifts-lid-on-all-new-sorento-30856/) — body-generation visual only.\n- **SRC-026** — [RIVTRON: 28235-2F250C actuator compatibility](https://www.rivtron.com/products/28235-2f250c-actuator-compatibility/) — broad aftermarket actuator cross including 2F700/2F701; not VIN-specific.\n- **SRC-027** — [Levego: BV40 actuator / 28231-2F670](https://www.levegoautoparts.com/products/new-bv40-turbo-electric-actuator-for-hyundai-tucson-20-54409700030-28231-2f670) — 136 hp Euro 6 Tucson/Sportage branch.\n- **SRC-028** — [MaXpeedingRods: BV40 CHRA 28231-2F670](https://www.maxpeedingrods.nl/en/products/billet-turbo-cartridge-chra-bv40-compatible-with-hyundai-tucson-kia-sportage-iv-2-0-crdi-d4ha-2015) — 136 hp Euro 6 branch; CHRA, not full turbo.\n- **SRC-029** — [AUTODOC: BTS T917217 for Tucson TL 185 hp](https://www.autodoc.co.uk/car-parts/turbocharger-10972/hyundai/tucson/tucson-2015/115220-2-0-crdi-all-wheel-drive) — reman product listing with OE 2F700/2F701.\n- **SRC-030** — [Turbocentre: Hyundai 2.0 BV40-0030](https://www.turbocentre.ie/product/hyundai-2-0-bv40-0030/) — reman catalogue for 2F670 / 54409700030, D4HA Euro 6 136 hp.\n\n<!-- PAGEBREAK -->\n\n## Приложение A. Карта девяти блоков разведкарточки\n\n| Блок разведкарточки | Где раскрыт в этом досье |\n|---|---|\n| 1. Идентификация детали | Разделы 1–2 |\n| 2. OEM и кросс-номера | Разделы 3–4 |\n| 3. Подтверждённая применимость | Раздел 6 |\n| 4. Модели для Avito | Раздел 7 |\n| 5. Проверки при подборе | Разделы 5 и 11 |\n| 6. Разногласия и риски | Разделы 4–6 |\n| 7. Demand Intelligence | Разделы 7–8 |\n| 8. SEO-семантика | Раздел 9 |\n| 9. Техническое/коммерческое заключение | Раздел 12 |\n",
+      "deviations": {
+        "dossier_id": "ff6bcae5-dcae-47b8-ac8b-bf84cb0fcb6a",
+        "deviations": [
+          {
+            "deviation_id": "DEV-001",
+            "type": "product_image_external_only",
+            "status": "documented",
+            "description": "Exact NOMPARTS product listing image was found on DVS, but direct image download was unavailable. It is linked in compendium/image-register but not embedded in PDF/assets.",
+            "impact": "Archive contains no local exact product photo.",
+            "related_asset_ids": [
+              "EXT-IMG-001"
+            ],
+            "related_source_ids": [
+              "SRC-008"
+            ]
+          },
+          {
+            "deviation_id": "DEV-002",
+            "type": "vehicle_previews_external_only",
+            "status": "documented",
+            "description": "Generation-specific vehicle preview pages were found, but image files were not locally retrieved. No generic/generated replacement was inserted.",
+            "impact": "Vehicle previews are external references only; not embedded in PDF.",
+            "related_asset_ids": [
+              "EXT-IMG-002",
+              "EXT-IMG-003",
+              "EXT-IMG-004",
+              "EXT-IMG-005",
+              "EXT-IMG-006"
+            ],
+            "related_source_ids": [
+              "SRC-021",
+              "SRC-022",
+              "SRC-023",
+              "SRC-024",
+              "SRC-025"
+            ]
+          },
+          {
+            "deviation_id": "DEV-003",
+            "type": "oem_drawing_not_available",
+            "status": "documented",
+            "description": "No complete factory exploded view and dimensional drawing for exact NOMPARTS 282312F700N was obtained.",
+            "impact": "Cooling circuit, wheel dimensions, A/R, flange dimensions and actuator calibration remain unresolved.",
+            "related_asset_ids": [],
+            "related_source_ids": [
+              "SRC-001",
+              "SRC-002",
+              "SRC-009",
+              "SRC-010",
+              "SRC-011"
+            ]
+          },
+          {
+            "deviation_id": "DEV-004",
+            "type": "standard_internal_naming_inconsistency",
+            "status": "documented",
+            "description": "EPIS v1.0 lists README.md in its canonical tree/read order while also requiring lowercase ASCII paths. This package follows explicit canonical filename README.md, matching deployed Isuzu dossier.",
+            "impact": "Known EPIS v1.0 naming conflict remains for future standard revision.",
+            "related_asset_ids": [],
+            "related_source_ids": []
+          }
+        ]
+      }
+    }
   },
   {
     "id": "30678220",
