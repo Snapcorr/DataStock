@@ -1,0 +1,14 @@
+﻿phrase_id,phrase,language,source_id,usage,semantic_group
+UL-01,подушка пассажира,ru,S07;S16,forum/marketplace wording,core_part_name
+UL-02,подушка безопасности пассажира,ru,S01;S06,official campaign wording,core_part_name
+UL-03,ремкомплект подушки безопасности,ru,S15,retailer label,trade_alias
+UL-04,подушка,ru,S14,short catalog label,broad_alias
+UL-05,подушка воздух пассажира,ru/ua,S17,marketplace phrase,colloquial_alias
+UL-06,KIT AIR BAG ASSY,en,S12,retailer catalog label,catalog_name
+UL-07,"Kit, airbag assy",en,S13,retailer catalog label,catalog_name
+UL-08,airbag repair kit,en,S18,trade declaration,trade_alias
+UL-09,PODUSZKA POWIETRZNA PASAŻERA AIRBAG,pl,S16,marketplace phrase,colloquial_alias
+UL-10,Lexus RX200t,ru/en,S01;S03;S07;S08,model phrase,vehicle_model
+UL-11,Lexus RX350,ru/en,S01;S03;S08,model phrase,vehicle_model
+UL-12,Lexus RX450h,ru/en,S03;S04;S05;S06;S08,model phrase,vehicle_model
+UL-13,0400651248,numeric,S14,number without separators,part_number_variant

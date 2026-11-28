@@ -1,0 +1,362 @@
+[
+  {
+    "source_id": "S01",
+    "title": "Thu hồi 20 xe Lexus RX200t và RX350",
+    "publisher": "MOIT Vietnam",
+    "date": "2016-11-16",
+    "type": "official_government_notice",
+    "url": "https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/thu-hoi-20-xe-lexus-rx200t-va-rx350.html",
+    "supports": [
+      "04006-51248 named as replacement part",
+      "RX200t AGL25L-AWTGZ",
+      "RX350 GGL25L-AWZGB",
+      "20 cars",
+      "hybrid inflator defect"
+    ],
+    "limitations": "MOIT contains a typo in RX350 start date; see S02."
+  },
+  {
+    "source_id": "S02",
+    "title": "Khuyến cáo người sử dụng ôtô Lexus RX200t và RX350",
+    "publisher": "Vĩnh Long Online / TTXVN",
+    "date": "2016-11-17",
+    "type": "news_republication",
+    "url": "https://baovinhlong.com.vn/kinh-te/201611/khuyen-cao-nguoi-su-dung-oto-lexus-rx200t-va-rx350-2755817/",
+    "supports": [
+      "Corrected RX350 production period 2015-11-28 to 2016-02-16",
+      "repeats 04006-51248"
+    ],
+    "limitations": "Secondary reproduction of Toyota Vietnam notice."
+  },
+  {
+    "source_id": "S03",
+    "title": "Lexus RX200t / RX450h recall No. 3892",
+    "publisher": "Lexus Japan",
+    "date": "2016-09-14",
+    "type": "official_manufacturer_recall",
+    "url": "https://lexus.jp/recall/2016/recall_160914.html",
+    "supports": [
+      "AGL20W/AGL25W/GYL20W/GYL25W VIN ranges, production periods, counts, defect and replacement of passenger airbag assembly"
+    ],
+    "limitations": "Does not print 04006-51248."
+  },
+  {
+    "source_id": "S04",
+    "title": "Lexus Australia passenger airbag recall",
+    "publisher": "Lexus Australia",
+    "date": "2016-09-14",
+    "type": "official_manufacturer_recall",
+    "url": "https://pressroom.lexus.com.au/PressRelease?pr-code=a78b1361-a9f8-4529-a46b-72cde406792b",
+    "supports": [
+      "Approx. 113 RX vehicles produced Nov 2015-Feb 2016",
+      "hybrid inflator issue"
+    ],
+    "limitations": "Does not print 04006-51248."
+  },
+  {
+    "source_id": "S05",
+    "title": "China official recall notice — imported Lexus RX",
+    "publisher": "China recall authority / SAMR-linked",
+    "date": "2016-09-23",
+    "type": "official_government_recall",
+    "url": "https://www.samrdprc.org.cn/qczh/qczhgg1/201609/t20160923_64891.html",
+    "supports": [
+      "762 vehicles: RX450h 196, RX200t 566",
+      "production dates and inflator defect"
+    ],
+    "limitations": "Does not print 04006-51248."
+  },
+  {
+    "source_id": "S06",
+    "title": "Отзыв Lexus RX 200T, RX 350, RX 450H (713 авто)",
+    "publisher": "Zaezzd; Rosstandart dataset mirror",
+    "date": "2026-11-23 snapshot",
+    "type": "government_dataset_mirror",
+    "url": "https://zaezzd.ru/recalls/lexus/lexus-9f2276fe/",
+    "supports": [
+      "Russia: RX200T/RX350/RX450H",
+      "713 VIN",
+      "659 completed, 92.4%, by 2023-09-12"
+    ],
+    "limitations": "Secondary interface to open Rosstandart dataset."
+  },
+  {
+    "source_id": "S07",
+    "title": "Отзывная кампания — Lexus RX IV",
+    "publisher": "Club Lexus Russia",
+    "date": "2016 onward",
+    "type": "owner_community_forum",
+    "url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=99155",
+    "supports": [
+      "Owner reports of recall notifications and passenger airbag replacement"
+    ],
+    "limitations": "Owner reports; not EPC evidence."
+  },
+  {
+    "source_id": "S08",
+    "title": "Что осталось от «героя вчерашнего дня»: шесть Lexus RX",
+    "publisher": "Drom",
+    "date": "2024-08-20",
+    "type": "market_analysis",
+    "url": "https://www.drom.ru/info/misc/lexus-rx-97510.html",
+    "supports": [
+      "About 1,500 RX IV listings",
+      "RX200t most common",
+      "RX350 rarer",
+      "RX450h harder to find"
+    ],
+    "limitations": "Market snapshot, not search-volume statistics."
+  },
+  {
+    "source_id": "S09",
+    "title": "Lexus в 2016 году установил новый рекорд продаж",
+    "publisher": "Autostat",
+    "date": "2017-01-18",
+    "type": "market_statistics",
+    "url": "https://www.autostat.ru/news/28727/",
+    "supports": [
+      "7,848 Lexus RX sold in Russia in 2016"
+    ],
+    "limitations": "All RX versions aggregated."
+  },
+  {
+    "source_id": "S10",
+    "title": "Lexus начал продажи нового поколения RX в России",
+    "publisher": "Drom",
+    "date": "2015-12-07",
+    "type": "market_launch",
+    "url": "https://news.drom.ru/Lexus-RX-38043.html",
+    "supports": [
+      "RX200t, RX350 and RX450h offered to Russian market"
+    ],
+    "limitations": "Market launch, not fitment evidence."
+  },
+  {
+    "source_id": "S11",
+    "title": "Lexus RX200t 2016 — Drom catalog",
+    "publisher": "Drom",
+    "date": "catalog snapshot",
+    "type": "vehicle_catalog",
+    "url": "https://www.drom.ru/catalog/lexus/rx200t/2016/",
+    "supports": [
+      "AGL20W/AGL25W",
+      "8AR-FTS",
+      "fourth generation"
+    ],
+    "limitations": "Vehicle catalog, not parts catalog."
+  },
+  {
+    "source_id": "S12",
+    "title": "Toyota listing 04006-51248 KIT AIR BAG ASSY",
+    "publisher": "ToyotaDXB",
+    "date": "accessed 2026-11-29",
+    "type": "retailer_catalog",
+    "url": "https://toyotadxb.com/spare-parts/?n=4781&title=toyotadxb.com",
+    "supports": [
+      "Exact number and KIT AIR BAG ASSY label"
+    ],
+    "limitations": "Retailer catalog; no fitment proof."
+  },
+  {
+    "source_id": "S13",
+    "title": "Toyota listing 04006-51248 Kit, airbag assy",
+    "publisher": "Japan Spare Parts",
+    "date": "accessed 2026-11-29",
+    "type": "retailer_catalog",
+    "url": "https://www.japan-spare-parts.com/itemcat/toyota/?product_count=45&product_view=list",
+    "supports": [
+      "Exact number and Kit, airbag assy label",
+      "seller claims genuine OEM new"
+    ],
+    "limitations": "Seller claim, not EPC evidence."
+  },
+  {
+    "source_id": "S14",
+    "title": "APEX parts listing 0400651248",
+    "publisher": "APEX",
+    "date": "accessed 2026-11-29",
+    "type": "parts_aggregator",
+    "url": "https://opt.apex.ru/catalog/autoparts/MERCEDES_BENZ/5407348QR01003?page=843",
+    "supports": [
+      "0400651248",
+      "Toyota",
+      "short Russian label Подушка"
+    ],
+    "limitations": "Short label only."
+  },
+  {
+    "source_id": "S15",
+    "title": "Stokavto Toyota list",
+    "publisher": "Stokavto Ukraine",
+    "date": "accessed 2026-11-29",
+    "type": "retailer_catalog",
+    "url": "https://stokavto.com.ua/price-list/pr/toyota/",
+    "supports": [
+      "Russian/Ukrainian label Ремкомплект подушки безопасности"
+    ],
+    "limitations": "Trade label, not bill of materials."
+  },
+  {
+    "source_id": "S16",
+    "title": "Lexus RX airbag listings",
+    "publisher": "Allegro",
+    "date": "accessed 2026-11-29",
+    "type": "marketplace_listing",
+    "url": "https://allegro.pl/kategoria/motoryzacja?string=lexus+rx+komplet+airbag",
+    "supports": [
+      "04006-51248",
+      "passenger airbag wording",
+      "seller label RX 3"
+    ],
+    "limitations": "Seller label is not fitment evidence."
+  },
+  {
+    "source_id": "S17",
+    "title": "Lexus RX passenger airbag listings",
+    "publisher": "Autodil",
+    "date": "accessed 2026-11-29",
+    "type": "marketplace_listing",
+    "url": "https://autodil.com.ua/list/lexus-rx-330/airbag-passazhira/1/",
+    "supports": [
+      "04006-51248",
+      "phrase подушка воздух пассажира",
+      "RX3 seller label"
+    ],
+    "limitations": "Seller label is not fitment evidence."
+  },
+  {
+    "source_id": "S18",
+    "title": "Japan-to-Ukraine airbag shipment record",
+    "publisher": "Volza",
+    "date": "2023-07-31 record",
+    "type": "trade_shipment_database",
+    "url": "https://www.volza.com/p/airbag/hsn-code-870895/suppliers-directory/supplying-to-ukraine/",
+    "supports": [
+      "04006-51248 described as airbag repair kit",
+      "89170-76340 separately listed as airbag control unit",
+      "5 units"
+    ],
+    "limitations": "Trade declaration, not compatibility proof."
+  },
+  {
+    "source_id": "S19",
+    "title": "2016 Lexus RX450h JPP Instrument Panel catalog",
+    "publisher": "LexusPartsNow",
+    "date": "catalog snapshot",
+    "type": "parts_catalog_mirror",
+    "url": "https://www.lexuspartsnow.com/parts-list/2016-lexus-rx450h-jpp/body/instrument_panel_glove_compartment.html",
+    "supports": [
+      "73960-0E090 / 73960-0E091 related standard passenger module reference"
+    ],
+    "limitations": "Not a direct cross to 04006-51248."
+  },
+  {
+    "source_id": "S20",
+    "title": "2016 Lexus RX350 JPP Instrument Panel catalog",
+    "publisher": "LexusPartsNow",
+    "date": "catalog snapshot",
+    "type": "parts_catalog_mirror",
+    "url": "https://www.lexuspartsnow.com/parts-list/2016-lexus-rx350-jpp/body/instrument_panel_glove_compartment.html",
+    "supports": [
+      "73960-0E100 / 73960-0E101 related standard passenger module reference"
+    ],
+    "limitations": "Not a direct cross to 04006-51248."
+  },
+  {
+    "source_id": "S21",
+    "title": "2016 Lexus RX350 Owner Manual",
+    "publisher": "Lexus / dealer-hosted manual",
+    "date": "2016",
+    "type": "owner_manual",
+    "url": "https://cdn.dealereprocess.org/cdn/servicemanuals/lexus/2016-rx350.pdf",
+    "supports": [
+      "SRS components and front passenger airbag overview"
+    ],
+    "limitations": "Owner manual, not repair procedure."
+  },
+  {
+    "source_id": "S22",
+    "title": "Lexus RX 2016 Corner.jpg",
+    "publisher": "Wikimedia Commons / Kārlis Dambrāns",
+    "date": "2016-01-30",
+    "type": "image_cc_by_2_0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lexus_RX_2016_Corner.jpg",
+    "supports": [
+      "Lexus RX200t 2016 photo",
+      "CC BY 2.0"
+    ],
+    "limitations": "Vehicle photo, not part photo."
+  },
+  {
+    "source_id": "S23",
+    "title": "2016 Lexus RX350 exterior photo",
+    "publisher": "Beaverdam Autos",
+    "date": "accessed 2026-11-29",
+    "type": "image_external_reference",
+    "url": "https://beaverdamautos.com/2016-Lexus-RX350-vin-2T2BZMCA8GC009809.html",
+    "supports": [
+      "RX350 2016 visual preview"
+    ],
+    "limitations": "Rights not established; link-only."
+  },
+  {
+    "source_id": "S24",
+    "title": "2016 Lexus RX450h review photo",
+    "publisher": "CarsGuide",
+    "date": "accessed 2026-11-29",
+    "type": "image_external_reference",
+    "url": "https://www.carsguide.com.au/luxury/2016-lexus-rx450h-review-road-test-39967",
+    "supports": [
+      "RX450h 2016 visual preview"
+    ],
+    "limitations": "Rights not established; link-only."
+  },
+  {
+    "source_id": "S25",
+    "title": "Lexus RX Passenger Airbag Inflator Recall Diagram",
+    "publisher": "Lexus Japan",
+    "date": "2016-09-14",
+    "type": "official_recall_diagram",
+    "url": "https://lexus.jp/recall/2016/recall_160914.html",
+    "supports": [
+      "Official recall diagram of passenger airbag assembly and hybrid inflator"
+    ],
+    "limitations": "Diagram, not product photo."
+  },
+  {
+    "source_id": "S26",
+    "title": "Lexus RX AGL20 instrument panel diagram",
+    "publisher": "MegaZip",
+    "date": "catalog snapshot",
+    "type": "parts_diagram",
+    "url": "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/lexus-rx-42409/agl20-56643/agl20w-awtgz-910987/instrument-panel-glove-compartment-17739073",
+    "supports": [
+      "Instrument panel/glove compartment exploded view"
+    ],
+    "limitations": "Supplementary diagram only."
+  },
+  {
+    "source_id": "S27",
+    "title": "2016 RX450h Product Information",
+    "publisher": "Club Lexus hosted product info PDF",
+    "date": "2015-09",
+    "type": "manufacturer_product_info_copy",
+    "url": "https://www.clublexus.com/wp-content/uploads/2015/09/2016-RX-450h-Product-Info-FINAL-VERSION.pdf",
+    "supports": [
+      "RX450h 2016 engine 2GR-FXS"
+    ],
+    "limitations": "Model specification, not parts catalog."
+  },
+  {
+    "source_id": "S28",
+    "title": "2016 Lexus RX350 Owner Manual specifications",
+    "publisher": "Lexus / dealer-hosted manual",
+    "date": "2016",
+    "type": "owner_manual",
+    "url": "https://cdn.dealereprocess.org/cdn/servicemanuals/lexus/2016-rx350.pdf",
+    "supports": [
+      "RX350 engine 2GR-FKS"
+    ],
+    "limitations": "Owner manual, not parts catalog."
+  }
+]

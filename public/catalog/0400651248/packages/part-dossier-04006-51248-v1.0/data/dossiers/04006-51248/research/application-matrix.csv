@@ -1,0 +1,11 @@
+﻿app_id,market_campaign,model,model_code,engine,production_period,campaign_population,relationship_to_part,source_ids
+APP-01,Vietnam 2016,Lexus RX200t,AGL25L-AWTGZ,8AR-FTS 2.0T,2015-11-28 to 2016-06-13,3,04006-51248 explicitly named as replacement part,S01;S02
+APP-02,Vietnam 2016,Lexus RX350,GGL25L-AWZGB,2GR-FKS 3.5 V6,2015-11-28 to 2016-02-16,17,04006-51248 explicitly named as replacement part,S01;S02
+APP-03,Japan Recall 3892,Lexus RX200t,DBA-AGL20W,8AR-FTS 2.0T,2015-12-01 to 2016-02-22,108,Passenger airbag assembly replacement campaign,S03;S11
+APP-04,Japan Recall 3892,Lexus RX200t,DBA-AGL25W,8AR-FTS 2.0T,2015-12-02 to 2016-02-18,190,Passenger airbag assembly replacement campaign,S03;S11
+APP-05,Japan Recall 3892,Lexus RX450h,DAA-GYL20W,2GR-FXS 3.5 V6 hybrid,2015-11-30 to 2016-05-17,210,Passenger airbag assembly replacement campaign,S03;S27
+APP-06,Japan Recall 3892,Lexus RX450h,DAA-GYL25W,2GR-FXS 3.5 V6 hybrid,2015-11-30 to 2016-04-08,766,Passenger airbag assembly replacement campaign,S03;S27
+APP-07,China 2016,Lexus RX200t,Model code not specified,2.0T,2015-10-07 to 2016-06-27,566,Passenger airbag inflator recall campaign,S05
+APP-08,China 2016,Lexus RX450h,Model code not specified,3.5 V6 hybrid,2015-12-04 to 2016-03-04,196,Passenger airbag inflator recall campaign,S05
+APP-09,Russia campaign,Lexus RX200T / RX350 / RX450H,Model codes not exposed,Multiple,"Campaign record, VIN-specific",713 total,Front passenger airbag replacement campaign,S06
+APP-10,Australia 2016,Lexus RX family,Model code not specified,Multiple,2015-11 to 2016-02,Approx. 113,Passenger-side front airbag recall,S04

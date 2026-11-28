@@ -1,0 +1,165 @@
+{
+  "dossier_id": "FS-04006-51248",
+  "dossier_version": "1.0",
+  "build_id": "FS-04006-51248-BUILD-20261129-01",
+  "root": "data/dossiers/04006-51248",
+  "content_fingerprint_sha256": "62f179a5c6e0d60cf8851434ff3aa38dc46a72e69404045185a5f823a63e3383",
+  "manifest_scope": "All dossier files except manifest.json and sha256sums.txt (self-reference exclusions).",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 1618,
+      "sha256": "f143f63e6459df5533adaf606278a703797b1cd20d6d4ec4728a73a83e77fc4c"
+    },
+    {
+      "path": "assets/README.md",
+      "size_bytes": 628,
+      "sha256": "3430de5d3e1af7c94c34ef791a5b3faafaf2a738bc47ccd076dab4f7716f5a07"
+    },
+    {
+      "path": "assets/diagrams/passenger_airbag_location_schematic.png",
+      "size_bytes": 39295,
+      "sha256": "a3629aabce62ce42dad7d775f362e216c61af870e30c016e027fd4304ed023f9"
+    },
+    {
+      "path": "assets/gallery.html",
+      "size_bytes": 3374,
+      "sha256": "5769502547d29e7eb221d4856f5728369b0dcd279ba20262c295669da42b521a"
+    },
+    {
+      "path": "assets/official/Lexus_Recall_3892_Diagram.url",
+      "size_bytes": 70,
+      "sha256": "7abec208f31bfbf0e108908d2a32314980e1e12d922c00c5fc78a25cdf255a33"
+    },
+    {
+      "path": "assets/vehicle_photos/Lexus_RX200t_2016_Wikimedia.url",
+      "size_bytes": 100,
+      "sha256": "a65ed4ad9929400a0eab3d0e00957c13487719ad9c0f5a20b46ac89272ebc24d"
+    },
+    {
+      "path": "assets/vehicle_photos/Lexus_RX350_2016_Beaverdam.url",
+      "size_bytes": 126,
+      "sha256": "942add3a809ea59290867ff7073f3b6398a99fea0e2d47b2a48b102aafe23498"
+    },
+    {
+      "path": "assets/vehicle_photos/Lexus_RX450h_2016_CarsGuide.url",
+      "size_bytes": 150,
+      "sha256": "6dd26cb31bc758e5ac4c2b7dffe880c0411e47d134cdad960aebe598d7e73dbd"
+    },
+    {
+      "path": "bundle.jsonl",
+      "size_bytes": 6820,
+      "sha256": "35b686d81e93809d49fc64d7db0cdb94b358b160411ab4cb1211db1e1ba749b0"
+    },
+    {
+      "path": "checksums/validation-report.json",
+      "size_bytes": 1027,
+      "sha256": "27adce78068cc25e9888d2fc4261bd6a47d6c824d860b03f8a9cbb518a65f7a9"
+    },
+    {
+      "path": "compendium.md",
+      "size_bytes": 13369,
+      "sha256": "d891b6214524b0be4007f240796b30fda0a74bd2f754fd872838430838df9f48"
+    },
+    {
+      "path": "crosscheck.md",
+      "size_bytes": 1275,
+      "sha256": "636bc062b7e78992afbf3c3c87f2a8abb2cefe076d32233cf2f58fd6d182f2ba"
+    },
+    {
+      "path": "data.json",
+      "size_bytes": 7555,
+      "sha256": "c0f0cb3a21c8bb9b18499ee78d4aca380fb500bd210c890e2d629dcde12f90a7"
+    },
+    {
+      "path": "deviations.json",
+      "size_bytes": 836,
+      "sha256": "5da9a48d9b210c64084ee55c867ce7ee4b653f42e7b9c76e66313aab84f09bb4"
+    },
+    {
+      "path": "meta.yaml",
+      "size_bytes": 464,
+      "sha256": "761baef631db07fc0d23c53257956dee1d57047c017beb8ae7dafb1a028942ff"
+    },
+    {
+      "path": "operator_only/README.md",
+      "size_bytes": 181,
+      "sha256": "4063231c19c38e58f76d56b0b22ce623683ee4e97d2c5bf682bba5740a60a05f"
+    },
+    {
+      "path": "operator_only/technical_discrepancies.md",
+      "size_bytes": 4646,
+      "sha256": "0a4baffa979e1d308065a009644368db4ed305accfc4d10b0d3f16cdd09a424d"
+    },
+    {
+      "path": "pdf/04006-51248.pdf",
+      "size_bytes": 166517,
+      "sha256": "03c28cb25b4820dd46c46f8a332fde7ad846f8fcc0e75cceb681471705aa10bc"
+    },
+    {
+      "path": "prompt.txt",
+      "size_bytes": 1434,
+      "sha256": "4345368c7e64483e3edcc1806a665e154e48cb5ae3485aa840c44be178bf8d73"
+    },
+    {
+      "path": "provenance.json",
+      "size_bytes": 1987,
+      "sha256": "d0e2c21811342e756a3ec2be0382826187ef3a4e877e03f5f34b1d689c1d0287"
+    },
+    {
+      "path": "research/application-matrix.csv",
+      "size_bytes": 1620,
+      "sha256": "2746033f0ea6b7611b90dadd937701b6ab7f4526606fffff46c388e31d719fe9"
+    },
+    {
+      "path": "research/community-frequency.csv",
+      "size_bytes": 687,
+      "sha256": "885c24e532ae2c3b641384bb638f3f52a54a14a07a46a00c27d2a284e866b4bd"
+    },
+    {
+      "path": "research/image-register.csv",
+      "size_bytes": 1755,
+      "sha256": "54de6c9c24823c6aaa8d6923bab2957b83940bde11baf2d398d297ffaaa8a40f"
+    },
+    {
+      "path": "research/market-presence.csv",
+      "size_bytes": 1779,
+      "sha256": "c2128bf85877f2d32a9e5e54881d73d8c33eceb8e12c2e8858092f0059aa3590"
+    },
+    {
+      "path": "research/number-matrix.csv",
+      "size_bytes": 1392,
+      "sha256": "4b66dbc25d5bb522be1f00fc2ab59a1ab08a8a2d7cdab1a303d9cbfc0e8c14fa"
+    },
+    {
+      "path": "research/search-log.csv",
+      "size_bytes": 1798,
+      "sha256": "4a896574cc7de5e6df2e7548daecbe5d71fd0a61d3488d3416d66b160b8bbc8c"
+    },
+    {
+      "path": "research/seo-bank.csv",
+      "size_bytes": 1719,
+      "sha256": "2baa486fe72f58efa88d41d268922e72da34e0cac5c4e59d726a9def1968e906"
+    },
+    {
+      "path": "research/technical-matrix.csv",
+      "size_bytes": 1374,
+      "sha256": "d477ad653c75a43af85037b1cf800b09d0762c639337b76fb2d7d2c616c3015d"
+    },
+    {
+      "path": "research/user-language.csv",
+      "size_bytes": 1104,
+      "sha256": "5c177d925c9136eff2f13966767b4abfb0da686b15721ac859a7c26d15a1f473"
+    },
+    {
+      "path": "schema.json",
+      "size_bytes": 2078,
+      "sha256": "14b83770b966723b466fdc1e28d58f20bb27610d738c64a3c9794f618267ca7b"
+    },
+    {
+      "path": "sources.json",
+      "size_bytes": 12355,
+      "sha256": "2d14449059734855c6b3b73ae24a95a2f0cee4ff58f906b6954c6a4ec56666fe"
+    }
+  ]
+}

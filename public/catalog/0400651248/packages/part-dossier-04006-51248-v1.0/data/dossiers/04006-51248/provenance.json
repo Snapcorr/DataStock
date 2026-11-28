@@ -1,0 +1,85 @@
+{
+  "records": [
+    {
+      "fact_id": "F-001",
+      "fact": "04006-51248 is named as replacement part code in the Vietnam Lexus RX200t/RX350 campaign.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "confidence": "high"
+    },
+    {
+      "fact_id": "F-002",
+      "fact": "Vietnam campaign lists RX200t AGL25L-AWTGZ and RX350 GGL25L-AWZGB.",
+      "source_ids": [
+        "S01",
+        "S02"
+      ],
+      "confidence": "high"
+    },
+    {
+      "fact_id": "F-003",
+      "fact": "Lexus Japan Recall 3892 lists AGL20W, AGL25W, GYL20W and GYL25W target ranges.",
+      "source_ids": [
+        "S03"
+      ],
+      "confidence": "high"
+    },
+    {
+      "fact_id": "F-004",
+      "fact": "RX200t uses 8AR-FTS; RX450h uses 2GR-FXS.",
+      "source_ids": [
+        "S11",
+        "S27"
+      ],
+      "confidence": "high"
+    },
+    {
+      "fact_id": "F-005",
+      "fact": "RX350 2016 uses 2GR-FKS.",
+      "source_ids": [
+        "S28"
+      ],
+      "confidence": "high"
+    },
+    {
+      "fact_id": "F-006",
+      "fact": "04006-51248 is described as KIT AIR BAG ASSY / Kit, airbag assy in retailer catalogs.",
+      "source_ids": [
+        "S12",
+        "S13"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "fact_id": "F-007",
+      "fact": "Russian owner forum contains direct reports of recall notification and passenger airbag replacement.",
+      "source_ids": [
+        "S07"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "fact_id": "F-008",
+      "fact": "Russian/Ukrainian trade sources use aliases including remkomplekt podushki and podushka passenger.",
+      "source_ids": [
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "fact_id": "F-009",
+      "fact": "Exact bill of materials is not published in reviewed accessible sources.",
+      "source_ids": [
+        "S01",
+        "S12",
+        "S13"
+      ],
+      "confidence": "bounded_absence"
+    }
+  ]
+}

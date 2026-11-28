@@ -1,0 +1,13 @@
+﻿search_id,query,engine_or_platform,result_summary,source_ids,status
+Q01,04006-51248 Toyota official parts catalogue Kit Air Bag Assy,Web,Exact service part in Vietnam government notice and retailer catalogs,S01;S12;S13,completed
+Q02,0400651248 Lexus RX passenger airbag kit,Web,Normalized number in APEX and marketplace/trade records,S14;S16;S17;S18,completed
+Q03,site:lexus.jp 04006-51248 recall passenger airbag RX 2016,Web,Lexus Japan recall No.3892; service number not printed there,S03,completed
+Q04,04006-51248 Lexus RX200t RX350,Web,MOIT explicitly links service number to RX200t/RX350 Vietnam campaign,S01;S02,completed
+Q05,Lexus RX AGL20 AGL25 GYL20 GYL25 2016 recall,Web,Official Japan campaign target table located,S03,completed
+Q06,Lexus RX passenger airbag recall China 2016,Web,"China official recall notice: RX200t/RX450h, 762 cars",S05,completed
+Q07,Lexus RX Australia passenger airbag recall 2016,Web,Lexus Australia release: approx. 113 RX vehicles,S04,completed
+Q08,site:club-lexus.ru/forum Lexus RX 200t 2016 подушка отзыв,Forum search,Club Lexus thread with owner reports located,S07,completed
+Q09,04006-51248 Россия подушка пассажира ремкомплект,Web,Russian/Ukrainian marketplace labels and catalogs located,S14;S15;S16;S17,completed
+Q10,Lexus RX IV Россия популярность RX200t RX350 RX450h,Web,Drom and Autostat market context located,S08;S09;S10,completed
+Q11,Lexus RX200t AGL20 AGL25 8AR-FTS; RX350 GGL25 2GR-FKS; RX450h GYL20 GYL25 2GR-FXS,Web,Model-code and engine cross-check,S11;S21;S27;S28,completed
+Q12,04006-51248 image Toyota Lexus airbag kit,Image search,Exact kit photo not found; official recall diagram and vehicle photo references found,S22;S23;S24;S25;S26,completed_with_image_gap

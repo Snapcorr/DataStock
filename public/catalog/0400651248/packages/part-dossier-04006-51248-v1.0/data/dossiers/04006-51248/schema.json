@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FULLSTOCKSP Part Dossier",
+  "type": "object",
+  "required": [
+    "dossier_id",
+    "dossier_version",
+    "build_id",
+    "catalog_number",
+    "manufacturer",
+    "catalog_name",
+    "applications",
+    "technical",
+    "seo",
+    "sources",
+    "build_status"
+  ],
+  "properties": {
+    "dossier_id": {
+      "type": "string"
+    },
+    "dossier_version": {
+      "type": "string"
+    },
+    "build_id": {
+      "type": "string"
+    },
+    "catalog_number": {
+      "type": "string"
+    },
+    "normalized_number": {
+      "type": "string"
+    },
+    "manufacturer": {
+      "type": "string"
+    },
+    "associated_brand": {
+      "type": "string"
+    },
+    "catalog_name": {
+      "type": "string"
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "model",
+          "model_code",
+          "market_campaign",
+          "source_ids"
+        ],
+        "properties": {
+          "model": {
+            "type": "string"
+          },
+          "model_code": {
+            "type": "string"
+          },
+          "engine": {
+            "type": "string"
+          },
+          "period": {
+            "type": "string"
+          },
+          "campaign_population": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "technical": {
+      "type": "object"
+    },
+    "related_numbers": {
+      "type": "array"
+    },
+    "market": {
+      "type": "object"
+    },
+    "seo": {
+      "type": "object"
+    },
+    "image_assets": {
+      "type": "array"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "build_status": {
+      "enum": [
+        "COMPLETE",
+        "COMPLETE_WITH_WARNINGS",
+        "NOT_READY"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

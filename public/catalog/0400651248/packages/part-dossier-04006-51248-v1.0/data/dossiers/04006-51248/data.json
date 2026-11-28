@@ -1,0 +1,242 @@
+{
+  "dossier_id": "FS-04006-51248",
+  "dossier_version": "1.0",
+  "build_id": "FS-04006-51248-BUILD-20261129-01",
+  "catalog_number": "04006-51248",
+  "normalized_number": "0400651248",
+  "manufacturer": "Toyota",
+  "associated_brand": "Lexus",
+  "catalog_name": "KIT AIR BAG ASSY / Kit, airbag assy",
+  "russian_name": "Комплект узла передней пассажирской подушки безопасности",
+  "product_class": "Toyota/Lexus service airbag assembly kit",
+  "part_role": "Сервисный номер Toyota, прямо указанный как replacement part в кампании Vietnam 2016 для Lexus RX200t и RX350.",
+  "applications": [
+    {
+      "model": "Lexus RX200t",
+      "model_code": "AGL25L-AWTGZ",
+      "engine": "8AR-FTS 2.0T",
+      "market_campaign": "Vietnam 2016",
+      "period": "2015-11-28 to 2016-06-13",
+      "campaign_population": 3,
+      "source_ids": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "model": "Lexus RX350",
+      "model_code": "GGL25L-AWZGB",
+      "engine": "2GR-FKS 3.5 V6",
+      "market_campaign": "Vietnam 2016",
+      "period": "2015-11-28 to 2016-02-16",
+      "campaign_population": 17,
+      "source_ids": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "model": "Lexus RX200t",
+      "model_code": "DBA-AGL20W",
+      "engine": "8AR-FTS 2.0T",
+      "market_campaign": "Japan Recall 3892",
+      "period": "2015-12-01 to 2016-02-22",
+      "campaign_population": 108,
+      "source_ids": [
+        "S03",
+        "S11"
+      ]
+    },
+    {
+      "model": "Lexus RX200t",
+      "model_code": "DBA-AGL25W",
+      "engine": "8AR-FTS 2.0T",
+      "market_campaign": "Japan Recall 3892",
+      "period": "2015-12-02 to 2016-02-18",
+      "campaign_population": 190,
+      "source_ids": [
+        "S03",
+        "S11"
+      ]
+    },
+    {
+      "model": "Lexus RX450h",
+      "model_code": "DAA-GYL20W",
+      "engine": "2GR-FXS 3.5 V6 hybrid",
+      "market_campaign": "Japan Recall 3892",
+      "period": "2015-11-30 to 2016-05-17",
+      "campaign_population": 210,
+      "source_ids": [
+        "S03",
+        "S27"
+      ]
+    },
+    {
+      "model": "Lexus RX450h",
+      "model_code": "DAA-GYL25W",
+      "engine": "2GR-FXS 3.5 V6 hybrid",
+      "market_campaign": "Japan Recall 3892",
+      "period": "2015-11-30 to 2016-04-08",
+      "campaign_population": 766,
+      "source_ids": [
+        "S03",
+        "S27"
+      ]
+    }
+  ],
+  "technical": {
+    "system": "SRS / front passenger airbag",
+    "position": "Instrument panel, front passenger side",
+    "inflator_type": "Hybrid inflator: compressed gas + propellant",
+    "recall_condition": "Improper welding/assembly of sealing valve or retaining/burst disc may allow gas leakage and partial or unintended inflation.",
+    "repair_action": "Replacement of passenger airbag assembly under relevant manufacturer campaign.",
+    "kit_contents": "Exact bill of materials not itemized in accessible public sources.",
+    "safety_note": "Pyrotechnic SRS component. Do not open, disassemble, test-fire or modify outside manufacturer-approved service procedures."
+  },
+  "related_numbers": [
+    {
+      "number": "73960-0E100",
+      "name": "Air Bag Assy, Instrument Panel Passenger W/O Door",
+      "relation": "related standard module catalog reference; not direct cross",
+      "source_ids": [
+        "S20"
+      ]
+    },
+    {
+      "number": "73960-0E101",
+      "name": "Air Bag Assy, Instrument Panel Passenger W/O Door",
+      "relation": "catalog replacement of 73960-0E100; not direct cross",
+      "source_ids": [
+        "S20"
+      ]
+    },
+    {
+      "number": "73960-0E090",
+      "name": "Air Bag Assy, Instrument Panel Passenger W/O Door",
+      "relation": "related standard module catalog reference; not direct cross",
+      "source_ids": [
+        "S19"
+      ]
+    },
+    {
+      "number": "73960-0E091",
+      "name": "Air Bag Assy, Instrument Panel Passenger W/O Door",
+      "relation": "catalog replacement of 73960-0E090; not direct cross",
+      "source_ids": [
+        "S19"
+      ]
+    },
+    {
+      "number": "89170-76340",
+      "name": "Computer Assy, Air Bag / airbag control unit",
+      "relation": "separate item in same trade declaration; not a cross or kit component",
+      "source_ids": [
+        "S18"
+      ]
+    }
+  ],
+  "market": {
+    "russian_sales_context": "Autostat reports 7,848 Lexus RX sold in Russia in 2016.",
+    "used_market_context": "Drom reported about 1,500 RX IV listings in Aug 2024; RX200t most common, RX350 rarer, RX450h harder to find.",
+    "community_signal": "One Club Lexus RX IV thread contains multiple owner reports about recall notification and passenger airbag replacement.",
+    "quantitative_search_volume": "Not established; no Wordstat/Trends numeric volume is claimed."
+  },
+  "seo": {
+    "primary_title": "Комплект подушки безопасности пассажира Toyota / Lexus 04006-51248",
+    "alternate_title": "Toyota 04006-51248 Kit Air Bag Assy — комплект пассажирской подушки Lexus RX",
+    "primary_terms": [
+      "04006-51248",
+      "0400651248",
+      "комплект подушки безопасности пассажира",
+      "подушка пассажира Lexus RX",
+      "KIT AIR BAG ASSY"
+    ],
+    "model_terms": [
+      "Lexus RX200t AGL20",
+      "Lexus RX200t AGL25",
+      "Lexus RX350 GGL25",
+      "Lexus RX450h GYL20",
+      "Lexus RX450h GYL25"
+    ],
+    "user_terms": [
+      "ремкомплект подушки безопасности",
+      "подушка пассажира",
+      "подушка воздух пассажира",
+      "airbag repair kit"
+    ],
+    "seller_aliases_to_capture_not_to_assert": [
+      "Lexus RX 3",
+      "RX3"
+    ]
+  },
+  "image_assets": [
+    {
+      "image_id": "IMG-001",
+      "type": "official_recall_diagram",
+      "url": "https://lexus.jp/recall/2016/images/160914.jpg",
+      "local": false
+    },
+    {
+      "image_id": "IMG-002",
+      "type": "RX200t_2016_photo",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lexus_RX_2016_Corner.jpg",
+      "local": false,
+      "license": "CC BY 2.0"
+    },
+    {
+      "image_id": "IMG-003",
+      "type": "RX350_2016_photo",
+      "url": "https://media.beaverdamautos.com/lexus/rx-350/2016/oem/2016_lexus_rx-350_4dr-suv_base_fq_oem_8_815.jpg",
+      "local": false
+    },
+    {
+      "image_id": "IMG-004",
+      "type": "RX450h_2016_photo",
+      "url": "https://images.carsguide.com.au/image/upload/f_auto%2Cfl_lossy%2Cq_auto%2Ct_default/v1/editorial/Lexus-RX450h-2016-%281%29.jpg",
+      "local": false
+    },
+    {
+      "image_id": "IMG-006",
+      "type": "original_orientation_schematic",
+      "path": "assets/diagrams/passenger_airbag_location_schematic.png",
+      "local": true
+    }
+  ],
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28"
+  ],
+  "build_status": "COMPLETE_WITH_WARNINGS",
+  "notes": [
+    "No prices or price comparisons included.",
+    "Exact product photograph not found in accessible sources.",
+    "Vehicle photo binaries could not be downloaded; external gallery and source links are included.",
+    "Local orientation schematic is original and explicitly not OEM artwork."
+  ]
+}

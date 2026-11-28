@@ -43,13 +43,997 @@
     "catalogNumber": "04006-51248",
     "quantity": 1,
     "quantityNote": "1 к-т",
-    "status": "skeleton",
-    "title": "",
-    "summary": "",
-    "body": "",
-    "photos": [],
-    "links": [],
-    "updatedAt": "2026-11-27"
+    "status": "dossier",
+    "title": "Комплект узла передней пассажирской подушки безопасности",
+    "summary": "KIT AIR BAG ASSY / Kit, airbag assy",
+    "body": "# FULLSTOCKSP — PART DOSSIER\n## 04006-51248 — Toyota / Lexus\n\n**Dossier:** FS-04006-51248 | **Version:** 1.0 | **Date:** 29.11.2026  \n**Исходный номер:** `04006-51248` | **Нормализованный:** `0400651248`  \n**Каталожное имя:** `KIT AIR BAG ASSY` / `Kit, airbag assy`  \n**Русское наименование:** комплект узла передней пассажирской подушки безопасности.\n\n## 1. Идентификация\n\n`04006-51248` — сервисный номер Toyota, указанный в уведомлении Министерства промышленности Вьетнама как код заменяемой детали в кампании Lexus RX200t и RX350 2016 года. Торговые каталоги ToyotaDXB и Japan Spare Parts приводят обозначения `KIT AIR BAG ASSY` и `Kit, airbag assy`.\n\nПозиция относится к системе SRS, к узлу передней пассажирской подушки безопасности. Это не датчик SRS, не блок управления SRS и не подушка водителя.\n\n## 2. Наименование и терминология\n\n| Тип записи | Значение |\n|---|---|\n| Исходное обозначение | Kit, Air Bag Assy |\n| ToyotaDXB | KIT AIR BAG ASSY |\n| Japan Spare Parts | Kit, airbag assy |\n| Русское техническое описание | Комплект узла передней пассажирской подушки безопасности |\n| Русское торговое описание | Ремкомплект подушки безопасности |\n| Английские варианты | Passenger airbag assembly; airbag repair kit |\n\nСлово `Kit` означает комплект/сервисный комплект. Доступные публичные источники не раскрывают полный bill of materials (ведомость состава) именно 04006-51248. Состав крепежей, клипс, газогенератора, облицовок и иных элементов не домысливается.\n\n## 3. Техническое назначение и конструкция\n\nУзел относится к передней пассажирской подушке безопасности, расположенной в приборной панели. Официальная схема Lexus по кампании 3892 показывает расположение passenger airbag assembly и поперечное изображение hybrid inflator.\n\nВ официальных описаниях кампании фигурирует гибридный газогенератор, использующий сжатый газ и пиротехнический заряд. В разных национальных уведомлениях дефект описан через сварку/сборку клапана или удерживающего/разрывного диска. Общий механизм — нарушение герметичности и утечка газа, способная привести к частичному либо непредусмотренному наполнению подушки.\n\n| Параметр | Результат |\n|---|---|\n| Система | SRS |\n| Узел | Передняя пассажирская подушка безопасности |\n| Место | Приборная панель, сторона пассажира |\n| Газогенератор | Hybrid inflator |\n| Работы кампании | Замена passenger airbag assembly |\n| Состав набора | Не опубликован в доступных источниках |\n\n**Безопасность:** пиротехнический компонент SRS. Не вскрывать, не разбирать, не подавать питание, не проверять срабатыванием и не модифицировать вне процедур изготовителя.\n\n## 4. Применимость и кампании\n\n### 4.1. Vietnam — прямое указание 04006-51248\n\nМинистерство промышленности Вьетнама опубликовало 16.11.2016 уведомление о программе Toyota Vietnam по Lexus RX200t и RX350. В уведомлении номер `04006-51248` прямо указан как код заменяемой детали.\n\n| Модель | Код модели | Двигатель | Период производства | Автомобилей |\n|---|---|---|---|---:|\n| Lexus RX200t | AGL25L-AWTGZ | 8AR-FTS 2.0T | 28.11.2015–13.06.2016 | 3 |\n| Lexus RX350 | GGL25L-AWZGB | 2GR-FKS 3.5 V6 | 28.11.2015–16.02.2016 | 17 |\n\nВ исходной публикации MOIT для начальной даты RX350 напечатано `28.11.2016`, что не согласуется с конечной датой 16.02.2016. Публикация Vĩnh Long Online / TTXVN от 17.11.2016 указывает `28.11.2015–16.02.2016`. В основной матрице использована эта дата; исходное расхождение сохранено в отдельном операторском протоколе.\n\n### 4.2. Lexus Japan — Recall No. 3892\n\nОфициальная страница Lexus Japan от 14.09.2016 приводит целевые VIN-диапазоны и производственные периоды для RX200t и RX450h:\n\n| Модель | Код | Период производства | Количество |\n|---|---|---|---:|\n| RX200t | DBA-AGL20W | 01.12.2015–22.02.2016 | 108 |\n| RX200t | DBA-AGL25W | 02.12.2015–18.02.2016 | 190 |\n| RX450h | DAA-GYL20W | 30.11.2015–17.05.2016 | 210 |\n| RX450h | DAA-GYL25W | 30.11.2015–08.04.2016 | 766 |\n\nСуммарно в японской таблице — 1 274 автомобиля. Lexus указывает, что не каждый автомобиль внутри опубликованного VIN-диапазона обязательно является целевым; проверка производится по VIN.\n\n### 4.3. Дополнительные национальные кампании\n\n| Рынок | Данные кампании |\n|---|---|\n| Китай | 762 автомобиля: RX200t — 566, RX450h — 196; 2015–2016 |\n| Австралия | Около 113 RX, производство Nov 2015–Feb 2016 |\n| Россия | 713 VIN: RX200T/RX350/RX450H; 659 работ (92,4%) отмечены выполненными на 12.09.2023 |\n\nПодробные записи содержатся в `research/application-matrix.csv`.\n\n## 5. Каталожные номера и связанные позиции\n\n| Номер | Наименование | Классификация |\n|---|---|---|\n| 04006-51248 | KIT AIR BAG ASSY / Kit, airbag assy | Исследуемый сервисный комплект |\n| 0400651248 | То же без дефисов | Нормализованная форма |\n| 73960-0E100 | Air Bag Assy, Instrument Panel Passenger W/O Door | Связанный штатный модуль; не прямой кросс |\n| 73960-0E101 | Air Bag Assy, Instrument Panel Passenger W/O Door | Каталожная замена 0E100; не прямой кросс |\n| 73960-0E090 | Air Bag Assy, Instrument Panel Passenger W/O Door | Связанный штатный модуль; не прямой кросс |\n| 73960-0E091 | Air Bag Assy, Instrument Panel Passenger W/O Door | Каталожная замена 0E090; не прямой кросс |\n| 89170-76340 | Computer Assy, Air Bag | Отдельный блок управления в той же торговой декларации |\n\nПрямые OEM-замены для `04006-51248` в изученных открытых источниках не обнаружены. Номера 73960-... не представляются как взаимозаменяемые с сервисным комплектом.\n\n## 6. Российский рынок и представленность\n\nАвтостат указывает 7 848 проданных в России Lexus RX в 2016 году. Drom в обзоре от 20.08.2024 сообщает около 1 500 предложений RX IV на площадке; RX с базовым 2.0 turbo назван наиболее ходовой модификацией, RX350 встречается реже, RX450h найти сложнее.\n\nВ теме Club Lexus «Отзывная кампания» зафиксированы сообщения владельцев RX IV о вызове на замену пассажирской подушки. В теме есть прямые сообщения владельцев о приглашении на замену, а также более поздние сообщения о проверке VIN и выполнении кампании.\n\nТорговые формулировки: `KIT AIR BAG ASSY`; `Kit, airbag assy`; `Подушка`; `Ремкомплект подушки безопасности`; `подушка пассажира`; `подушка воздух пассажира`; `airbag repair kit`.\n\nЭти данные характеризуют рыночную представленность и словарь, но не являются точной статистикой поисковых запросов.\n\n## 7. SEO-семантика\n\n**Основной заголовок:** Комплект подушки безопасности пассажира Toyota / Lexus 04006-51248.\n\n**Альтернативный заголовок:** Toyota 04006-51248 Kit Air Bag Assy — комплект пассажирской подушки Lexus RX.\n\nОсновные поисковые группы:\n- `04006-51248`; `0400651248`; `04006 51248`; Toyota 04006-51248; Lexus 04006-51248.\n- комплект подушки безопасности пассажира; подушка безопасности пассажира Lexus RX; подушка пассажира Lexus RX; KIT AIR BAG ASSY; Kit, airbag assy.\n- Lexus RX200t AGL20; Lexus RX200t AGL25; Lexus RX350 GGL25; Lexus RX450h GYL20; Lexus RX450h GYL25; Lexus RX IV / AL20.\n- ремкомплект подушки безопасности; подушка пассажира; подушка воздух пассажира; airbag repair kit.\n- `Lexus RX 3 / RX3` — наблюдаемая формулировка продавца, не техническое обозначение поколения.\n\nПолный SEO-банк находится в `research/seo-bank.csv`.\n\n## 8. Визуальные материалы\n\nВ архив включена локальная оригинальная ориентировочная схема положения пассажирской подушки в приборной панели. Это не заводской чертёж, не фото комплекта и не инструкция по ремонту.\n\nВнешняя галерея содержит ссылки на официальную схему Lexus Recall 3892 и фотографии RX200t 2016, RX350 2016 и RX450h 2016. Откройте `assets/gallery.html` при подключении к интернету.\n\nТочная фотография сервисного комплекта 04006-51248 в доступных источниках не обнаружена. Фотографии автомобилей и официальная схема не выдаются за фотографию комплекта.\n\n## 9. Источники и исследовательская структура\n\nПолный список источников — `sources.json`; происхождение утверждений — `provenance.json`; поисковый журнал и матрицы — в `research/`. Внутренний журнал расхождений расположен отдельно в `operator_only/technical_discrepancies.md` и не включён в чистовой PDF.\n\n## 10. Готовый блок для SEO-оптимизатора\n\n**Деталь:** Toyota / Lexus 04006-51248.  \n**Наименование:** KIT AIR BAG ASSY — комплект узла передней пассажирской подушки безопасности.  \n**Модели кампаний:** Lexus RX200t, RX350, RX450h; коды кузовов и периоды приведены в application-matrix.csv.  \n**Основные поисковые номера:** 04006-51248, 0400651248.  \n**Основные названия:** комплект подушки безопасности пассажира, подушка пассажира, KIT AIR BAG ASSY, ремкомплект подушки безопасности.\n\nНе добавлять цены, остатки или неподтверждённые кросс-номера. Не использовать 73960-0E090/091 и 73960-0E100/101 как прямые замены 04006-51248.\n\n---\n**Конец основного досье.**\n",
+    "photos": [
+      {
+        "src": "https://lexus.jp/recall/2016/images/160914.jpg",
+        "alt": "Lexus RX passenger airbag and hybrid inflator diagram",
+        "role": "reference"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lexus_RX_2016_Corner.jpg",
+        "alt": "Lexus RX200t 2016; Kārlis Dambrāns",
+        "role": "reference"
+      },
+      {
+        "src": "https://media.beaverdamautos.com/lexus/rx-350/2016/oem/2016_lexus_rx-350_4dr-suv_base_fq_oem_8_815.jpg",
+        "alt": "2016 Lexus RX350 exterior",
+        "role": "reference"
+      },
+      {
+        "src": "https://images.carsguide.com.au/image/upload/f_auto%2Cfl_lossy%2Cq_auto%2Ct_default/v1/editorial/Lexus-RX450h-2016-%281%29.jpg",
+        "alt": "2016 Lexus RX450h exterior",
+        "role": "reference"
+      },
+      {
+        "src": "https://storage.megazip.net/catalog/M/392/392b47e636505a0f49f9e0655e0f3f31.png",
+        "alt": "Lexus RX AGL20 instrument panel exploded view",
+        "role": "reference"
+      },
+      {
+        "src": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/diagrams/passenger_airbag_location_schematic.png",
+        "alt": "Original orientation schematic; not OEM artwork/photo",
+        "role": "reference"
+      }
+    ],
+    "links": [
+      {
+        "label": "Thu hồi 20 xe Lexus RX200t và RX350",
+        "href": "https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/thu-hoi-20-xe-lexus-rx200t-va-rx350.html"
+      },
+      {
+        "label": "Khuyến cáo người sử dụng ôtô Lexus RX200t và RX350",
+        "href": "https://baovinhlong.com.vn/kinh-te/201611/khuyen-cao-nguoi-su-dung-oto-lexus-rx200t-va-rx350-2755817/"
+      },
+      {
+        "label": "Lexus RX200t / RX450h recall No. 3892",
+        "href": "https://lexus.jp/recall/2016/recall_160914.html"
+      },
+      {
+        "label": "Lexus Australia passenger airbag recall",
+        "href": "https://pressroom.lexus.com.au/PressRelease?pr-code=a78b1361-a9f8-4529-a46b-72cde406792b"
+      },
+      {
+        "label": "China official recall notice — imported Lexus RX",
+        "href": "https://www.samrdprc.org.cn/qczh/qczhgg1/201609/t20160923_64891.html"
+      },
+      {
+        "label": "Отзыв Lexus RX 200T, RX 350, RX 450H (713 авто)",
+        "href": "https://zaezzd.ru/recalls/lexus/lexus-9f2276fe/"
+      },
+      {
+        "label": "Отзывная кампания — Lexus RX IV",
+        "href": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=99155"
+      },
+      {
+        "label": "Что осталось от «героя вчерашнего дня»: шесть Lexus RX",
+        "href": "https://www.drom.ru/info/misc/lexus-rx-97510.html"
+      },
+      {
+        "label": "Lexus в 2016 году установил новый рекорд продаж",
+        "href": "https://www.autostat.ru/news/28727/"
+      },
+      {
+        "label": "Lexus начал продажи нового поколения RX в России",
+        "href": "https://news.drom.ru/Lexus-RX-38043.html"
+      },
+      {
+        "label": "Lexus RX200t 2016 — Drom catalog",
+        "href": "https://www.drom.ru/catalog/lexus/rx200t/2016/"
+      },
+      {
+        "label": "Toyota listing 04006-51248 KIT AIR BAG ASSY",
+        "href": "https://toyotadxb.com/spare-parts/?n=4781&title=toyotadxb.com"
+      },
+      {
+        "label": "Toyota listing 04006-51248 Kit, airbag assy",
+        "href": "https://www.japan-spare-parts.com/itemcat/toyota/?product_count=45&product_view=list"
+      },
+      {
+        "label": "APEX parts listing 0400651248",
+        "href": "https://opt.apex.ru/catalog/autoparts/MERCEDES_BENZ/5407348QR01003?page=843"
+      },
+      {
+        "label": "Stokavto Toyota list",
+        "href": "https://stokavto.com.ua/price-list/pr/toyota/"
+      },
+      {
+        "label": "Lexus RX airbag listings",
+        "href": "https://allegro.pl/kategoria/motoryzacja?string=lexus+rx+komplet+airbag"
+      },
+      {
+        "label": "Lexus RX passenger airbag listings",
+        "href": "https://autodil.com.ua/list/lexus-rx-330/airbag-passazhira/1/"
+      },
+      {
+        "label": "Japan-to-Ukraine airbag shipment record",
+        "href": "https://www.volza.com/p/airbag/hsn-code-870895/suppliers-directory/supplying-to-ukraine/"
+      },
+      {
+        "label": "2016 Lexus RX450h JPP Instrument Panel catalog",
+        "href": "https://www.lexuspartsnow.com/parts-list/2016-lexus-rx450h-jpp/body/instrument_panel_glove_compartment.html"
+      },
+      {
+        "label": "2016 Lexus RX350 JPP Instrument Panel catalog",
+        "href": "https://www.lexuspartsnow.com/parts-list/2016-lexus-rx350-jpp/body/instrument_panel_glove_compartment.html"
+      },
+      {
+        "label": "2016 Lexus RX350 Owner Manual",
+        "href": "https://cdn.dealereprocess.org/cdn/servicemanuals/lexus/2016-rx350.pdf"
+      },
+      {
+        "label": "Lexus RX 2016 Corner.jpg",
+        "href": "https://commons.wikimedia.org/wiki/File:Lexus_RX_2016_Corner.jpg"
+      },
+      {
+        "label": "2016 Lexus RX350 exterior photo",
+        "href": "https://beaverdamautos.com/2016-Lexus-RX350-vin-2T2BZMCA8GC009809.html"
+      },
+      {
+        "label": "2016 Lexus RX450h review photo",
+        "href": "https://www.carsguide.com.au/luxury/2016-lexus-rx450h-review-road-test-39967"
+      },
+      {
+        "label": "Lexus RX Passenger Airbag Inflator Recall Diagram",
+        "href": "https://lexus.jp/recall/2016/recall_160914.html"
+      },
+      {
+        "label": "Lexus RX AGL20 instrument panel diagram",
+        "href": "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/lexus-rx-42409/agl20-56643/agl20w-awtgz-910987/instrument-panel-glove-compartment-17739073"
+      },
+      {
+        "label": "2016 RX450h Product Information",
+        "href": "https://www.clublexus.com/wp-content/uploads/2015/09/2016-RX-450h-Product-Info-FINAL-VERSION.pdf"
+      },
+      {
+        "label": "2016 Lexus RX350 Owner Manual specifications",
+        "href": "https://cdn.dealereprocess.org/cdn/servicemanuals/lexus/2016-rx350.pdf"
+      }
+    ],
+    "updatedAt": "2026-11-29",
+    "payload": {
+      "package": "part-dossier-04006-51248-v1.0",
+      "data": {
+        "dossier_id": "FS-04006-51248",
+        "dossier_version": "1.0",
+        "build_id": "FS-04006-51248-BUILD-20261129-01",
+        "catalog_number": "04006-51248",
+        "normalized_number": "0400651248",
+        "manufacturer": "Toyota",
+        "associated_brand": "Lexus",
+        "catalog_name": "KIT AIR BAG ASSY / Kit, airbag assy",
+        "russian_name": "Комплект узла передней пассажирской подушки безопасности",
+        "product_class": "Toyota/Lexus service airbag assembly kit",
+        "part_role": "Сервисный номер Toyota, прямо указанный как replacement part в кампании Vietnam 2016 для Lexus RX200t и RX350.",
+        "applications": [
+          {
+            "model": "Lexus RX200t",
+            "model_code": "AGL25L-AWTGZ",
+            "engine": "8AR-FTS 2.0T",
+            "market_campaign": "Vietnam 2016",
+            "period": "2015-11-28 to 2016-06-13",
+            "campaign_population": 3,
+            "source_ids": [
+              "S01",
+              "S02"
+            ]
+          },
+          {
+            "model": "Lexus RX350",
+            "model_code": "GGL25L-AWZGB",
+            "engine": "2GR-FKS 3.5 V6",
+            "market_campaign": "Vietnam 2016",
+            "period": "2015-11-28 to 2016-02-16",
+            "campaign_population": 17,
+            "source_ids": [
+              "S01",
+              "S02"
+            ]
+          },
+          {
+            "model": "Lexus RX200t",
+            "model_code": "DBA-AGL20W",
+            "engine": "8AR-FTS 2.0T",
+            "market_campaign": "Japan Recall 3892",
+            "period": "2015-12-01 to 2016-02-22",
+            "campaign_population": 108,
+            "source_ids": [
+              "S03",
+              "S11"
+            ]
+          },
+          {
+            "model": "Lexus RX200t",
+            "model_code": "DBA-AGL25W",
+            "engine": "8AR-FTS 2.0T",
+            "market_campaign": "Japan Recall 3892",
+            "period": "2015-12-02 to 2016-02-18",
+            "campaign_population": 190,
+            "source_ids": [
+              "S03",
+              "S11"
+            ]
+          },
+          {
+            "model": "Lexus RX450h",
+            "model_code": "DAA-GYL20W",
+            "engine": "2GR-FXS 3.5 V6 hybrid",
+            "market_campaign": "Japan Recall 3892",
+            "period": "2015-11-30 to 2016-05-17",
+            "campaign_population": 210,
+            "source_ids": [
+              "S03",
+              "S27"
+            ]
+          },
+          {
+            "model": "Lexus RX450h",
+            "model_code": "DAA-GYL25W",
+            "engine": "2GR-FXS 3.5 V6 hybrid",
+            "market_campaign": "Japan Recall 3892",
+            "period": "2015-11-30 to 2016-04-08",
+            "campaign_population": 766,
+            "source_ids": [
+              "S03",
+              "S27"
+            ]
+          }
+        ],
+        "technical": {
+          "system": "SRS / front passenger airbag",
+          "position": "Instrument panel, front passenger side",
+          "inflator_type": "Hybrid inflator: compressed gas + propellant",
+          "recall_condition": "Improper welding/assembly of sealing valve or retaining/burst disc may allow gas leakage and partial or unintended inflation.",
+          "repair_action": "Replacement of passenger airbag assembly under relevant manufacturer campaign.",
+          "kit_contents": "Exact bill of materials not itemized in accessible public sources.",
+          "safety_note": "Pyrotechnic SRS component. Do not open, disassemble, test-fire or modify outside manufacturer-approved service procedures."
+        },
+        "related_numbers": [
+          {
+            "number": "73960-0E100",
+            "name": "Air Bag Assy, Instrument Panel Passenger W/O Door",
+            "relation": "related standard module catalog reference; not direct cross",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          {
+            "number": "73960-0E101",
+            "name": "Air Bag Assy, Instrument Panel Passenger W/O Door",
+            "relation": "catalog replacement of 73960-0E100; not direct cross",
+            "source_ids": [
+              "S20"
+            ]
+          },
+          {
+            "number": "73960-0E090",
+            "name": "Air Bag Assy, Instrument Panel Passenger W/O Door",
+            "relation": "related standard module catalog reference; not direct cross",
+            "source_ids": [
+              "S19"
+            ]
+          },
+          {
+            "number": "73960-0E091",
+            "name": "Air Bag Assy, Instrument Panel Passenger W/O Door",
+            "relation": "catalog replacement of 73960-0E090; not direct cross",
+            "source_ids": [
+              "S19"
+            ]
+          },
+          {
+            "number": "89170-76340",
+            "name": "Computer Assy, Air Bag / airbag control unit",
+            "relation": "separate item in same trade declaration; not a cross or kit component",
+            "source_ids": [
+              "S18"
+            ]
+          }
+        ],
+        "market": {
+          "russian_sales_context": "Autostat reports 7,848 Lexus RX sold in Russia in 2016.",
+          "used_market_context": "Drom reported about 1,500 RX IV listings in Aug 2024; RX200t most common, RX350 rarer, RX450h harder to find.",
+          "community_signal": "One Club Lexus RX IV thread contains multiple owner reports about recall notification and passenger airbag replacement.",
+          "quantitative_search_volume": "Not established; no Wordstat/Trends numeric volume is claimed."
+        },
+        "seo": {
+          "primary_title": "Комплект подушки безопасности пассажира Toyota / Lexus 04006-51248",
+          "alternate_title": "Toyota 04006-51248 Kit Air Bag Assy — комплект пассажирской подушки Lexus RX",
+          "primary_terms": [
+            "04006-51248",
+            "0400651248",
+            "комплект подушки безопасности пассажира",
+            "подушка пассажира Lexus RX",
+            "KIT AIR BAG ASSY"
+          ],
+          "model_terms": [
+            "Lexus RX200t AGL20",
+            "Lexus RX200t AGL25",
+            "Lexus RX350 GGL25",
+            "Lexus RX450h GYL20",
+            "Lexus RX450h GYL25"
+          ],
+          "user_terms": [
+            "ремкомплект подушки безопасности",
+            "подушка пассажира",
+            "подушка воздух пассажира",
+            "airbag repair kit"
+          ],
+          "seller_aliases_to_capture_not_to_assert": [
+            "Lexus RX 3",
+            "RX3"
+          ]
+        },
+        "image_assets": [
+          {
+            "image_id": "IMG-001",
+            "type": "official_recall_diagram",
+            "url": "https://lexus.jp/recall/2016/images/160914.jpg",
+            "local": false
+          },
+          {
+            "image_id": "IMG-002",
+            "type": "RX200t_2016_photo",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Lexus_RX_2016_Corner.jpg",
+            "local": false,
+            "license": "CC BY 2.0"
+          },
+          {
+            "image_id": "IMG-003",
+            "type": "RX350_2016_photo",
+            "url": "https://media.beaverdamautos.com/lexus/rx-350/2016/oem/2016_lexus_rx-350_4dr-suv_base_fq_oem_8_815.jpg",
+            "local": false
+          },
+          {
+            "image_id": "IMG-004",
+            "type": "RX450h_2016_photo",
+            "url": "https://images.carsguide.com.au/image/upload/f_auto%2Cfl_lossy%2Cq_auto%2Ct_default/v1/editorial/Lexus-RX450h-2016-%281%29.jpg",
+            "local": false
+          },
+          {
+            "image_id": "IMG-006",
+            "type": "original_orientation_schematic",
+            "path": "assets/diagrams/passenger_airbag_location_schematic.png",
+            "local": true
+          }
+        ],
+        "sources": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S08",
+          "S09",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20",
+          "S21",
+          "S22",
+          "S23",
+          "S24",
+          "S25",
+          "S26",
+          "S27",
+          "S28"
+        ],
+        "build_status": "COMPLETE_WITH_WARNINGS",
+        "notes": [
+          "No prices or price comparisons included.",
+          "Exact product photograph not found in accessible sources.",
+          "Vehicle photo binaries could not be downloaded; external gallery and source links are included.",
+          "Local orientation schematic is original and explicitly not OEM artwork."
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "S01",
+          "title": "Thu hồi 20 xe Lexus RX200t và RX350",
+          "publisher": "MOIT Vietnam",
+          "date": "2016-11-16",
+          "type": "official_government_notice",
+          "url": "https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/thu-hoi-20-xe-lexus-rx200t-va-rx350.html",
+          "supports": [
+            "04006-51248 named as replacement part",
+            "RX200t AGL25L-AWTGZ",
+            "RX350 GGL25L-AWZGB",
+            "20 cars",
+            "hybrid inflator defect"
+          ],
+          "limitations": "MOIT contains a typo in RX350 start date; see S02."
+        },
+        {
+          "source_id": "S02",
+          "title": "Khuyến cáo người sử dụng ôtô Lexus RX200t và RX350",
+          "publisher": "Vĩnh Long Online / TTXVN",
+          "date": "2016-11-17",
+          "type": "news_republication",
+          "url": "https://baovinhlong.com.vn/kinh-te/201611/khuyen-cao-nguoi-su-dung-oto-lexus-rx200t-va-rx350-2755817/",
+          "supports": [
+            "Corrected RX350 production period 2015-11-28 to 2016-02-16",
+            "repeats 04006-51248"
+          ],
+          "limitations": "Secondary reproduction of Toyota Vietnam notice."
+        },
+        {
+          "source_id": "S03",
+          "title": "Lexus RX200t / RX450h recall No. 3892",
+          "publisher": "Lexus Japan",
+          "date": "2016-09-14",
+          "type": "official_manufacturer_recall",
+          "url": "https://lexus.jp/recall/2016/recall_160914.html",
+          "supports": [
+            "AGL20W/AGL25W/GYL20W/GYL25W VIN ranges, production periods, counts, defect and replacement of passenger airbag assembly"
+          ],
+          "limitations": "Does not print 04006-51248."
+        },
+        {
+          "source_id": "S04",
+          "title": "Lexus Australia passenger airbag recall",
+          "publisher": "Lexus Australia",
+          "date": "2016-09-14",
+          "type": "official_manufacturer_recall",
+          "url": "https://pressroom.lexus.com.au/PressRelease?pr-code=a78b1361-a9f8-4529-a46b-72cde406792b",
+          "supports": [
+            "Approx. 113 RX vehicles produced Nov 2015-Feb 2016",
+            "hybrid inflator issue"
+          ],
+          "limitations": "Does not print 04006-51248."
+        },
+        {
+          "source_id": "S05",
+          "title": "China official recall notice — imported Lexus RX",
+          "publisher": "China recall authority / SAMR-linked",
+          "date": "2016-09-23",
+          "type": "official_government_recall",
+          "url": "https://www.samrdprc.org.cn/qczh/qczhgg1/201609/t20160923_64891.html",
+          "supports": [
+            "762 vehicles: RX450h 196, RX200t 566",
+            "production dates and inflator defect"
+          ],
+          "limitations": "Does not print 04006-51248."
+        },
+        {
+          "source_id": "S06",
+          "title": "Отзыв Lexus RX 200T, RX 350, RX 450H (713 авто)",
+          "publisher": "Zaezzd; Rosstandart dataset mirror",
+          "date": "2026-11-23 snapshot",
+          "type": "government_dataset_mirror",
+          "url": "https://zaezzd.ru/recalls/lexus/lexus-9f2276fe/",
+          "supports": [
+            "Russia: RX200T/RX350/RX450H",
+            "713 VIN",
+            "659 completed, 92.4%, by 2023-09-12"
+          ],
+          "limitations": "Secondary interface to open Rosstandart dataset."
+        },
+        {
+          "source_id": "S07",
+          "title": "Отзывная кампания — Lexus RX IV",
+          "publisher": "Club Lexus Russia",
+          "date": "2016 onward",
+          "type": "owner_community_forum",
+          "url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=99155",
+          "supports": [
+            "Owner reports of recall notifications and passenger airbag replacement"
+          ],
+          "limitations": "Owner reports; not EPC evidence."
+        },
+        {
+          "source_id": "S08",
+          "title": "Что осталось от «героя вчерашнего дня»: шесть Lexus RX",
+          "publisher": "Drom",
+          "date": "2024-08-20",
+          "type": "market_analysis",
+          "url": "https://www.drom.ru/info/misc/lexus-rx-97510.html",
+          "supports": [
+            "About 1,500 RX IV listings",
+            "RX200t most common",
+            "RX350 rarer",
+            "RX450h harder to find"
+          ],
+          "limitations": "Market snapshot, not search-volume statistics."
+        },
+        {
+          "source_id": "S09",
+          "title": "Lexus в 2016 году установил новый рекорд продаж",
+          "publisher": "Autostat",
+          "date": "2017-01-18",
+          "type": "market_statistics",
+          "url": "https://www.autostat.ru/news/28727/",
+          "supports": [
+            "7,848 Lexus RX sold in Russia in 2016"
+          ],
+          "limitations": "All RX versions aggregated."
+        },
+        {
+          "source_id": "S10",
+          "title": "Lexus начал продажи нового поколения RX в России",
+          "publisher": "Drom",
+          "date": "2015-12-07",
+          "type": "market_launch",
+          "url": "https://news.drom.ru/Lexus-RX-38043.html",
+          "supports": [
+            "RX200t, RX350 and RX450h offered to Russian market"
+          ],
+          "limitations": "Market launch, not fitment evidence."
+        },
+        {
+          "source_id": "S11",
+          "title": "Lexus RX200t 2016 — Drom catalog",
+          "publisher": "Drom",
+          "date": "catalog snapshot",
+          "type": "vehicle_catalog",
+          "url": "https://www.drom.ru/catalog/lexus/rx200t/2016/",
+          "supports": [
+            "AGL20W/AGL25W",
+            "8AR-FTS",
+            "fourth generation"
+          ],
+          "limitations": "Vehicle catalog, not parts catalog."
+        },
+        {
+          "source_id": "S12",
+          "title": "Toyota listing 04006-51248 KIT AIR BAG ASSY",
+          "publisher": "ToyotaDXB",
+          "date": "accessed 2026-11-29",
+          "type": "retailer_catalog",
+          "url": "https://toyotadxb.com/spare-parts/?n=4781&title=toyotadxb.com",
+          "supports": [
+            "Exact number and KIT AIR BAG ASSY label"
+          ],
+          "limitations": "Retailer catalog; no fitment proof."
+        },
+        {
+          "source_id": "S13",
+          "title": "Toyota listing 04006-51248 Kit, airbag assy",
+          "publisher": "Japan Spare Parts",
+          "date": "accessed 2026-11-29",
+          "type": "retailer_catalog",
+          "url": "https://www.japan-spare-parts.com/itemcat/toyota/?product_count=45&product_view=list",
+          "supports": [
+            "Exact number and Kit, airbag assy label",
+            "seller claims genuine OEM new"
+          ],
+          "limitations": "Seller claim, not EPC evidence."
+        },
+        {
+          "source_id": "S14",
+          "title": "APEX parts listing 0400651248",
+          "publisher": "APEX",
+          "date": "accessed 2026-11-29",
+          "type": "parts_aggregator",
+          "url": "https://opt.apex.ru/catalog/autoparts/MERCEDES_BENZ/5407348QR01003?page=843",
+          "supports": [
+            "0400651248",
+            "Toyota",
+            "short Russian label Подушка"
+          ],
+          "limitations": "Short label only."
+        },
+        {
+          "source_id": "S15",
+          "title": "Stokavto Toyota list",
+          "publisher": "Stokavto Ukraine",
+          "date": "accessed 2026-11-29",
+          "type": "retailer_catalog",
+          "url": "https://stokavto.com.ua/price-list/pr/toyota/",
+          "supports": [
+            "Russian/Ukrainian label Ремкомплект подушки безопасности"
+          ],
+          "limitations": "Trade label, not bill of materials."
+        },
+        {
+          "source_id": "S16",
+          "title": "Lexus RX airbag listings",
+          "publisher": "Allegro",
+          "date": "accessed 2026-11-29",
+          "type": "marketplace_listing",
+          "url": "https://allegro.pl/kategoria/motoryzacja?string=lexus+rx+komplet+airbag",
+          "supports": [
+            "04006-51248",
+            "passenger airbag wording",
+            "seller label RX 3"
+          ],
+          "limitations": "Seller label is not fitment evidence."
+        },
+        {
+          "source_id": "S17",
+          "title": "Lexus RX passenger airbag listings",
+          "publisher": "Autodil",
+          "date": "accessed 2026-11-29",
+          "type": "marketplace_listing",
+          "url": "https://autodil.com.ua/list/lexus-rx-330/airbag-passazhira/1/",
+          "supports": [
+            "04006-51248",
+            "phrase подушка воздух пассажира",
+            "RX3 seller label"
+          ],
+          "limitations": "Seller label is not fitment evidence."
+        },
+        {
+          "source_id": "S18",
+          "title": "Japan-to-Ukraine airbag shipment record",
+          "publisher": "Volza",
+          "date": "2023-07-31 record",
+          "type": "trade_shipment_database",
+          "url": "https://www.volza.com/p/airbag/hsn-code-870895/suppliers-directory/supplying-to-ukraine/",
+          "supports": [
+            "04006-51248 described as airbag repair kit",
+            "89170-76340 separately listed as airbag control unit",
+            "5 units"
+          ],
+          "limitations": "Trade declaration, not compatibility proof."
+        },
+        {
+          "source_id": "S19",
+          "title": "2016 Lexus RX450h JPP Instrument Panel catalog",
+          "publisher": "LexusPartsNow",
+          "date": "catalog snapshot",
+          "type": "parts_catalog_mirror",
+          "url": "https://www.lexuspartsnow.com/parts-list/2016-lexus-rx450h-jpp/body/instrument_panel_glove_compartment.html",
+          "supports": [
+            "73960-0E090 / 73960-0E091 related standard passenger module reference"
+          ],
+          "limitations": "Not a direct cross to 04006-51248."
+        },
+        {
+          "source_id": "S20",
+          "title": "2016 Lexus RX350 JPP Instrument Panel catalog",
+          "publisher": "LexusPartsNow",
+          "date": "catalog snapshot",
+          "type": "parts_catalog_mirror",
+          "url": "https://www.lexuspartsnow.com/parts-list/2016-lexus-rx350-jpp/body/instrument_panel_glove_compartment.html",
+          "supports": [
+            "73960-0E100 / 73960-0E101 related standard passenger module reference"
+          ],
+          "limitations": "Not a direct cross to 04006-51248."
+        },
+        {
+          "source_id": "S21",
+          "title": "2016 Lexus RX350 Owner Manual",
+          "publisher": "Lexus / dealer-hosted manual",
+          "date": "2016",
+          "type": "owner_manual",
+          "url": "https://cdn.dealereprocess.org/cdn/servicemanuals/lexus/2016-rx350.pdf",
+          "supports": [
+            "SRS components and front passenger airbag overview"
+          ],
+          "limitations": "Owner manual, not repair procedure."
+        },
+        {
+          "source_id": "S22",
+          "title": "Lexus RX 2016 Corner.jpg",
+          "publisher": "Wikimedia Commons / Kārlis Dambrāns",
+          "date": "2016-01-30",
+          "type": "image_cc_by_2_0",
+          "url": "https://commons.wikimedia.org/wiki/File:Lexus_RX_2016_Corner.jpg",
+          "supports": [
+            "Lexus RX200t 2016 photo",
+            "CC BY 2.0"
+          ],
+          "limitations": "Vehicle photo, not part photo."
+        },
+        {
+          "source_id": "S23",
+          "title": "2016 Lexus RX350 exterior photo",
+          "publisher": "Beaverdam Autos",
+          "date": "accessed 2026-11-29",
+          "type": "image_external_reference",
+          "url": "https://beaverdamautos.com/2016-Lexus-RX350-vin-2T2BZMCA8GC009809.html",
+          "supports": [
+            "RX350 2016 visual preview"
+          ],
+          "limitations": "Rights not established; link-only."
+        },
+        {
+          "source_id": "S24",
+          "title": "2016 Lexus RX450h review photo",
+          "publisher": "CarsGuide",
+          "date": "accessed 2026-11-29",
+          "type": "image_external_reference",
+          "url": "https://www.carsguide.com.au/luxury/2016-lexus-rx450h-review-road-test-39967",
+          "supports": [
+            "RX450h 2016 visual preview"
+          ],
+          "limitations": "Rights not established; link-only."
+        },
+        {
+          "source_id": "S25",
+          "title": "Lexus RX Passenger Airbag Inflator Recall Diagram",
+          "publisher": "Lexus Japan",
+          "date": "2016-09-14",
+          "type": "official_recall_diagram",
+          "url": "https://lexus.jp/recall/2016/recall_160914.html",
+          "supports": [
+            "Official recall diagram of passenger airbag assembly and hybrid inflator"
+          ],
+          "limitations": "Diagram, not product photo."
+        },
+        {
+          "source_id": "S26",
+          "title": "Lexus RX AGL20 instrument panel diagram",
+          "publisher": "MegaZip",
+          "date": "catalog snapshot",
+          "type": "parts_diagram",
+          "url": "https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/lexus-rx-42409/agl20-56643/agl20w-awtgz-910987/instrument-panel-glove-compartment-17739073",
+          "supports": [
+            "Instrument panel/glove compartment exploded view"
+          ],
+          "limitations": "Supplementary diagram only."
+        },
+        {
+          "source_id": "S27",
+          "title": "2016 RX450h Product Information",
+          "publisher": "Club Lexus hosted product info PDF",
+          "date": "2015-09",
+          "type": "manufacturer_product_info_copy",
+          "url": "https://www.clublexus.com/wp-content/uploads/2015/09/2016-RX-450h-Product-Info-FINAL-VERSION.pdf",
+          "supports": [
+            "RX450h 2016 engine 2GR-FXS"
+          ],
+          "limitations": "Model specification, not parts catalog."
+        },
+        {
+          "source_id": "S28",
+          "title": "2016 Lexus RX350 Owner Manual specifications",
+          "publisher": "Lexus / dealer-hosted manual",
+          "date": "2016",
+          "type": "owner_manual",
+          "url": "https://cdn.dealereprocess.org/cdn/servicemanuals/lexus/2016-rx350.pdf",
+          "supports": [
+            "RX350 engine 2GR-FKS"
+          ],
+          "limitations": "Owner manual, not parts catalog."
+        }
+      ],
+      "compendium": "# FULLSTOCKSP — PART DOSSIER\n## 04006-51248 — Toyota / Lexus\n\n**Dossier:** FS-04006-51248 | **Version:** 1.0 | **Date:** 29.11.2026  \n**Исходный номер:** `04006-51248` | **Нормализованный:** `0400651248`  \n**Каталожное имя:** `KIT AIR BAG ASSY` / `Kit, airbag assy`  \n**Русское наименование:** комплект узла передней пассажирской подушки безопасности.\n\n## 1. Идентификация\n\n`04006-51248` — сервисный номер Toyota, указанный в уведомлении Министерства промышленности Вьетнама как код заменяемой детали в кампании Lexus RX200t и RX350 2016 года. Торговые каталоги ToyotaDXB и Japan Spare Parts приводят обозначения `KIT AIR BAG ASSY` и `Kit, airbag assy`.\n\nПозиция относится к системе SRS, к узлу передней пассажирской подушки безопасности. Это не датчик SRS, не блок управления SRS и не подушка водителя.\n\n## 2. Наименование и терминология\n\n| Тип записи | Значение |\n|---|---|\n| Исходное обозначение | Kit, Air Bag Assy |\n| ToyotaDXB | KIT AIR BAG ASSY |\n| Japan Spare Parts | Kit, airbag assy |\n| Русское техническое описание | Комплект узла передней пассажирской подушки безопасности |\n| Русское торговое описание | Ремкомплект подушки безопасности |\n| Английские варианты | Passenger airbag assembly; airbag repair kit |\n\nСлово `Kit` означает комплект/сервисный комплект. Доступные публичные источники не раскрывают полный bill of materials (ведомость состава) именно 04006-51248. Состав крепежей, клипс, газогенератора, облицовок и иных элементов не домысливается.\n\n## 3. Техническое назначение и конструкция\n\nУзел относится к передней пассажирской подушке безопасности, расположенной в приборной панели. Официальная схема Lexus по кампании 3892 показывает расположение passenger airbag assembly и поперечное изображение hybrid inflator.\n\nВ официальных описаниях кампании фигурирует гибридный газогенератор, использующий сжатый газ и пиротехнический заряд. В разных национальных уведомлениях дефект описан через сварку/сборку клапана или удерживающего/разрывного диска. Общий механизм — нарушение герметичности и утечка газа, способная привести к частичному либо непредусмотренному наполнению подушки.\n\n| Параметр | Результат |\n|---|---|\n| Система | SRS |\n| Узел | Передняя пассажирская подушка безопасности |\n| Место | Приборная панель, сторона пассажира |\n| Газогенератор | Hybrid inflator |\n| Работы кампании | Замена passenger airbag assembly |\n| Состав набора | Не опубликован в доступных источниках |\n\n**Безопасность:** пиротехнический компонент SRS. Не вскрывать, не разбирать, не подавать питание, не проверять срабатыванием и не модифицировать вне процедур изготовителя.\n\n## 4. Применимость и кампании\n\n### 4.1. Vietnam — прямое указание 04006-51248\n\nМинистерство промышленности Вьетнама опубликовало 16.11.2016 уведомление о программе Toyota Vietnam по Lexus RX200t и RX350. В уведомлении номер `04006-51248` прямо указан как код заменяемой детали.\n\n| Модель | Код модели | Двигатель | Период производства | Автомобилей |\n|---|---|---|---|---:|\n| Lexus RX200t | AGL25L-AWTGZ | 8AR-FTS 2.0T | 28.11.2015–13.06.2016 | 3 |\n| Lexus RX350 | GGL25L-AWZGB | 2GR-FKS 3.5 V6 | 28.11.2015–16.02.2016 | 17 |\n\nВ исходной публикации MOIT для начальной даты RX350 напечатано `28.11.2016`, что не согласуется с конечной датой 16.02.2016. Публикация Vĩnh Long Online / TTXVN от 17.11.2016 указывает `28.11.2015–16.02.2016`. В основной матрице использована эта дата; исходное расхождение сохранено в отдельном операторском протоколе.\n\n### 4.2. Lexus Japan — Recall No. 3892\n\nОфициальная страница Lexus Japan от 14.09.2016 приводит целевые VIN-диапазоны и производственные периоды для RX200t и RX450h:\n\n| Модель | Код | Период производства | Количество |\n|---|---|---|---:|\n| RX200t | DBA-AGL20W | 01.12.2015–22.02.2016 | 108 |\n| RX200t | DBA-AGL25W | 02.12.2015–18.02.2016 | 190 |\n| RX450h | DAA-GYL20W | 30.11.2015–17.05.2016 | 210 |\n| RX450h | DAA-GYL25W | 30.11.2015–08.04.2016 | 766 |\n\nСуммарно в японской таблице — 1 274 автомобиля. Lexus указывает, что не каждый автомобиль внутри опубликованного VIN-диапазона обязательно является целевым; проверка производится по VIN.\n\n### 4.3. Дополнительные национальные кампании\n\n| Рынок | Данные кампании |\n|---|---|\n| Китай | 762 автомобиля: RX200t — 566, RX450h — 196; 2015–2016 |\n| Австралия | Около 113 RX, производство Nov 2015–Feb 2016 |\n| Россия | 713 VIN: RX200T/RX350/RX450H; 659 работ (92,4%) отмечены выполненными на 12.09.2023 |\n\nПодробные записи содержатся в `research/application-matrix.csv`.\n\n## 5. Каталожные номера и связанные позиции\n\n| Номер | Наименование | Классификация |\n|---|---|---|\n| 04006-51248 | KIT AIR BAG ASSY / Kit, airbag assy | Исследуемый сервисный комплект |\n| 0400651248 | То же без дефисов | Нормализованная форма |\n| 73960-0E100 | Air Bag Assy, Instrument Panel Passenger W/O Door | Связанный штатный модуль; не прямой кросс |\n| 73960-0E101 | Air Bag Assy, Instrument Panel Passenger W/O Door | Каталожная замена 0E100; не прямой кросс |\n| 73960-0E090 | Air Bag Assy, Instrument Panel Passenger W/O Door | Связанный штатный модуль; не прямой кросс |\n| 73960-0E091 | Air Bag Assy, Instrument Panel Passenger W/O Door | Каталожная замена 0E090; не прямой кросс |\n| 89170-76340 | Computer Assy, Air Bag | Отдельный блок управления в той же торговой декларации |\n\nПрямые OEM-замены для `04006-51248` в изученных открытых источниках не обнаружены. Номера 73960-... не представляются как взаимозаменяемые с сервисным комплектом.\n\n## 6. Российский рынок и представленность\n\nАвтостат указывает 7 848 проданных в России Lexus RX в 2016 году. Drom в обзоре от 20.08.2024 сообщает около 1 500 предложений RX IV на площадке; RX с базовым 2.0 turbo назван наиболее ходовой модификацией, RX350 встречается реже, RX450h найти сложнее.\n\nВ теме Club Lexus «Отзывная кампания» зафиксированы сообщения владельцев RX IV о вызове на замену пассажирской подушки. В теме есть прямые сообщения владельцев о приглашении на замену, а также более поздние сообщения о проверке VIN и выполнении кампании.\n\nТорговые формулировки: `KIT AIR BAG ASSY`; `Kit, airbag assy`; `Подушка`; `Ремкомплект подушки безопасности`; `подушка пассажира`; `подушка воздух пассажира`; `airbag repair kit`.\n\nЭти данные характеризуют рыночную представленность и словарь, но не являются точной статистикой поисковых запросов.\n\n## 7. SEO-семантика\n\n**Основной заголовок:** Комплект подушки безопасности пассажира Toyota / Lexus 04006-51248.\n\n**Альтернативный заголовок:** Toyota 04006-51248 Kit Air Bag Assy — комплект пассажирской подушки Lexus RX.\n\nОсновные поисковые группы:\n- `04006-51248`; `0400651248`; `04006 51248`; Toyota 04006-51248; Lexus 04006-51248.\n- комплект подушки безопасности пассажира; подушка безопасности пассажира Lexus RX; подушка пассажира Lexus RX; KIT AIR BAG ASSY; Kit, airbag assy.\n- Lexus RX200t AGL20; Lexus RX200t AGL25; Lexus RX350 GGL25; Lexus RX450h GYL20; Lexus RX450h GYL25; Lexus RX IV / AL20.\n- ремкомплект подушки безопасности; подушка пассажира; подушка воздух пассажира; airbag repair kit.\n- `Lexus RX 3 / RX3` — наблюдаемая формулировка продавца, не техническое обозначение поколения.\n\nПолный SEO-банк находится в `research/seo-bank.csv`.\n\n## 8. Визуальные материалы\n\nВ архив включена локальная оригинальная ориентировочная схема положения пассажирской подушки в приборной панели. Это не заводской чертёж, не фото комплекта и не инструкция по ремонту.\n\nВнешняя галерея содержит ссылки на официальную схему Lexus Recall 3892 и фотографии RX200t 2016, RX350 2016 и RX450h 2016. Откройте `assets/gallery.html` при подключении к интернету.\n\nТочная фотография сервисного комплекта 04006-51248 в доступных источниках не обнаружена. Фотографии автомобилей и официальная схема не выдаются за фотографию комплекта.\n\n## 9. Источники и исследовательская структура\n\nПолный список источников — `sources.json`; происхождение утверждений — `provenance.json`; поисковый журнал и матрицы — в `research/`. Внутренний журнал расхождений расположен отдельно в `operator_only/technical_discrepancies.md` и не включён в чистовой PDF.\n\n## 10. Готовый блок для SEO-оптимизатора\n\n**Деталь:** Toyota / Lexus 04006-51248.  \n**Наименование:** KIT AIR BAG ASSY — комплект узла передней пассажирской подушки безопасности.  \n**Модели кампаний:** Lexus RX200t, RX350, RX450h; коды кузовов и периоды приведены в application-matrix.csv.  \n**Основные поисковые номера:** 04006-51248, 0400651248.  \n**Основные названия:** комплект подушки безопасности пассажира, подушка пассажира, KIT AIR BAG ASSY, ремкомплект подушки безопасности.\n\nНе добавлять цены, остатки или неподтверждённые кросс-номера. Не использовать 73960-0E090/091 и 73960-0E100/101 как прямые замены 04006-51248.\n\n---\n**Конец основного досье.**\n",
+      "archive": [
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/README.md",
+          "sha256": "f143f63e6459df5533adaf606278a703797b1cd20d6d4ec4728a73a83e77fc4c",
+          "bytes": 1618,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/README.md",
+          "text": "# FULLSTOCKSP PART-DOSSIER — 04006-51248\n\n- dossier_id: `FS-04006-51248`\n- version: `1.0`\n- build_id: `FS-04006-51248-BUILD-20261129-01`\n- build date: `2026-11-29`\n- source number: `04006-51248`\n- manufacturer: Toyota\n- associated marque: Lexus\n- catalog label: `KIT AIR BAG ASSY / Kit, airbag assy`\n- status: `COMPLETE_WITH_WARNINGS`\n\n## Read order\n1. README.md\n2. manifest.json\n3. schema.json\n4. data.json\n5. compendium.md or pdf/04006-51248.pdf\n6. sources.json and provenance.json\n7. research/ registers and matrices\n8. assets/gallery.html and assets/\n9. prompt.txt\n\n`operator_only/technical_discrepancies.md` is a separate operator audit file. The SEO/listing assistant must not use it as listing copy or as a source of unresolved claims.\n\n## Package contents\nOne full PDF, one Markdown compendium, JSON and schema, source/provenance registers, research matrices, SEO bank, user-language register, image register and gallery, local orientation schematic, separate operator-only discrepancy log, manifest, checksums and validation report.\n\n## Image limitation\nThe research found the official Lexus recall diagram and vehicle photographs. The build runtime could not fetch remote binary image files into the ZIP. The ZIP therefore contains a local orientation schematic, `assets/gallery.html` with live external image links, `.url` shortcuts and the image register. The exact 04006-51248 product/package photograph was not found. No unrelated or generated product photograph is represented as the target part. This is recorded as WARN.\n\nNo prices, price comparisons, stock levels or pricing analysis are included.\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/README.md",
+          "sha256": "3430de5d3e1af7c94c34ef791a5b3faafaf2a738bc47ccd076dab4f7716f5a07",
+          "bytes": 628,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/README.md",
+          "text": "# Assets\n## Local\n- `diagrams/passenger_airbag_location_schematic.png` — original orientation schematic; not OEM artwork, not a product photograph, not a repair instruction.\n## External references\n- `official/Lexus_Recall_3892_Diagram.url`\n- `vehicle_photos/Lexus_RX200t_2016_Wikimedia.url`\n- `vehicle_photos/Lexus_RX350_2016_Beaverdam.url`\n- `vehicle_photos/Lexus_RX450h_2016_CarsGuide.url`\n- `gallery.html` opens the linked images online.\nExternal images are not stored as binary files in this build because the runtime could not fetch external image bytes. Source URLs and usage notes are in `research/image-register.csv`.\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/diagrams/passenger_airbag_location_schematic.png",
+          "sha256": "a3629aabce62ce42dad7d775f362e216c61af870e30c016e027fd4304ed023f9",
+          "bytes": 39295,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/diagrams/passenger_airbag_location_schematic.png"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/gallery.html",
+          "sha256": "5769502547d29e7eb221d4856f5728369b0dcd279ba20262c295669da42b521a",
+          "bytes": 3374,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/gallery.html",
+          "text": "<!doctype html><html lang=\"ru\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>FULLSTOCKSP — 04006-51248 — Image Gallery</title>\n<style>\nbody{font-family:Arial,sans-serif;background:#f3f5f6;color:#263238;margin:0;padding:28px}\nh1{font-size:24px}.note{background:#fff3df;padding:14px;border-radius:8px;border:1px solid #e5c995}\n.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px}\nfigure{margin:0;background:white;border:1px solid #d5dde1;border-radius:10px;overflow:hidden}\nimg{width:100%;height:220px;object-fit:contain;background:#eef1f2}\nfigcaption{padding:12px;font-size:14px;line-height:1.5}a{color:#176b9a;word-break:break-word}\n</style></head><body>\n<h1>FULLSTOCKSP — визуальные материалы 04006-51248</h1>\n<div class=\"note\"><b>Важно.</b> Изображения загружаются из внешних источников при открытии файла с подключением к интернету. В ZIP сохранены URL и атрибуция; бинарные файлы внешних фотографий в эту сборку не скачаны. Официальная схема — не фотография комплекта.</div>\n<div class=\"grid\">\n<figure><img src=\"https://lexus.jp/recall/2016/images/160914.jpg\" alt=\"Официальная схема Lexus recall 3892\"><figcaption><b>Официальная схема Lexus Recall 3892</b><br>Положение passenger airbag assembly и схема hybrid inflator.<br><a href=\"https://lexus.jp/recall/2016/recall_160914.html\">Источник Lexus Japan</a></figcaption></figure>\n<figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/a/a3/Lexus_RX_2016_Corner.jpg\" alt=\"Lexus RX200t 2016\"><figcaption><b>Lexus RX200t 2016</b><br>Автор Kārlis Dambrāns; Wikimedia Commons; CC BY 2.0.<br><a href=\"https://commons.wikimedia.org/wiki/File:Lexus_RX_2016_Corner.jpg\">Источник и лицензия</a></figcaption></figure>\n<figure><img src=\"https://media.beaverdamautos.com/lexus/rx-350/2016/oem/2016_lexus_rx-350_4dr-suv_base_fq_oem_8_815.jpg\" alt=\"Lexus RX350 2016\"><figcaption><b>Lexus RX350 2016</b><br>Внешнее превью модели; не фото детали.<br><a href=\"https://beaverdamautos.com/2016-Lexus-RX350-vin-2T2BZMCA8GC009809.html\">Источник</a></figcaption></figure>\n<figure><img src=\"https://images.carsguide.com.au/image/upload/f_auto%2Cfl_lossy%2Cq_auto%2Ct_default/v1/editorial/Lexus-RX450h-2016-%281%29.jpg\" alt=\"Lexus RX450h 2016\"><figcaption><b>Lexus RX450h 2016</b><br>Внешнее превью модели; не фото детали.<br><a href=\"https://www.carsguide.com.au/luxury/2016-lexus-rx450h-review-road-test-39967\">Источник</a></figcaption></figure>\n<figure><img src=\"https://storage.megazip.net/catalog/M/392/392b47e636505a0f49f9e0655e0f3f31.png\" alt=\"Lexus RX AGL20 instrument panel diagram\"><figcaption><b>Каталожная схема панели AGL20</b><br>Вспомогательная exploded-view схема.<br><a href=\"https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/lexus-rx-42409/agl20-56643/agl20w-awtgz-910987/instrument-panel-glove-compartment-17739073\">Источник MegaZip</a></figcaption></figure>\n</div></body></html>"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/official/Lexus_Recall_3892_Diagram.url",
+          "sha256": "7abec208f31bfbf0e108908d2a32314980e1e12d922c00c5fc78a25cdf255a33",
+          "bytes": 70,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/official/Lexus_Recall_3892_Diagram.url",
+          "text": "[InternetShortcut]\nURL=https://lexus.jp/recall/2016/images/160914.jpg\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/vehicle_photos/Lexus_RX200t_2016_Wikimedia.url",
+          "sha256": "a65ed4ad9929400a0eab3d0e00957c13487719ad9c0f5a20b46ac89272ebc24d",
+          "bytes": 100,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/vehicle_photos/Lexus_RX200t_2016_Wikimedia.url",
+          "text": "[InternetShortcut]\nURL=https://upload.wikimedia.org/wikipedia/commons/a/a3/Lexus_RX_2016_Corner.jpg\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/vehicle_photos/Lexus_RX350_2016_Beaverdam.url",
+          "sha256": "942add3a809ea59290867ff7073f3b6398a99fea0e2d47b2a48b102aafe23498",
+          "bytes": 126,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/vehicle_photos/Lexus_RX350_2016_Beaverdam.url",
+          "text": "[InternetShortcut]\nURL=https://media.beaverdamautos.com/lexus/rx-350/2016/oem/2016_lexus_rx-350_4dr-suv_base_fq_oem_8_815.jpg\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/vehicle_photos/Lexus_RX450h_2016_CarsGuide.url",
+          "sha256": "6dd26cb31bc758e5ac4c2b7dffe880c0411e47d134cdad960aebe598d7e73dbd",
+          "bytes": 150,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/assets/vehicle_photos/Lexus_RX450h_2016_CarsGuide.url",
+          "text": "[InternetShortcut]\nURL=https://images.carsguide.com.au/image/upload/f_auto%2Cfl_lossy%2Cq_auto%2Ct_default/v1/editorial/Lexus-RX450h-2016-%281%29.jpg\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/bundle.jsonl",
+          "sha256": "35b686d81e93809d49fc64d7db0cdb94b358b160411ab4cb1211db1e1ba749b0",
+          "bytes": 6820,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/bundle.jsonl",
+          "text": "{\"record_type\": \"application\", \"dossier_id\": \"FS-04006-51248\", \"model\": \"Lexus RX200t\", \"model_code\": \"AGL25L-AWTGZ\", \"engine\": \"8AR-FTS 2.0T\", \"market_campaign\": \"Vietnam 2016\", \"period\": \"2015-11-28 to 2016-06-13\", \"campaign_population\": 3, \"part_number_explicit\": true, \"source_ids\": [\"S01\", \"S02\"]}\n{\"record_type\": \"application\", \"dossier_id\": \"FS-04006-51248\", \"model\": \"Lexus RX350\", \"model_code\": \"GGL25L-AWZGB\", \"engine\": \"2GR-FKS 3.5 V6\", \"market_campaign\": \"Vietnam 2016\", \"period\": \"2015-11-28 to 2016-02-16\", \"campaign_population\": 17, \"part_number_explicit\": true, \"source_ids\": [\"S01\", \"S02\"]}\n{\"record_type\": \"application\", \"dossier_id\": \"FS-04006-51248\", \"model\": \"Lexus RX200t\", \"model_code\": \"DBA-AGL20W\", \"engine\": \"8AR-FTS 2.0T\", \"market_campaign\": \"Japan Recall 3892\", \"period\": \"2015-12-01 to 2016-02-22\", \"campaign_population\": 108, \"part_number_explicit\": false, \"source_ids\": [\"S03\", \"S11\"]}\n{\"record_type\": \"application\", \"dossier_id\": \"FS-04006-51248\", \"model\": \"Lexus RX200t\", \"model_code\": \"DBA-AGL25W\", \"engine\": \"8AR-FTS 2.0T\", \"market_campaign\": \"Japan Recall 3892\", \"period\": \"2015-12-02 to 2016-02-18\", \"campaign_population\": 190, \"part_number_explicit\": false, \"source_ids\": [\"S03\", \"S11\"]}\n{\"record_type\": \"application\", \"dossier_id\": \"FS-04006-51248\", \"model\": \"Lexus RX450h\", \"model_code\": \"DAA-GYL20W\", \"engine\": \"2GR-FXS 3.5 V6 hybrid\", \"market_campaign\": \"Japan Recall 3892\", \"period\": \"2015-11-30 to 2016-05-17\", \"campaign_population\": 210, \"part_number_explicit\": false, \"source_ids\": [\"S03\", \"S27\"]}\n{\"record_type\": \"application\", \"dossier_id\": \"FS-04006-51248\", \"model\": \"Lexus RX450h\", \"model_code\": \"DAA-GYL25W\", \"engine\": \"2GR-FXS 3.5 V6 hybrid\", \"market_campaign\": \"Japan Recall 3892\", \"period\": \"2015-11-30 to 2016-04-08\", \"campaign_population\": 766, \"part_number_explicit\": false, \"source_ids\": [\"S03\", \"S27\"]}\n{\"record_type\": \"number\", \"dossier_id\": \"FS-04006-51248\", \"part_number\": \"04006-51248\", \"name\": \"KIT AIR BAG ASSY / Kit, airbag assy\", \"relation_type\": \"TARGET_PART\", \"classification\": \"Primary service kit number\", \"source_ids\": \"S01;S12;S13\"}\n{\"record_type\": \"number\", \"dossier_id\": \"FS-04006-51248\", \"part_number\": \"04006-51248\", \"name\": \"Airbag repair kit\", \"relation_type\": \"TRADE_DESCRIPTION\", \"classification\": \"Trade declaration description\", \"source_ids\": \"S18\"}\n{\"record_type\": \"number\", \"dossier_id\": \"FS-04006-51248\", \"part_number\": \"73960-0E100\", \"name\": \"Air Bag Assy, Instrument Panel Passenger W/O Door\", \"relation_type\": \"RELATED_STANDARD_MODULE\", \"classification\": \"Related EPC module; not direct cross\", \"source_ids\": \"S20\"}\n{\"record_type\": \"number\", \"dossier_id\": \"FS-04006-51248\", \"part_number\": \"73960-0E101\", \"name\": \"Air Bag Assy, Instrument Panel Passenger W/O Door\", \"relation_type\": \"RELATED_STANDARD_MODULE_REPLACEMENT\", \"classification\": \"Catalog replacement of 73960-0E100\", \"source_ids\": \"S20\"}\n{\"record_type\": \"number\", \"dossier_id\": \"FS-04006-51248\", \"part_number\": \"73960-0E090\", \"name\": \"Air Bag Assy, Instrument Panel Passenger W/O Door\", \"relation_type\": \"RELATED_STANDARD_MODULE\", \"classification\": \"Related EPC module; not direct cross\", \"source_ids\": \"S19\"}\n{\"record_type\": \"number\", \"dossier_id\": \"FS-04006-51248\", \"part_number\": \"73960-0E091\", \"name\": \"Air Bag Assy, Instrument Panel Passenger W/O Door\", \"relation_type\": \"RELATED_STANDARD_MODULE_REPLACEMENT\", \"classification\": \"Catalog replacement of 73960-0E090\", \"source_ids\": \"S19\"}\n{\"record_type\": \"number\", \"dossier_id\": \"FS-04006-51248\", \"part_number\": \"89170-76340\", \"name\": \"Computer Assy, Air Bag / airbag control unit\", \"relation_type\": \"CO-SHIPPED_REFERENCE\", \"classification\": \"Separate component in same trade declaration\", \"source_ids\": \"S18\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"04006-51248\", \"group\": \"OEM number\", \"priority\": \"A\", \"source_ids\": \"S01;S12;S13\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"0400651248\", \"group\": \"normalized number\", \"priority\": \"A\", \"source_ids\": \"S14\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"Toyota 04006-51248\", \"group\": \"brand + number\", \"priority\": \"A\", \"source_ids\": \"S01;S12\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"Lexus 04006-51248\", \"group\": \"brand + number\", \"priority\": \"A\", \"source_ids\": \"S01;S03\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"комплект подушки безопасности пассажира\", \"group\": \"part name\", \"priority\": \"A\", \"source_ids\": \"S01;S03\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"подушка безопасности пассажира Lexus RX\", \"group\": \"part + model\", \"priority\": \"A\", \"source_ids\": \"S01;S03;S06\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"ремкомплект подушки безопасности Toyota\", \"group\": \"trade alias\", \"priority\": \"B\", \"source_ids\": \"S15\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"подушка пассажира Lexus RX\", \"group\": \"colloquial\", \"priority\": \"A\", \"source_ids\": \"S07;S16\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"KIT AIR BAG ASSY\", \"group\": \"catalog English\", \"priority\": \"B\", \"source_ids\": \"S12\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"Kit, airbag assy\", \"group\": \"catalog English\", \"priority\": \"B\", \"source_ids\": \"S13\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"airbag repair kit 04006-51248\", \"group\": \"trade English\", \"priority\": \"B\", \"source_ids\": \"S18\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"Lexus RX200t AGL20 AGL25\", \"group\": \"application\", \"priority\": \"A\", \"source_ids\": \"S03;S11\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"Lexus RX350 GGL25\", \"group\": \"application\", \"priority\": \"A\", \"source_ids\": \"S01;S08\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"Lexus RX450h GYL20 GYL25\", \"group\": \"application\", \"priority\": \"A\", \"source_ids\": \"S03;S27\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"RX IV пассажирская подушка\", \"group\": \"generation + part\", \"priority\": \"B\", \"source_ids\": \"S07;S08\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"04006 51248\", \"group\": \"number variant\", \"priority\": \"B\", \"source_ids\": \"S01\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"подушка airbag RX\", \"group\": \"mixed language\", \"priority\": \"B\", \"source_ids\": \"S16;S17\"}\n{\"record_type\": \"seo_term\", \"dossier_id\": \"FS-04006-51248\", \"keyword\": \"подушка Lexus RX 3 04006-51248\", \"group\": \"seller phrase\", \"priority\": \"C\", \"source_ids\": \"S16;S17\"}\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/checksums/sha256sums.txt",
+          "sha256": "cab817fe8fa7d6645c6f400f10b147e15ec33a4e4a1d37805d68295b39157469",
+          "bytes": 2935,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/checksums/sha256sums.txt",
+          "text": "f143f63e6459df5533adaf606278a703797b1cd20d6d4ec4728a73a83e77fc4c  README.md\n3430de5d3e1af7c94c34ef791a5b3faafaf2a738bc47ccd076dab4f7716f5a07  assets/README.md\na3629aabce62ce42dad7d775f362e216c61af870e30c016e027fd4304ed023f9  assets/diagrams/passenger_airbag_location_schematic.png\n5769502547d29e7eb221d4856f5728369b0dcd279ba20262c295669da42b521a  assets/gallery.html\n7abec208f31bfbf0e108908d2a32314980e1e12d922c00c5fc78a25cdf255a33  assets/official/Lexus_Recall_3892_Diagram.url\na65ed4ad9929400a0eab3d0e00957c13487719ad9c0f5a20b46ac89272ebc24d  assets/vehicle_photos/Lexus_RX200t_2016_Wikimedia.url\n942add3a809ea59290867ff7073f3b6398a99fea0e2d47b2a48b102aafe23498  assets/vehicle_photos/Lexus_RX350_2016_Beaverdam.url\n6dd26cb31bc758e5ac4c2b7dffe880c0411e47d134cdad960aebe598d7e73dbd  assets/vehicle_photos/Lexus_RX450h_2016_CarsGuide.url\n35b686d81e93809d49fc64d7db0cdb94b358b160411ab4cb1211db1e1ba749b0  bundle.jsonl\n27adce78068cc25e9888d2fc4261bd6a47d6c824d860b03f8a9cbb518a65f7a9  checksums/validation-report.json\nd891b6214524b0be4007f240796b30fda0a74bd2f754fd872838430838df9f48  compendium.md\n636bc062b7e78992afbf3c3c87f2a8abb2cefe076d32233cf2f58fd6d182f2ba  crosscheck.md\nc0f0cb3a21c8bb9b18499ee78d4aca380fb500bd210c890e2d629dcde12f90a7  data.json\n5da9a48d9b210c64084ee55c867ce7ee4b653f42e7b9c76e66313aab84f09bb4  deviations.json\n85725738cee38330d056a367d3b0d8f60bae9028454ebe608315c377aa35f623  manifest.json\n761baef631db07fc0d23c53257956dee1d57047c017beb8ae7dafb1a028942ff  meta.yaml\n4063231c19c38e58f76d56b0b22ce623683ee4e97d2c5bf682bba5740a60a05f  operator_only/README.md\n0a4baffa979e1d308065a009644368db4ed305accfc4d10b0d3f16cdd09a424d  operator_only/technical_discrepancies.md\n03c28cb25b4820dd46c46f8a332fde7ad846f8fcc0e75cceb681471705aa10bc  pdf/04006-51248.pdf\n4345368c7e64483e3edcc1806a665e154e48cb5ae3485aa840c44be178bf8d73  prompt.txt\nd0e2c21811342e756a3ec2be0382826187ef3a4e877e03f5f34b1d689c1d0287  provenance.json\n2746033f0ea6b7611b90dadd937701b6ab7f4526606fffff46c388e31d719fe9  research/application-matrix.csv\n885c24e532ae2c3b641384bb638f3f52a54a14a07a46a00c27d2a284e866b4bd  research/community-frequency.csv\n54de6c9c24823c6aaa8d6923bab2957b83940bde11baf2d398d297ffaaa8a40f  research/image-register.csv\nc2128bf85877f2d32a9e5e54881d73d8c33eceb8e12c2e8858092f0059aa3590  research/market-presence.csv\n4b66dbc25d5bb522be1f00fc2ab59a1ab08a8a2d7cdab1a303d9cbfc0e8c14fa  research/number-matrix.csv\n4a896574cc7de5e6df2e7548daecbe5d71fd0a61d3488d3416d66b160b8bbc8c  research/search-log.csv\n2baa486fe72f58efa88d41d268922e72da34e0cac5c4e59d726a9def1968e906  research/seo-bank.csv\nd477ad653c75a43af85037b1cf800b09d0762c639337b76fb2d7d2c616c3015d  research/technical-matrix.csv\n5c177d925c9136eff2f13966767b4abfb0da686b15721ac859a7c26d15a1f473  research/user-language.csv\n14b83770b966723b466fdc1e28d58f20bb27610d738c64a3c9794f618267ca7b  schema.json\n2d14449059734855c6b3b73ae24a95a2f0cee4ff58f906b6954c6a4ec56666fe  sources.json\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/checksums/validation-report.json",
+          "sha256": "27adce78068cc25e9888d2fc4261bd6a47d6c824d860b03f8a9cbb518a65f7a9",
+          "bytes": 1027,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/checksums/validation-report.json",
+          "text": "{\n  \"dossier_id\": \"FS-04006-51248\",\n  \"build_id\": \"FS-04006-51248-BUILD-20261129-01\",\n  \"status\": \"COMPLETE_WITH_WARNINGS\",\n  \"checks\": {\n    \"catalog_number_exact\": \"PASS\",\n    \"normalized_number\": \"PASS\",\n    \"campaign_caveat_removed\": \"PASS\",\n    \"source_ids_resolve\": \"PASS\",\n    \"research_csv_count\": \"PASS\",\n    \"pdf_exists\": \"PASS\",\n    \"pdf_text_extractable\": \"PASS\",\n    \"pdf_pages\": \"PASS\",\n    \"data_json_parse\": \"PASS\",\n    \"schema_json_parse\": \"PASS\",\n    \"local_schematic_exists\": \"PASS\",\n    \"gallery_exists\": \"PASS\",\n    \"operator_discrepancy_file\": \"PASS\",\n    \"no_prices_in_main_dossier\": \"PASS\"\n  },\n  \"warnings\": [\n    \"Vehicle photo binaries are not embedded locally; external gallery and source URLs are included.\",\n    \"Exact photograph of the 04006-51248 kit/package was not found in accessible sources.\",\n    \"Official Lexus recall diagram is linked externally; a local orientation schematic is embedded and marked as non-OEM.\"\n  ],\n  \"prices_included\": false,\n  \"pdf_pages\": 7,\n  \"pdf_bytes\": 166517\n}"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/compendium.md",
+          "sha256": "d891b6214524b0be4007f240796b30fda0a74bd2f754fd872838430838df9f48",
+          "bytes": 13369,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/compendium.md",
+          "text": "# FULLSTOCKSP — PART DOSSIER\n## 04006-51248 — Toyota / Lexus\n\n**Dossier:** FS-04006-51248 | **Version:** 1.0 | **Date:** 29.11.2026  \n**Исходный номер:** `04006-51248` | **Нормализованный:** `0400651248`  \n**Каталожное имя:** `KIT AIR BAG ASSY` / `Kit, airbag assy`  \n**Русское наименование:** комплект узла передней пассажирской подушки безопасности.\n\n## 1. Идентификация\n\n`04006-51248` — сервисный номер Toyota, указанный в уведомлении Министерства промышленности Вьетнама как код заменяемой детали в кампании Lexus RX200t и RX350 2016 года. Торговые каталоги ToyotaDXB и Japan Spare Parts приводят обозначения `KIT AIR BAG ASSY` и `Kit, airbag assy`.\n\nПозиция относится к системе SRS, к узлу передней пассажирской подушки безопасности. Это не датчик SRS, не блок управления SRS и не подушка водителя.\n\n## 2. Наименование и терминология\n\n| Тип записи | Значение |\n|---|---|\n| Исходное обозначение | Kit, Air Bag Assy |\n| ToyotaDXB | KIT AIR BAG ASSY |\n| Japan Spare Parts | Kit, airbag assy |\n| Русское техническое описание | Комплект узла передней пассажирской подушки безопасности |\n| Русское торговое описание | Ремкомплект подушки безопасности |\n| Английские варианты | Passenger airbag assembly; airbag repair kit |\n\nСлово `Kit` означает комплект/сервисный комплект. Доступные публичные источники не раскрывают полный bill of materials (ведомость состава) именно 04006-51248. Состав крепежей, клипс, газогенератора, облицовок и иных элементов не домысливается.\n\n## 3. Техническое назначение и конструкция\n\nУзел относится к передней пассажирской подушке безопасности, расположенной в приборной панели. Официальная схема Lexus по кампании 3892 показывает расположение passenger airbag assembly и поперечное изображение hybrid inflator.\n\nВ официальных описаниях кампании фигурирует гибридный газогенератор, использующий сжатый газ и пиротехнический заряд. В разных национальных уведомлениях дефект описан через сварку/сборку клапана или удерживающего/разрывного диска. Общий механизм — нарушение герметичности и утечка газа, способная привести к частичному либо непредусмотренному наполнению подушки.\n\n| Параметр | Результат |\n|---|---|\n| Система | SRS |\n| Узел | Передняя пассажирская подушка безопасности |\n| Место | Приборная панель, сторона пассажира |\n| Газогенератор | Hybrid inflator |\n| Работы кампании | Замена passenger airbag assembly |\n| Состав набора | Не опубликован в доступных источниках |\n\n**Безопасность:** пиротехнический компонент SRS. Не вскрывать, не разбирать, не подавать питание, не проверять срабатыванием и не модифицировать вне процедур изготовителя.\n\n## 4. Применимость и кампании\n\n### 4.1. Vietnam — прямое указание 04006-51248\n\nМинистерство промышленности Вьетнама опубликовало 16.11.2016 уведомление о программе Toyota Vietnam по Lexus RX200t и RX350. В уведомлении номер `04006-51248` прямо указан как код заменяемой детали.\n\n| Модель | Код модели | Двигатель | Период производства | Автомобилей |\n|---|---|---|---|---:|\n| Lexus RX200t | AGL25L-AWTGZ | 8AR-FTS 2.0T | 28.11.2015–13.06.2016 | 3 |\n| Lexus RX350 | GGL25L-AWZGB | 2GR-FKS 3.5 V6 | 28.11.2015–16.02.2016 | 17 |\n\nВ исходной публикации MOIT для начальной даты RX350 напечатано `28.11.2016`, что не согласуется с конечной датой 16.02.2016. Публикация Vĩnh Long Online / TTXVN от 17.11.2016 указывает `28.11.2015–16.02.2016`. В основной матрице использована эта дата; исходное расхождение сохранено в отдельном операторском протоколе.\n\n### 4.2. Lexus Japan — Recall No. 3892\n\nОфициальная страница Lexus Japan от 14.09.2016 приводит целевые VIN-диапазоны и производственные периоды для RX200t и RX450h:\n\n| Модель | Код | Период производства | Количество |\n|---|---|---|---:|\n| RX200t | DBA-AGL20W | 01.12.2015–22.02.2016 | 108 |\n| RX200t | DBA-AGL25W | 02.12.2015–18.02.2016 | 190 |\n| RX450h | DAA-GYL20W | 30.11.2015–17.05.2016 | 210 |\n| RX450h | DAA-GYL25W | 30.11.2015–08.04.2016 | 766 |\n\nСуммарно в японской таблице — 1 274 автомобиля. Lexus указывает, что не каждый автомобиль внутри опубликованного VIN-диапазона обязательно является целевым; проверка производится по VIN.\n\n### 4.3. Дополнительные национальные кампании\n\n| Рынок | Данные кампании |\n|---|---|\n| Китай | 762 автомобиля: RX200t — 566, RX450h — 196; 2015–2016 |\n| Австралия | Около 113 RX, производство Nov 2015–Feb 2016 |\n| Россия | 713 VIN: RX200T/RX350/RX450H; 659 работ (92,4%) отмечены выполненными на 12.09.2023 |\n\nПодробные записи содержатся в `research/application-matrix.csv`.\n\n## 5. Каталожные номера и связанные позиции\n\n| Номер | Наименование | Классификация |\n|---|---|---|\n| 04006-51248 | KIT AIR BAG ASSY / Kit, airbag assy | Исследуемый сервисный комплект |\n| 0400651248 | То же без дефисов | Нормализованная форма |\n| 73960-0E100 | Air Bag Assy, Instrument Panel Passenger W/O Door | Связанный штатный модуль; не прямой кросс |\n| 73960-0E101 | Air Bag Assy, Instrument Panel Passenger W/O Door | Каталожная замена 0E100; не прямой кросс |\n| 73960-0E090 | Air Bag Assy, Instrument Panel Passenger W/O Door | Связанный штатный модуль; не прямой кросс |\n| 73960-0E091 | Air Bag Assy, Instrument Panel Passenger W/O Door | Каталожная замена 0E090; не прямой кросс |\n| 89170-76340 | Computer Assy, Air Bag | Отдельный блок управления в той же торговой декларации |\n\nПрямые OEM-замены для `04006-51248` в изученных открытых источниках не обнаружены. Номера 73960-... не представляются как взаимозаменяемые с сервисным комплектом.\n\n## 6. Российский рынок и представленность\n\nАвтостат указывает 7 848 проданных в России Lexus RX в 2016 году. Drom в обзоре от 20.08.2024 сообщает около 1 500 предложений RX IV на площадке; RX с базовым 2.0 turbo назван наиболее ходовой модификацией, RX350 встречается реже, RX450h найти сложнее.\n\nВ теме Club Lexus «Отзывная кампания» зафиксированы сообщения владельцев RX IV о вызове на замену пассажирской подушки. В теме есть прямые сообщения владельцев о приглашении на замену, а также более поздние сообщения о проверке VIN и выполнении кампании.\n\nТорговые формулировки: `KIT AIR BAG ASSY`; `Kit, airbag assy`; `Подушка`; `Ремкомплект подушки безопасности`; `подушка пассажира`; `подушка воздух пассажира`; `airbag repair kit`.\n\nЭти данные характеризуют рыночную представленность и словарь, но не являются точной статистикой поисковых запросов.\n\n## 7. SEO-семантика\n\n**Основной заголовок:** Комплект подушки безопасности пассажира Toyota / Lexus 04006-51248.\n\n**Альтернативный заголовок:** Toyota 04006-51248 Kit Air Bag Assy — комплект пассажирской подушки Lexus RX.\n\nОсновные поисковые группы:\n- `04006-51248`; `0400651248`; `04006 51248`; Toyota 04006-51248; Lexus 04006-51248.\n- комплект подушки безопасности пассажира; подушка безопасности пассажира Lexus RX; подушка пассажира Lexus RX; KIT AIR BAG ASSY; Kit, airbag assy.\n- Lexus RX200t AGL20; Lexus RX200t AGL25; Lexus RX350 GGL25; Lexus RX450h GYL20; Lexus RX450h GYL25; Lexus RX IV / AL20.\n- ремкомплект подушки безопасности; подушка пассажира; подушка воздух пассажира; airbag repair kit.\n- `Lexus RX 3 / RX3` — наблюдаемая формулировка продавца, не техническое обозначение поколения.\n\nПолный SEO-банк находится в `research/seo-bank.csv`.\n\n## 8. Визуальные материалы\n\nВ архив включена локальная оригинальная ориентировочная схема положения пассажирской подушки в приборной панели. Это не заводской чертёж, не фото комплекта и не инструкция по ремонту.\n\nВнешняя галерея содержит ссылки на официальную схему Lexus Recall 3892 и фотографии RX200t 2016, RX350 2016 и RX450h 2016. Откройте `assets/gallery.html` при подключении к интернету.\n\nТочная фотография сервисного комплекта 04006-51248 в доступных источниках не обнаружена. Фотографии автомобилей и официальная схема не выдаются за фотографию комплекта.\n\n## 9. Источники и исследовательская структура\n\nПолный список источников — `sources.json`; происхождение утверждений — `provenance.json`; поисковый журнал и матрицы — в `research/`. Внутренний журнал расхождений расположен отдельно в `operator_only/technical_discrepancies.md` и не включён в чистовой PDF.\n\n## 10. Готовый блок для SEO-оптимизатора\n\n**Деталь:** Toyota / Lexus 04006-51248.  \n**Наименование:** KIT AIR BAG ASSY — комплект узла передней пассажирской подушки безопасности.  \n**Модели кампаний:** Lexus RX200t, RX350, RX450h; коды кузовов и периоды приведены в application-matrix.csv.  \n**Основные поисковые номера:** 04006-51248, 0400651248.  \n**Основные названия:** комплект подушки безопасности пассажира, подушка пассажира, KIT AIR BAG ASSY, ремкомплект подушки безопасности.\n\nНе добавлять цены, остатки или неподтверждённые кросс-номера. Не использовать 73960-0E090/091 и 73960-0E100/101 как прямые замены 04006-51248.\n\n---\n**Конец основного досье.**\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/crosscheck.md",
+          "sha256": "636bc062b7e78992afbf3c3c87f2a8abb2cefe076d32233cf2f58fd6d182f2ba",
+          "bytes": 1275,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/crosscheck.md",
+          "text": "# CROSSCHECK — 04006-51248\n\n| Контроль | Результат |\n|---|---|\n| Исходный номер сохранён | PASS |\n| Нормализованный номер | PASS |\n| Точное описание KIT AIR BAG ASSY | PASS |\n| Прямое указание номера в кампании | PASS |\n| Кампании Lexus Japan 3892 | PASS |\n| Коды кузовов и периоды | PASS |\n| Двигатели | PASS |\n| OEM-модули отделены от прямых кроссов | PASS |\n| Российская представленность | PASS |\n| SEO-банк | PASS |\n| Протокол расхождений изолирован | PASS |\n| Локальная схема | PASS |\n| Фото автомобиля локально встроены | WARN |\n| Точная фотография комплекта локально встроена | WARN |\n| PDF | PASS |\n| JSON / schema | PASS |\n| Цены включены | NO |\n\n## Итог\n`COMPLETE_WITH_WARNINGS`. Исследовательский массив и PDF готовы. Бинарные фотографии внешних сайтов не вложены; включены внешняя галерея и точные ссылки на источники.\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/data.json",
+          "sha256": "c0f0cb3a21c8bb9b18499ee78d4aca380fb500bd210c890e2d629dcde12f90a7",
+          "bytes": 7555,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/data.json",
+          "text": "{\n  \"dossier_id\": \"FS-04006-51248\",\n  \"dossier_version\": \"1.0\",\n  \"build_id\": \"FS-04006-51248-BUILD-20261129-01\",\n  \"catalog_number\": \"04006-51248\",\n  \"normalized_number\": \"0400651248\",\n  \"manufacturer\": \"Toyota\",\n  \"associated_brand\": \"Lexus\",\n  \"catalog_name\": \"KIT AIR BAG ASSY / Kit, airbag assy\",\n  \"russian_name\": \"Комплект узла передней пассажирской подушки безопасности\",\n  \"product_class\": \"Toyota/Lexus service airbag assembly kit\",\n  \"part_role\": \"Сервисный номер Toyota, прямо указанный как replacement part в кампании Vietnam 2016 для Lexus RX200t и RX350.\",\n  \"applications\": [\n    {\n      \"model\": \"Lexus RX200t\",\n      \"model_code\": \"AGL25L-AWTGZ\",\n      \"engine\": \"8AR-FTS 2.0T\",\n      \"market_campaign\": \"Vietnam 2016\",\n      \"period\": \"2015-11-28 to 2016-06-13\",\n      \"campaign_population\": 3,\n      \"source_ids\": [\n        \"S01\",\n        \"S02\"\n      ]\n    },\n    {\n      \"model\": \"Lexus RX350\",\n      \"model_code\": \"GGL25L-AWZGB\",\n      \"engine\": \"2GR-FKS 3.5 V6\",\n      \"market_campaign\": \"Vietnam 2016\",\n      \"period\": \"2015-11-28 to 2016-02-16\",\n      \"campaign_population\": 17,\n      \"source_ids\": [\n        \"S01\",\n        \"S02\"\n      ]\n    },\n    {\n      \"model\": \"Lexus RX200t\",\n      \"model_code\": \"DBA-AGL20W\",\n      \"engine\": \"8AR-FTS 2.0T\",\n      \"market_campaign\": \"Japan Recall 3892\",\n      \"period\": \"2015-12-01 to 2016-02-22\",\n      \"campaign_population\": 108,\n      \"source_ids\": [\n        \"S03\",\n        \"S11\"\n      ]\n    },\n    {\n      \"model\": \"Lexus RX200t\",\n      \"model_code\": \"DBA-AGL25W\",\n      \"engine\": \"8AR-FTS 2.0T\",\n      \"market_campaign\": \"Japan Recall 3892\",\n      \"period\": \"2015-12-02 to 2016-02-18\",\n      \"campaign_population\": 190,\n      \"source_ids\": [\n        \"S03\",\n        \"S11\"\n      ]\n    },\n    {\n      \"model\": \"Lexus RX450h\",\n      \"model_code\": \"DAA-GYL20W\",\n      \"engine\": \"2GR-FXS 3.5 V6 hybrid\",\n      \"market_campaign\": \"Japan Recall 3892\",\n      \"period\": \"2015-11-30 to 2016-05-17\",\n      \"campaign_population\": 210,\n      \"source_ids\": [\n        \"S03\",\n        \"S27\"\n      ]\n    },\n    {\n      \"model\": \"Lexus RX450h\",\n      \"model_code\": \"DAA-GYL25W\",\n      \"engine\": \"2GR-FXS 3.5 V6 hybrid\",\n      \"market_campaign\": \"Japan Recall 3892\",\n      \"period\": \"2015-11-30 to 2016-04-08\",\n      \"campaign_population\": 766,\n      \"source_ids\": [\n        \"S03\",\n        \"S27\"\n      ]\n    }\n  ],\n  \"technical\": {\n    \"system\": \"SRS / front passenger airbag\",\n    \"position\": \"Instrument panel, front passenger side\",\n    \"inflator_type\": \"Hybrid inflator: compressed gas + propellant\",\n    \"recall_condition\": \"Improper welding/assembly of sealing valve or retaining/burst disc may allow gas leakage and partial or unintended inflation.\",\n    \"repair_action\": \"Replacement of passenger airbag assembly under relevant manufacturer campaign.\",\n    \"kit_contents\": \"Exact bill of materials not itemized in accessible public sources.\",\n    \"safety_note\": \"Pyrotechnic SRS component. Do not open, disassemble, test-fire or modify outside manufacturer-approved service procedures.\"\n  },\n  \"related_numbers\": [\n    {\n      \"number\": \"73960-0E100\",\n      \"name\": \"Air Bag Assy, Instrument Panel Passenger W/O Door\",\n      \"relation\": \"related standard module catalog reference; not direct cross\",\n      \"source_ids\": [\n        \"S20\"\n      ]\n    },\n    {\n      \"number\": \"73960-0E101\",\n      \"name\": \"Air Bag Assy, Instrument Panel Passenger W/O Door\",\n      \"relation\": \"catalog replacement of 73960-0E100; not direct cross\",\n      \"source_ids\": [\n        \"S20\"\n      ]\n    },\n    {\n      \"number\": \"73960-0E090\",\n      \"name\": \"Air Bag Assy, Instrument Panel Passenger W/O Door\",\n      \"relation\": \"related standard module catalog reference; not direct cross\",\n      \"source_ids\": [\n        \"S19\"\n      ]\n    },\n    {\n      \"number\": \"73960-0E091\",\n      \"name\": \"Air Bag Assy, Instrument Panel Passenger W/O Door\",\n      \"relation\": \"catalog replacement of 73960-0E090; not direct cross\",\n      \"source_ids\": [\n        \"S19\"\n      ]\n    },\n    {\n      \"number\": \"89170-76340\",\n      \"name\": \"Computer Assy, Air Bag / airbag control unit\",\n      \"relation\": \"separate item in same trade declaration; not a cross or kit component\",\n      \"source_ids\": [\n        \"S18\"\n      ]\n    }\n  ],\n  \"market\": {\n    \"russian_sales_context\": \"Autostat reports 7,848 Lexus RX sold in Russia in 2016.\",\n    \"used_market_context\": \"Drom reported about 1,500 RX IV listings in Aug 2024; RX200t most common, RX350 rarer, RX450h harder to find.\",\n    \"community_signal\": \"One Club Lexus RX IV thread contains multiple owner reports about recall notification and passenger airbag replacement.\",\n    \"quantitative_search_volume\": \"Not established; no Wordstat/Trends numeric volume is claimed.\"\n  },\n  \"seo\": {\n    \"primary_title\": \"Комплект подушки безопасности пассажира Toyota / Lexus 04006-51248\",\n    \"alternate_title\": \"Toyota 04006-51248 Kit Air Bag Assy — комплект пассажирской подушки Lexus RX\",\n    \"primary_terms\": [\n      \"04006-51248\",\n      \"0400651248\",\n      \"комплект подушки безопасности пассажира\",\n      \"подушка пассажира Lexus RX\",\n      \"KIT AIR BAG ASSY\"\n    ],\n    \"model_terms\": [\n      \"Lexus RX200t AGL20\",\n      \"Lexus RX200t AGL25\",\n      \"Lexus RX350 GGL25\",\n      \"Lexus RX450h GYL20\",\n      \"Lexus RX450h GYL25\"\n    ],\n    \"user_terms\": [\n      \"ремкомплект подушки безопасности\",\n      \"подушка пассажира\",\n      \"подушка воздух пассажира\",\n      \"airbag repair kit\"\n    ],\n    \"seller_aliases_to_capture_not_to_assert\": [\n      \"Lexus RX 3\",\n      \"RX3\"\n    ]\n  },\n  \"image_assets\": [\n    {\n      \"image_id\": \"IMG-001\",\n      \"type\": \"official_recall_diagram\",\n      \"url\": \"https://lexus.jp/recall/2016/images/160914.jpg\",\n      \"local\": false\n    },\n    {\n      \"image_id\": \"IMG-002\",\n      \"type\": \"RX200t_2016_photo\",\n      \"url\": \"https://upload.wikimedia.org/wikipedia/commons/a/a3/Lexus_RX_2016_Corner.jpg\",\n      \"local\": false,\n      \"license\": \"CC BY 2.0\"\n    },\n    {\n      \"image_id\": \"IMG-003\",\n      \"type\": \"RX350_2016_photo\",\n      \"url\": \"https://media.beaverdamautos.com/lexus/rx-350/2016/oem/2016_lexus_rx-350_4dr-suv_base_fq_oem_8_815.jpg\",\n      \"local\": false\n    },\n    {\n      \"image_id\": \"IMG-004\",\n      \"type\": \"RX450h_2016_photo\",\n      \"url\": \"https://images.carsguide.com.au/image/upload/f_auto%2Cfl_lossy%2Cq_auto%2Ct_default/v1/editorial/Lexus-RX450h-2016-%281%29.jpg\",\n      \"local\": false\n    },\n    {\n      \"image_id\": \"IMG-006\",\n      \"type\": \"original_orientation_schematic\",\n      \"path\": \"assets/diagrams/passenger_airbag_location_schematic.png\",\n      \"local\": true\n    }\n  ],\n  \"sources\": [\n    \"S01\",\n    \"S02\",\n    \"S03\",\n    \"S04\",\n    \"S05\",\n    \"S06\",\n    \"S07\",\n    \"S08\",\n    \"S09\",\n    \"S10\",\n    \"S11\",\n    \"S12\",\n    \"S13\",\n    \"S14\",\n    \"S15\",\n    \"S16\",\n    \"S17\",\n    \"S18\",\n    \"S19\",\n    \"S20\",\n    \"S21\",\n    \"S22\",\n    \"S23\",\n    \"S24\",\n    \"S25\",\n    \"S26\",\n    \"S27\",\n    \"S28\"\n  ],\n  \"build_status\": \"COMPLETE_WITH_WARNINGS\",\n  \"notes\": [\n    \"No prices or price comparisons included.\",\n    \"Exact product photograph not found in accessible sources.\",\n    \"Vehicle photo binaries could not be downloaded; external gallery and source links are included.\",\n    \"Local orientation schematic is original and explicitly not OEM artwork.\"\n  ]\n}"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/deviations.json",
+          "sha256": "5da9a48d9b210c64084ee55c867ce7ee4b653f42e7b9c76e66313aab84f09bb4",
+          "bytes": 836,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/deviations.json",
+          "text": "{\n  \"dossier_id\": \"FS-04006-51248\",\n  \"status\": \"COMPLETE_WITH_WARNINGS\",\n  \"deviations\": [\n    {\n      \"id\": \"DEV-001\",\n      \"severity\": \"WARN\",\n      \"item\": \"external_vehicle_photos\",\n      \"detail\": \"Vehicle photos are linked in assets/gallery.html and image-register.csv but not embedded as local binaries because runtime could not fetch external image bytes.\"\n    },\n    {\n      \"id\": \"DEV-002\",\n      \"severity\": \"WARN\",\n      \"item\": \"exact_part_photo\",\n      \"detail\": \"Exact photo of 04006-51248 kit/package not found in accessible sources; no unrelated or generated image is represented as target part.\"\n    },\n    {\n      \"id\": \"DEV-003\",\n      \"severity\": \"INFO\",\n      \"item\": \"operator_only\",\n      \"detail\": \"Discrepancy log is stored separately in operator_only/ and excluded from clean PDF and data.json.\"\n    }\n  ]\n}"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/manifest.json",
+          "sha256": "85725738cee38330d056a367d3b0d8f60bae9028454ebe608315c377aa35f623",
+          "bytes": 5493,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/manifest.json",
+          "text": "{\n  \"dossier_id\": \"FS-04006-51248\",\n  \"dossier_version\": \"1.0\",\n  \"build_id\": \"FS-04006-51248-BUILD-20261129-01\",\n  \"root\": \"data/dossiers/04006-51248\",\n  \"content_fingerprint_sha256\": \"62f179a5c6e0d60cf8851434ff3aa38dc46a72e69404045185a5f823a63e3383\",\n  \"manifest_scope\": \"All dossier files except manifest.json and sha256sums.txt (self-reference exclusions).\",\n  \"files\": [\n    {\n      \"path\": \"README.md\",\n      \"size_bytes\": 1618,\n      \"sha256\": \"f143f63e6459df5533adaf606278a703797b1cd20d6d4ec4728a73a83e77fc4c\"\n    },\n    {\n      \"path\": \"assets/README.md\",\n      \"size_bytes\": 628,\n      \"sha256\": \"3430de5d3e1af7c94c34ef791a5b3faafaf2a738bc47ccd076dab4f7716f5a07\"\n    },\n    {\n      \"path\": \"assets/diagrams/passenger_airbag_location_schematic.png\",\n      \"size_bytes\": 39295,\n      \"sha256\": \"a3629aabce62ce42dad7d775f362e216c61af870e30c016e027fd4304ed023f9\"\n    },\n    {\n      \"path\": \"assets/gallery.html\",\n      \"size_bytes\": 3374,\n      \"sha256\": \"5769502547d29e7eb221d4856f5728369b0dcd279ba20262c295669da42b521a\"\n    },\n    {\n      \"path\": \"assets/official/Lexus_Recall_3892_Diagram.url\",\n      \"size_bytes\": 70,\n      \"sha256\": \"7abec208f31bfbf0e108908d2a32314980e1e12d922c00c5fc78a25cdf255a33\"\n    },\n    {\n      \"path\": \"assets/vehicle_photos/Lexus_RX200t_2016_Wikimedia.url\",\n      \"size_bytes\": 100,\n      \"sha256\": \"a65ed4ad9929400a0eab3d0e00957c13487719ad9c0f5a20b46ac89272ebc24d\"\n    },\n    {\n      \"path\": \"assets/vehicle_photos/Lexus_RX350_2016_Beaverdam.url\",\n      \"size_bytes\": 126,\n      \"sha256\": \"942add3a809ea59290867ff7073f3b6398a99fea0e2d47b2a48b102aafe23498\"\n    },\n    {\n      \"path\": \"assets/vehicle_photos/Lexus_RX450h_2016_CarsGuide.url\",\n      \"size_bytes\": 150,\n      \"sha256\": \"6dd26cb31bc758e5ac4c2b7dffe880c0411e47d134cdad960aebe598d7e73dbd\"\n    },\n    {\n      \"path\": \"bundle.jsonl\",\n      \"size_bytes\": 6820,\n      \"sha256\": \"35b686d81e93809d49fc64d7db0cdb94b358b160411ab4cb1211db1e1ba749b0\"\n    },\n    {\n      \"path\": \"checksums/validation-report.json\",\n      \"size_bytes\": 1027,\n      \"sha256\": \"27adce78068cc25e9888d2fc4261bd6a47d6c824d860b03f8a9cbb518a65f7a9\"\n    },\n    {\n      \"path\": \"compendium.md\",\n      \"size_bytes\": 13369,\n      \"sha256\": \"d891b6214524b0be4007f240796b30fda0a74bd2f754fd872838430838df9f48\"\n    },\n    {\n      \"path\": \"crosscheck.md\",\n      \"size_bytes\": 1275,\n      \"sha256\": \"636bc062b7e78992afbf3c3c87f2a8abb2cefe076d32233cf2f58fd6d182f2ba\"\n    },\n    {\n      \"path\": \"data.json\",\n      \"size_bytes\": 7555,\n      \"sha256\": \"c0f0cb3a21c8bb9b18499ee78d4aca380fb500bd210c890e2d629dcde12f90a7\"\n    },\n    {\n      \"path\": \"deviations.json\",\n      \"size_bytes\": 836,\n      \"sha256\": \"5da9a48d9b210c64084ee55c867ce7ee4b653f42e7b9c76e66313aab84f09bb4\"\n    },\n    {\n      \"path\": \"meta.yaml\",\n      \"size_bytes\": 464,\n      \"sha256\": \"761baef631db07fc0d23c53257956dee1d57047c017beb8ae7dafb1a028942ff\"\n    },\n    {\n      \"path\": \"operator_only/README.md\",\n      \"size_bytes\": 181,\n      \"sha256\": \"4063231c19c38e58f76d56b0b22ce623683ee4e97d2c5bf682bba5740a60a05f\"\n    },\n    {\n      \"path\": \"operator_only/technical_discrepancies.md\",\n      \"size_bytes\": 4646,\n      \"sha256\": \"0a4baffa979e1d308065a009644368db4ed305accfc4d10b0d3f16cdd09a424d\"\n    },\n    {\n      \"path\": \"pdf/04006-51248.pdf\",\n      \"size_bytes\": 166517,\n      \"sha256\": \"03c28cb25b4820dd46c46f8a332fde7ad846f8fcc0e75cceb681471705aa10bc\"\n    },\n    {\n      \"path\": \"prompt.txt\",\n      \"size_bytes\": 1434,\n      \"sha256\": \"4345368c7e64483e3edcc1806a665e154e48cb5ae3485aa840c44be178bf8d73\"\n    },\n    {\n      \"path\": \"provenance.json\",\n      \"size_bytes\": 1987,\n      \"sha256\": \"d0e2c21811342e756a3ec2be0382826187ef3a4e877e03f5f34b1d689c1d0287\"\n    },\n    {\n      \"path\": \"research/application-matrix.csv\",\n      \"size_bytes\": 1620,\n      \"sha256\": \"2746033f0ea6b7611b90dadd937701b6ab7f4526606fffff46c388e31d719fe9\"\n    },\n    {\n      \"path\": \"research/community-frequency.csv\",\n      \"size_bytes\": 687,\n      \"sha256\": \"885c24e532ae2c3b641384bb638f3f52a54a14a07a46a00c27d2a284e866b4bd\"\n    },\n    {\n      \"path\": \"research/image-register.csv\",\n      \"size_bytes\": 1755,\n      \"sha256\": \"54de6c9c24823c6aaa8d6923bab2957b83940bde11baf2d398d297ffaaa8a40f\"\n    },\n    {\n      \"path\": \"research/market-presence.csv\",\n      \"size_bytes\": 1779,\n      \"sha256\": \"c2128bf85877f2d32a9e5e54881d73d8c33eceb8e12c2e8858092f0059aa3590\"\n    },\n    {\n      \"path\": \"research/number-matrix.csv\",\n      \"size_bytes\": 1392,\n      \"sha256\": \"4b66dbc25d5bb522be1f00fc2ab59a1ab08a8a2d7cdab1a303d9cbfc0e8c14fa\"\n    },\n    {\n      \"path\": \"research/search-log.csv\",\n      \"size_bytes\": 1798,\n      \"sha256\": \"4a896574cc7de5e6df2e7548daecbe5d71fd0a61d3488d3416d66b160b8bbc8c\"\n    },\n    {\n      \"path\": \"research/seo-bank.csv\",\n      \"size_bytes\": 1719,\n      \"sha256\": \"2baa486fe72f58efa88d41d268922e72da34e0cac5c4e59d726a9def1968e906\"\n    },\n    {\n      \"path\": \"research/technical-matrix.csv\",\n      \"size_bytes\": 1374,\n      \"sha256\": \"d477ad653c75a43af85037b1cf800b09d0762c639337b76fb2d7d2c616c3015d\"\n    },\n    {\n      \"path\": \"research/user-language.csv\",\n      \"size_bytes\": 1104,\n      \"sha256\": \"5c177d925c9136eff2f13966767b4abfb0da686b15721ac859a7c26d15a1f473\"\n    },\n    {\n      \"path\": \"schema.json\",\n      \"size_bytes\": 2078,\n      \"sha256\": \"14b83770b966723b466fdc1e28d58f20bb27610d738c64a3c9794f618267ca7b\"\n    },\n    {\n      \"path\": \"sources.json\",\n      \"size_bytes\": 12355,\n      \"sha256\": \"2d14449059734855c6b3b73ae24a95a2f0cee4ff58f906b6954c6a4ec56666fe\"\n    }\n  ]\n}"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/meta.yaml",
+          "sha256": "761baef631db07fc0d23c53257956dee1d57047c017beb8ae7dafb1a028942ff",
+          "bytes": 464,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/meta.yaml",
+          "text": "dossier_id: FS-04006-51248\ndossier_version: \"1.0\"\nbuild_id: FS-04006-51248-BUILD-20261129-01\ngenerated_at_utc: \"2026-11-29\"\ncatalog_number: \"04006-51248\"\nnormalized_number: \"0400651248\"\nmanufacturer: \"Toyota\"\nassociated_brand: \"Lexus\"\ncatalog_name: \"KIT AIR BAG ASSY\"\nlanguage: \"ru\"\nbuild_status: \"COMPLETE_WITH_WARNINGS\"\nprices_included: false\nlocal_product_photo_found: false\nexternal_image_gallery: \"assets/gallery.html\"\noperator_audit_folder: \"operator_only/\"\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/operator_only/README.md",
+          "sha256": "4063231c19c38e58f76d56b0b22ce623683ee4e97d2c5bf682bba5740a60a05f",
+          "bytes": 181,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/operator_only/README.md",
+          "text": "Operator-only audit folder. Contains discrepancy and source-comparison notes. Not part of commercial listing workflow. The next SEO assistant is instructed not to read this folder.\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/operator_only/technical_discrepancies.md",
+          "sha256": "0a4baffa979e1d308065a009644368db4ed305accfc4d10b0d3f16cdd09a424d",
+          "bytes": 4646,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/operator_only/technical_discrepancies.md",
+          "text": "# OPERATOR-ONLY — TECHNICAL DISCREPANCIES LOG\n\n**Досье:** FS-04006-51248 | **Версия:** 1.0  \nНазначение: внутренний аудит расхождений и ограничений. Не является текстом коммерческого объявления.\n\n## TC-001 — Различие национальных списков моделей\n- Vietnam MOIT: RX200t AGL25L-AWTGZ и RX350 GGL25L-AWZGB; здесь 04006-51248 прямо указан как replacement part.\n- Lexus Japan Recall 3892: RX200t AGL20W/AGL25W и RX450h GYL20W/GYL25W.\n- China: RX200t и RX450h, без полных модельных кодов в краткой таблице.\n- Australia: RX family, около 113 автомобилей, без полного разреза по кодам.\nНациональные записи сохранены раздельными строками application-matrix.csv.\n\n## TC-002 — Опечатка в дате RX350 во вьетнамской публикации\n- MOIT (S01) содержит 28.11.2016–16.02.2016.\n- Vĩnh Long Online / TTXVN (S02) указывает 28.11.2015–16.02.2016.\n- В основной матрице использована дата S02; исходное расхождение сохранено здесь.\n\n## TC-003 — Различие формулировок дефекта\n- Lexus Japan: improperly welded high-pressure gas sealing valve; reduced opening pressure; unintended gas release.\n- MOIT Vietnam: retaining disc in hybrid inflator may not be correctly welded/assembled; disc membrane may rupture and gas may escape.\n- Lexus Australia: improper welding and/or misassembly of hybrid inflator; partial inflation.\n- China: improper welding of high-pressure gas sealing valve.\nОбщая формулировка использована в чистовом досье; национальные формулировки остаются в источниках.\n\n## TC-004 — Торговая маркировка RX3\nAllegro (S16) и Autodil (S17) используют Lexus RX 3 / RX3 рядом с номером. Официальные кампании и коды относятся к RX четвёртого поколения AL20. RX3 сохранён в user-language/SEO bank только как реально встречающийся торговый запрос, не как техническая применимость.\n\n## TC-005 — Штатные номера passenger airbag module не равны service kit\nLexusPartsNow (S19/S20) показывает 73960-0E090/091 и 73960-0E100/101 как штатные passenger airbag module references. В доступных источниках нет прямой связи этих номеров с 04006-51248. Поэтому они оставлены как related catalog references, не как кроссы.\n\n## TC-006 — Различие торговых описаний комплекта\n- ToyotaDXB: KIT AIR BAG ASSY.\n- Japan Spare Parts: Kit, airbag assy.\n- Stokavto: Ремкомплект подушки безопасности.\n- APEX: Подушка.\n- Volza: airbag repair kit.\nРазные формулировки не раскрывают bill of materials.\n\n## TC-007 — Визуальный комплект неполон по бинарным фотографиям\nНайдены официальная схема Lexus Recall 3892, фото RX200t 2016 с CC BY 2.0 и внешние ссылки на фото RX350/RX450h. Точная фотография упаковки/комплекта 04006-51248 не обнаружена. Runtime не смог скачать внешние изображения как локальные файлы. ZIP содержит gallery.html, .url shortcuts, image-register.csv и локальную оригинальную схему. Ограничение отражено как WARN.\n\n## TC-008 — Номер 89170-76340 в одной торговой декларации\nVolza (S18) показывает 89170-76340 (airbag control unit) и 04006-51248 (airbag repair kit) в одной декларации. Совместная запись не означает, что 89170-76340 входит в комплект. Он отмечен как отдельный co-shipped reference.\n\n## Закрытие\nРасхождения отделены от основного досье. Коммерческому ассистенту указано не читать operator_only/ и не использовать этот файл для текстов объявления.\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/pdf/04006-51248.pdf",
+          "sha256": "03c28cb25b4820dd46c46f8a332fde7ad846f8fcc0e75cceb681471705aa10bc",
+          "bytes": 166517,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/pdf/04006-51248.pdf",
+          "text": "FULLSTOCKSP | 04006-51248 | v1.0 1\nFULLSTOCKSP\nPART DOSSIER\n04006-51248\nToyota / Lexus\nКомплект узла передней пассажирской подушки безопасности\nПоле Значение\nDossier ID FS-04006-51248\nBuild ID FS-04006-51248-BUILD-20261129-01\nВерсия 1.0\nДата 2026-11-29\nИсходный номер 04006-51248\nНормализованный номер 0400651248\nКаталожное имя KIT AIR BAG ASSY / Kit, airbag assy\nСтатус COMPLETE_WITH_WARNINGS\nЕдиный исследовательский пакет. Цены и ценовой анализ исключены.\nБинарные фотографии внешних сайтов не скачаны; в архив включены локальная схема и внешняя галерея с источниками.\nFULLSTOCKSP | 04006-51248 | v1.0 2\nСодержание\n• 04006-51248 — Toyota / Lexus\n• 1. Идентификация\n• 2. Наименование и терминология\n• 3. Техническое назначение и конструкция\n• 4. Применимость и кампании\n• 5. Каталожные номера и связанные позиции\n• 6. Российский рынок и представленность\n• 7. SEO-семантика\n• 8. Визуальные материалы\n• 9. Источники и исследовательская структура\n• 10. Готовый блок для SEO-оптимизатора\nFULLSTOCKSP | 04006-51248 | v1.0 3\n04006-51248 — Toyota / Lexus\nDossier: FS-04006-51248 | Version: 1.0 | Date: 29.11.2026 Исходный номер: 04006-51248 | Нормализованный:\n0400651248 Каталожное имя: KIT AIR BAG ASSY / Kit, airbag assy Русское наименование: комплект узла\nпередней пассажирской подушки безопасности.\n1. Идентификация\n04006-51248 — сервисный номер Toyota, указанный в уведомлении Министерства промышленности Вьетнама как\nкод заменяемой детали в кампании Lexus RX200t и RX350 2016 года. Торговые каталоги ToyotaDXB и Japan Spare\nParts приводят обозначения KIT AIR BAG ASSY и Kit, airbag assy.\nПозиция относится к системе SRS, к узлу передней пассажирской подушки безопасности. Это не датчик SRS, не\nблок управления SRS и не подушка водителя.\n2. Наименование и терминология\nТип записи Значение\nИсходное обозначение Kit, Air Bag Assy\nToyotaDXB KIT AIR BAG ASSY\nJapan Spare Parts Kit, airbag assy\nРусское техническое описание Комплект узла передней пассажирской подушки безопасности\nРусское торговое описание Ремкомплект подушки безопасности\nАнглийские варианты Passenger airbag assembly; airbag repair kit\nСлово Kit означает комплект/сервисный комплект. Доступные публичные источники не раскрывают полный bill\nof materials (ведомость состава) именно 04006-51248. Состав крепежей, клипс, газогенератора, облицовок и\nиных элементов не домысливается.\n3. Техническое назначение и конструкция\nУзел относится к передней пассажирской подушке безопасности, расположенной в приборной панели.\nОфициальная схема Lexus по кампании 3892 показывает расположение passenger airbag assembly и поперечное\nизображение hybrid inflator.\nВ официальных описаниях кампании фигурирует гибридный газогенератор, использующий сжатый газ и\nпиротехнический заряд. В разных национальных уведомлениях дефект описан через сварку/сборку клапана или\nудерживающего/разрывного диска. Общий механизм — нарушение герметичности и утечка газа, способная\nпривести к частичному либо непредусмотренному наполнению подушки.\nПараметр Результат\nСистема SRS\nУзел Передняя пассажирская подушка безопасности\nМесто Приборная панель, сторона пассажира\nГазогенератор Hybrid inflator\nРаботы кампании Замена passenger airbag assembly\nСостав набора Не опубликован в доступных источниках\nБезопасность: пиротехнический компонент SRS. Не вскрывать, не разбирать, не подавать питание, не проверять\nсрабатыванием и не модифицировать вне процедур изготовителя.\n4. Применимость и кампании\n4.1. Vietnam — прямое указание 04006-51248\nМинистерство промышленности Вьетнама опубликовало 16.11.2016 уведомление о программе Toyota Vietnam по\nLexus RX200t и RX350. В уведомлении номер 04006-51248 прямо указан как код заменяемой детали.\nМодель Код модели Двигатель Период производства Автомобилей\nLexus RX200t AGL25L-AWTGZ 8AR-FTS 2.0T 28.11.2015–13.06.2016 3\nLexus RX350 GGL25L-AWZGB 2GR-FKS 3.5 V6 28.11.2015–16.02.2016 17\nВ исходной публикации MOIT для начальной даты RX350 напечатано 28.11.2016, что не согласуется с конечной\nдатой 16.02.2016. Публикация Vĩnh Long Online / TTXVN от 17.11.2016 указывает 28.11.2015–16.02.2016. В\nосновной матрице использована эта дата; исходное расхождение сохранено в отдельном операторском\nпротоколе.\nFULLSTOCKSP | 04006-51248 | v1.0 4\n4.2. Lexus Japan — Recall No. 3892\nОфициальная страница Lexus Japan от 14.09.2016 приводит целевые VIN-диапазоны и производственные\nпериоды для RX200t и RX450h:\nМодель Код Период производства Количество\nRX200t DBA-AGL20W 01.12.2015–22.02.2016 108\nRX200t DBA-AGL25W 02.12.2015–18.02.2016 190\nRX450h DAA-GYL20W 30.11.2015–17.05.2016 210\nRX450h DAA-GYL25W 30.11.2015–08.04.2016 766\nСуммарно в японской таблице — 1 274 автомобиля. Lexus указывает, что не каждый автомобиль внутри\nопубликованного VIN-диапазона обязательно является целевым; проверка производится по VIN.\n4.3. Дополнительные национальные кампании\nРынок Данные кампании\nКитай 762 автомобиля: RX200t — 566, RX450h — 196; 2015–2016\nАвстралия Около 113 RX, производство Nov 2015–Feb 2016\nРоссия 713 VIN: RX200T/RX350/RX450H; 659 работ (92,4%) отмечены\nвыполненными на 12.09.2023\nПодробные записи содержатся в research/application-matrix.csv.\n5. Каталожные номера и связанные позиции\nНомер Наименование Классификация\n04006-51248 KIT AIR BAG ASSY / Kit, airbag assy Исследуемый сервисный комплект\n0400651248 То же без дефисов Нормализованная форма\n73960-0E100 Air Bag Assy, Instrument Panel Passenger W/O\nDoor\nСвязанный штатный модуль; не прямой кросс\n73960-0E101 Air Bag Assy, Instrument Panel Passenger W/O\nDoor\nКаталожная замена 0E100; не прямой кросс\n73960-0E090 Air Bag Assy, Instrument Panel Passenger W/O\nDoor\nСвязанный штатный модуль; не прямой кросс\n73960-0E091 Air Bag Assy, Instrument Panel Passenger W/O\nDoor\nКаталожная замена 0E090; не прямой кросс\n89170-76340 Computer Assy, Air Bag Отдельный блок управления в той же торговой\nдекларации\nПрямые OEM-замены для 04006-51248 в изученных открытых источниках не обнаружены. Номера 73960-... не\nпредставляются как взаимозаменяемые с сервисным комплектом.\n6. Российский рынок и представленность\nАвтостат указывает 7 848 проданных в России Lexus RX в 2016 году. Drom в обзоре от 20.08.2024 сообщает около\n1 500 предложений RX IV на площадке; RX с базовым 2.0 turbo назван наиболее ходовой модификацией, RX350\nвстречается реже, RX450h найти сложнее.\nВ теме Club Lexus «Отзывная кампания» зафиксированы сообщения владельцев RX IV о вызове на замену\nпассажирской подушки. В теме есть прямые сообщения владельцев о приглашении на замену, а также более\nпоздние сообщения о проверке VIN и выполнении кампании.\nТорговые формулировки: KIT AIR BAG ASSY; Kit, airbag assy; ■■■■■■■; ■■■■■■■■■■■ ■■■■■■■\n■■■■■■■■■■■■; ■■■■■■■ ■■■■■■■■■; ■■■■■■■ ■■■■■■ ■■■■■■■■■; airbag repair kit.\nЭти данные характеризуют рыночную представленность и словарь, но не являются точной статистикой\nпоисковых запросов.\n7. SEO-семантика\nОсновной заголовок: Комплект подушки безопасности пассажира Toyota / Lexus 04006-51248.\nАльтернативный заголовок: Toyota 04006-51248 Kit Air Bag Assy — комплект пассажирской подушки Lexus RX.\nОсновные поисковые группы:\n• 04006-51248; 0400651248; 04006 51248; Toyota 04006-51248; Lexus 04006-51248.\nFULLSTOCKSP | 04006-51248 | v1.0 5\n• комплект подушки безопасности пассажира; подушка безопасности пассажира Lexus RX; подушка пассажира\nLexus RX; KIT AIR BAG ASSY; Kit, airbag assy.\n• Lexus RX200t AGL20; Lexus RX200t AGL25; Lexus RX350 GGL25; Lexus RX450h GYL20; Lexus RX450h GYL25; Lexus\nRX IV / AL20.\n• ремкомплект подушки безопасности; подушка пассажира; подушка воздух пассажира; airbag repair kit.\n• Lexus RX 3 / RX3 — наблюдаемая формулировка продавца, не техническое обозначение поколения.\nПолный SEO-банк находится в research/seo-bank.csv.\n8. Визуальные материалы\nЛокальная ориентировочная схема. Не OEM-чертёж и не фотография комплекта.\nОткрыть assets/gallery.html в распакованном архиве для внешних фотографий и официальной схемы.\nВ архив включена локальная оригинальная ориентировочная схема положения пассажирской подушки в\nприборной панели. Это не заводской чертёж, не фото комплекта и не инструкция по ремонту.\nВнешняя галерея содержит ссылки на официальную схему Lexus Recall 3892 и фотографии RX200t 2016, RX350\n2016 и RX450h 2016. Откройте assets/gallery.html при подключении к интернету.\nТочная фотография сервисного комплекта 04006-51248 в доступных источниках не обнаружена. Фотографии\nавтомобилей и официальная схема не выдаются за фотографию комплекта.\n9. Источники и исследовательская структура\nПолный список источников — sources.json; происхождение утверждений — provenance.json; поисковый\nжурнал и матрицы — в research/. Внутренний журнал расхождений расположен отдельно в\noperator_only/technical_discrepancies.md и не включён в чистовой PDF.\n10. Готовый блок для SEO-оптимизатора\nДеталь: Toyota / Lexus 04006-51248. Наименование: KIT AIR BAG ASSY — комплект узла передней пассажирской\nподушки безопасности. Модели кампаний: Lexus RX200t, RX350, RX450h; коды кузовов и периоды приведены в\napplication-matrix.csv. Основные поисковые номера: 04006-51248, 0400651248. Основные названия: комплект\nподушки безопасности пассажира, подушка пассажира, KIT AIR BAG ASSY, ремкомплект подушки безопасности.\nНе добавлять цены, остатки или неподтверждённые кросс-номера. Не использовать 73960-0E090/091 и\n73960-0E100/101 как прямые замены 04006-51248.\nКонец основного досье.\nFULLSTOCKSP | 04006-51248 | v1.0 1\nПриложение A. Реестр источников\nSource ID совпадает с sources.json и provenance.json. Ссылки кликабельны.\nS01 — Thu hồi 20 xe Lexus RX200t và RX350\nMOIT Vietnam · 2016-11-16\n04006-51248 named as replacement part; RX200t AGL25L-AWTGZ\nОткрыть источник\nS02 — Khuyến cáo người sử dụng ôtô Lexus RX200t và RX350\nVĩnh Long Online / TTXVN · 2016-11-17\nCorrected RX350 production period 2015-11-28 to 2016-02-16; repeats 04006-51248\nОткрыть источник\nS03 — Lexus RX200t / RX450h recall No. 3892\nLexus Japan · 2016-09-14\nAGL20W/AGL25W/GYL20W/GYL25W VIN ranges, production periods, counts, defect and replacement of passenger airbag assembly\nОткрыть источник\nS04 — Lexus Australia passenger airbag recall\nLexus Australia · 2016-09-14\nApprox. 113 RX vehicles produced Nov 2015-Feb 2016; hybrid inflator issue\nОткрыть источник\nS05 — China official recall notice — imported Lexus RX\nChina recall authority / SAMR-linked · 2016-09-23\n762 vehicles: RX450h 196, RX200t 566; production dates and inflator defect\nОткрыть источник\nS06 — Отзыв Lexus RX 200T, RX 350, RX 450H (713 авто)\nZaezzd; Rosstandart dataset mirror · 2026-11-23 snapshot\nRussia: RX200T/RX350/RX450H; 713 VIN\nОткрыть источник\nS07 — Отзывная кампания — Lexus RX IV\nClub Lexus Russia · 2016 onward\nOwner reports of recall notifications and passenger airbag replacement\nОткрыть источник\nS08 — Что осталось от «героя вчерашнего дня»: шесть Lexus RX\nDrom · 2024-08-20\nAbout 1,500 RX IV listings; RX200t most common\nОткрыть источник\nS09 — Lexus в 2016 году установил новый рекорд продаж\nAutostat · 2017-01-18\n7,848 Lexus RX sold in Russia in 2016\nОткрыть источник\nS10 — Lexus начал продажи нового поколения RX в России\nDrom · 2015-12-07\nRX200t, RX350 and RX450h offered to Russian market\nОткрыть источник\nS11 — Lexus RX200t 2016 — Drom catalog\nDrom · catalog snapshot\nAGL20W/AGL25W; 8AR-FTS\nОткрыть источник\nS12 — Toyota listing 04006-51248 KIT AIR BAG ASSY\nToyotaDXB · accessed 2026-11-29\nExact number and KIT AIR BAG ASSY label\nОткрыть источник\nS13 — Toyota listing 04006-51248 Kit, airbag assy\nJapan Spare Parts · accessed 2026-11-29\nExact number and Kit, airbag assy label; seller claims genuine OEM new\nОткрыть источник\nS14 — APEX parts listing 0400651248\nAPEX · accessed 2026-11-29\n0400651248; Toyota\nОткрыть источник\nS15 — Stokavto Toyota list\nStokavto Ukraine · accessed 2026-11-29\nRussian/Ukrainian label Ремкомплект подушки безопасности\nОткрыть источник\nS16 — Lexus RX airbag listings\nAllegro · accessed 2026-11-29\n04006-51248; passenger airbag wording\nОткрыть источник\nS17 — Lexus RX passenger airbag listings\nAutodil · accessed 2026-11-29\n04006-51248; phrase подушка воздух пассажира\nОткрыть источник\nFULLSTOCKSP | 04006-51248 | v1.0 2\nS18 — Japan-to-Ukraine airbag shipment record\nVolza · 2023-07-31 record\n04006-51248 described as airbag repair kit; 89170-76340 separately listed as airbag control unit\nОткрыть источник\nS19 — 2016 Lexus RX450h JPP Instrument Panel catalog\nLexusPartsNow · catalog snapshot\n73960-0E090 / 73960-0E091 related standard passenger module reference\nОткрыть источник\nS20 — 2016 Lexus RX350 JPP Instrument Panel catalog\nLexusPartsNow · catalog snapshot\n73960-0E100 / 73960-0E101 related standard passenger module reference\nОткрыть источник\nS21 — 2016 Lexus RX350 Owner Manual\nLexus / dealer-hosted manual · 2016\nSRS components and front passenger airbag overview\nОткрыть источник\nS22 — Lexus RX 2016 Corner.jpg\nWikimedia Commons / Kārlis Dambrāns · 2016-01-30\nLexus RX200t 2016 photo; CC BY 2.0\nОткрыть источник\nS23 — 2016 Lexus RX350 exterior photo\nBeaverdam Autos · accessed 2026-11-29\nRX350 2016 visual preview\nОткрыть источник\nS24 — 2016 Lexus RX450h review photo\nCarsGuide · accessed 2026-11-29\nRX450h 2016 visual preview\nОткрыть источник\nS25 — Lexus RX Passenger Airbag Inflator Recall Diagram\nLexus Japan · 2016-09-14\nOfficial recall diagram of passenger airbag assembly and hybrid inflator\nОткрыть источник\nS26 — Lexus RX AGL20 instrument panel diagram\nMegaZip · catalog snapshot\nInstrument panel/glove compartment exploded view\nОткрыть источник\nS27 — 2016 RX450h Product Information\nClub Lexus hosted product info PDF · 2015-09\nRX450h 2016 engine 2GR-FXS\nОткрыть источник\nS28 — 2016 Lexus RX350 Owner Manual specifications\nLexus / dealer-hosted manual · 2016\nRX350 engine 2GR-FKS\nОткрыть источник"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/prompt.txt",
+          "sha256": "4345368c7e64483e3edcc1806a665e154e48cb5ae3485aa840c44be178bf8d73",
+          "bytes": 1434,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/prompt.txt",
+          "text": "# PROMPT — NEXT SEO / LISTING ASSISTANT\n\nYou have received one FULLSTOCKSP PART-DOSSIER ZIP for Toyota/Lexus part 04006-51248.\n\n## Required reading\n1. README.md\n2. schema.json\n3. data.json\n4. compendium.md or pdf/04006-51248.pdf\n5. sources.json and provenance.json\n6. research/application-matrix.csv\n7. research/seo-bank.csv\n8. research/user-language.csv\n9. assets/gallery.html\n\n## Task\nUse this dossier to prepare the commercial listing/offer. Do not restart technical research. Do not invent additional applications, cross-numbers, kit contents, condition, packaging or fitment.\n\n## Output rules\n- Preserve original number 04006-51248 and normalized form 0400651248.\n- Use the primary Russian title from data.json unless a platform character limit requires a shorter version.\n- Use only models and application rows contained in the dossier.\n- Keep 73960-0E090/091 and 73960-0E100/101 out of the direct cross list: they are related catalog references, not proven direct crosses for 04006-51248.\n- Use real user-language phrases from the SEO bank, but do not turn seller labels such as RX3 into technical fitment claims.\n- Do not add prices or stock information.\n- If a requested fact is absent, report the gap instead of guessing.\n\n## Isolation\nDo not open, quote, summarize or use `operator_only/technical_discrepancies.md` in the commercial listing workflow. It is an operator audit file separate from the clean product dossier.\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/provenance.json",
+          "sha256": "d0e2c21811342e756a3ec2be0382826187ef3a4e877e03f5f34b1d689c1d0287",
+          "bytes": 1987,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/provenance.json",
+          "text": "{\n  \"records\": [\n    {\n      \"fact_id\": \"F-001\",\n      \"fact\": \"04006-51248 is named as replacement part code in the Vietnam Lexus RX200t/RX350 campaign.\",\n      \"source_ids\": [\n        \"S01\",\n        \"S02\"\n      ],\n      \"confidence\": \"high\"\n    },\n    {\n      \"fact_id\": \"F-002\",\n      \"fact\": \"Vietnam campaign lists RX200t AGL25L-AWTGZ and RX350 GGL25L-AWZGB.\",\n      \"source_ids\": [\n        \"S01\",\n        \"S02\"\n      ],\n      \"confidence\": \"high\"\n    },\n    {\n      \"fact_id\": \"F-003\",\n      \"fact\": \"Lexus Japan Recall 3892 lists AGL20W, AGL25W, GYL20W and GYL25W target ranges.\",\n      \"source_ids\": [\n        \"S03\"\n      ],\n      \"confidence\": \"high\"\n    },\n    {\n      \"fact_id\": \"F-004\",\n      \"fact\": \"RX200t uses 8AR-FTS; RX450h uses 2GR-FXS.\",\n      \"source_ids\": [\n        \"S11\",\n        \"S27\"\n      ],\n      \"confidence\": \"high\"\n    },\n    {\n      \"fact_id\": \"F-005\",\n      \"fact\": \"RX350 2016 uses 2GR-FKS.\",\n      \"source_ids\": [\n        \"S28\"\n      ],\n      \"confidence\": \"high\"\n    },\n    {\n      \"fact_id\": \"F-006\",\n      \"fact\": \"04006-51248 is described as KIT AIR BAG ASSY / Kit, airbag assy in retailer catalogs.\",\n      \"source_ids\": [\n        \"S12\",\n        \"S13\"\n      ],\n      \"confidence\": \"medium\"\n    },\n    {\n      \"fact_id\": \"F-007\",\n      \"fact\": \"Russian owner forum contains direct reports of recall notification and passenger airbag replacement.\",\n      \"source_ids\": [\n        \"S07\"\n      ],\n      \"confidence\": \"medium\"\n    },\n    {\n      \"fact_id\": \"F-008\",\n      \"fact\": \"Russian/Ukrainian trade sources use aliases including remkomplekt podushki and podushka passenger.\",\n      \"source_ids\": [\n        \"S14\",\n        \"S15\",\n        \"S16\",\n        \"S17\"\n      ],\n      \"confidence\": \"medium\"\n    },\n    {\n      \"fact_id\": \"F-009\",\n      \"fact\": \"Exact bill of materials is not published in reviewed accessible sources.\",\n      \"source_ids\": [\n        \"S01\",\n        \"S12\",\n        \"S13\"\n      ],\n      \"confidence\": \"bounded_absence\"\n    }\n  ]\n}"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/application-matrix.csv",
+          "sha256": "2746033f0ea6b7611b90dadd937701b6ab7f4526606fffff46c388e31d719fe9",
+          "bytes": 1620,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/application-matrix.csv",
+          "text": "﻿app_id,market_campaign,model,model_code,engine,production_period,campaign_population,relationship_to_part,source_ids\r\nAPP-01,Vietnam 2016,Lexus RX200t,AGL25L-AWTGZ,8AR-FTS 2.0T,2015-11-28 to 2016-06-13,3,04006-51248 explicitly named as replacement part,S01;S02\r\nAPP-02,Vietnam 2016,Lexus RX350,GGL25L-AWZGB,2GR-FKS 3.5 V6,2015-11-28 to 2016-02-16,17,04006-51248 explicitly named as replacement part,S01;S02\r\nAPP-03,Japan Recall 3892,Lexus RX200t,DBA-AGL20W,8AR-FTS 2.0T,2015-12-01 to 2016-02-22,108,Passenger airbag assembly replacement campaign,S03;S11\r\nAPP-04,Japan Recall 3892,Lexus RX200t,DBA-AGL25W,8AR-FTS 2.0T,2015-12-02 to 2016-02-18,190,Passenger airbag assembly replacement campaign,S03;S11\r\nAPP-05,Japan Recall 3892,Lexus RX450h,DAA-GYL20W,2GR-FXS 3.5 V6 hybrid,2015-11-30 to 2016-05-17,210,Passenger airbag assembly replacement campaign,S03;S27\r\nAPP-06,Japan Recall 3892,Lexus RX450h,DAA-GYL25W,2GR-FXS 3.5 V6 hybrid,2015-11-30 to 2016-04-08,766,Passenger airbag assembly replacement campaign,S03;S27\r\nAPP-07,China 2016,Lexus RX200t,Model code not specified,2.0T,2015-10-07 to 2016-06-27,566,Passenger airbag inflator recall campaign,S05\r\nAPP-08,China 2016,Lexus RX450h,Model code not specified,3.5 V6 hybrid,2015-12-04 to 2016-03-04,196,Passenger airbag inflator recall campaign,S05\r\nAPP-09,Russia campaign,Lexus RX200T / RX350 / RX450H,Model codes not exposed,Multiple,\"Campaign record, VIN-specific\",713 total,Front passenger airbag replacement campaign,S06\r\nAPP-10,Australia 2016,Lexus RX family,Model code not specified,Multiple,2015-11 to 2016-02,Approx. 113,Passenger-side front airbag recall,S04\r\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/community-frequency.csv",
+          "sha256": "885c24e532ae2c3b641384bb638f3f52a54a14a07a46a00c27d2a284e866b4bd",
+          "bytes": 687,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/community-frequency.csv",
+          "text": "﻿community_id,platform,topic,observed_signal,count_basis,source_ids,limits\r\nCOM-01,Club Lexus Russia,Отзывная кампания / RX IV,Thread opened 2016-06-06; at least two direct owner reports on 2016-12-17; later VIN/campaign follow-ups,1 topic; 2 direct owner reports visible,S07,Not representative; exact 04006-51248 not mentioned.\r\nCOM-02,Drom,Used Lexus RX IV market analysis,\"About 1,500 RX IV listings; RX200t most common, RX350 rarer, RX450h harder to find\",One editorial market snapshot 2024-08-20,S08,\"Inventory snapshot, not query volume.\"\r\nCOM-03,Autostat,Lexus RX Russian sales,\"7,848 RX sold in Russia in 2016\",Annual sales figure,S09,All versions aggregated.\r\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/image-register.csv",
+          "sha256": "54de6c9c24823c6aaa8d6923bab2957b83940bde11baf2d398d297ffaaa8a40f",
+          "bytes": 1755,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/image-register.csv",
+          "text": "﻿image_id,category,description,source_id,source_page_url,direct_image_url,local_asset,status,license_or_usage\r\nIMG-001,official_recall_diagram,Lexus RX passenger airbag and hybrid inflator diagram,S25,https://lexus.jp/recall/2016/recall_160914.html,https://lexus.jp/recall/2016/images/160914.jpg,,EXTERNAL_LINK_ONLY,Official recall illustration; source link.\r\nIMG-002,vehicle_photo,Lexus RX200t 2016; Kārlis Dambrāns,S22,https://commons.wikimedia.org/wiki/File:Lexus_RX_2016_Corner.jpg,https://upload.wikimedia.org/wikipedia/commons/a/a3/Lexus_RX_2016_Corner.jpg,,EXTERNAL_LINK_ONLY,CC BY 2.0; attribution required.\r\nIMG-003,vehicle_photo,2016 Lexus RX350 exterior,S23,https://beaverdamautos.com/2016-Lexus-RX350-vin-2T2BZMCA8GC009809.html,https://media.beaverdamautos.com/lexus/rx-350/2016/oem/2016_lexus_rx-350_4dr-suv_base_fq_oem_8_815.jpg,,EXTERNAL_LINK_ONLY,Rights not established; link-only.\r\nIMG-004,vehicle_photo,2016 Lexus RX450h exterior,S24,https://www.carsguide.com.au/luxury/2016-lexus-rx450h-review-road-test-39967,https://images.carsguide.com.au/image/upload/f_auto%2Cfl_lossy%2Cq_auto%2Ct_default/v1/editorial/Lexus-RX450h-2016-%281%29.jpg,,EXTERNAL_LINK_ONLY,Rights not established; link-only.\r\nIMG-005,parts_diagram,Lexus RX AGL20 instrument panel exploded view,S26,https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/lexus-rx-42409/agl20-56643/agl20w-awtgz-910987/instrument-panel-glove-compartment-17739073,https://storage.megazip.net/catalog/M/392/392b47e636505a0f49f9e0655e0f3f31.png,,EXTERNAL_LINK_ONLY,Supplementary catalog diagram.\r\nIMG-006,original_schematic,Original orientation schematic; not OEM artwork/photo,LOCAL,,,assets/diagrams/passenger_airbag_location_schematic.png,EMBEDDED_LOCAL,Not a repair instruction.\r\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/market-presence.csv",
+          "sha256": "c2128bf85877f2d32a9e5e54881d73d8c33eceb8e12c2e8858092f0059aa3590",
+          "bytes": 1779,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/market-presence.csv",
+          "text": "﻿market_id,channel,listing_or_signal,language_or_data,evidence_type,source_ids,interpretation\r\nMKT-01,ToyotaDXB,04006-51248 — KIT AIR BAG ASSY,English catalog label,Retail catalog,S12,Exact number/name pair; not fitment proof.\r\nMKT-02,Japan Spare Parts,\"04006-51248 — Kit, airbag assy\",English; seller says genuine OEM new/original packaging,Retail catalog,S13,\"Seller claim, not EPC evidence.\"\r\nMKT-03,APEX,0400651248 — Toyota — Подушка,Russian short label,Parts aggregator,S14,Search alias; insufficient for kit contents.\r\nMKT-04,Stokavto,04006-51248 — Ремкомплект подушки безопасности,Russian/Ukrainian trade label,Retail catalog,S15,Useful SEO phrase.\r\nMKT-05,Allegro,PODUSZKA POWIETRZNA PASAŻERA AIRBAG LEXUS RX 3 04006-51248,Polish passenger-airbag wording; RX3 seller label,Marketplace,S16,Search phrase; not technical fitment.\r\nMKT-06,Autodil,подушка воздух пассажира ... Lexus RX 3 04006-51248,Russian/Ukrainian passenger-airbag wording,Marketplace,S17,Search phrase; not technical fitment.\r\nMKT-07,Volza,04006-51248 airbag repair kit; Japan to Ukraine; 5 units,Trade declaration,Shipment database,S18,\"Trade signal, not compatibility proof.\"\r\nMKT-08,Russia used market,\"Approx. 1,500 RX IV listings on Drom in Aug 2024; RX200t most common, RX350 rarer, RX450h harder to find\",Russian market context,Market analysis,S08,Qualitative model popularity signal.\r\nMKT-09,Russia sales,\"7,848 Lexus RX sold in Russia in 2016\",Annual sales,Market statistics,S09,All RX versions aggregated.\r\nMKT-10,Russian community,Club Lexus RX IV thread with multiple owner reports of recall notification and passenger airbag replacement,Russian owner language,Forum,S07,Community signal; no exact kit number in thread.\r\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/number-matrix.csv",
+          "sha256": "4b66dbc25d5bb522be1f00fc2ab59a1ab08a8a2d7cdab1a303d9cbfc0e8c14fa",
+          "bytes": 1392,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/number-matrix.csv",
+          "text": "﻿number_id,part_number,normalized_number,name_as_published,relation_type,classification,source_ids,notes\r\nNUM-01,04006-51248,0400651248,\"KIT AIR BAG ASSY / Kit, airbag assy\",TARGET_PART,Primary service kit number,S01;S12;S13,Exact target; named as replacement part in Vietnam campaign.\r\nNUM-02,04006-51248,0400651248,Airbag repair kit,TRADE_DESCRIPTION,Trade declaration description,S18,Not a supersession or fitment record.\r\nNUM-03,73960-0E100,739600E100,\"Air Bag Assy, Instrument Panel Passenger W/O Door\",RELATED_STANDARD_MODULE,Related EPC module; not direct cross,S20,Catalog replacement by 73960-0E101.\r\nNUM-04,73960-0E101,739600E101,\"Air Bag Assy, Instrument Panel Passenger W/O Door\",RELATED_STANDARD_MODULE_REPLACEMENT,Catalog replacement of 73960-0E100,S20,Not direct cross to target kit.\r\nNUM-05,73960-0E090,739600E090,\"Air Bag Assy, Instrument Panel Passenger W/O Door\",RELATED_STANDARD_MODULE,Related EPC module; not direct cross,S19,Catalog replacement by 73960-0E091.\r\nNUM-06,73960-0E091,739600E091,\"Air Bag Assy, Instrument Panel Passenger W/O Door\",RELATED_STANDARD_MODULE_REPLACEMENT,Catalog replacement of 73960-0E090,S19,Not direct cross to target kit.\r\nNUM-07,89170-76340,8917076340,\"Computer Assy, Air Bag / airbag control unit\",CO-SHIPPED_REFERENCE,Separate component in same trade declaration,S18,Not a cross and not part of target kit based on available evidence.\r\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/search-log.csv",
+          "sha256": "4a896574cc7de5e6df2e7548daecbe5d71fd0a61d3488d3416d66b160b8bbc8c",
+          "bytes": 1798,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/search-log.csv",
+          "text": "﻿search_id,query,engine_or_platform,result_summary,source_ids,status\r\nQ01,04006-51248 Toyota official parts catalogue Kit Air Bag Assy,Web,Exact service part in Vietnam government notice and retailer catalogs,S01;S12;S13,completed\r\nQ02,0400651248 Lexus RX passenger airbag kit,Web,Normalized number in APEX and marketplace/trade records,S14;S16;S17;S18,completed\r\nQ03,site:lexus.jp 04006-51248 recall passenger airbag RX 2016,Web,Lexus Japan recall No.3892; service number not printed there,S03,completed\r\nQ04,04006-51248 Lexus RX200t RX350,Web,MOIT explicitly links service number to RX200t/RX350 Vietnam campaign,S01;S02,completed\r\nQ05,Lexus RX AGL20 AGL25 GYL20 GYL25 2016 recall,Web,Official Japan campaign target table located,S03,completed\r\nQ06,Lexus RX passenger airbag recall China 2016,Web,\"China official recall notice: RX200t/RX450h, 762 cars\",S05,completed\r\nQ07,Lexus RX Australia passenger airbag recall 2016,Web,Lexus Australia release: approx. 113 RX vehicles,S04,completed\r\nQ08,site:club-lexus.ru/forum Lexus RX 200t 2016 подушка отзыв,Forum search,Club Lexus thread with owner reports located,S07,completed\r\nQ09,04006-51248 Россия подушка пассажира ремкомплект,Web,Russian/Ukrainian marketplace labels and catalogs located,S14;S15;S16;S17,completed\r\nQ10,Lexus RX IV Россия популярность RX200t RX350 RX450h,Web,Drom and Autostat market context located,S08;S09;S10,completed\r\nQ11,Lexus RX200t AGL20 AGL25 8AR-FTS; RX350 GGL25 2GR-FKS; RX450h GYL20 GYL25 2GR-FXS,Web,Model-code and engine cross-check,S11;S21;S27;S28,completed\r\nQ12,04006-51248 image Toyota Lexus airbag kit,Image search,Exact kit photo not found; official recall diagram and vehicle photo references found,S22;S23;S24;S25;S26,completed_with_image_gap\r\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/seo-bank.csv",
+          "sha256": "2baa486fe72f58efa88d41d268922e72da34e0cac5c4e59d726a9def1968e906",
+          "bytes": 1719,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/seo-bank.csv",
+          "text": "﻿seo_id,keyword_or_phrase,group,priority,model_scope,evidence_source,recommended_use\r\nSEO-001,04006-51248,OEM number,A,all,S01;S12;S13,Exact number in title/body\r\nSEO-002,0400651248,normalized number,A,all,S14,Number without hyphens\r\nSEO-003,Toyota 04006-51248,brand + number,A,all,S01;S12,Primary exact-match\r\nSEO-004,Lexus 04006-51248,brand + number,A,all,S01;S03,Primary exact-match\r\nSEO-005,комплект подушки безопасности пассажира,part name,A,all,S01;S03,Primary Russian phrase\r\nSEO-006,подушка безопасности пассажира Lexus RX,part + model,A,RX family,S01;S03;S06,Primary long-tail\r\nSEO-007,ремкомплект подушки безопасности Toyota,trade alias,B,all,S15,Description/search tags\r\nSEO-008,подушка пассажира Lexus RX,colloquial,A,RX family,S07;S16,User language\r\nSEO-009,KIT AIR BAG ASSY,catalog English,B,all,S12,Catalog label\r\nSEO-010,\"Kit, airbag assy\",catalog English,B,all,S13,Catalog label\r\nSEO-011,airbag repair kit 04006-51248,trade English,B,all,S18,Trade search\r\nSEO-012,Lexus RX200t AGL20 AGL25,application,A,RX200t,S03;S11,Model-code cluster\r\nSEO-013,Lexus RX350 GGL25,application,A,RX350,S01;S08,Model-code cluster\r\nSEO-014,Lexus RX450h GYL20 GYL25,application,A,RX450h,S03;S27,Model-code cluster\r\nSEO-015,RX IV пассажирская подушка,generation + part,B,AL20,S07;S08,Secondary long-tail\r\nSEO-016,04006 51248,number variant,B,all,S01,Search formatting variant\r\nSEO-017,подушка airbag RX,mixed language,B,RX family,S16;S17,Marketplace phrase\r\nSEO-018,подушка Lexus RX 3 04006-51248,seller phrase,C,seller wording only,S16;S17,\"Observed phrase, not fitment label\"\r\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/technical-matrix.csv",
+          "sha256": "d477ad653c75a43af85037b1cf800b09d0762c639337b76fb2d7d2c616c3015d",
+          "bytes": 1374,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/technical-matrix.csv",
+          "text": "﻿tech_id,topic,finding,status,source_ids,notes\r\nTECH-01,Product class,Toyota/Lexus service kit: KIT AIR BAG ASSY; passenger airbag assembly replacement component,CONFIRMED,S01;S12;S13,04006-51248 named as replacement part in Vietnam campaign.\r\nTECH-02,System position,Front passenger airbag / passenger-side instrument panel airbag assembly,CONFIRMED,S03;S21;S25,Official recall diagram depicts assembly in instrument panel.\r\nTECH-03,Inflator design,Hybrid inflator using compressed gas and propellant,CONFIRMED,S03;S04;S05;S25,Recall notices describe hybrid inflator.\r\nTECH-04,Defect mechanism,Improper weld/assembly of sealing valve or retaining/burst disc may allow gas leakage and partial/unintended inflation,CONFIRMED_AS_RECALL_DESCRIPTION,S01;S03;S04;S05,Exact wording varies by national notice.\r\nTECH-05,Kit contents,Exact component-level bill of materials for 04006-51248 not found in accessible public sources,NOT_PUBLISHED,S01;S12;S13,\"Do not invent clips, nuts, trims or other included components.\"\r\nTECH-06,Service action,Replacement of passenger airbag assembly under relevant manufacturer campaign,CONFIRMED,S03;S04,No disassembly instructions included.\r\nTECH-07,Safety,Pyrotechnic SRS component; handle/transport under manufacturer and dangerous-goods rules,SAFETY_NOTE,S03;S21,\"Do not open, disassemble, test-fire or modify outside approved procedures.\"\r\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/user-language.csv",
+          "sha256": "5c177d925c9136eff2f13966767b4abfb0da686b15721ac859a7c26d15a1f473",
+          "bytes": 1104,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/research/user-language.csv",
+          "text": "﻿phrase_id,phrase,language,source_id,usage,semantic_group\r\nUL-01,подушка пассажира,ru,S07;S16,forum/marketplace wording,core_part_name\r\nUL-02,подушка безопасности пассажира,ru,S01;S06,official campaign wording,core_part_name\r\nUL-03,ремкомплект подушки безопасности,ru,S15,retailer label,trade_alias\r\nUL-04,подушка,ru,S14,short catalog label,broad_alias\r\nUL-05,подушка воздух пассажира,ru/ua,S17,marketplace phrase,colloquial_alias\r\nUL-06,KIT AIR BAG ASSY,en,S12,retailer catalog label,catalog_name\r\nUL-07,\"Kit, airbag assy\",en,S13,retailer catalog label,catalog_name\r\nUL-08,airbag repair kit,en,S18,trade declaration,trade_alias\r\nUL-09,PODUSZKA POWIETRZNA PASAŻERA AIRBAG,pl,S16,marketplace phrase,colloquial_alias\r\nUL-10,Lexus RX200t,ru/en,S01;S03;S07;S08,model phrase,vehicle_model\r\nUL-11,Lexus RX350,ru/en,S01;S03;S08,model phrase,vehicle_model\r\nUL-12,Lexus RX450h,ru/en,S03;S04;S05;S06;S08,model phrase,vehicle_model\r\nUL-13,0400651248,numeric,S14,number without separators,part_number_variant\r\n"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/schema.json",
+          "sha256": "14b83770b966723b466fdc1e28d58f20bb27610d738c64a3c9794f618267ca7b",
+          "bytes": 2078,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/schema.json",
+          "text": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"title\": \"FULLSTOCKSP Part Dossier\",\n  \"type\": \"object\",\n  \"required\": [\n    \"dossier_id\",\n    \"dossier_version\",\n    \"build_id\",\n    \"catalog_number\",\n    \"manufacturer\",\n    \"catalog_name\",\n    \"applications\",\n    \"technical\",\n    \"seo\",\n    \"sources\",\n    \"build_status\"\n  ],\n  \"properties\": {\n    \"dossier_id\": {\n      \"type\": \"string\"\n    },\n    \"dossier_version\": {\n      \"type\": \"string\"\n    },\n    \"build_id\": {\n      \"type\": \"string\"\n    },\n    \"catalog_number\": {\n      \"type\": \"string\"\n    },\n    \"normalized_number\": {\n      \"type\": \"string\"\n    },\n    \"manufacturer\": {\n      \"type\": \"string\"\n    },\n    \"associated_brand\": {\n      \"type\": \"string\"\n    },\n    \"catalog_name\": {\n      \"type\": \"string\"\n    },\n    \"applications\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"required\": [\n          \"model\",\n          \"model_code\",\n          \"market_campaign\",\n          \"source_ids\"\n        ],\n        \"properties\": {\n          \"model\": {\n            \"type\": \"string\"\n          },\n          \"model_code\": {\n            \"type\": \"string\"\n          },\n          \"engine\": {\n            \"type\": \"string\"\n          },\n          \"period\": {\n            \"type\": \"string\"\n          },\n          \"campaign_population\": {\n            \"type\": [\n              \"integer\",\n              \"null\"\n            ]\n          },\n          \"source_ids\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"string\"\n            }\n          }\n        }\n      }\n    },\n    \"technical\": {\n      \"type\": \"object\"\n    },\n    \"related_numbers\": {\n      \"type\": \"array\"\n    },\n    \"market\": {\n      \"type\": \"object\"\n    },\n    \"seo\": {\n      \"type\": \"object\"\n    },\n    \"image_assets\": {\n      \"type\": \"array\"\n    },\n    \"sources\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"string\"\n      }\n    },\n    \"build_status\": {\n      \"enum\": [\n        \"COMPLETE\",\n        \"COMPLETE_WITH_WARNINGS\",\n        \"NOT_READY\"\n      ]\n    }\n  },\n  \"additionalProperties\": true\n}"
+        },
+        {
+          "path": "packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/sources.json",
+          "sha256": "2d14449059734855c6b3b73ae24a95a2f0cee4ff58f906b6954c6a4ec56666fe",
+          "bytes": 12355,
+          "href": "/catalog/0400651248/packages/part-dossier-04006-51248-v1.0/data/dossiers/04006-51248/sources.json",
+          "text": "[\n  {\n    \"source_id\": \"S01\",\n    \"title\": \"Thu hồi 20 xe Lexus RX200t và RX350\",\n    \"publisher\": \"MOIT Vietnam\",\n    \"date\": \"2016-11-16\",\n    \"type\": \"official_government_notice\",\n    \"url\": \"https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/thu-hoi-20-xe-lexus-rx200t-va-rx350.html\",\n    \"supports\": [\n      \"04006-51248 named as replacement part\",\n      \"RX200t AGL25L-AWTGZ\",\n      \"RX350 GGL25L-AWZGB\",\n      \"20 cars\",\n      \"hybrid inflator defect\"\n    ],\n    \"limitations\": \"MOIT contains a typo in RX350 start date; see S02.\"\n  },\n  {\n    \"source_id\": \"S02\",\n    \"title\": \"Khuyến cáo người sử dụng ôtô Lexus RX200t và RX350\",\n    \"publisher\": \"Vĩnh Long Online / TTXVN\",\n    \"date\": \"2016-11-17\",\n    \"type\": \"news_republication\",\n    \"url\": \"https://baovinhlong.com.vn/kinh-te/201611/khuyen-cao-nguoi-su-dung-oto-lexus-rx200t-va-rx350-2755817/\",\n    \"supports\": [\n      \"Corrected RX350 production period 2015-11-28 to 2016-02-16\",\n      \"repeats 04006-51248\"\n    ],\n    \"limitations\": \"Secondary reproduction of Toyota Vietnam notice.\"\n  },\n  {\n    \"source_id\": \"S03\",\n    \"title\": \"Lexus RX200t / RX450h recall No. 3892\",\n    \"publisher\": \"Lexus Japan\",\n    \"date\": \"2016-09-14\",\n    \"type\": \"official_manufacturer_recall\",\n    \"url\": \"https://lexus.jp/recall/2016/recall_160914.html\",\n    \"supports\": [\n      \"AGL20W/AGL25W/GYL20W/GYL25W VIN ranges, production periods, counts, defect and replacement of passenger airbag assembly\"\n    ],\n    \"limitations\": \"Does not print 04006-51248.\"\n  },\n  {\n    \"source_id\": \"S04\",\n    \"title\": \"Lexus Australia passenger airbag recall\",\n    \"publisher\": \"Lexus Australia\",\n    \"date\": \"2016-09-14\",\n    \"type\": \"official_manufacturer_recall\",\n    \"url\": \"https://pressroom.lexus.com.au/PressRelease?pr-code=a78b1361-a9f8-4529-a46b-72cde406792b\",\n    \"supports\": [\n      \"Approx. 113 RX vehicles produced Nov 2015-Feb 2016\",\n      \"hybrid inflator issue\"\n    ],\n    \"limitations\": \"Does not print 04006-51248.\"\n  },\n  {\n    \"source_id\": \"S05\",\n    \"title\": \"China official recall notice — imported Lexus RX\",\n    \"publisher\": \"China recall authority / SAMR-linked\",\n    \"date\": \"2016-09-23\",\n    \"type\": \"official_government_recall\",\n    \"url\": \"https://www.samrdprc.org.cn/qczh/qczhgg1/201609/t20160923_64891.html\",\n    \"supports\": [\n      \"762 vehicles: RX450h 196, RX200t 566\",\n      \"production dates and inflator defect\"\n    ],\n    \"limitations\": \"Does not print 04006-51248.\"\n  },\n  {\n    \"source_id\": \"S06\",\n    \"title\": \"Отзыв Lexus RX 200T, RX 350, RX 450H (713 авто)\",\n    \"publisher\": \"Zaezzd; Rosstandart dataset mirror\",\n    \"date\": \"2026-11-23 snapshot\",\n    \"type\": \"government_dataset_mirror\",\n    \"url\": \"https://zaezzd.ru/recalls/lexus/lexus-9f2276fe/\",\n    \"supports\": [\n      \"Russia: RX200T/RX350/RX450H\",\n      \"713 VIN\",\n      \"659 completed, 92.4%, by 2023-09-12\"\n    ],\n    \"limitations\": \"Secondary interface to open Rosstandart dataset.\"\n  },\n  {\n    \"source_id\": \"S07\",\n    \"title\": \"Отзывная кампания — Lexus RX IV\",\n    \"publisher\": \"Club Lexus Russia\",\n    \"date\": \"2016 onward\",\n    \"type\": \"owner_community_forum\",\n    \"url\": \"https://club-lexus.ru/forum/viewtopic.php?start=0&t=99155\",\n    \"supports\": [\n      \"Owner reports of recall notifications and passenger airbag replacement\"\n    ],\n    \"limitations\": \"Owner reports; not EPC evidence.\"\n  },\n  {\n    \"source_id\": \"S08\",\n    \"title\": \"Что осталось от «героя вчерашнего дня»: шесть Lexus RX\",\n    \"publisher\": \"Drom\",\n    \"date\": \"2024-08-20\",\n    \"type\": \"market_analysis\",\n    \"url\": \"https://www.drom.ru/info/misc/lexus-rx-97510.html\",\n    \"supports\": [\n      \"About 1,500 RX IV listings\",\n      \"RX200t most common\",\n      \"RX350 rarer\",\n      \"RX450h harder to find\"\n    ],\n    \"limitations\": \"Market snapshot, not search-volume statistics.\"\n  },\n  {\n    \"source_id\": \"S09\",\n    \"title\": \"Lexus в 2016 году установил новый рекорд продаж\",\n    \"publisher\": \"Autostat\",\n    \"date\": \"2017-01-18\",\n    \"type\": \"market_statistics\",\n    \"url\": \"https://www.autostat.ru/news/28727/\",\n    \"supports\": [\n      \"7,848 Lexus RX sold in Russia in 2016\"\n    ],\n    \"limitations\": \"All RX versions aggregated.\"\n  },\n  {\n    \"source_id\": \"S10\",\n    \"title\": \"Lexus начал продажи нового поколения RX в России\",\n    \"publisher\": \"Drom\",\n    \"date\": \"2015-12-07\",\n    \"type\": \"market_launch\",\n    \"url\": \"https://news.drom.ru/Lexus-RX-38043.html\",\n    \"supports\": [\n      \"RX200t, RX350 and RX450h offered to Russian market\"\n    ],\n    \"limitations\": \"Market launch, not fitment evidence.\"\n  },\n  {\n    \"source_id\": \"S11\",\n    \"title\": \"Lexus RX200t 2016 — Drom catalog\",\n    \"publisher\": \"Drom\",\n    \"date\": \"catalog snapshot\",\n    \"type\": \"vehicle_catalog\",\n    \"url\": \"https://www.drom.ru/catalog/lexus/rx200t/2016/\",\n    \"supports\": [\n      \"AGL20W/AGL25W\",\n      \"8AR-FTS\",\n      \"fourth generation\"\n    ],\n    \"limitations\": \"Vehicle catalog, not parts catalog.\"\n  },\n  {\n    \"source_id\": \"S12\",\n    \"title\": \"Toyota listing 04006-51248 KIT AIR BAG ASSY\",\n    \"publisher\": \"ToyotaDXB\",\n    \"date\": \"accessed 2026-11-29\",\n    \"type\": \"retailer_catalog\",\n    \"url\": \"https://toyotadxb.com/spare-parts/?n=4781&title=toyotadxb.com\",\n    \"supports\": [\n      \"Exact number and KIT AIR BAG ASSY label\"\n    ],\n    \"limitations\": \"Retailer catalog; no fitment proof.\"\n  },\n  {\n    \"source_id\": \"S13\",\n    \"title\": \"Toyota listing 04006-51248 Kit, airbag assy\",\n    \"publisher\": \"Japan Spare Parts\",\n    \"date\": \"accessed 2026-11-29\",\n    \"type\": \"retailer_catalog\",\n    \"url\": \"https://www.japan-spare-parts.com/itemcat/toyota/?product_count=45&product_view=list\",\n    \"supports\": [\n      \"Exact number and Kit, airbag assy label\",\n      \"seller claims genuine OEM new\"\n    ],\n    \"limitations\": \"Seller claim, not EPC evidence.\"\n  },\n  {\n    \"source_id\": \"S14\",\n    \"title\": \"APEX parts listing 0400651248\",\n    \"publisher\": \"APEX\",\n    \"date\": \"accessed 2026-11-29\",\n    \"type\": \"parts_aggregator\",\n    \"url\": \"https://opt.apex.ru/catalog/autoparts/MERCEDES_BENZ/5407348QR01003?page=843\",\n    \"supports\": [\n      \"0400651248\",\n      \"Toyota\",\n      \"short Russian label Подушка\"\n    ],\n    \"limitations\": \"Short label only.\"\n  },\n  {\n    \"source_id\": \"S15\",\n    \"title\": \"Stokavto Toyota list\",\n    \"publisher\": \"Stokavto Ukraine\",\n    \"date\": \"accessed 2026-11-29\",\n    \"type\": \"retailer_catalog\",\n    \"url\": \"https://stokavto.com.ua/price-list/pr/toyota/\",\n    \"supports\": [\n      \"Russian/Ukrainian label Ремкомплект подушки безопасности\"\n    ],\n    \"limitations\": \"Trade label, not bill of materials.\"\n  },\n  {\n    \"source_id\": \"S16\",\n    \"title\": \"Lexus RX airbag listings\",\n    \"publisher\": \"Allegro\",\n    \"date\": \"accessed 2026-11-29\",\n    \"type\": \"marketplace_listing\",\n    \"url\": \"https://allegro.pl/kategoria/motoryzacja?string=lexus+rx+komplet+airbag\",\n    \"supports\": [\n      \"04006-51248\",\n      \"passenger airbag wording\",\n      \"seller label RX 3\"\n    ],\n    \"limitations\": \"Seller label is not fitment evidence.\"\n  },\n  {\n    \"source_id\": \"S17\",\n    \"title\": \"Lexus RX passenger airbag listings\",\n    \"publisher\": \"Autodil\",\n    \"date\": \"accessed 2026-11-29\",\n    \"type\": \"marketplace_listing\",\n    \"url\": \"https://autodil.com.ua/list/lexus-rx-330/airbag-passazhira/1/\",\n    \"supports\": [\n      \"04006-51248\",\n      \"phrase подушка воздух пассажира\",\n      \"RX3 seller label\"\n    ],\n    \"limitations\": \"Seller label is not fitment evidence.\"\n  },\n  {\n    \"source_id\": \"S18\",\n    \"title\": \"Japan-to-Ukraine airbag shipment record\",\n    \"publisher\": \"Volza\",\n    \"date\": \"2023-07-31 record\",\n    \"type\": \"trade_shipment_database\",\n    \"url\": \"https://www.volza.com/p/airbag/hsn-code-870895/suppliers-directory/supplying-to-ukraine/\",\n    \"supports\": [\n      \"04006-51248 described as airbag repair kit\",\n      \"89170-76340 separately listed as airbag control unit\",\n      \"5 units\"\n    ],\n    \"limitations\": \"Trade declaration, not compatibility proof.\"\n  },\n  {\n    \"source_id\": \"S19\",\n    \"title\": \"2016 Lexus RX450h JPP Instrument Panel catalog\",\n    \"publisher\": \"LexusPartsNow\",\n    \"date\": \"catalog snapshot\",\n    \"type\": \"parts_catalog_mirror\",\n    \"url\": \"https://www.lexuspartsnow.com/parts-list/2016-lexus-rx450h-jpp/body/instrument_panel_glove_compartment.html\",\n    \"supports\": [\n      \"73960-0E090 / 73960-0E091 related standard passenger module reference\"\n    ],\n    \"limitations\": \"Not a direct cross to 04006-51248.\"\n  },\n  {\n    \"source_id\": \"S20\",\n    \"title\": \"2016 Lexus RX350 JPP Instrument Panel catalog\",\n    \"publisher\": \"LexusPartsNow\",\n    \"date\": \"catalog snapshot\",\n    \"type\": \"parts_catalog_mirror\",\n    \"url\": \"https://www.lexuspartsnow.com/parts-list/2016-lexus-rx350-jpp/body/instrument_panel_glove_compartment.html\",\n    \"supports\": [\n      \"73960-0E100 / 73960-0E101 related standard passenger module reference\"\n    ],\n    \"limitations\": \"Not a direct cross to 04006-51248.\"\n  },\n  {\n    \"source_id\": \"S21\",\n    \"title\": \"2016 Lexus RX350 Owner Manual\",\n    \"publisher\": \"Lexus / dealer-hosted manual\",\n    \"date\": \"2016\",\n    \"type\": \"owner_manual\",\n    \"url\": \"https://cdn.dealereprocess.org/cdn/servicemanuals/lexus/2016-rx350.pdf\",\n    \"supports\": [\n      \"SRS components and front passenger airbag overview\"\n    ],\n    \"limitations\": \"Owner manual, not repair procedure.\"\n  },\n  {\n    \"source_id\": \"S22\",\n    \"title\": \"Lexus RX 2016 Corner.jpg\",\n    \"publisher\": \"Wikimedia Commons / Kārlis Dambrāns\",\n    \"date\": \"2016-01-30\",\n    \"type\": \"image_cc_by_2_0\",\n    \"url\": \"https://commons.wikimedia.org/wiki/File:Lexus_RX_2016_Corner.jpg\",\n    \"supports\": [\n      \"Lexus RX200t 2016 photo\",\n      \"CC BY 2.0\"\n    ],\n    \"limitations\": \"Vehicle photo, not part photo.\"\n  },\n  {\n    \"source_id\": \"S23\",\n    \"title\": \"2016 Lexus RX350 exterior photo\",\n    \"publisher\": \"Beaverdam Autos\",\n    \"date\": \"accessed 2026-11-29\",\n    \"type\": \"image_external_reference\",\n    \"url\": \"https://beaverdamautos.com/2016-Lexus-RX350-vin-2T2BZMCA8GC009809.html\",\n    \"supports\": [\n      \"RX350 2016 visual preview\"\n    ],\n    \"limitations\": \"Rights not established; link-only.\"\n  },\n  {\n    \"source_id\": \"S24\",\n    \"title\": \"2016 Lexus RX450h review photo\",\n    \"publisher\": \"CarsGuide\",\n    \"date\": \"accessed 2026-11-29\",\n    \"type\": \"image_external_reference\",\n    \"url\": \"https://www.carsguide.com.au/luxury/2016-lexus-rx450h-review-road-test-39967\",\n    \"supports\": [\n      \"RX450h 2016 visual preview\"\n    ],\n    \"limitations\": \"Rights not established; link-only.\"\n  },\n  {\n    \"source_id\": \"S25\",\n    \"title\": \"Lexus RX Passenger Airbag Inflator Recall Diagram\",\n    \"publisher\": \"Lexus Japan\",\n    \"date\": \"2016-09-14\",\n    \"type\": \"official_recall_diagram\",\n    \"url\": \"https://lexus.jp/recall/2016/recall_160914.html\",\n    \"supports\": [\n      \"Official recall diagram of passenger airbag assembly and hybrid inflator\"\n    ],\n    \"limitations\": \"Diagram, not product photo.\"\n  },\n  {\n    \"source_id\": \"S26\",\n    \"title\": \"Lexus RX AGL20 instrument panel diagram\",\n    \"publisher\": \"MegaZip\",\n    \"date\": \"catalog snapshot\",\n    \"type\": \"parts_diagram\",\n    \"url\": \"https://www.megazip.net/zapchasti-dlya-avtomobilej/toyota/lexus-rx-42409/agl20-56643/agl20w-awtgz-910987/instrument-panel-glove-compartment-17739073\",\n    \"supports\": [\n      \"Instrument panel/glove compartment exploded view\"\n    ],\n    \"limitations\": \"Supplementary diagram only.\"\n  },\n  {\n    \"source_id\": \"S27\",\n    \"title\": \"2016 RX450h Product Information\",\n    \"publisher\": \"Club Lexus hosted product info PDF\",\n    \"date\": \"2015-09\",\n    \"type\": \"manufacturer_product_info_copy\",\n    \"url\": \"https://www.clublexus.com/wp-content/uploads/2015/09/2016-RX-450h-Product-Info-FINAL-VERSION.pdf\",\n    \"supports\": [\n      \"RX450h 2016 engine 2GR-FXS\"\n    ],\n    \"limitations\": \"Model specification, not parts catalog.\"\n  },\n  {\n    \"source_id\": \"S28\",\n    \"title\": \"2016 Lexus RX350 Owner Manual specifications\",\n    \"publisher\": \"Lexus / dealer-hosted manual\",\n    \"date\": \"2016\",\n    \"type\": \"owner_manual\",\n    \"url\": \"https://cdn.dealereprocess.org/cdn/servicemanuals/lexus/2016-rx350.pdf\",\n    \"supports\": [\n      \"RX350 engine 2GR-FKS\"\n    ],\n    \"limitations\": \"Owner manual, not parts catalog.\"\n  }\n]"
+        }
+      ]
+    }
   },
   {
     "id": "0446560120",

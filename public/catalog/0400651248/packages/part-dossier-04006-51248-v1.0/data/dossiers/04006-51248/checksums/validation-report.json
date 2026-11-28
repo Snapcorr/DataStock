@@ -1,0 +1,29 @@
+{
+  "dossier_id": "FS-04006-51248",
+  "build_id": "FS-04006-51248-BUILD-20261129-01",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "checks": {
+    "catalog_number_exact": "PASS",
+    "normalized_number": "PASS",
+    "campaign_caveat_removed": "PASS",
+    "source_ids_resolve": "PASS",
+    "research_csv_count": "PASS",
+    "pdf_exists": "PASS",
+    "pdf_text_extractable": "PASS",
+    "pdf_pages": "PASS",
+    "data_json_parse": "PASS",
+    "schema_json_parse": "PASS",
+    "local_schematic_exists": "PASS",
+    "gallery_exists": "PASS",
+    "operator_discrepancy_file": "PASS",
+    "no_prices_in_main_dossier": "PASS"
+  },
+  "warnings": [
+    "Vehicle photo binaries are not embedded locally; external gallery and source URLs are included.",
+    "Exact photograph of the 04006-51248 kit/package was not found in accessible sources.",
+    "Official Lexus recall diagram is linked externally; a local orientation schematic is embedded and marked as non-OEM."
+  ],
+  "prices_included": false,
+  "pdf_pages": 7,
+  "pdf_bytes": 166517
+}

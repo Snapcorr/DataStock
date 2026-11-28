@@ -1,0 +1,11 @@
+﻿market_id,channel,listing_or_signal,language_or_data,evidence_type,source_ids,interpretation
+MKT-01,ToyotaDXB,04006-51248 — KIT AIR BAG ASSY,English catalog label,Retail catalog,S12,Exact number/name pair; not fitment proof.
+MKT-02,Japan Spare Parts,"04006-51248 — Kit, airbag assy",English; seller says genuine OEM new/original packaging,Retail catalog,S13,"Seller claim, not EPC evidence."
+MKT-03,APEX,0400651248 — Toyota — Подушка,Russian short label,Parts aggregator,S14,Search alias; insufficient for kit contents.
+MKT-04,Stokavto,04006-51248 — Ремкомплект подушки безопасности,Russian/Ukrainian trade label,Retail catalog,S15,Useful SEO phrase.
+MKT-05,Allegro,PODUSZKA POWIETRZNA PASAŻERA AIRBAG LEXUS RX 3 04006-51248,Polish passenger-airbag wording; RX3 seller label,Marketplace,S16,Search phrase; not technical fitment.
+MKT-06,Autodil,подушка воздух пассажира ... Lexus RX 3 04006-51248,Russian/Ukrainian passenger-airbag wording,Marketplace,S17,Search phrase; not technical fitment.
+MKT-07,Volza,04006-51248 airbag repair kit; Japan to Ukraine; 5 units,Trade declaration,Shipment database,S18,"Trade signal, not compatibility proof."
+MKT-08,Russia used market,"Approx. 1,500 RX IV listings on Drom in Aug 2024; RX200t most common, RX350 rarer, RX450h harder to find",Russian market context,Market analysis,S08,Qualitative model popularity signal.
+MKT-09,Russia sales,"7,848 Lexus RX sold in Russia in 2016",Annual sales,Market statistics,S09,All RX versions aggregated.
+MKT-10,Russian community,Club Lexus RX IV thread with multiple owner reports of recall notification and passenger airbag replacement,Russian owner language,Forum,S07,Community signal; no exact kit number in thread.

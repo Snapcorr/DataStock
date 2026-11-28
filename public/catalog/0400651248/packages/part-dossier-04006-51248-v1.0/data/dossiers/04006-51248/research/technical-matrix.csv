@@ -1,0 +1,8 @@
+﻿tech_id,topic,finding,status,source_ids,notes
+TECH-01,Product class,Toyota/Lexus service kit: KIT AIR BAG ASSY; passenger airbag assembly replacement component,CONFIRMED,S01;S12;S13,04006-51248 named as replacement part in Vietnam campaign.
+TECH-02,System position,Front passenger airbag / passenger-side instrument panel airbag assembly,CONFIRMED,S03;S21;S25,Official recall diagram depicts assembly in instrument panel.
+TECH-03,Inflator design,Hybrid inflator using compressed gas and propellant,CONFIRMED,S03;S04;S05;S25,Recall notices describe hybrid inflator.
+TECH-04,Defect mechanism,Improper weld/assembly of sealing valve or retaining/burst disc may allow gas leakage and partial/unintended inflation,CONFIRMED_AS_RECALL_DESCRIPTION,S01;S03;S04;S05,Exact wording varies by national notice.
+TECH-05,Kit contents,Exact component-level bill of materials for 04006-51248 not found in accessible public sources,NOT_PUBLISHED,S01;S12;S13,"Do not invent clips, nuts, trims or other included components."
+TECH-06,Service action,Replacement of passenger airbag assembly under relevant manufacturer campaign,CONFIRMED,S03;S04,No disassembly instructions included.
+TECH-07,Safety,Pyrotechnic SRS component; handle/transport under manufacturer and dangerous-goods rules,SAFETY_NOTE,S03;S21,"Do not open, disassemble, test-fire or modify outside approved procedures."

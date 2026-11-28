@@ -1,0 +1,19 @@
+﻿seo_id,keyword_or_phrase,group,priority,model_scope,evidence_source,recommended_use
+SEO-001,04006-51248,OEM number,A,all,S01;S12;S13,Exact number in title/body
+SEO-002,0400651248,normalized number,A,all,S14,Number without hyphens
+SEO-003,Toyota 04006-51248,brand + number,A,all,S01;S12,Primary exact-match
+SEO-004,Lexus 04006-51248,brand + number,A,all,S01;S03,Primary exact-match
+SEO-005,комплект подушки безопасности пассажира,part name,A,all,S01;S03,Primary Russian phrase
+SEO-006,подушка безопасности пассажира Lexus RX,part + model,A,RX family,S01;S03;S06,Primary long-tail
+SEO-007,ремкомплект подушки безопасности Toyota,trade alias,B,all,S15,Description/search tags
+SEO-008,подушка пассажира Lexus RX,colloquial,A,RX family,S07;S16,User language
+SEO-009,KIT AIR BAG ASSY,catalog English,B,all,S12,Catalog label
+SEO-010,"Kit, airbag assy",catalog English,B,all,S13,Catalog label
+SEO-011,airbag repair kit 04006-51248,trade English,B,all,S18,Trade search
+SEO-012,Lexus RX200t AGL20 AGL25,application,A,RX200t,S03;S11,Model-code cluster
+SEO-013,Lexus RX350 GGL25,application,A,RX350,S01;S08,Model-code cluster
+SEO-014,Lexus RX450h GYL20 GYL25,application,A,RX450h,S03;S27,Model-code cluster
+SEO-015,RX IV пассажирская подушка,generation + part,B,AL20,S07;S08,Secondary long-tail
+SEO-016,04006 51248,number variant,B,all,S01,Search formatting variant
+SEO-017,подушка airbag RX,mixed language,B,RX family,S16;S17,Marketplace phrase
+SEO-018,подушка Lexus RX 3 04006-51248,seller phrase,C,seller wording only,S16;S17,"Observed phrase, not fitment label"

@@ -1,0 +1,24 @@
+{
+  "dossier_id": "FS-04006-51248",
+  "status": "COMPLETE_WITH_WARNINGS",
+  "deviations": [
+    {
+      "id": "DEV-001",
+      "severity": "WARN",
+      "item": "external_vehicle_photos",
+      "detail": "Vehicle photos are linked in assets/gallery.html and image-register.csv but not embedded as local binaries because runtime could not fetch external image bytes."
+    },
+    {
+      "id": "DEV-002",
+      "severity": "WARN",
+      "item": "exact_part_photo",
+      "detail": "Exact photo of 04006-51248 kit/package not found in accessible sources; no unrelated or generated image is represented as target part."
+    },
+    {
+      "id": "DEV-003",
+      "severity": "INFO",
+      "item": "operator_only",
+      "detail": "Discrepancy log is stored separately in operator_only/ and excluded from clean PDF and data.json."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+﻿number_id,part_number,normalized_number,name_as_published,relation_type,classification,source_ids,notes
+NUM-01,04006-51248,0400651248,"KIT AIR BAG ASSY / Kit, airbag assy",TARGET_PART,Primary service kit number,S01;S12;S13,Exact target; named as replacement part in Vietnam campaign.
+NUM-02,04006-51248,0400651248,Airbag repair kit,TRADE_DESCRIPTION,Trade declaration description,S18,Not a supersession or fitment record.
+NUM-03,73960-0E100,739600E100,"Air Bag Assy, Instrument Panel Passenger W/O Door",RELATED_STANDARD_MODULE,Related EPC module; not direct cross,S20,Catalog replacement by 73960-0E101.
+NUM-04,73960-0E101,739600E101,"Air Bag Assy, Instrument Panel Passenger W/O Door",RELATED_STANDARD_MODULE_REPLACEMENT,Catalog replacement of 73960-0E100,S20,Not direct cross to target kit.
+NUM-05,73960-0E090,739600E090,"Air Bag Assy, Instrument Panel Passenger W/O Door",RELATED_STANDARD_MODULE,Related EPC module; not direct cross,S19,Catalog replacement by 73960-0E091.
+NUM-06,73960-0E091,739600E091,"Air Bag Assy, Instrument Panel Passenger W/O Door",RELATED_STANDARD_MODULE_REPLACEMENT,Catalog replacement of 73960-0E090,S19,Not direct cross to target kit.
+NUM-07,89170-76340,8917076340,"Computer Assy, Air Bag / airbag control unit",CO-SHIPPED_REFERENCE,Separate component in same trade declaration,S18,Not a cross and not part of target kit based on available evidence.
