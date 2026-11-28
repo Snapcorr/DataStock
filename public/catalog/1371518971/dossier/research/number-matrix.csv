@@ -1,8 +1,0 @@
-﻿number;relation_type;brand;catalog_name;source_id;basis;restriction
-1-37151-897-1;original_input;Isuzu;"Shaft; Prop";SRC-001;Exact string supplied by operator and listed by third-party catalog;Not a verified supersession/application
-1371518971;same_number_format_variant;Isuzu;"Shaft; Prop";SRC-001;Same digit sequence without separators;Search form only
-137151-8971;same_number_format_variant;Isuzu;"Shaft; Prop";SRC-001;Same digit sequence with alternate separators;Search form only
-1-37151897-1;same_number_format_variant;Isuzu;"Shaft; Prop";SRC-001;Same digit sequence with alternate separators;Search form only
-1-37151-893-0;neighboring_catalog_entry;Isuzu;"Shaft; Prop";SRC-016;Separate number with same generic descriptor;Not a cross
-1-37151-896-0;neighboring_catalog_entry;Isuzu;"Shaft; Prop";SRC-017;Separate number with same generic descriptor;Not a cross
-1-37151-634-0;neighboring_catalog_entry;Isuzu;"Shaft; Prop";SRC-018;Separate number with same generic descriptor;Not a cross

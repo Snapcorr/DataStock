@@ -1,5 +1,0 @@
-﻿asset_id;category;caption;origin_type;relative_path;source_id;external_page_url;accuracy_and_limitations
-ASSET-001;parts;Generic propeller-shaft category illustration;"Generated visual; not a physical product photo and not the subject OEM";assets/parts/part-01-generic-propeller-shaft-reference.png;GEN-001;;"Generic illustration only; no dimensions/completeness/fitment proof"
-ASSET-002;technical;Generic propeller-shaft layout schematic;Generated generic schematic;assets/technical/propeller-shaft-generic-schematic-01.png;GEN-002;;"Not an OEM drawing; element presence in subject part unknown"
-EXT-IMG-001;external_reference;Isuzu NPR/NQR/NRR drive shaft, OEM 8973503733 / 8973676482;External supplier product page;;SRC-009;https://www.raneystruckparts.com/isuzu-npr-nqr-nrr-drive-shaft-8973503733-8973676482/;"Different OEM; not used as fitment evidence"
-EXT-IMG-002;external_reference;Isuzu NPR/NQR front propeller shaft, OEM 8973503874;External supplier product page;;SRC-010;https://amdstore.net/en/perednia-chastyna-kardannoho-valu-4ng1-4hg1-t/;"Different OEM; not used as fitment evidence"
