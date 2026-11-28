@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FULLSTOCKSP Part Dossier Data Schema",
+  "type": "object",
+  "required": [
+    "identity",
+    "technical",
+    "numbers",
+    "applications",
+    "seo",
+    "metadata"
+  ],
+  "properties": {
+    "identity": {
+      "type": "object",
+      "required": [
+        "catalog_number_original",
+        "catalog_number_slug",
+        "part_name",
+        "brand",
+        "part_type"
+      ]
+    },
+    "technical": {
+      "type": "object"
+    },
+    "numbers": {
+      "type": "object"
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "application_id",
+          "make",
+          "model",
+          "generation",
+          "body_style",
+          "years",
+          "position",
+          "fitment_status",
+          "oem_reference",
+          "source_ids"
+        ]
+      }
+    },
+    "seo": {
+      "type": "object"
+    },
+    "conflicts": {
+      "type": "array"
+    },
+    "assets": {
+      "type": "array"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "dossier_id",
+        "dossier_version",
+        "research_status",
+        "operator_approval",
+        "package_status",
+        "generated_at",
+        "schema_version"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

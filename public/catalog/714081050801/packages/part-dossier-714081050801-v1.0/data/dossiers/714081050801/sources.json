@@ -1,0 +1,200 @@
+{
+  "sources": [
+    {
+      "source_id": "src-001",
+      "title": "Magneti Marelli Parts Lighting EN — 2019 catalogue, A3 (8V)",
+      "publisher": "Magneti Marelli Parts & Services",
+      "source_type": "manufacturer_catalogue_pdf",
+      "url": "https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "LLH991 = 714081050801; Audi A3 (8V); application 04/12–06/16",
+        "OE/OES cross-reference table: Audi 8V3945094 = Magneti Marelli 714081050801 = LLH991",
+        "Paired catalogue entry LLH992 = 714081050701"
+      ],
+      "limitations": [
+        "Detailed application page contains an apparent RH/LH reversal for 050801/050701 compared with the manufacturer cross-reference table and older catalogue; orientation cross-checked against multiple TecDoc/retail catalogues and Audi OE suffix mapping."
+      ]
+    },
+    {
+      "source_id": "src-002",
+      "title": "Magneti Marelli Lighting catalogue 2016 — Audi A3 (8V1)",
+      "publisher": "Magneti Marelli",
+      "source_type": "manufacturer_catalogue_pdf",
+      "url": "https://www.autosluzby.cz/asl_katalog/asl_katalog/pdfdwnload/MagnetiMarelliLighting2016.pdf",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "714081050801 = LLH991, DX/RH, paired 714081050701 = LLH992, SX/LH",
+        "A3 (8V1), production from 04/12",
+        "The illustrated product row is the triangular lamp with H6 bulb icon and 3-door vehicle icon"
+      ]
+    },
+    {
+      "source_id": "src-003",
+      "title": "Magneti Marelli OE/OES cross-reference table",
+      "publisher": "Magneti Marelli Parts & Services",
+      "source_type": "manufacturer_catalogue_pdf",
+      "url": "https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Audi 8V3945094 maps to Magneti Marelli 714081050801 / LLH991",
+        "Audi 8V3945093 maps to Magneti Marelli 714081050701 / LLH992",
+        "Audi 8V3945094B maps to a different Magneti Marelli article 714081070801 / LLI011"
+      ]
+    },
+    {
+      "source_id": "src-004",
+      "title": "Rear lamp Right 714081050801 for AUDI A3",
+      "publisher": "Intercars24 / TecDoc data",
+      "source_type": "TecDoc_distributor_catalogue",
+      "url": "https://www.intercars24.ee/products/c70bde-rear-lamp-right-714081050801-do-audi-a3",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Right; Inner Section; H6W; with bulb holder",
+        "No number-plate light; with reverse light; with rear fog light",
+        "Paired article 714081050701",
+        "Fits Audi A3 8V Hatchback 3D 04.12–06.16",
+        "OE Audi 8V3945094",
+        "Other references ACI 0335924 / 0335924B and Van Wezel 0335924 / 0335924B"
+      ]
+    },
+    {
+      "source_id": "src-005",
+      "title": "714081050801 Combination Rearlight",
+      "publisher": "Spareto",
+      "source_type": "distributor_catalogue",
+      "url": "https://spareto.com/products/magneti-marelli-combination-rearlight/714081050801",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Right, inner section, H6W, with bulb holder",
+        "Without number-plate light; with reverse light; with rear fog light",
+        "Paired 714081050701; trade numbers 000081050202504 and LLH991",
+        "Weight 1.1 kg; country of origin Poland (retailer-provided)"
+      ]
+    },
+    {
+      "source_id": "src-006",
+      "title": "Piloto posterior Magneti Marelli 714081050801",
+      "publisher": "Endado",
+      "source_type": "retailer_catalogue",
+      "url": "https://www.endado.com/p/piloto-posterior-magneti-marelli-714081050801",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Right-hand mounting position; inner section; H6W; bulb holder",
+        "Reverse light and rear fog light; no number-plate light",
+        "Paired 714081050701; Audi OE 8V3945094; Van Wezel 0335924",
+        "3 doors; Audi A3 8V1 / 8VK",
+        "Image file URL shown on page: https://www.endado.com/img/p/2/6/2/5/5/4/7/2625547-large_default.jpg"
+      ],
+      "limitations": [
+        "Direct image file was not downloaded into local assets in this build."
+      ]
+    },
+    {
+      "source_id": "src-007",
+      "title": "Audi A3 8V rear light catalogue (06.2012–05.2016)",
+      "publisher": "Masel / SIGNEDA catalogue",
+      "source_type": "body_parts_catalogue",
+      "url": "https://masel.com.ua/catalog-signeda/audi/a3-(8v)-06.12-05.16",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "For 3DR, outer halogen lamps map to OE 8V3945095 / 8V3945096",
+        "For 3DR, inner halogen lamps map to OE 8V3945093 / 8V3945094",
+        "For Sportback and Sedan/Cabrio separate part-number families are listed",
+        "LED versions use different suffixes and part references"
+      ]
+    },
+    {
+      "source_id": "src-008",
+      "title": "Audi A3 8V rear lamps — Russian parts catalogue",
+      "publisher": "Reformauto",
+      "source_type": "Russian_parts_catalogue",
+      "url": "https://www.reformauto.ru/audi/audi-a3/audi-a3-2012-2016-iii-8v/",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Audi A3 3D 2012–2016: inner right rear lamp OE 8V3945094",
+        "Audi A3 3D: outer right rear lamp OE 8V3945096",
+        "Different listings for Sportback and 4D Sedan"
+      ]
+    },
+    {
+      "source_id": "src-009",
+      "title": "Audi A3 8V1 / 8VK — product fitment listing",
+      "publisher": "Trodo",
+      "source_type": "retailer_catalogue",
+      "url": "https://www.trodo.es/piloto-posterior-magneti-marelli-714081050801",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Compatibility Audi A3 (8V1, 8VK)",
+        "Right side, inner section, H6W",
+        "with bulb holder; reverse and rear fog light; paired 714081050701; line LLH991"
+      ]
+    },
+    {
+      "source_id": "src-010",
+      "title": "Magneti Marelli 714081050801 product image",
+      "publisher": "eBay product image listing",
+      "source_type": "product_image_reference",
+      "url": "https://i.ebayimg.com/images/g/gR0AAOSwTx5l2JAC/s-l1600.jpg",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "Visual reference for product article 714081050801"
+      ],
+      "limitations": [
+        "Marketplace image source; local binary download failed; provenance preserved as external reference."
+      ]
+    },
+    {
+      "source_id": "src-011",
+      "title": "Audi A3 (8V) body parts catalogue — right inner / outer lamps",
+      "publisher": "AUD771023PARTS",
+      "source_type": "Russian_parts_catalogue",
+      "url": "https://audi.fdparts.ru/shop/CID_1023.html",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "3-door external right rear lamp is OE 8V3945096",
+        "3-door internal right rear lamp is OE 8V3945094",
+        "Distinguishes hatchback 3-door, Sportback and Sedan applications"
+      ]
+    },
+    {
+      "source_id": "src-012",
+      "title": "Audi A3 8V rear lamp used part listing — OE 8V3945094",
+      "publisher": "VFO Parts",
+      "source_type": "used_OE_parts_catalogue",
+      "url": "https://www.vfo-teile.de/audi-ersatzteile/a3/a3-8v/karosserie/rueckleuchte-rechts-innen-audi-a3-8v-3-tuerer-original-heckleuchte-schlussleuchte_19735_19221",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "OE 8V3945094 described as right inner rear lamp for Audi A3 8V 3-door",
+        "Explicitly states suitable for 3-door, not Sportback"
+      ]
+    },
+    {
+      "source_id": "src-013",
+      "title": "Autodoc Audi A3 8V rear light product category",
+      "publisher": "Autodoc",
+      "source_type": "retailer_catalogue",
+      "url": "https://www.autodoc.parts/car-parts/combination-rearlight-10554/audi/a3/a3-8v1",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "714081050801 is LLH991, right inner section, H6W with bulb holder",
+        "Paired item 714081050701",
+        "Shows adjacent distinct product variants and different OE references"
+      ]
+    },
+    {
+      "source_id": "src-014",
+      "title": "Magneti Marelli catalogue 2019 — body application detailed page",
+      "publisher": "Magneti Marelli Parts & Services",
+      "source_type": "manufacturer_catalogue_pdf",
+      "url": "https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf",
+      "accessed_at": "2026-11-29",
+      "supports": [
+        "A3 (8V) application period 04/12–06/16; detailed page 101 lists paired lamp variants and vehicle pictograms"
+      ],
+      "limitations": [
+        "The extracted detailed application table assigns 050701 to DX/RH and 050801 to SX/LH, conflicting with manufacturer cross-reference table and multiple TecDoc sources. Flagged, not silently ignored."
+      ]
+    }
+  ]
+}

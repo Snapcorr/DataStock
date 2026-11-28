@@ -1,0 +1,10 @@
+﻿date,input_number,query,search_platform,source_ids,result_summary,next_branch,access_status
+2026-11-29,714081050801,"""714081050801"" Magneti Marelli Audi A3",Web search,src-001;src-004;src-005,Confirmed product code LLH991 and Audi A3 8V application,OEM mapping,DONE
+2026-11-29,714081050801,"""8V3945094"" 714081050801",Web search,src-003;src-004;src-006,OE cross-reference 8V3945094,Position/body style check,DONE
+2026-11-29,714081050801,"""714081050801"" inner outer right H6W",Web search,src-004;src-005;src-006;src-013,Right inner section; H6W; holder; reverse and rear fog,Vehicle reverse check,DONE
+2026-11-29,714081050801,Audi A3 8V 3 door 8V3945094 inner right rear light,Web search,src-007;src-008;src-011;src-012,3-door A3; inner right vs external right OE 8V3945096,Fitment boundaries,DONE
+2026-11-29,714081050801,Audi A3 8V rear lamp Magneti Marelli 2016 catalogue,Web search,src-002,"Manufacturer catalogue supports 3-door A3, 04/12 onward, right hand LLH991",Crosscheck catalogue revision,DONE
+2026-11-29,714081050801,Audi A3 8V rear lamp forums Drive2 8V3945094,Web search,,No robust independent forum corpus collected in this pass,RU Community Frequency,NOT_COMPLETED
+2026-11-29,714081050801,Audi A3 8V задний внутренний фонарь отзывы,Web search,src-008;src-011,Russian parts catalogues use inner/outer distinction; no volume metrics,RU language / SEO,PARTIAL
+2026-11-29,714081050801,Audi A3 8V 8V3945094 Wordstat search volume,Web search,,No verified Wordstat / Keyword Planner numeric metrics obtained,Search volume,NOT_TESTED
+2026-11-29,714081050801,714081050801 exact product photo,Image search,src-010,Exact-number product image located; local binary download failed,Image asset,EXTERNAL_REFERENCE_ONLY

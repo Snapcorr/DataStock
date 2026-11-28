@@ -1,0 +1,197 @@
+{
+  "identity": {
+    "catalog_number_original": "714081050801",
+    "catalog_number_slug": "714081050801",
+    "part_name": "Задний фонарь, правая внутренняя секция",
+    "operator_supplied_name": "Фонарь задний внешний правый (Audi A3 8V)",
+    "brand": "Magneti Marelli",
+    "short_code": "LLH991",
+    "part_type": "combination_rear_lamp",
+    "oem_reference": "8V3945094",
+    "ean": "8001063637594"
+  },
+  "technical": {
+    "fitting_position": "right",
+    "section": "inner",
+    "lamp_type": "H6W",
+    "bulb_holder_included": true,
+    "light_functions": [
+      "reverse_light",
+      "rear_fog_light"
+    ],
+    "number_plate_light": false,
+    "paired_article_number": "714081050701",
+    "trade_number": "000081050202504",
+    "country_of_origin_retailer_reported": "Poland"
+  },
+  "numbers": {
+    "oem": [
+      {
+        "number": "8V3945094",
+        "manufacturer": "Audi",
+        "relationship": "OE_reference",
+        "source_ids": [
+          "src-003",
+          "src-004",
+          "src-006"
+        ]
+      }
+    ],
+    "paired_opposite_side": [
+      {
+        "number": "714081050701",
+        "manufacturer": "Magneti Marelli",
+        "code": "LLH992",
+        "oe": "8V3945093",
+        "relationship": "paired_left_inner_lamp",
+        "source_ids": [
+          "src-001",
+          "src-003",
+          "src-004"
+        ]
+      }
+    ],
+    "aftermarket_cross_references": [
+      {
+        "number": "0335924",
+        "manufacturer": "Van Wezel / ACI",
+        "source_ids": [
+          "src-004",
+          "src-006"
+        ]
+      },
+      {
+        "number": "0335924B",
+        "manufacturer": "Van Wezel / ACI",
+        "source_ids": [
+          "src-004"
+        ]
+      }
+    ],
+    "trade_numbers": [
+      {
+        "number": "000081050202504",
+        "manufacturer": "Magneti Marelli",
+        "source_ids": [
+          "src-005"
+        ]
+      }
+    ]
+  },
+  "applications": [
+    {
+      "application_id": "app-001",
+      "make": "Audi",
+      "model": "A3",
+      "generation": "8V",
+      "body_style": "3-door hatchback",
+      "platform_codes": [
+        "8V1",
+        "8VK"
+      ],
+      "body_code": "8V1 / 8VK",
+      "years": "04.2012–06.2016",
+      "position": "rear right inner section",
+      "lamp_type": "H6W",
+      "equipment": [
+        "bulb holder included",
+        "reverse light",
+        "rear fog light",
+        "no number-plate light"
+      ],
+      "fitment_status": "supported_by_manufacturer_catalogue_and_multiple_TecDoc_retailers",
+      "oem_reference": "8V3945094",
+      "source_ids": [
+        "src-001",
+        "src-002",
+        "src-003",
+        "src-004",
+        "src-005",
+        "src-006",
+        "src-007",
+        "src-008",
+        "src-009",
+        "src-011",
+        "src-012",
+        "src-013"
+      ],
+      "limitations": [
+        "Verify VIN, body style and exact OE number before fitment.",
+        "No engine-specific limitation identified; this is a body lighting component.",
+        "Do not extend to Sportback 5-door or Sedan/Cabrio."
+      ]
+    }
+  ],
+  "seo": {
+    "supplier_terms": [
+      "задний фонарь внутренний правый Audi A3 8V",
+      "фонарь задний внутренний правый 3 двери",
+      "задний фонарь Audi A3 8V1",
+      "фонарь крышки багажника Audi A3 8V",
+      "фонарь задний правый Audi A3 2012–2016"
+    ],
+    "candidate_terms": [
+      "714081050801",
+      "LLH991",
+      "8V3945094",
+      "задний фонарь Audi A3 8V внутренний правый",
+      "фонарь крышки багажника Audi A3 8V 3 двери",
+      "задний фонарь Audi A3 8V1 2012 2016",
+      "Magneti Marelli LLH991",
+      "фонарь задний H6W Audi A3 8V"
+    ],
+    "candidate_terms_status": "not_volume_verified",
+    "search_volume": null,
+    "demand_rank": null
+  },
+  "conflicts": [
+    {
+      "conflict_id": "conflict-001",
+      "topic": "Manufacturer 2019 detailed page RH/LH assignment differs from OE/OES table, 2016 catalogue and TecDoc listings",
+      "status": "open_documented",
+      "resolution_basis": "Multiple cross-reference and TecDoc listings indicate 714081050801 / 8V3945094 is right inner; do not conceal the manufacturer page discrepancy.",
+      "source_ids": [
+        "src-001",
+        "src-002",
+        "src-003",
+        "src-004",
+        "src-005",
+        "src-006"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "img-001",
+      "category": "exact_part_photo",
+      "local_path": null,
+      "source_id": "src-010",
+      "status": "external_reference_only"
+    }
+  ],
+  "source_ids": [
+    "src-001",
+    "src-002",
+    "src-003",
+    "src-004",
+    "src-005",
+    "src-006",
+    "src-007",
+    "src-008",
+    "src-009",
+    "src-010",
+    "src-011",
+    "src-012",
+    "src-013",
+    "src-014"
+  ],
+  "metadata": {
+    "dossier_id": "10117736-2919-4ea7-ae31-11576a22b6ff",
+    "dossier_version": "1.0-draft",
+    "research_status": "incomplete",
+    "operator_approval": "approved",
+    "package_status": "draft",
+    "generated_at": "2026-11-28T23:00:45Z",
+    "schema_version": "1.0"
+  }
+}

@@ -1,0 +1,4 @@
+﻿model_configuration,observed_signal,source_class,source_ids,status
+Audi A3 8V 3-door,No independently counted forum corpus for this exact article/OE,Drive2 / forums,,NOT_COMPLETED
+Audi A3 8V 3-door,Russian parts catalogues use inner/outer wording; not search-volume data,Russian catalogues,src-008;src-011,PARTIAL
+Audi A3 8V,No verified Wordstat / Google Keyword Planner numeric volume,Search analytics,,NOT_TESTED

@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "id": "VAL-01",
+      "status": "PASS",
+      "detail": "data.json parsed"
+    },
+    {
+      "id": "VAL-02",
+      "status": "PASS",
+      "detail": "schema.json present"
+    },
+    {
+      "id": "VAL-03",
+      "status": "PASS",
+      "detail": "PDF generated"
+    },
+    {
+      "id": "VAL-04",
+      "status": "PASS",
+      "detail": "EPIS core files present"
+    },
+    {
+      "id": "VAL-05",
+      "status": "PASS",
+      "detail": "SHA-256 generated"
+    },
+    {
+      "id": "VAL-06",
+      "status": "PASS",
+      "detail": "ZIP CRC and extraction tested"
+    },
+    {
+      "id": "VAL-07",
+      "status": "WARN",
+      "detail": "JSON Schema validator not executed"
+    },
+    {
+      "id": "VAL-08",
+      "status": "WARN",
+      "detail": "Research incomplete; see crosscheck.md"
+    }
+  ]
+}

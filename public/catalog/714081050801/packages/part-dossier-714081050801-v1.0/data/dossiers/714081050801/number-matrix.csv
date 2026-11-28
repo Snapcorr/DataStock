@@ -1,0 +1,9 @@
+﻿input_number,related_number,manufacturer,relationship_type,reference_code,description,source_ids
+714081050801,Magneti Marelli,Input aftermarket/manufacturer article,LLH991,Right inner rear lamp,src-001;src-002;src-004;src-005
+8V3945094,Audi,OE reference,Audi OE,"Right inner rear lamp, 3-door A3 8V",src-003;src-004;src-006;src-008;src-011;src-012
+714081050701,Magneti Marelli,Paired opposite-side article,LLH992,Left inner rear lamp; not a cross for the right side,src-001;src-002;src-004;src-005
+8V3945093,Audi,OE reference for paired left side,Audi OE,Left inner rear lamp,src-003;src-004
+0335924,Van Wezel,Aftermarket cross-reference,Van Wezel,Right inner rear lamp reference,src-004;src-006
+0335924B,Van Wezel / ACI,Aftermarket cross-reference,Van Wezel / ACI,Related reference; confirm exact suffix and product specification,src-004
+0335924,ACI,Aftermarket cross-reference,ACI,Right inner rear lamp reference,src-004
+000081050202504,Magneti Marelli,Trade number / catalogue alias,Magneti Marelli,Listed by distributor alongside LLH991,src-005

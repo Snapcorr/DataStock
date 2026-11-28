@@ -1,0 +1,57 @@
+{
+  "claims": [
+    {
+      "claim_id": "claim-001",
+      "claim": "714081050801 = LLH991, Audi OE 8V3945094",
+      "source_ids": [
+        "src-001",
+        "src-003",
+        "src-004",
+        "src-005"
+      ],
+      "destination": "data.json#/identity"
+    },
+    {
+      "claim_id": "claim-002",
+      "claim": "Right inner section, H6W, bulb holder, reverse and rear fog light",
+      "source_ids": [
+        "src-004",
+        "src-005",
+        "src-006"
+      ],
+      "destination": "data.json#/technical"
+    },
+    {
+      "claim_id": "claim-003",
+      "claim": "Audi A3 8V 3-door 04.2012–06.2016 application",
+      "source_ids": [
+        "src-001",
+        "src-002",
+        "src-004",
+        "src-009"
+      ],
+      "destination": "data.json#/applications/0"
+    },
+    {
+      "claim_id": "claim-004",
+      "claim": "Outer right 3DR A3 is OE 8V3945096, inner right is 8V3945094",
+      "source_ids": [
+        "src-007",
+        "src-008",
+        "src-011"
+      ],
+      "destination": "compendium.md#3"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "img-001",
+      "source_id": "src-010",
+      "local_path": null,
+      "status": "external_reference_only"
+    }
+  ],
+  "derived_files": {
+    "compendium.md": "data.json + sources.json + application-matrix.csv + number-matrix.csv + search-log.csv"
+  }
+}
