@@ -1,0 +1,351 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "part-dossier-714081050801-v1.0/schema.json",
+  "title": "PART-DOSSIER data.json (EPIS v1.0)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "dossier_id",
+    "version",
+    "date",
+    "input_number",
+    "normalized_number",
+    "brand",
+    "part",
+    "technical_parameters",
+    "oem_alternates",
+    "cross_references",
+    "applicability_ru",
+    "user_language",
+    "images"
+  ],
+  "properties": {
+    "dossier_id": {
+      "type": "string",
+      "pattern": "^part-dossier-[0-9A-Z-]+-v[0-9]+\\.[0-9]+$"
+    },
+    "version": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "input_number": {
+      "type": "string",
+      "const": "714081050801"
+    },
+    "normalized_number": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "part": {
+      "type": "object",
+      "required": [
+        "type",
+        "construction",
+        "manufacturer"
+      ],
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "type_short": {
+          "type": "string"
+        },
+        "construction": {
+          "type": "string"
+        },
+        "manufacturer": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "technical_parameters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "name",
+          "value",
+          "unit",
+          "source_ids"
+        ],
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{2}$"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "oem_alternates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "number",
+          "relation",
+          "source_ids"
+        ],
+        "properties": {
+          "number": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string"
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{2}$"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "cross_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "brand",
+          "number",
+          "source_ids"
+        ],
+        "properties": {
+          "brand": {
+            "type": "string"
+          },
+          "number": {
+            "type": "string"
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{2}$"
+            },
+            "minItems": 2
+          }
+        }
+      }
+    },
+    "applicability_ru": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "make",
+          "model",
+          "generation",
+          "body",
+          "body_code",
+          "years_from",
+          "years_to",
+          "lighting_variant",
+          "engines",
+          "market",
+          "fitment_sources",
+          "ru_relevance",
+          "ru_relevance_sources",
+          "ru_frequency",
+          "image_id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^A[0-9]+$"
+          },
+          "make": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "generation": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          },
+          "body_code": {
+            "type": "string"
+          },
+          "years_from": {
+            "type": "integer",
+            "minimum": 1990
+          },
+          "years_to": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "lighting_variant": {
+            "type": "string"
+          },
+          "engines": {
+            "type": "string"
+          },
+          "market": {
+            "type": "string",
+            "const": "Россия"
+          },
+          "fitment_sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{2}$"
+            },
+            "minItems": 2
+          },
+          "ru_relevance": {
+            "type": "string"
+          },
+          "ru_relevance_sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{2}$"
+            },
+            "minItems": 1
+          },
+          "ru_frequency": {
+            "enum": [
+              "высокая",
+              "средняя",
+              "низкая"
+            ]
+          },
+          "image_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "user_language": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "names",
+        "search_forms",
+        "source_ids"
+      ],
+      "properties": {
+        "names": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "search_forms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^S[0-9]{2}$"
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "file",
+          "caption",
+          "source_url",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "file": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "caption": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string"
+          },
+          "author": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "applicability_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "downloaded",
+              "link_only"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "contour": "SINGER RTDA — отдельный ценовой контур, не связан с технической применимостью",
+  "number": "714081050801",
+  "observed": "2026-11-29",
+  "rub_prices_available": false,
+  "note": "Цены в рублях в открытых источниках РФ не найдены (Autolic, Avtokach — «уточните у менеджера»; Exist/Emex не отдают цену без JS/входа). Ниже ориентиры в иностранных валютах.",
+  "offers": [
+    {
+      "brand": "Magneti Marelli",
+      "number": "714081050801",
+      "price": 56.51,
+      "currency": "USD",
+      "seller": "Cars245 (рус. версия)",
+      "source_id": "S05",
+      "source_url": "https://cars245.com/ru/item/magneti-marelli-714081050801-combination-rearlight/",
+      "date": "2026-11-29",
+      "note": "без НДС"
+    },
+    {
+      "brand": "Audi (оригинал)",
+      "number": "8V3945094",
+      "price": 121.65,
+      "currency": "USD",
+      "seller": "Cars245 (рус. версия)",
+      "source_id": "S05",
+      "source_url": "https://cars245.com/ru/item/magneti-marelli-714081050801-combination-rearlight/",
+      "date": "2026-11-29",
+      "note": "без НДС"
+    },
+    {
+      "brand": "Magneti Marelli",
+      "number": "714081050801",
+      "price": 59.99,
+      "currency": "GBP",
+      "seller": "AUTODOC UK",
+      "source_id": "S01",
+      "source_url": "https://www.autodoc.co.uk/magneti-marelli/7013187",
+      "date": "2026-11-29",
+      "note": "с НДС 20%"
+    },
+    {
+      "brand": "Magneti Marelli",
+      "number": "714081050801",
+      "price": 90.49,
+      "currency": "EUR",
+      "seller": "AUTODOC IT",
+      "source_id": "S02",
+      "source_url": "https://www.autodoc24.it/car-parts/oem/8v3945094",
+      "date": "2026-11-29",
+      "note": "с НДС 22%"
+    },
+    {
+      "brand": "VAN WEZEL (аналог)",
+      "number": "0335924",
+      "price": 101.99,
+      "currency": "EUR",
+      "seller": "AUTODOC IT",
+      "source_id": "S02",
+      "source_url": "https://www.autodoc24.it/car-parts/oem/8v3945094",
+      "date": "2026-11-29",
+      "note": "с НДС 22%"
+    },
+    {
+      "brand": "Magneti Marelli",
+      "number": "714081050801",
+      "price": 4629,
+      "currency": "UAH",
+      "seller": "Renix (Украина)",
+      "source_id": "S04",
+      "source_url": "https://renix.ua/ru/part/magneti-marelli/714081050801/",
+      "date": "2026-11-29",
+      "note": "под заказ"
+    }
+  ]
+}

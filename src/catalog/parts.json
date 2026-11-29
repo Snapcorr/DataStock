@@ -7958,475 +7958,608 @@
     "quantity": 1,
     "quantityNote": "1 шт.",
     "status": "dossier",
-    "title": "Задний фонарь, правая внутренняя секция",
-    "summary": "Фонарь задний внешний правый (Audi A3 8V)",
-    "body": "# PART-DOSSIER — Magneti Marelli 714081050801\n\n**Исходный артикул:** `714081050801`  \n**Производитель:** Magneti Marelli  \n**Каталожный код:** `LLH991`  \n**Исходное описание оператора:** «Фонарь задний внешний правый (Audi A3 8V)»  \n**Установленное каталожное описание:** задний фонарь, правая внутренняя секция (Rear lamp — right inner section)  \n**Audi OE:** `8V3945094`  \n**Статус исследования:** `incomplete`  \n**Статус упаковки:** `draft`\n\n## 1. Резюме идентификации\n\nАртикул `714081050801` идентифицируется как задний правый фонарь **внутренней секции** Audi A3 поколения 8V, трёхдверный хэтчбек. Каталожный код Magneti Marelli — `LLH991`; соответствующий оригинальный номер Audi — `8V3945094`. Спецификации TecDoc-дистрибьюторов указывают H6W, наличие держателя лампы, функцию фонаря заднего хода и заднего противотуманного света; подсветка номерного знака отсутствует. [src-001–src-006, src-009, src-013]\n\nИсходное описание «внешний правый» ошибочно по типу секции. Для трёхдверного A3 8V внешний правый фонарь имеет OE `8V3945096`, а внутренний правый — `8V3945094`. [src-007, src-008, src-011]\n\n## 2. Точная идентификация и конструкция\n\n| Поле | Значение |\n|---|---|\n| Производитель | Magneti Marelli |\n| Каталожный артикул | `714081050801` |\n| Краткий код | `LLH991` |\n| OE Audi | `8V3945094` |\n| Тип | Задний комбинированный фонарь |\n| Секция | Внутренняя |\n| Сторона | Правая |\n| Тип лампы | H6W |\n| Держатель лампы | В комплекте / with bulb holder |\n| Функции | Задний ход; задний противотуманный свет |\n| Подсветка номера | Нет |\n| Парный артикул | `714081050701` — левая внутренняя секция |\n| EAN | `8001063637594` |\n| Торговый код | `000081050202504` |\n| Страна происхождения | Польша (по карточке Spareto; не подтверждено заводским паспортом изделия) |\n\nИсточники по EAN, характеристикам и парному номеру: [src-004, src-005, src-006].\n\n## 3. Применимость\n\n### 3.1. Подтверждённая конфигурация\n\n| Марка | Модель | Поколение | Кузов | Период | Позиция |\n|---|---|---|---|---|---|\n| Audi | A3 | 8V | 3-door hatchback (8V1 / 8VK) | 04.2012–06.2016 | Правая внутренняя секция |\n\nКаталог Magneti Marelli указывает Audi A3 (8V), период 04/12–06/16 и код LLH991. TecDoc-дистрибьюторы уточняют трёхдверный хэтчбек и позицию right inner section. [src-001, src-002, src-004, src-005, src-009]\n\nДля кузовной оптики двигатель обычно не является определяющим параметром, однако окончательная проверка должна выполняться по VIN и установленному OE-номеру. Доступные источники не дают основания переносить применимость на все кузова семейства 8V.\n\n### 3.2. Исключения — не смешивать\n\n- **A3 8V 3-door:** внутренний правый — `8V3945094`; внешний правый — `8V3945096`.\n- **A3 Sportback 5-door:** иная группа фонарей; номера семейства `8V494509x`.\n- **A3 Sedan/Cabrio:** отдельная группа номеров `8V594509x`.\n\nКаталог SIGNEDA раздельно перечисляет 3DR, 5DR Sportback и Sedan/Cabrio. [src-007] Российский каталог также отдельно обозначает внутреннюю и внешнюю секции 3-дверного A3. [src-008, src-011]\n\n## 4. Номера и связи\n\n| Номер | Производитель | Тип связи | Примечание |\n|---|---|---|---|\n| `714081050801` | Magneti Marelli | Исходный артикул | LLH991, правая внутренняя секция |\n| `8V3945094` | Audi | OE reference | Оригинальный номер Audi |\n| `714081050701` | Magneti Marelli | Парная деталь | Левая внутренняя секция, не кросс правой |\n| `8V3945093` | Audi | OE парной детали | Левая внутренняя секция |\n| `0335924` | Van Wezel / ACI | Aftermarket reference | Указан в кросс-ссылках дистрибьютора |\n| `0335924B` | Van Wezel / ACI | Родственная aftermarket reference | Не считать автоматически полной взаимозаменяемостью без проверки исполнения |\n| `000081050202504` | Magneti Marelli | Торговый / каталожный код | Указан рядом с LLH991 у дистрибьютора |\n\nСвязи не следует трактовать как последовательность заводских замен. Парная левая деталь не является взаимозаменяемой с правой. [src-003–src-006]\n\n## 5. Существенное расхождение в источниках\n\nВ подробной таблице применения одного из каталогов Magneti Marelli 2019 извлечённая строка для `714081050801`/`LLH991` показывает направление SX/LH, тогда как:\n- таблица OE/OES того же каталога связывает `8V3945094` с `714081050801`;\n- каталог Magneti Marelli 2016 указывает для `714081050801` сторону DX/RH;\n- TecDoc-каталоги Intercars, Spareto, Autodoc и Endado указывают Right;\n- Audi OE `8V3945094` подтверждается несколькими независимыми каталогами как правый внутренний фонарь.\n\nПо совокупности источников классификация **правая внутренняя секция** имеет более сильное подтверждение. Несовпадение подробной строки каталога Magneti Marelli 2019 сохранено в реестре конфликтов и не скрыто. Для окончательной установки ориентироваться на маркировку корпуса, OE и VIN автомобиля. [src-001–src-006]\n\n## 6. Визуальная идентификация\n\nНайдена фотография изделия с номером `714081050801` на eBay image listing. Прямая ссылка сохранена в `image-register.csv` и `sources.json`. Бинарный файл изображения не удалось загрузить в локальную папку assets в текущей среде, поэтому он не включён в архив как локальный файл. [src-010]\n\n**Визуальные признаки по каталожному изображению:** красный корпус заднего фонаря с отдельной прозрачной секцией для света заднего хода; внутреннее исполнение для крышки багажника трёхдверного кузова. Перед использованием фото в объявлении необходимо сверить корпус и маркировку с фактическим изделием.\n\n## 7. Русскоязычная представленность и SEO\n\n### 7.1. Найденные русскоязычные формулировки\n\nВ русскоязычных каталогах встречаются предметные названия:\n- задний фонарь внутренний правый Audi A3 8V;\n- фонарь задний внутренний правый 3 двери;\n- задний фонарь Audi A3 8V1;\n- фонарь крышки багажника Audi A3 8V;\n- фонарь задний правый Audi A3 2012–2016.\n\nЭти формулировки отражают язык каталогов и продавцов, а не измеренную частоту пользовательских запросов. [src-008, src-011]\n\n### 7.2. SEO-гипотезы — объём не измерен\n\n- `714081050801`;\n- `LLH991`;\n- `8V3945094`;\n- `задний фонарь Audi A3 8V внутренний правый`;\n- `фонарь крышки багажника Audi A3 8V 3 двери`;\n- `задний фонарь Audi A3 8V1 2012 2016`;\n- `Magneti Marelli LLH991`;\n- `фонарь задний H6W Audi A3 8V`.\n\nЭто поисковые сочетания для дальнейшей проверки, а не подтверждённые Wordstat-запросы.\n\n### 7.3. Рабочий SEO-заголовок\n\n**Фонарь задний внутренний правый Audi A3 8V 3DR — Magneti Marelli 714081050801 / LLH991, OE 8V3945094**\n\nНе использовать слова «внешний», «Sportback» или «Sedan» для этой позиции.\n\n## 8. Частотность и пользовательский спрос\n\nВ текущем проходе не собран достаточный массив независимых обсуждений Drive2 и русскоязычных автомобильных форумов, непосредственно относящихся к номеру `714081050801` или OE `8V3945094`. Числовая частотность Wordstat/Google Keyword Planner не получена. Поэтому рейтинг популярности модели и количественный спрос не присваиваются.\n\n## 9. Вывод\n\n1. `714081050801` — Magneti Marelli LLH991.\n2. OE Audi — `8V3945094`.\n3. Это правая **внутренняя**, а не внешняя секция заднего фонаря.\n4. Подтверждённое применение — Audi A3 8V, 3-door hatchback, 04.2012–06.2016.\n5. Парная левая деталь — `714081050701` / Audi `8V3945093`.\n6. Для внешней правой секции 3-дверного A3 применяется другое OE: `8V3945096`.\n7. Для Sportback и Sedan/Cabrio используются отдельные номера.\n8. Сохраняется конфликт направления RH/LH в одной подробной таблице Magneti Marelli 2019; совокупность cross-reference и TecDoc указывает на правую сторону.\n\n**Статус:** `incomplete` — техническая идентификация и основная применимость установлены; RU Community Frequency, поисковая статистика и локальное включение точной фотографии не завершены.\n",
+    "title": "Фонарь задний правый внутренний (в крышке багажника)",
+    "summary": "задний фонарь",
+    "body": "# Фонарь задний правый внутренний Magneti Marelli 714081050801\n\n**Каталожный номер:** 714081050801  \n**Бренд:** Magneti Marelli  \n**Тип детали:** Фонарь задний правый внутренний (в крышке багажника)  \n**Конструкция:** Галогенный (ламповый) фонарь с держателем ламп; функции: задний противотуманный огонь и фонарь заднего хода, без подсветки номерного знака  \n**Версия досье:** v1.0 от 2026-11-29\n\n## Технические параметры\n\n| Параметр | Значение | Источники |\n|---|---|---|\n| Сторона установки | правая | S01, S03, S04 |\n| Секция / положение | внутренняя часть (в крышке багажника) | S01, S03, S11, S15, S22 |\n| Число дверей кузова | 3 | S03, S04, S11, S14 |\n| Тип исполнения | галогенный (ламповый) | S01, S02 |\n| Тип лампы | H6W | S01, S03, S04, S05 |\n| Функции | задний противотуманный огонь, фонарь заднего хода; без подсветки номерного знака | S01, S03, S04 |\n| Комплектация | с держателем ламп | S01, S03, S04 |\n| PR-код комплектации Audi | 8SA (стандартные задние фонари) | S06 |\n| Парный артикул (левый) | Magneti Marelli 714081050701 | S01, S03, S05 |\n| Торговые номера Magneti Marelli | LLH991; 000081050202504 | S01, S05 |\n| EAN | 8001063637594 | S01, S04, S05 |\n\n## Оригинальные номера (OE)\n\n| Номер | Связь | Источники |\n|---|---|---|\n| Magneti Marelli 714081050801 | Исходный номер | S01, S03 |\n| Audi 8V3945094 | Оригинальный номер Audi, которому соответствует 714081050801 | S01, S02, S03, S05, S06, S13 |\n\n## Аналоги\n\n| Бренд | Номер | Источники |\n|---|---|---|\n| VAN WEZEL | 0335924 | S02, S05, S13 |\n| KLOKKERHOLM | 00270710A1 | S11, S12, S05 |\n\n## Применяемость (Россия)\n\n| № | Автомобиль | Поколение | Кузов | Годы | Исполнение фонарей | Источники |\n|---|---|---|---|---|---|---|\n| A1 | Audi A3 | 3-е поколение (8V), дорестайлинг | хэтчбек 3 дв. | 2012–2016 | галогенные задние фонари (PR-код 8SA), не LED | S01, S02, S03, S06, S11, S14 |\n\n## Как ищут в России\n\n- Названия: фонарь задний правый в крышке багажника Audi A3 8V 3-дверный; задний правый внутренний фонарь А3 8В; фонарь в крышку багажника Ауди А3; стоп правый в крышке А3 8V (S15, S16, S21)\n- Формы номера: 714081050801, 714 081 050 801, 8V3945094, 8V3 945 094, LLH991\n\n## Иллюстрации\n\n![Audi A3 (8V) хэтчбек 3 дв., дорестайлинг — вид сзади: фонари в крышке багажника](assets/vehicle-audi-a3-8v-3d-rear-black.jpg)  \n*Audi A3 (8V) хэтчбек 3 дв., дорестайлинг — вид сзади: фонари в крышке багажника. Фото: M 93, CC BY-SA 3.0 DE, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Audi_A3_1.8_TFSI_Ambition_(8V)_%E2%80%93_Heckansicht,_17._Mai_2013,_M%C3%BCnster.jpg*\n\n![Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид сзади](assets/vehicle-audi-a3-8v-3d-rear-red.jpg)  \n*Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид сзади. Фото: Thomas doerfer, CC BY 3.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot_Heck.JPG*\n\n![Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид спереди](assets/vehicle-audi-a3-8v-3d-front-red.jpg)  \n*Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид спереди. Фото: Thomas doerfer, CC BY 3.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot.JPG*\n\nФото детали (только ссылки):\n\n- Фото детали Magneti Marelli 714081050801 (фото производителя в каталоге): https://www.autodoc.co.uk/magneti-marelli/7013187\n- Фото оригинального фонаря Audi 8V3945094 (б/у, 3D): https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094\n\n## Источники\n\n- **S01** — AUTODOC (UK): MAGNETI MARELLI 714081050801: https://www.autodoc.co.uk/magneti-marelli/7013187 (доступ 2026-11-29)\n- **S02** — AUTODOC (IT): OEM 8V3945094: https://www.autodoc24.it/car-parts/oem/8v3945094 (доступ 2026-11-29)\n- **S03** — Avtokach.ru (рус.): 714081050801 MAGNETI MARELLI Задний фонарь: https://avtokach.ru/elektrika/fonar-zadnij/714081050801-magneti-marelli-zadnij-fonar (доступ 2026-11-29)\n- **S04** — Renix (рус.): Задний правый фонарь Magneti Marelli 714081050801: https://renix.ua/ru/part/magneti-marelli/714081050801/ (доступ 2026-11-29)\n- **S05** — Cars245 (рус.): MAGNETI MARELLI 714081050801: https://cars245.com/ru/item/magneti-marelli-714081050801-combination-rearlight/ (доступ 2026-11-29)\n- **S06** — Cars245 (DE): AUDI 8V3945094 Schlussleuchte: https://cars245.com/de/item/audi-volkswagen-8V3945094-light/ (доступ 2026-11-29)\n- **S07** — Cars245 (EN): AUDI 8V3945094A LED Tail Light: https://cars245.com/en/item/audi-volkswagen-8V3945094A-led-tail-light-right/ (доступ 2026-11-29)\n- **S08** — Alvadi: Tail light AL 8V3945094B: https://alvadi.ch/en/item/product-30977855 (доступ 2026-11-29)\n- **S09** — Eurowagens: Magneti Marelli Rear Light Inner LED Right (LLI011): https://eurowagens.com/products/rear-light-inner-led-right-lli011 (доступ 2026-11-29)\n- **S10** — Originalteilemarkt: LED-Schlussleuchte rechts 8V3945094E: https://originalteilemarkt.de/led-schlussleuchte-rechts-8v3945094e-2812477 (доступ 2026-11-29)\n- **S11** — AMCarParts: KLOKKERHOLM 00270710A1: https://www.amcarparts.co.uk/klokkerholm/149640-rear-tail-light-kk-00270710a1-5714270355108 (доступ 2026-11-29)\n- **S12** — eAutoParts: KLOKKERHOLM 00270710A1 OE Ref 8V3945094: https://www.eautoparts.co.uk/rear-tail-light-klokkerholm-00270710a1-oe-ref-8v3945094 (доступ 2026-11-29)\n- **S13** — CarParts247: MAGNETI MARELLI 714081050801: https://carparts247.co.uk/magneti-marelli-121743015.html (доступ 2026-11-29)\n- **S14** — Davicar: AUDI A3 8V 3D lampa tył prawa 8V3945094: https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094 (доступ 2026-11-29)\n- **S15** — Restauto (рус.): фонарь Audi A3 8V правый задний: https://restauto.com.ua/ru/product/255119-13448334277/ (доступ 2026-11-29)\n- **S16** — Xbaz.ru (РФ): фонарь правый задний Audi A3 8V 8V5945094A: https://xbaz.ru/balashiha/zapchasti/product-fonar-audi-a3-8v-1-8-cjsa-zadnii-pravyi-0100000064afc8b9ce0df483/ (доступ 2026-11-29)\n- **S17** — DEPO / fdauto.ru (РФ): 446-1326R-UE: https://depo.fdauto.ru/shop/UID_s111905.html (доступ 2026-11-29)\n- **S18** — AUTODOC (UK): OEM 8V4945096: https://www.autodoc.co.uk/car-parts/oem/8v4945096 (доступ 2026-11-29)\n- **S19** — Колёса.ру: «Новый Audi A3 доехал до России» (08.08.2012): https://www.kolesa.ru/news/novyy-audi-a3-doehal-do-rossii-2012-08-08 (доступ 2026-11-29)\n- **S20** — Автосреда: «Названы российские цены новой трехдверки Audi»: https://www.avtosreda.ru/news-common/nazvani-rossiiskie-ceni-novoi-trehdverki-audi/ (доступ 2026-11-29)\n- **S21** — DRIVE2: «Установка задних LED фонарей Ауди А3 8v рестайлинг»: https://www.drive2.ru/l/553645887100813406/ (доступ 2026-11-29)\n- **S22** — B-Parts: Right tailgate light AUDI A3 (8V1, 8VK): https://www.b-parts.co.uk/auto-parts/lights/right-tailgate-light-audi-a3-8v1-8vk-2012-2013-2014-2015-2016-2017-2018-2019-2020-32207780 (доступ 2026-11-29)\n- **S23** — Krik.bg: комплект задних фонарей Audi A3 8V3945093/094, 8V3945095C/096C: https://krik.bg/products/audi-a3-komplekt-zadni-farove-8v3945093-8v3945094-41f05924a (доступ 2026-11-29)\n",
     "photos": [
       {
-        "src": "https://i.ebayimg.com/images/g/gR0AAOSwTx5l2JAC/s-l1600.jpg",
-        "alt": "Magneti Marelli rear inner right lamp",
+        "src": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/assets/vehicle-audi-a3-8v-3d-rear-black.jpg",
+        "alt": "Audi A3 (8V) хэтчбек 3 дв., дорестайлинг — вид сзади: фонари в крышке багажника",
+        "role": "reference"
+      },
+      {
+        "src": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/assets/vehicle-audi-a3-8v-3d-rear-red.jpg",
+        "alt": "Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид сзади",
+        "role": "reference"
+      },
+      {
+        "src": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/assets/vehicle-audi-a3-8v-3d-front-red.jpg",
+        "alt": "Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид спереди",
         "role": "reference"
       }
     ],
     "links": [
       {
-        "label": "Magneti Marelli Parts Lighting EN — 2019 catalogue, A3 (8V)",
-        "href": "https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf"
+        "label": "AUTODOC (UK): MAGNETI MARELLI 714081050801",
+        "href": "https://www.autodoc.co.uk/magneti-marelli/7013187"
       },
       {
-        "label": "Magneti Marelli Lighting catalogue 2016 — Audi A3 (8V1)",
-        "href": "https://www.autosluzby.cz/asl_katalog/asl_katalog/pdfdwnload/MagnetiMarelliLighting2016.pdf"
+        "label": "AUTODOC (IT): OEM 8V3945094",
+        "href": "https://www.autodoc24.it/car-parts/oem/8v3945094"
       },
       {
-        "label": "Magneti Marelli OE/OES cross-reference table",
-        "href": "https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf"
+        "label": "Avtokach.ru (рус.): 714081050801 MAGNETI MARELLI Задний фонарь",
+        "href": "https://avtokach.ru/elektrika/fonar-zadnij/714081050801-magneti-marelli-zadnij-fonar"
       },
       {
-        "label": "Rear lamp Right 714081050801 for AUDI A3",
-        "href": "https://www.intercars24.ee/products/c70bde-rear-lamp-right-714081050801-do-audi-a3"
+        "label": "Renix (рус.): Задний правый фонарь Magneti Marelli 714081050801",
+        "href": "https://renix.ua/ru/part/magneti-marelli/714081050801/"
       },
       {
-        "label": "714081050801 Combination Rearlight",
-        "href": "https://spareto.com/products/magneti-marelli-combination-rearlight/714081050801"
+        "label": "Cars245 (рус.): MAGNETI MARELLI 714081050801",
+        "href": "https://cars245.com/ru/item/magneti-marelli-714081050801-combination-rearlight/"
       },
       {
-        "label": "Piloto posterior Magneti Marelli 714081050801",
-        "href": "https://www.endado.com/p/piloto-posterior-magneti-marelli-714081050801"
+        "label": "Cars245 (DE): AUDI 8V3945094 Schlussleuchte",
+        "href": "https://cars245.com/de/item/audi-volkswagen-8V3945094-light/"
       },
       {
-        "label": "Audi A3 8V rear light catalogue (06.2012–05.2016)",
-        "href": "https://masel.com.ua/catalog-signeda/audi/a3-(8v)-06.12-05.16"
+        "label": "Cars245 (EN): AUDI 8V3945094A LED Tail Light",
+        "href": "https://cars245.com/en/item/audi-volkswagen-8V3945094A-led-tail-light-right/"
       },
       {
-        "label": "Audi A3 8V rear lamps — Russian parts catalogue",
-        "href": "https://www.reformauto.ru/audi/audi-a3/audi-a3-2012-2016-iii-8v/"
+        "label": "Alvadi: Tail light AL 8V3945094B",
+        "href": "https://alvadi.ch/en/item/product-30977855"
       },
       {
-        "label": "Audi A3 8V1 / 8VK — product fitment listing",
-        "href": "https://www.trodo.es/piloto-posterior-magneti-marelli-714081050801"
+        "label": "Eurowagens: Magneti Marelli Rear Light Inner LED Right (LLI011)",
+        "href": "https://eurowagens.com/products/rear-light-inner-led-right-lli011"
       },
       {
-        "label": "Magneti Marelli 714081050801 product image",
-        "href": "https://i.ebayimg.com/images/g/gR0AAOSwTx5l2JAC/s-l1600.jpg"
+        "label": "Originalteilemarkt: LED-Schlussleuchte rechts 8V3945094E",
+        "href": "https://originalteilemarkt.de/led-schlussleuchte-rechts-8v3945094e-2812477"
       },
       {
-        "label": "Audi A3 (8V) body parts catalogue — right inner / outer lamps",
-        "href": "https://audi.fdparts.ru/shop/CID_1023.html"
+        "label": "AMCarParts: KLOKKERHOLM 00270710A1",
+        "href": "https://www.amcarparts.co.uk/klokkerholm/149640-rear-tail-light-kk-00270710a1-5714270355108"
       },
       {
-        "label": "Audi A3 8V rear lamp used part listing — OE 8V3945094",
-        "href": "https://www.vfo-teile.de/audi-ersatzteile/a3/a3-8v/karosserie/rueckleuchte-rechts-innen-audi-a3-8v-3-tuerer-original-heckleuchte-schlussleuchte_19735_19221"
+        "label": "eAutoParts: KLOKKERHOLM 00270710A1 OE Ref 8V3945094",
+        "href": "https://www.eautoparts.co.uk/rear-tail-light-klokkerholm-00270710a1-oe-ref-8v3945094"
       },
       {
-        "label": "Autodoc Audi A3 8V rear light product category",
-        "href": "https://www.autodoc.parts/car-parts/combination-rearlight-10554/audi/a3/a3-8v1"
+        "label": "CarParts247: MAGNETI MARELLI 714081050801",
+        "href": "https://carparts247.co.uk/magneti-marelli-121743015.html"
       },
       {
-        "label": "Magneti Marelli catalogue 2019 — body application detailed page",
-        "href": "https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf"
+        "label": "Davicar: AUDI A3 8V 3D lampa tył prawa 8V3945094",
+        "href": "https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094"
+      },
+      {
+        "label": "Restauto (рус.): фонарь Audi A3 8V правый задний",
+        "href": "https://restauto.com.ua/ru/product/255119-13448334277/"
+      },
+      {
+        "label": "Xbaz.ru (РФ): фонарь правый задний Audi A3 8V 8V5945094A",
+        "href": "https://xbaz.ru/balashiha/zapchasti/product-fonar-audi-a3-8v-1-8-cjsa-zadnii-pravyi-0100000064afc8b9ce0df483/"
+      },
+      {
+        "label": "DEPO / fdauto.ru (РФ): 446-1326R-UE",
+        "href": "https://depo.fdauto.ru/shop/UID_s111905.html"
+      },
+      {
+        "label": "AUTODOC (UK): OEM 8V4945096",
+        "href": "https://www.autodoc.co.uk/car-parts/oem/8v4945096"
+      },
+      {
+        "label": "Колёса.ру: «Новый Audi A3 доехал до России» (08.08.2012)",
+        "href": "https://www.kolesa.ru/news/novyy-audi-a3-doehal-do-rossii-2012-08-08"
+      },
+      {
+        "label": "Автосреда: «Названы российские цены новой трехдверки Audi»",
+        "href": "https://www.avtosreda.ru/news-common/nazvani-rossiiskie-ceni-novoi-trehdverki-audi/"
+      },
+      {
+        "label": "DRIVE2: «Установка задних LED фонарей Ауди А3 8v рестайлинг»",
+        "href": "https://www.drive2.ru/l/553645887100813406/"
+      },
+      {
+        "label": "B-Parts: Right tailgate light AUDI A3 (8V1, 8VK)",
+        "href": "https://www.b-parts.co.uk/auto-parts/lights/right-tailgate-light-audi-a3-8v1-8vk-2012-2013-2014-2015-2016-2017-2018-2019-2020-32207780"
+      },
+      {
+        "label": "Krik.bg: комплект задних фонарей Audi A3 8V3945093/094, 8V3945095C/096C",
+        "href": "https://krik.bg/products/audi-a3-komplekt-zadni-farove-8v3945093-8v3945094-41f05924a"
       }
     ],
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-11-29",
     "payload": {
-      "package": "part-dossier-714081050801-v1.0",
+      "package": "part-dossier-714081050801-v1.0 (1)",
       "data": {
-        "identity": {
-          "catalog_number_original": "714081050801",
-          "catalog_number_slug": "714081050801",
-          "part_name": "Задний фонарь, правая внутренняя секция",
-          "operator_supplied_name": "Фонарь задний внешний правый (Audi A3 8V)",
-          "brand": "Magneti Marelli",
-          "short_code": "LLH991",
-          "part_type": "combination_rear_lamp",
-          "oem_reference": "8V3945094",
-          "ean": "8001063637594"
+        "dossier_id": "part-dossier-714081050801-v1.0",
+        "version": "1.0",
+        "date": "2026-11-29",
+        "input_number": "714081050801",
+        "normalized_number": "714081050801",
+        "brand": "Magneti Marelli",
+        "part": {
+          "type": "Фонарь задний правый внутренний (в крышке багажника)",
+          "type_short": "задний фонарь",
+          "construction": "Галогенный (ламповый) фонарь с держателем ламп; функции: задний противотуманный огонь и фонарь заднего хода, без подсветки номерного знака",
+          "manufacturer": "Magneti Marelli (качество по каталогу TecDoc: O.E. (Original))"
         },
-        "technical": {
-          "fitting_position": "right",
-          "section": "inner",
-          "lamp_type": "H6W",
-          "bulb_holder_included": true,
-          "light_functions": [
-            "reverse_light",
-            "rear_fog_light"
-          ],
-          "number_plate_light": false,
-          "paired_article_number": "714081050701",
-          "trade_number": "000081050202504",
-          "country_of_origin_retailer_reported": "Poland"
-        },
-        "numbers": {
-          "oem": [
-            {
-              "number": "8V3945094",
-              "manufacturer": "Audi",
-              "relationship": "OE_reference",
-              "source_ids": [
-                "src-003",
-                "src-004",
-                "src-006"
-              ]
-            }
-          ],
-          "paired_opposite_side": [
-            {
-              "number": "714081050701",
-              "manufacturer": "Magneti Marelli",
-              "code": "LLH992",
-              "oe": "8V3945093",
-              "relationship": "paired_left_inner_lamp",
-              "source_ids": [
-                "src-001",
-                "src-003",
-                "src-004"
-              ]
-            }
-          ],
-          "aftermarket_cross_references": [
-            {
-              "number": "0335924",
-              "manufacturer": "Van Wezel / ACI",
-              "source_ids": [
-                "src-004",
-                "src-006"
-              ]
-            },
-            {
-              "number": "0335924B",
-              "manufacturer": "Van Wezel / ACI",
-              "source_ids": [
-                "src-004"
-              ]
-            }
-          ],
-          "trade_numbers": [
-            {
-              "number": "000081050202504",
-              "manufacturer": "Magneti Marelli",
-              "source_ids": [
-                "src-005"
-              ]
-            }
-          ]
-        },
-        "applications": [
+        "technical_parameters": [
           {
-            "application_id": "app-001",
+            "key": "side",
+            "name": "Сторона установки",
+            "value": "правая",
+            "unit": null,
+            "source_ids": [
+              "S01",
+              "S03",
+              "S04"
+            ]
+          },
+          {
+            "key": "section",
+            "name": "Секция / положение",
+            "value": "внутренняя часть (в крышке багажника)",
+            "unit": null,
+            "source_ids": [
+              "S01",
+              "S03",
+              "S11",
+              "S15",
+              "S22"
+            ]
+          },
+          {
+            "key": "doors",
+            "name": "Число дверей кузова",
+            "value": "3",
+            "unit": null,
+            "source_ids": [
+              "S03",
+              "S04",
+              "S11",
+              "S14"
+            ]
+          },
+          {
+            "key": "light_design",
+            "name": "Тип исполнения",
+            "value": "галогенный (ламповый)",
+            "unit": null,
+            "source_ids": [
+              "S01",
+              "S02"
+            ]
+          },
+          {
+            "key": "lamp_type",
+            "name": "Тип лампы",
+            "value": "H6W",
+            "unit": null,
+            "source_ids": [
+              "S01",
+              "S03",
+              "S04",
+              "S05"
+            ]
+          },
+          {
+            "key": "functions",
+            "name": "Функции",
+            "value": "задний противотуманный огонь, фонарь заднего хода; без подсветки номерного знака",
+            "unit": null,
+            "source_ids": [
+              "S01",
+              "S03",
+              "S04"
+            ]
+          },
+          {
+            "key": "bulb_holder",
+            "name": "Комплектация",
+            "value": "с держателем ламп",
+            "unit": null,
+            "source_ids": [
+              "S01",
+              "S03",
+              "S04"
+            ]
+          },
+          {
+            "key": "pr_code",
+            "name": "PR-код комплектации Audi",
+            "value": "8SA (стандартные задние фонари)",
+            "unit": null,
+            "source_ids": [
+              "S06"
+            ]
+          },
+          {
+            "key": "pair_left",
+            "name": "Парный артикул (левый)",
+            "value": "Magneti Marelli 714081050701",
+            "unit": null,
+            "source_ids": [
+              "S01",
+              "S03",
+              "S05"
+            ]
+          },
+          {
+            "key": "trade_numbers",
+            "name": "Торговые номера Magneti Marelli",
+            "value": "LLH991; 000081050202504",
+            "unit": null,
+            "source_ids": [
+              "S01",
+              "S05"
+            ]
+          },
+          {
+            "key": "ean",
+            "name": "EAN",
+            "value": "8001063637594",
+            "unit": null,
+            "source_ids": [
+              "S01",
+              "S04",
+              "S05"
+            ]
+          }
+        ],
+        "oem_alternates": [
+          {
+            "number": "Audi 8V3945094",
+            "relation": "Оригинальный номер Audi, которому соответствует 714081050801",
+            "source_ids": [
+              "S01",
+              "S02",
+              "S03",
+              "S05",
+              "S06",
+              "S13"
+            ]
+          }
+        ],
+        "cross_references": [
+          {
+            "brand": "VAN WEZEL",
+            "number": "0335924",
+            "source_ids": [
+              "S02",
+              "S05",
+              "S13"
+            ]
+          },
+          {
+            "brand": "KLOKKERHOLM",
+            "number": "00270710A1",
+            "source_ids": [
+              "S11",
+              "S12",
+              "S05"
+            ]
+          }
+        ],
+        "applicability_ru": [
+          {
+            "id": "A1",
             "make": "Audi",
             "model": "A3",
-            "generation": "8V",
-            "body_style": "3-door hatchback",
-            "platform_codes": [
-              "8V1",
-              "8VK"
+            "generation": "3-е поколение (8V), дорестайлинг",
+            "body": "хэтчбек 3 дв.",
+            "body_code": "8V1",
+            "years_from": 2012,
+            "years_to": 2016,
+            "lighting_variant": "галогенные задние фонари (PR-код 8SA), не LED",
+            "engines": "все двигатели кузова",
+            "market": "Россия",
+            "fitment_sources": [
+              "S01",
+              "S02",
+              "S03",
+              "S06",
+              "S11",
+              "S14"
             ],
-            "body_code": "8V1 / 8VK",
-            "years": "04.2012–06.2016",
-            "position": "rear right inner section",
-            "lamp_type": "H6W",
-            "equipment": [
-              "bulb holder included",
-              "reverse light",
-              "rear fog light",
-              "no number-plate light"
+            "ru_relevance": "Трёхдверный A3 (8V) официально продавался в России с сентября 2012 г.",
+            "ru_relevance_sources": [
+              "S19",
+              "S20"
             ],
-            "fitment_status": "supported_by_manufacturer_catalogue_and_multiple_TecDoc_retailers",
-            "oem_reference": "8V3945094",
-            "source_ids": [
-              "src-001",
-              "src-002",
-              "src-003",
-              "src-004",
-              "src-005",
-              "src-006",
-              "src-007",
-              "src-008",
-              "src-009",
-              "src-011",
-              "src-012",
-              "src-013"
-            ],
-            "limitations": [
-              "Verify VIN, body style and exact OE number before fitment.",
-              "No engine-specific limitation identified; this is a body lighting component.",
-              "Do not extend to Sportback 5-door or Sedan/Cabrio."
-            ]
+            "ru_frequency": "низкая",
+            "image_id": "IMG-01"
           }
         ],
-        "seo": {
-          "supplier_terms": [
-            "задний фонарь внутренний правый Audi A3 8V",
-            "фонарь задний внутренний правый 3 двери",
-            "задний фонарь Audi A3 8V1",
-            "фонарь крышки багажника Audi A3 8V",
-            "фонарь задний правый Audi A3 2012–2016"
+        "user_language": {
+          "names": [
+            "фонарь задний правый в крышке багажника Audi A3 8V 3-дверный",
+            "задний правый внутренний фонарь А3 8В",
+            "фонарь в крышку багажника Ауди А3",
+            "стоп правый в крышке А3 8V"
           ],
-          "candidate_terms": [
+          "search_forms": [
             "714081050801",
-            "LLH991",
+            "714 081 050 801",
             "8V3945094",
-            "задний фонарь Audi A3 8V внутренний правый",
-            "фонарь крышки багажника Audi A3 8V 3 двери",
-            "задний фонарь Audi A3 8V1 2012 2016",
-            "Magneti Marelli LLH991",
-            "фонарь задний H6W Audi A3 8V"
+            "8V3 945 094",
+            "LLH991"
           ],
-          "candidate_terms_status": "not_volume_verified",
-          "search_volume": null,
-          "demand_rank": null
+          "source_ids": [
+            "S15",
+            "S16",
+            "S21"
+          ]
         },
-        "conflicts": [
+        "images": [
           {
-            "conflict_id": "conflict-001",
-            "topic": "Manufacturer 2019 detailed page RH/LH assignment differs from OE/OES table, 2016 catalogue and TecDoc listings",
-            "status": "open_documented",
-            "resolution_basis": "Multiple cross-reference and TecDoc listings indicate 714081050801 / 8V3945094 is right inner; do not conceal the manufacturer page discrepancy.",
-            "source_ids": [
-              "src-001",
-              "src-002",
-              "src-003",
-              "src-004",
-              "src-005",
-              "src-006"
-            ]
-          }
-        ],
-        "assets": [
-          {
-            "asset_id": "img-001",
-            "category": "exact_part_photo",
-            "local_path": null,
-            "source_id": "src-010",
-            "status": "external_reference_only"
-          }
-        ],
-        "source_ids": [
-          "src-001",
-          "src-002",
-          "src-003",
-          "src-004",
-          "src-005",
-          "src-006",
-          "src-007",
-          "src-008",
-          "src-009",
-          "src-010",
-          "src-011",
-          "src-012",
-          "src-013",
-          "src-014"
-        ],
-        "metadata": {
-          "dossier_id": "10117736-2919-4ea7-ae31-11576a22b6ff",
-          "dossier_version": "1.0-draft",
-          "research_status": "incomplete",
-          "operator_approval": "approved",
-          "package_status": "draft",
-          "generated_at": "2026-11-28T23:00:45Z",
-          "schema_version": "1.0"
-        }
-      },
-      "sources": {
-        "sources": [
-          {
-            "source_id": "src-001",
-            "title": "Magneti Marelli Parts Lighting EN — 2019 catalogue, A3 (8V)",
-            "publisher": "Magneti Marelli Parts & Services",
-            "source_type": "manufacturer_catalogue_pdf",
-            "url": "https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "LLH991 = 714081050801; Audi A3 (8V); application 04/12–06/16",
-              "OE/OES cross-reference table: Audi 8V3945094 = Magneti Marelli 714081050801 = LLH991",
-              "Paired catalogue entry LLH992 = 714081050701"
-            ],
-            "limitations": [
-              "Detailed application page contains an apparent RH/LH reversal for 050801/050701 compared with the manufacturer cross-reference table and older catalogue; orientation cross-checked against multiple TecDoc/retail catalogues and Audi OE suffix mapping."
-            ]
+            "id": "IMG-01",
+            "file": "assets/vehicle-audi-a3-8v-3d-rear-black.jpg",
+            "caption": "Audi A3 (8V) хэтчбек 3 дв., дорестайлинг — вид сзади: фонари в крышке багажника",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A3_1.8_TFSI_Ambition_(8V)_%E2%80%93_Heckansicht,_17._Mai_2013,_M%C3%BCnster.jpg",
+            "author": "M 93",
+            "license": "CC BY-SA 3.0 DE",
+            "applicability_id": "A1",
+            "status": "downloaded"
           },
           {
-            "source_id": "src-002",
-            "title": "Magneti Marelli Lighting catalogue 2016 — Audi A3 (8V1)",
-            "publisher": "Magneti Marelli",
-            "source_type": "manufacturer_catalogue_pdf",
-            "url": "https://www.autosluzby.cz/asl_katalog/asl_katalog/pdfdwnload/MagnetiMarelliLighting2016.pdf",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "714081050801 = LLH991, DX/RH, paired 714081050701 = LLH992, SX/LH",
-              "A3 (8V1), production from 04/12",
-              "The illustrated product row is the triangular lamp with H6 bulb icon and 3-door vehicle icon"
-            ]
+            "id": "IMG-02",
+            "file": "assets/vehicle-audi-a3-8v-3d-rear-red.jpg",
+            "caption": "Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид сзади",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot_Heck.JPG",
+            "author": "Thomas doerfer",
+            "license": "CC BY 3.0",
+            "applicability_id": "A1",
+            "status": "downloaded"
           },
           {
-            "source_id": "src-003",
-            "title": "Magneti Marelli OE/OES cross-reference table",
-            "publisher": "Magneti Marelli Parts & Services",
-            "source_type": "manufacturer_catalogue_pdf",
-            "url": "https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "Audi 8V3945094 maps to Magneti Marelli 714081050801 / LLH991",
-              "Audi 8V3945093 maps to Magneti Marelli 714081050701 / LLH992",
-              "Audi 8V3945094B maps to a different Magneti Marelli article 714081070801 / LLI011"
-            ]
+            "id": "IMG-03",
+            "file": "assets/vehicle-audi-a3-8v-3d-front-red.jpg",
+            "caption": "Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид спереди",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot.JPG",
+            "author": "Thomas doerfer",
+            "license": "CC BY 3.0",
+            "applicability_id": "A1",
+            "status": "downloaded"
           },
           {
-            "source_id": "src-004",
-            "title": "Rear lamp Right 714081050801 for AUDI A3",
-            "publisher": "Intercars24 / TecDoc data",
-            "source_type": "TecDoc_distributor_catalogue",
-            "url": "https://www.intercars24.ee/products/c70bde-rear-lamp-right-714081050801-do-audi-a3",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "Right; Inner Section; H6W; with bulb holder",
-              "No number-plate light; with reverse light; with rear fog light",
-              "Paired article 714081050701",
-              "Fits Audi A3 8V Hatchback 3D 04.12–06.16",
-              "OE Audi 8V3945094",
-              "Other references ACI 0335924 / 0335924B and Van Wezel 0335924 / 0335924B"
-            ]
+            "id": "IMG-L01",
+            "file": null,
+            "caption": "Фото детали Magneti Marelli 714081050801 (фото производителя в каталоге)",
+            "source_url": "https://www.autodoc.co.uk/magneti-marelli/7013187",
+            "author": null,
+            "license": null,
+            "applicability_id": null,
+            "status": "link_only",
+            "note": "Фото предоставлено производителем каталогу, свободной лицензии нет; на Wikimedia Commons и в пресс-материалах Marelli чистого фото этого номера не найдено — только ссылка."
           },
           {
-            "source_id": "src-005",
-            "title": "714081050801 Combination Rearlight",
-            "publisher": "Spareto",
-            "source_type": "distributor_catalogue",
-            "url": "https://spareto.com/products/magneti-marelli-combination-rearlight/714081050801",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "Right, inner section, H6W, with bulb holder",
-              "Without number-plate light; with reverse light; with rear fog light",
-              "Paired 714081050701; trade numbers 000081050202504 and LLH991",
-              "Weight 1.1 kg; country of origin Poland (retailer-provided)"
-            ]
-          },
-          {
-            "source_id": "src-006",
-            "title": "Piloto posterior Magneti Marelli 714081050801",
-            "publisher": "Endado",
-            "source_type": "retailer_catalogue",
-            "url": "https://www.endado.com/p/piloto-posterior-magneti-marelli-714081050801",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "Right-hand mounting position; inner section; H6W; bulb holder",
-              "Reverse light and rear fog light; no number-plate light",
-              "Paired 714081050701; Audi OE 8V3945094; Van Wezel 0335924",
-              "3 doors; Audi A3 8V1 / 8VK",
-              "Image file URL shown on page: https://www.endado.com/img/p/2/6/2/5/5/4/7/2625547-large_default.jpg"
-            ],
-            "limitations": [
-              "Direct image file was not downloaded into local assets in this build."
-            ]
-          },
-          {
-            "source_id": "src-007",
-            "title": "Audi A3 8V rear light catalogue (06.2012–05.2016)",
-            "publisher": "Masel / SIGNEDA catalogue",
-            "source_type": "body_parts_catalogue",
-            "url": "https://masel.com.ua/catalog-signeda/audi/a3-(8v)-06.12-05.16",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "For 3DR, outer halogen lamps map to OE 8V3945095 / 8V3945096",
-              "For 3DR, inner halogen lamps map to OE 8V3945093 / 8V3945094",
-              "For Sportback and Sedan/Cabrio separate part-number families are listed",
-              "LED versions use different suffixes and part references"
-            ]
-          },
-          {
-            "source_id": "src-008",
-            "title": "Audi A3 8V rear lamps — Russian parts catalogue",
-            "publisher": "Reformauto",
-            "source_type": "Russian_parts_catalogue",
-            "url": "https://www.reformauto.ru/audi/audi-a3/audi-a3-2012-2016-iii-8v/",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "Audi A3 3D 2012–2016: inner right rear lamp OE 8V3945094",
-              "Audi A3 3D: outer right rear lamp OE 8V3945096",
-              "Different listings for Sportback and 4D Sedan"
-            ]
-          },
-          {
-            "source_id": "src-009",
-            "title": "Audi A3 8V1 / 8VK — product fitment listing",
-            "publisher": "Trodo",
-            "source_type": "retailer_catalogue",
-            "url": "https://www.trodo.es/piloto-posterior-magneti-marelli-714081050801",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "Compatibility Audi A3 (8V1, 8VK)",
-              "Right side, inner section, H6W",
-              "with bulb holder; reverse and rear fog light; paired 714081050701; line LLH991"
-            ]
-          },
-          {
-            "source_id": "src-010",
-            "title": "Magneti Marelli 714081050801 product image",
-            "publisher": "eBay product image listing",
-            "source_type": "product_image_reference",
-            "url": "https://i.ebayimg.com/images/g/gR0AAOSwTx5l2JAC/s-l1600.jpg",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "Visual reference for product article 714081050801"
-            ],
-            "limitations": [
-              "Marketplace image source; local binary download failed; provenance preserved as external reference."
-            ]
-          },
-          {
-            "source_id": "src-011",
-            "title": "Audi A3 (8V) body parts catalogue — right inner / outer lamps",
-            "publisher": "AUD771023PARTS",
-            "source_type": "Russian_parts_catalogue",
-            "url": "https://audi.fdparts.ru/shop/CID_1023.html",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "3-door external right rear lamp is OE 8V3945096",
-              "3-door internal right rear lamp is OE 8V3945094",
-              "Distinguishes hatchback 3-door, Sportback and Sedan applications"
-            ]
-          },
-          {
-            "source_id": "src-012",
-            "title": "Audi A3 8V rear lamp used part listing — OE 8V3945094",
-            "publisher": "VFO Parts",
-            "source_type": "used_OE_parts_catalogue",
-            "url": "https://www.vfo-teile.de/audi-ersatzteile/a3/a3-8v/karosserie/rueckleuchte-rechts-innen-audi-a3-8v-3-tuerer-original-heckleuchte-schlussleuchte_19735_19221",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "OE 8V3945094 described as right inner rear lamp for Audi A3 8V 3-door",
-              "Explicitly states suitable for 3-door, not Sportback"
-            ]
-          },
-          {
-            "source_id": "src-013",
-            "title": "Autodoc Audi A3 8V rear light product category",
-            "publisher": "Autodoc",
-            "source_type": "retailer_catalogue",
-            "url": "https://www.autodoc.parts/car-parts/combination-rearlight-10554/audi/a3/a3-8v1",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "714081050801 is LLH991, right inner section, H6W with bulb holder",
-              "Paired item 714081050701",
-              "Shows adjacent distinct product variants and different OE references"
-            ]
-          },
-          {
-            "source_id": "src-014",
-            "title": "Magneti Marelli catalogue 2019 — body application detailed page",
-            "publisher": "Magneti Marelli Parts & Services",
-            "source_type": "manufacturer_catalogue_pdf",
-            "url": "https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf",
-            "accessed_at": "2026-11-29",
-            "supports": [
-              "A3 (8V) application period 04/12–06/16; detailed page 101 lists paired lamp variants and vehicle pictograms"
-            ],
-            "limitations": [
-              "The extracted detailed application table assigns 050701 to DX/RH and 050801 to SX/LH, conflicting with manufacturer cross-reference table and multiple TecDoc sources. Flagged, not silently ignored."
-            ]
+            "id": "IMG-L02",
+            "file": null,
+            "caption": "Фото оригинального фонаря Audi 8V3945094 (б/у, 3D)",
+            "source_url": "https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094",
+            "author": null,
+            "license": null,
+            "applicability_id": null,
+            "status": "link_only",
+            "note": "Фото продавца без лицензии — только ссылка."
           }
         ]
       },
-      "compendium": "# PART-DOSSIER — Magneti Marelli 714081050801\n\n**Исходный артикул:** `714081050801`  \n**Производитель:** Magneti Marelli  \n**Каталожный код:** `LLH991`  \n**Исходное описание оператора:** «Фонарь задний внешний правый (Audi A3 8V)»  \n**Установленное каталожное описание:** задний фонарь, правая внутренняя секция (Rear lamp — right inner section)  \n**Audi OE:** `8V3945094`  \n**Статус исследования:** `incomplete`  \n**Статус упаковки:** `draft`\n\n## 1. Резюме идентификации\n\nАртикул `714081050801` идентифицируется как задний правый фонарь **внутренней секции** Audi A3 поколения 8V, трёхдверный хэтчбек. Каталожный код Magneti Marelli — `LLH991`; соответствующий оригинальный номер Audi — `8V3945094`. Спецификации TecDoc-дистрибьюторов указывают H6W, наличие держателя лампы, функцию фонаря заднего хода и заднего противотуманного света; подсветка номерного знака отсутствует. [src-001–src-006, src-009, src-013]\n\nИсходное описание «внешний правый» ошибочно по типу секции. Для трёхдверного A3 8V внешний правый фонарь имеет OE `8V3945096`, а внутренний правый — `8V3945094`. [src-007, src-008, src-011]\n\n## 2. Точная идентификация и конструкция\n\n| Поле | Значение |\n|---|---|\n| Производитель | Magneti Marelli |\n| Каталожный артикул | `714081050801` |\n| Краткий код | `LLH991` |\n| OE Audi | `8V3945094` |\n| Тип | Задний комбинированный фонарь |\n| Секция | Внутренняя |\n| Сторона | Правая |\n| Тип лампы | H6W |\n| Держатель лампы | В комплекте / with bulb holder |\n| Функции | Задний ход; задний противотуманный свет |\n| Подсветка номера | Нет |\n| Парный артикул | `714081050701` — левая внутренняя секция |\n| EAN | `8001063637594` |\n| Торговый код | `000081050202504` |\n| Страна происхождения | Польша (по карточке Spareto; не подтверждено заводским паспортом изделия) |\n\nИсточники по EAN, характеристикам и парному номеру: [src-004, src-005, src-006].\n\n## 3. Применимость\n\n### 3.1. Подтверждённая конфигурация\n\n| Марка | Модель | Поколение | Кузов | Период | Позиция |\n|---|---|---|---|---|---|\n| Audi | A3 | 8V | 3-door hatchback (8V1 / 8VK) | 04.2012–06.2016 | Правая внутренняя секция |\n\nКаталог Magneti Marelli указывает Audi A3 (8V), период 04/12–06/16 и код LLH991. TecDoc-дистрибьюторы уточняют трёхдверный хэтчбек и позицию right inner section. [src-001, src-002, src-004, src-005, src-009]\n\nДля кузовной оптики двигатель обычно не является определяющим параметром, однако окончательная проверка должна выполняться по VIN и установленному OE-номеру. Доступные источники не дают основания переносить применимость на все кузова семейства 8V.\n\n### 3.2. Исключения — не смешивать\n\n- **A3 8V 3-door:** внутренний правый — `8V3945094`; внешний правый — `8V3945096`.\n- **A3 Sportback 5-door:** иная группа фонарей; номера семейства `8V494509x`.\n- **A3 Sedan/Cabrio:** отдельная группа номеров `8V594509x`.\n\nКаталог SIGNEDA раздельно перечисляет 3DR, 5DR Sportback и Sedan/Cabrio. [src-007] Российский каталог также отдельно обозначает внутреннюю и внешнюю секции 3-дверного A3. [src-008, src-011]\n\n## 4. Номера и связи\n\n| Номер | Производитель | Тип связи | Примечание |\n|---|---|---|---|\n| `714081050801` | Magneti Marelli | Исходный артикул | LLH991, правая внутренняя секция |\n| `8V3945094` | Audi | OE reference | Оригинальный номер Audi |\n| `714081050701` | Magneti Marelli | Парная деталь | Левая внутренняя секция, не кросс правой |\n| `8V3945093` | Audi | OE парной детали | Левая внутренняя секция |\n| `0335924` | Van Wezel / ACI | Aftermarket reference | Указан в кросс-ссылках дистрибьютора |\n| `0335924B` | Van Wezel / ACI | Родственная aftermarket reference | Не считать автоматически полной взаимозаменяемостью без проверки исполнения |\n| `000081050202504` | Magneti Marelli | Торговый / каталожный код | Указан рядом с LLH991 у дистрибьютора |\n\nСвязи не следует трактовать как последовательность заводских замен. Парная левая деталь не является взаимозаменяемой с правой. [src-003–src-006]\n\n## 5. Существенное расхождение в источниках\n\nВ подробной таблице применения одного из каталогов Magneti Marelli 2019 извлечённая строка для `714081050801`/`LLH991` показывает направление SX/LH, тогда как:\n- таблица OE/OES того же каталога связывает `8V3945094` с `714081050801`;\n- каталог Magneti Marelli 2016 указывает для `714081050801` сторону DX/RH;\n- TecDoc-каталоги Intercars, Spareto, Autodoc и Endado указывают Right;\n- Audi OE `8V3945094` подтверждается несколькими независимыми каталогами как правый внутренний фонарь.\n\nПо совокупности источников классификация **правая внутренняя секция** имеет более сильное подтверждение. Несовпадение подробной строки каталога Magneti Marelli 2019 сохранено в реестре конфликтов и не скрыто. Для окончательной установки ориентироваться на маркировку корпуса, OE и VIN автомобиля. [src-001–src-006]\n\n## 6. Визуальная идентификация\n\nНайдена фотография изделия с номером `714081050801` на eBay image listing. Прямая ссылка сохранена в `image-register.csv` и `sources.json`. Бинарный файл изображения не удалось загрузить в локальную папку assets в текущей среде, поэтому он не включён в архив как локальный файл. [src-010]\n\n**Визуальные признаки по каталожному изображению:** красный корпус заднего фонаря с отдельной прозрачной секцией для света заднего хода; внутреннее исполнение для крышки багажника трёхдверного кузова. Перед использованием фото в объявлении необходимо сверить корпус и маркировку с фактическим изделием.\n\n## 7. Русскоязычная представленность и SEO\n\n### 7.1. Найденные русскоязычные формулировки\n\nВ русскоязычных каталогах встречаются предметные названия:\n- задний фонарь внутренний правый Audi A3 8V;\n- фонарь задний внутренний правый 3 двери;\n- задний фонарь Audi A3 8V1;\n- фонарь крышки багажника Audi A3 8V;\n- фонарь задний правый Audi A3 2012–2016.\n\nЭти формулировки отражают язык каталогов и продавцов, а не измеренную частоту пользовательских запросов. [src-008, src-011]\n\n### 7.2. SEO-гипотезы — объём не измерен\n\n- `714081050801`;\n- `LLH991`;\n- `8V3945094`;\n- `задний фонарь Audi A3 8V внутренний правый`;\n- `фонарь крышки багажника Audi A3 8V 3 двери`;\n- `задний фонарь Audi A3 8V1 2012 2016`;\n- `Magneti Marelli LLH991`;\n- `фонарь задний H6W Audi A3 8V`.\n\nЭто поисковые сочетания для дальнейшей проверки, а не подтверждённые Wordstat-запросы.\n\n### 7.3. Рабочий SEO-заголовок\n\n**Фонарь задний внутренний правый Audi A3 8V 3DR — Magneti Marelli 714081050801 / LLH991, OE 8V3945094**\n\nНе использовать слова «внешний», «Sportback» или «Sedan» для этой позиции.\n\n## 8. Частотность и пользовательский спрос\n\nВ текущем проходе не собран достаточный массив независимых обсуждений Drive2 и русскоязычных автомобильных форумов, непосредственно относящихся к номеру `714081050801` или OE `8V3945094`. Числовая частотность Wordstat/Google Keyword Planner не получена. Поэтому рейтинг популярности модели и количественный спрос не присваиваются.\n\n## 9. Вывод\n\n1. `714081050801` — Magneti Marelli LLH991.\n2. OE Audi — `8V3945094`.\n3. Это правая **внутренняя**, а не внешняя секция заднего фонаря.\n4. Подтверждённое применение — Audi A3 8V, 3-door hatchback, 04.2012–06.2016.\n5. Парная левая деталь — `714081050701` / Audi `8V3945093`.\n6. Для внешней правой секции 3-дверного A3 применяется другое OE: `8V3945096`.\n7. Для Sportback и Sedan/Cabrio используются отдельные номера.\n8. Сохраняется конфликт направления RH/LH в одной подробной таблице Magneti Marelli 2019; совокупность cross-reference и TecDoc указывает на правую сторону.\n\n**Статус:** `incomplete` — техническая идентификация и основная применимость установлены; RU Community Frequency, поисковая статистика и локальное включение точной фотографии не завершены.\n",
+      "sources": {
+        "dossier_id": "part-dossier-714081050801-v1.0",
+        "accessed_default": "2026-11-29",
+        "sources": [
+          {
+            "id": "S01",
+            "url": "https://www.autodoc.co.uk/magneti-marelli/7013187",
+            "title": "AUTODOC (UK): MAGNETI MARELLI 714081050801",
+            "accessed": "2026-11-29",
+            "supports": "Правый, внутренняя секция; галогенный; лампа H6W; с держателем ламп; с фонарём заднего хода и задним противотуманным, без подсветки номера; качество O.E. (Original); парный левый 714081050701; торговые номера LLH991, 000081050202504; EAN 8001063637594; OE Audi 8V3945094; Audi A3 8V 04.2012–10.2020"
+          },
+          {
+            "id": "S02",
+            "url": "https://www.autodoc24.it/car-parts/oem/8v3945094",
+            "title": "AUTODOC (IT): OEM 8V3945094",
+            "accessed": "2026-11-29",
+            "supports": "8V3945094 ↔ MM 714081050801 (галоген, H6W, внутренняя секция, правый); VAN WEZEL 0335924 — OES, производитель AL, «not for facelift», парный 0335923"
+          },
+          {
+            "id": "S03",
+            "url": "https://avtokach.ru/elektrika/fonar-zadnij/714081050801-magneti-marelli-zadnij-fonar",
+            "title": "Avtokach.ru (рус.): 714081050801 MAGNETI MARELLI Задний фонарь",
+            "accessed": "2026-11-29",
+            "supports": "Русскоязычные характеристики: справа, внутренняя часть, число дверей 3, H6W, с держателем лампы, со светом заднего хода и противотуманным, без подсветки номера, O.E. (Original), парный 714081050701; A3 (8V1, 8VK)"
+          },
+          {
+            "id": "S04",
+            "url": "https://renix.ua/ru/part/magneti-marelli/714081050801/",
+            "title": "Renix (рус.): Задний правый фонарь Magneti Marelli 714081050801",
+            "accessed": "2026-11-29",
+            "supports": "Правая сторона, внутренняя часть, 3 двери, H6W, функции, EAN 8001063637594; цена в UAH"
+          },
+          {
+            "id": "S05",
+            "url": "https://cars245.com/ru/item/magneti-marelli-714081050801-combination-rearlight/",
+            "title": "Cars245 (рус.): MAGNETI MARELLI 714081050801",
+            "accessed": "2026-11-29",
+            "supports": "OE Audi 8V3945094; кроссы VAN WEZEL 0335924, KLOKKERHOLM 00270710A1, BINDER 1317,645,1; парный 714081050701; цена в USD"
+          },
+          {
+            "id": "S06",
+            "url": "https://cars245.com/de/item/audi-volkswagen-8V3945094-light/",
+            "title": "Cars245 (DE): AUDI 8V3945094 Schlussleuchte",
+            "accessed": "2026-11-29",
+            "supports": "Оригинал Audi 8V3945094, правый, PR-код 8SA (стандартные задние фонари); раздел EPC 2013–2016"
+          },
+          {
+            "id": "S07",
+            "url": "https://cars245.com/en/item/audi-volkswagen-8V3945094A-led-tail-light-right/",
+            "title": "Cars245 (EN): AUDI 8V3945094A LED Tail Light",
+            "accessed": "2026-11-29",
+            "supports": "LED-исполнение правого внутреннего фонаря — номер 8V3945094A, PR-код 8SK"
+          },
+          {
+            "id": "S08",
+            "url": "https://alvadi.ch/en/item/product-30977855",
+            "title": "Alvadi: Tail light AL 8V3945094B",
+            "accessed": "2026-11-29",
+            "supports": "LED-исполнение (H21W+H6W+LED), 3D, A3 (8V) 06.12–07.16, внутренний правый — номера 8V3945094A/B, производитель MAGNETI MARELLI (AL)"
+          },
+          {
+            "id": "S09",
+            "url": "https://eurowagens.com/products/rear-light-inner-led-right-lli011",
+            "title": "Eurowagens: Magneti Marelli Rear Light Inner LED Right (LLI011)",
+            "accessed": "2026-11-29",
+            "supports": "LED-внутренний правый — OE 8V3945094A, 8V3945094B"
+          },
+          {
+            "id": "S10",
+            "url": "https://originalteilemarkt.de/led-schlussleuchte-rechts-8v3945094e-2812477",
+            "title": "Originalteilemarkt: LED-Schlussleuchte rechts 8V3945094E",
+            "accessed": "2026-11-29",
+            "supports": "Рестайлинговое LED-исполнение 8V3945094E для A3 (8V) с 2017 г."
+          },
+          {
+            "id": "S11",
+            "url": "https://www.amcarparts.co.uk/klokkerholm/149640-rear-tail-light-kk-00270710a1-5714270355108",
+            "title": "AMCarParts: KLOKKERHOLM 00270710A1",
+            "accessed": "2026-11-29",
+            "supports": "Кросс 00270710A1 ↔ 8V3945094 / 714081050801; «COMBINATION REARLIGHT - 3-DRS - RIGHT», внутренняя секция, 3 двери; «Fits to A3 (8V1/8VA)»; список модификаций до 12/2017"
+          },
+          {
+            "id": "S12",
+            "url": "https://www.eautoparts.co.uk/rear-tail-light-klokkerholm-00270710a1-oe-ref-8v3945094",
+            "title": "eAutoParts: KLOKKERHOLM 00270710A1 OE Ref 8V3945094",
+            "accessed": "2026-11-29",
+            "supports": "Подтверждение кросса 00270710A1 ↔ 8V3945094; 3 двери, правый, внутренняя секция"
+          },
+          {
+            "id": "S13",
+            "url": "https://carparts247.co.uk/magneti-marelli-121743015.html",
+            "title": "CarParts247: MAGNETI MARELLI 714081050801",
+            "accessed": "2026-11-29",
+            "supports": "OE 8V3945094; связь с VAN WEZEL 0335924; качество O.E. (Original); A3 (8V1, 8VK)"
+          },
+          {
+            "id": "S14",
+            "url": "https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094",
+            "title": "Davicar: AUDI A3 8V 3D lampa tył prawa 8V3945094",
+            "accessed": "2026-11-29",
+            "supports": "8V3945094 — оригинальный правый задний фонарь Audi A3 8V в версии 3 двери"
+          },
+          {
+            "id": "S15",
+            "url": "https://restauto.com.ua/ru/product/255119-13448334277/",
+            "title": "Restauto (рус.): фонарь Audi A3 8V правый задний",
+            "accessed": "2026-11-29",
+            "supports": "Объявления «Фонарь задний правый в крышке audi a3 8v 3-дверный 8v3945094»; для седана — MM 714081200801 / Audi 8V5945094 (H6W, W16W)"
+          },
+          {
+            "id": "S16",
+            "url": "https://xbaz.ru/balashiha/zapchasti/product-fonar-audi-a3-8v-1-8-cjsa-zadnii-pravyi-0100000064afc8b9ce0df483/",
+            "title": "Xbaz.ru (РФ): фонарь правый задний Audi A3 8V 8V5945094A",
+            "accessed": "2026-11-29",
+            "supports": "Седан 8VS: внутренний фонарь «в крышку багажника» — номер 8V5945094A (светодиодный)"
+          },
+          {
+            "id": "S17",
+            "url": "https://depo.fdauto.ru/shop/UID_s111905.html",
+            "title": "DEPO / fdauto.ru (РФ): 446-1326R-UE",
+            "accessed": "2026-11-29",
+            "supports": "Фонарь задний внутренний правый LED (хэтчбэк) Audi A3 8V — OE 8V4945094A, 2012–2015"
+          },
+          {
+            "id": "S18",
+            "url": "https://www.autodoc.co.uk/car-parts/oem/8v4945096",
+            "title": "AUTODOC (UK): OEM 8V4945096",
+            "accessed": "2026-11-29",
+            "supports": "Правый внешний фонарь (Outer section) — Audi 8V4945096, Magneti Marelli 714081080801 (парный 714081080701), лампа W21W"
+          },
+          {
+            "id": "S19",
+            "url": "https://www.kolesa.ru/news/novyy-audi-a3-doehal-do-rossii-2012-08-08",
+            "title": "Колёса.ру: «Новый Audi A3 доехал до России» (08.08.2012)",
+            "accessed": "2026-11-29",
+            "supports": "Трёхдверный Audi A3 нового поколения доступен в России, продажи с сентября 2012 г."
+          },
+          {
+            "id": "S20",
+            "url": "https://www.avtosreda.ru/news-common/nazvani-rossiiskie-ceni-novoi-trehdverki-audi/",
+            "title": "Автосреда: «Названы российские цены новой трехдверки Audi»",
+            "accessed": "2026-11-29",
+            "supports": "Российские цены трёхдверного Audi A3 1.8 TFSI — от 1 082 000 руб."
+          },
+          {
+            "id": "S21",
+            "url": "https://www.drive2.ru/l/553645887100813406/",
+            "title": "DRIVE2: «Установка задних LED фонарей Ауди А3 8v рестайлинг»",
+            "accessed": "2026-11-29",
+            "supports": "Терминология владельцев РФ: «задний правый внешний / внутренний фонарь»; у рестайлинга свои номера фонарей"
+          },
+          {
+            "id": "S22",
+            "url": "https://www.b-parts.co.uk/auto-parts/lights/right-tailgate-light-audi-a3-8v1-8vk-2012-2013-2014-2015-2016-2017-2018-2019-2020-32207780",
+            "title": "B-Parts: Right tailgate light AUDI A3 (8V1, 8VK)",
+            "accessed": "2026-11-29",
+            "supports": "Правый фонарь в крышке багажника (tailgate light) для A3 8V1"
+          },
+          {
+            "id": "S23",
+            "url": "https://krik.bg/products/audi-a3-komplekt-zadni-farove-8v3945093-8v3945094-41f05924a",
+            "title": "Krik.bg: комплект задних фонарей Audi A3 8V3945093/094, 8V3945095C/096C",
+            "accessed": "2026-11-29",
+            "supports": "Комплект для 3-дверного хэтчбека 2014–2018: внутренние 8V3945093/094 + внешние 8V3945095C/096C"
+          }
+        ],
+        "image_sources": [
+          {
+            "id": "IMG-01",
+            "url": "https://commons.wikimedia.org/wiki/File:Audi_A3_1.8_TFSI_Ambition_(8V)_%E2%80%93_Heckansicht,_17._Mai_2013,_M%C3%BCnster.jpg",
+            "author": "M 93",
+            "license": "CC BY-SA 3.0 DE",
+            "accessed": "2026-11-29",
+            "file": "assets/vehicle-audi-a3-8v-3d-rear-black.jpg"
+          },
+          {
+            "id": "IMG-02",
+            "url": "https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot_Heck.JPG",
+            "author": "Thomas doerfer",
+            "license": "CC BY 3.0",
+            "accessed": "2026-11-29",
+            "file": "assets/vehicle-audi-a3-8v-3d-rear-red.jpg"
+          },
+          {
+            "id": "IMG-03",
+            "url": "https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot.JPG",
+            "author": "Thomas doerfer",
+            "license": "CC BY 3.0",
+            "accessed": "2026-11-29",
+            "file": "assets/vehicle-audi-a3-8v-3d-front-red.jpg"
+          },
+          {
+            "id": "IMG-L01",
+            "url": "https://www.autodoc.co.uk/magneti-marelli/7013187",
+            "author": null,
+            "license": null,
+            "accessed": "2026-11-29",
+            "file": null
+          },
+          {
+            "id": "IMG-L02",
+            "url": "https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094",
+            "author": null,
+            "license": null,
+            "accessed": "2026-11-29",
+            "file": null
+          }
+        ]
+      },
+      "compendium": "# Компендиум: Фонарь задний правый внутренний Magneti Marelli 714081050801\n\nНомер 714081050801 — задний правый фонарь Magneti Marelli для Audi A3 третьего поколения (8V) в кузове трёхдверный хэтчбек. Это внутренняя секция, которая стоит в крышке багажника (S01, S03, S11, S15, S22). Фонарь соответствует оригинальному номеру Audi 8V3945094 (S01, S02, S05, S06); в каталоге TecDoc он отмечен качеством O.E. (Original) (S01, S03).\n\n## Исполнение и устройство\n\nФонарь галогенный (ламповый), с держателем ламп; лампа габарита — H6W (S01, S02, S03). В нём объединены задний противотуманный огонь и фонарь заднего хода; подсветки номерного знака нет (S01, S03, S04). Это исполнение для стандартных задних фонарей Audi с PR-кодом 8SA (S06). Парный левый фонарь — Magneti Marelli 714081050701 (S01, S03, S05). Торговые номера Marelli: LLH991, 000081050202504; EAN 8001063637594 (S01, S05).\n\n## Для каких машин в России\n\n- **Audi A3** — 3-е поколение (8V), дорестайлинг, хэтчбек 3 дв. (кузов 8V1), 2012–2016; галогенные задние фонари (PR-код 8SA), не LED; все двигатели кузова. Источники: S01, S02, S03, S06, S11, S14. Рынок РФ: трёхдверный a3 (8v) официально продавался в россии с сентября 2012 г. (S19, S20).\n\n## Аналоги\n\nПодтверждённые аналоги: VAN WEZEL 0335924 (S02, S05, S13) и KLOKKERHOLM 00270710A1 (S11, S12, S05).\n\n## Как это называют покупатели\n\nВ объявлениях деталь ищут как «фонарь задний правый в крышке багажника Audi A3 8V 3-дверный», «задний правый внутренний фонарь А3 8В»; номер пишут как 714081050801, 8V3945094 или 8V3 945 094 (S15, S16, S21).\n\n",
       "archive": [
         {
           "path": "packages/part-dossier-714081050801-v1.0/data/dossiers/714081050801/README.md",
@@ -8567,6 +8700,121 @@
           "bytes": 8929,
           "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0/data/dossiers/714081050801/sources.json",
           "text": "{\n  \"sources\": [\n    {\n      \"source_id\": \"src-001\",\n      \"title\": \"Magneti Marelli Parts Lighting EN — 2019 catalogue, A3 (8V)\",\n      \"publisher\": \"Magneti Marelli Parts & Services\",\n      \"source_type\": \"manufacturer_catalogue_pdf\",\n      \"url\": \"https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"LLH991 = 714081050801; Audi A3 (8V); application 04/12–06/16\",\n        \"OE/OES cross-reference table: Audi 8V3945094 = Magneti Marelli 714081050801 = LLH991\",\n        \"Paired catalogue entry LLH992 = 714081050701\"\n      ],\n      \"limitations\": [\n        \"Detailed application page contains an apparent RH/LH reversal for 050801/050701 compared with the manufacturer cross-reference table and older catalogue; orientation cross-checked against multiple TecDoc/retail catalogues and Audi OE suffix mapping.\"\n      ]\n    },\n    {\n      \"source_id\": \"src-002\",\n      \"title\": \"Magneti Marelli Lighting catalogue 2016 — Audi A3 (8V1)\",\n      \"publisher\": \"Magneti Marelli\",\n      \"source_type\": \"manufacturer_catalogue_pdf\",\n      \"url\": \"https://www.autosluzby.cz/asl_katalog/asl_katalog/pdfdwnload/MagnetiMarelliLighting2016.pdf\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"714081050801 = LLH991, DX/RH, paired 714081050701 = LLH992, SX/LH\",\n        \"A3 (8V1), production from 04/12\",\n        \"The illustrated product row is the triangular lamp with H6 bulb icon and 3-door vehicle icon\"\n      ]\n    },\n    {\n      \"source_id\": \"src-003\",\n      \"title\": \"Magneti Marelli OE/OES cross-reference table\",\n      \"publisher\": \"Magneti Marelli Parts & Services\",\n      \"source_type\": \"manufacturer_catalogue_pdf\",\n      \"url\": \"https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Audi 8V3945094 maps to Magneti Marelli 714081050801 / LLH991\",\n        \"Audi 8V3945093 maps to Magneti Marelli 714081050701 / LLH992\",\n        \"Audi 8V3945094B maps to a different Magneti Marelli article 714081070801 / LLI011\"\n      ]\n    },\n    {\n      \"source_id\": \"src-004\",\n      \"title\": \"Rear lamp Right 714081050801 for AUDI A3\",\n      \"publisher\": \"Intercars24 / TecDoc data\",\n      \"source_type\": \"TecDoc_distributor_catalogue\",\n      \"url\": \"https://www.intercars24.ee/products/c70bde-rear-lamp-right-714081050801-do-audi-a3\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Right; Inner Section; H6W; with bulb holder\",\n        \"No number-plate light; with reverse light; with rear fog light\",\n        \"Paired article 714081050701\",\n        \"Fits Audi A3 8V Hatchback 3D 04.12–06.16\",\n        \"OE Audi 8V3945094\",\n        \"Other references ACI 0335924 / 0335924B and Van Wezel 0335924 / 0335924B\"\n      ]\n    },\n    {\n      \"source_id\": \"src-005\",\n      \"title\": \"714081050801 Combination Rearlight\",\n      \"publisher\": \"Spareto\",\n      \"source_type\": \"distributor_catalogue\",\n      \"url\": \"https://spareto.com/products/magneti-marelli-combination-rearlight/714081050801\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Right, inner section, H6W, with bulb holder\",\n        \"Without number-plate light; with reverse light; with rear fog light\",\n        \"Paired 714081050701; trade numbers 000081050202504 and LLH991\",\n        \"Weight 1.1 kg; country of origin Poland (retailer-provided)\"\n      ]\n    },\n    {\n      \"source_id\": \"src-006\",\n      \"title\": \"Piloto posterior Magneti Marelli 714081050801\",\n      \"publisher\": \"Endado\",\n      \"source_type\": \"retailer_catalogue\",\n      \"url\": \"https://www.endado.com/p/piloto-posterior-magneti-marelli-714081050801\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Right-hand mounting position; inner section; H6W; bulb holder\",\n        \"Reverse light and rear fog light; no number-plate light\",\n        \"Paired 714081050701; Audi OE 8V3945094; Van Wezel 0335924\",\n        \"3 doors; Audi A3 8V1 / 8VK\",\n        \"Image file URL shown on page: https://www.endado.com/img/p/2/6/2/5/5/4/7/2625547-large_default.jpg\"\n      ],\n      \"limitations\": [\n        \"Direct image file was not downloaded into local assets in this build.\"\n      ]\n    },\n    {\n      \"source_id\": \"src-007\",\n      \"title\": \"Audi A3 8V rear light catalogue (06.2012–05.2016)\",\n      \"publisher\": \"Masel / SIGNEDA catalogue\",\n      \"source_type\": \"body_parts_catalogue\",\n      \"url\": \"https://masel.com.ua/catalog-signeda/audi/a3-(8v)-06.12-05.16\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"For 3DR, outer halogen lamps map to OE 8V3945095 / 8V3945096\",\n        \"For 3DR, inner halogen lamps map to OE 8V3945093 / 8V3945094\",\n        \"For Sportback and Sedan/Cabrio separate part-number families are listed\",\n        \"LED versions use different suffixes and part references\"\n      ]\n    },\n    {\n      \"source_id\": \"src-008\",\n      \"title\": \"Audi A3 8V rear lamps — Russian parts catalogue\",\n      \"publisher\": \"Reformauto\",\n      \"source_type\": \"Russian_parts_catalogue\",\n      \"url\": \"https://www.reformauto.ru/audi/audi-a3/audi-a3-2012-2016-iii-8v/\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Audi A3 3D 2012–2016: inner right rear lamp OE 8V3945094\",\n        \"Audi A3 3D: outer right rear lamp OE 8V3945096\",\n        \"Different listings for Sportback and 4D Sedan\"\n      ]\n    },\n    {\n      \"source_id\": \"src-009\",\n      \"title\": \"Audi A3 8V1 / 8VK — product fitment listing\",\n      \"publisher\": \"Trodo\",\n      \"source_type\": \"retailer_catalogue\",\n      \"url\": \"https://www.trodo.es/piloto-posterior-magneti-marelli-714081050801\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Compatibility Audi A3 (8V1, 8VK)\",\n        \"Right side, inner section, H6W\",\n        \"with bulb holder; reverse and rear fog light; paired 714081050701; line LLH991\"\n      ]\n    },\n    {\n      \"source_id\": \"src-010\",\n      \"title\": \"Magneti Marelli 714081050801 product image\",\n      \"publisher\": \"eBay product image listing\",\n      \"source_type\": \"product_image_reference\",\n      \"url\": \"https://i.ebayimg.com/images/g/gR0AAOSwTx5l2JAC/s-l1600.jpg\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"Visual reference for product article 714081050801\"\n      ],\n      \"limitations\": [\n        \"Marketplace image source; local binary download failed; provenance preserved as external reference.\"\n      ]\n    },\n    {\n      \"source_id\": \"src-011\",\n      \"title\": \"Audi A3 (8V) body parts catalogue — right inner / outer lamps\",\n      \"publisher\": \"AUD771023PARTS\",\n      \"source_type\": \"Russian_parts_catalogue\",\n      \"url\": \"https://audi.fdparts.ru/shop/CID_1023.html\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"3-door external right rear lamp is OE 8V3945096\",\n        \"3-door internal right rear lamp is OE 8V3945094\",\n        \"Distinguishes hatchback 3-door, Sportback and Sedan applications\"\n      ]\n    },\n    {\n      \"source_id\": \"src-012\",\n      \"title\": \"Audi A3 8V rear lamp used part listing — OE 8V3945094\",\n      \"publisher\": \"VFO Parts\",\n      \"source_type\": \"used_OE_parts_catalogue\",\n      \"url\": \"https://www.vfo-teile.de/audi-ersatzteile/a3/a3-8v/karosserie/rueckleuchte-rechts-innen-audi-a3-8v-3-tuerer-original-heckleuchte-schlussleuchte_19735_19221\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"OE 8V3945094 described as right inner rear lamp for Audi A3 8V 3-door\",\n        \"Explicitly states suitable for 3-door, not Sportback\"\n      ]\n    },\n    {\n      \"source_id\": \"src-013\",\n      \"title\": \"Autodoc Audi A3 8V rear light product category\",\n      \"publisher\": \"Autodoc\",\n      \"source_type\": \"retailer_catalogue\",\n      \"url\": \"https://www.autodoc.parts/car-parts/combination-rearlight-10554/audi/a3/a3-8v1\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"714081050801 is LLH991, right inner section, H6W with bulb holder\",\n        \"Paired item 714081050701\",\n        \"Shows adjacent distinct product variants and different OE references\"\n      ]\n    },\n    {\n      \"source_id\": \"src-014\",\n      \"title\": \"Magneti Marelli catalogue 2019 — body application detailed page\",\n      \"publisher\": \"Magneti Marelli Parts & Services\",\n      \"source_type\": \"manufacturer_catalogue_pdf\",\n      \"url\": \"https://www.magnetimarelli-parts-and-services.dk/content/dam/mmamps/italy/products/cataloghi/Parts_Lighting_EN.pdf\",\n      \"accessed_at\": \"2026-11-29\",\n      \"supports\": [\n        \"A3 (8V) application period 04/12–06/16; detailed page 101 lists paired lamp variants and vehicle pictograms\"\n      ],\n      \"limitations\": [\n        \"The extracted detailed application table assigns 050701 to DX/RH and 050801 to SX/LH, conflicting with manufacturer cross-reference table and multiple TecDoc sources. Flagged, not silently ignored.\"\n      ]\n    }\n  ]\n}"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/checksums.sha256",
+          "sha256": "d16ef0759d829c45ee29f21add8d65cf3b0e9c120db1fe3ec3875cd7678cc6d8",
+          "bytes": 1445,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/checksums.sha256"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/compendium.md",
+          "sha256": "4224c6d1d7e964b27dfd475166fb3f313d43e5a1159cc341d6bd452cf757aeca",
+          "bytes": 2353,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/compendium.md",
+          "text": "# Компендиум: Фонарь задний правый внутренний Magneti Marelli 714081050801\n\nНомер 714081050801 — задний правый фонарь Magneti Marelli для Audi A3 третьего поколения (8V) в кузове трёхдверный хэтчбек. Это внутренняя секция, которая стоит в крышке багажника (S01, S03, S11, S15, S22). Фонарь соответствует оригинальному номеру Audi 8V3945094 (S01, S02, S05, S06); в каталоге TecDoc он отмечен качеством O.E. (Original) (S01, S03).\n\n## Исполнение и устройство\n\nФонарь галогенный (ламповый), с держателем ламп; лампа габарита — H6W (S01, S02, S03). В нём объединены задний противотуманный огонь и фонарь заднего хода; подсветки номерного знака нет (S01, S03, S04). Это исполнение для стандартных задних фонарей Audi с PR-кодом 8SA (S06). Парный левый фонарь — Magneti Marelli 714081050701 (S01, S03, S05). Торговые номера Marelli: LLH991, 000081050202504; EAN 8001063637594 (S01, S05).\n\n## Для каких машин в России\n\n- **Audi A3** — 3-е поколение (8V), дорестайлинг, хэтчбек 3 дв. (кузов 8V1), 2012–2016; галогенные задние фонари (PR-код 8SA), не LED; все двигатели кузова. Источники: S01, S02, S03, S06, S11, S14. Рынок РФ: трёхдверный a3 (8v) официально продавался в россии с сентября 2012 г. (S19, S20).\n\n## Аналоги\n\nПодтверждённые аналоги: VAN WEZEL 0335924 (S02, S05, S13) и KLOKKERHOLM 00270710A1 (S11, S12, S05).\n\n## Как это называют покупатели\n\nВ объявлениях деталь ищут как «фонарь задний правый в крышке багажника Audi A3 8V 3-дверный», «задний правый внутренний фонарь А3 8В»; номер пишут как 714081050801, 8V3945094 или 8V3 945 094 (S15, S16, S21).\n\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/data.json",
+          "sha256": "6aaae742bef5ef5bf2591ec04b921b7bc524fc424360c983ed8e096d56e8a586",
+          "bytes": 8000,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/data.json",
+          "text": "{\n  \"dossier_id\": \"part-dossier-714081050801-v1.0\",\n  \"version\": \"1.0\",\n  \"date\": \"2026-11-29\",\n  \"input_number\": \"714081050801\",\n  \"normalized_number\": \"714081050801\",\n  \"brand\": \"Magneti Marelli\",\n  \"part\": {\n    \"type\": \"Фонарь задний правый внутренний (в крышке багажника)\",\n    \"type_short\": \"задний фонарь\",\n    \"construction\": \"Галогенный (ламповый) фонарь с держателем ламп; функции: задний противотуманный огонь и фонарь заднего хода, без подсветки номерного знака\",\n    \"manufacturer\": \"Magneti Marelli (качество по каталогу TecDoc: O.E. (Original))\"\n  },\n  \"technical_parameters\": [\n    {\n      \"key\": \"side\",\n      \"name\": \"Сторона установки\",\n      \"value\": \"правая\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S01\",\n        \"S03\",\n        \"S04\"\n      ]\n    },\n    {\n      \"key\": \"section\",\n      \"name\": \"Секция / положение\",\n      \"value\": \"внутренняя часть (в крышке багажника)\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S01\",\n        \"S03\",\n        \"S11\",\n        \"S15\",\n        \"S22\"\n      ]\n    },\n    {\n      \"key\": \"doors\",\n      \"name\": \"Число дверей кузова\",\n      \"value\": \"3\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S03\",\n        \"S04\",\n        \"S11\",\n        \"S14\"\n      ]\n    },\n    {\n      \"key\": \"light_design\",\n      \"name\": \"Тип исполнения\",\n      \"value\": \"галогенный (ламповый)\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S01\",\n        \"S02\"\n      ]\n    },\n    {\n      \"key\": \"lamp_type\",\n      \"name\": \"Тип лампы\",\n      \"value\": \"H6W\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S01\",\n        \"S03\",\n        \"S04\",\n        \"S05\"\n      ]\n    },\n    {\n      \"key\": \"functions\",\n      \"name\": \"Функции\",\n      \"value\": \"задний противотуманный огонь, фонарь заднего хода; без подсветки номерного знака\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S01\",\n        \"S03\",\n        \"S04\"\n      ]\n    },\n    {\n      \"key\": \"bulb_holder\",\n      \"name\": \"Комплектация\",\n      \"value\": \"с держателем ламп\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S01\",\n        \"S03\",\n        \"S04\"\n      ]\n    },\n    {\n      \"key\": \"pr_code\",\n      \"name\": \"PR-код комплектации Audi\",\n      \"value\": \"8SA (стандартные задние фонари)\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S06\"\n      ]\n    },\n    {\n      \"key\": \"pair_left\",\n      \"name\": \"Парный артикул (левый)\",\n      \"value\": \"Magneti Marelli 714081050701\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S01\",\n        \"S03\",\n        \"S05\"\n      ]\n    },\n    {\n      \"key\": \"trade_numbers\",\n      \"name\": \"Торговые номера Magneti Marelli\",\n      \"value\": \"LLH991; 000081050202504\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S01\",\n        \"S05\"\n      ]\n    },\n    {\n      \"key\": \"ean\",\n      \"name\": \"EAN\",\n      \"value\": \"8001063637594\",\n      \"unit\": null,\n      \"source_ids\": [\n        \"S01\",\n        \"S04\",\n        \"S05\"\n      ]\n    }\n  ],\n  \"oem_alternates\": [\n    {\n      \"number\": \"Audi 8V3945094\",\n      \"relation\": \"Оригинальный номер Audi, которому соответствует 714081050801\",\n      \"source_ids\": [\n        \"S01\",\n        \"S02\",\n        \"S03\",\n        \"S05\",\n        \"S06\",\n        \"S13\"\n      ]\n    }\n  ],\n  \"cross_references\": [\n    {\n      \"brand\": \"VAN WEZEL\",\n      \"number\": \"0335924\",\n      \"source_ids\": [\n        \"S02\",\n        \"S05\",\n        \"S13\"\n      ]\n    },\n    {\n      \"brand\": \"KLOKKERHOLM\",\n      \"number\": \"00270710A1\",\n      \"source_ids\": [\n        \"S11\",\n        \"S12\",\n        \"S05\"\n      ]\n    }\n  ],\n  \"applicability_ru\": [\n    {\n      \"id\": \"A1\",\n      \"make\": \"Audi\",\n      \"model\": \"A3\",\n      \"generation\": \"3-е поколение (8V), дорестайлинг\",\n      \"body\": \"хэтчбек 3 дв.\",\n      \"body_code\": \"8V1\",\n      \"years_from\": 2012,\n      \"years_to\": 2016,\n      \"lighting_variant\": \"галогенные задние фонари (PR-код 8SA), не LED\",\n      \"engines\": \"все двигатели кузова\",\n      \"market\": \"Россия\",\n      \"fitment_sources\": [\n        \"S01\",\n        \"S02\",\n        \"S03\",\n        \"S06\",\n        \"S11\",\n        \"S14\"\n      ],\n      \"ru_relevance\": \"Трёхдверный A3 (8V) официально продавался в России с сентября 2012 г.\",\n      \"ru_relevance_sources\": [\n        \"S19\",\n        \"S20\"\n      ],\n      \"ru_frequency\": \"низкая\",\n      \"image_id\": \"IMG-01\"\n    }\n  ],\n  \"user_language\": {\n    \"names\": [\n      \"фонарь задний правый в крышке багажника Audi A3 8V 3-дверный\",\n      \"задний правый внутренний фонарь А3 8В\",\n      \"фонарь в крышку багажника Ауди А3\",\n      \"стоп правый в крышке А3 8V\"\n    ],\n    \"search_forms\": [\n      \"714081050801\",\n      \"714 081 050 801\",\n      \"8V3945094\",\n      \"8V3 945 094\",\n      \"LLH991\"\n    ],\n    \"source_ids\": [\n      \"S15\",\n      \"S16\",\n      \"S21\"\n    ]\n  },\n  \"images\": [\n    {\n      \"id\": \"IMG-01\",\n      \"file\": \"assets/vehicle-audi-a3-8v-3d-rear-black.jpg\",\n      \"caption\": \"Audi A3 (8V) хэтчбек 3 дв., дорестайлинг — вид сзади: фонари в крышке багажника\",\n      \"source_url\": \"https://commons.wikimedia.org/wiki/File:Audi_A3_1.8_TFSI_Ambition_(8V)_%E2%80%93_Heckansicht,_17._Mai_2013,_M%C3%BCnster.jpg\",\n      \"author\": \"M 93\",\n      \"license\": \"CC BY-SA 3.0 DE\",\n      \"applicability_id\": \"A1\",\n      \"status\": \"downloaded\"\n    },\n    {\n      \"id\": \"IMG-02\",\n      \"file\": \"assets/vehicle-audi-a3-8v-3d-rear-red.jpg\",\n      \"caption\": \"Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид сзади\",\n      \"source_url\": \"https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot_Heck.JPG\",\n      \"author\": \"Thomas doerfer\",\n      \"license\": \"CC BY 3.0\",\n      \"applicability_id\": \"A1\",\n      \"status\": \"downloaded\"\n    },\n    {\n      \"id\": \"IMG-03\",\n      \"file\": \"assets/vehicle-audi-a3-8v-3d-front-red.jpg\",\n      \"caption\": \"Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид спереди\",\n      \"source_url\": \"https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot.JPG\",\n      \"author\": \"Thomas doerfer\",\n      \"license\": \"CC BY 3.0\",\n      \"applicability_id\": \"A1\",\n      \"status\": \"downloaded\"\n    },\n    {\n      \"id\": \"IMG-L01\",\n      \"file\": null,\n      \"caption\": \"Фото детали Magneti Marelli 714081050801 (фото производителя в каталоге)\",\n      \"source_url\": \"https://www.autodoc.co.uk/magneti-marelli/7013187\",\n      \"author\": null,\n      \"license\": null,\n      \"applicability_id\": null,\n      \"status\": \"link_only\",\n      \"note\": \"Фото предоставлено производителем каталогу, свободной лицензии нет; на Wikimedia Commons и в пресс-материалах Marelli чистого фото этого номера не найдено — только ссылка.\"\n    },\n    {\n      \"id\": \"IMG-L02\",\n      \"file\": null,\n      \"caption\": \"Фото оригинального фонаря Audi 8V3945094 (б/у, 3D)\",\n      \"source_url\": \"https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094\",\n      \"author\": null,\n      \"license\": null,\n      \"applicability_id\": null,\n      \"status\": \"link_only\",\n      \"note\": \"Фото продавца без лицензии — только ссылка.\"\n    }\n  ]\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/manifest.json",
+          "sha256": "9544d523bce46e7ddb4b0522d1346bba5254f617f0c10a6073b24f81947702b3",
+          "bytes": 3231,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/manifest.json",
+          "text": "{\n  \"dossier_id\": \"part-dossier-714081050801-v1.0\",\n  \"number\": \"714081050801\",\n  \"version\": \"v1.0\",\n  \"date\": \"2026-11-29\",\n  \"standard\": \"PART-DOSSIER EPIS v1.0\",\n  \"files\": [\n    {\n      \"path\": \"assets/vehicle-audi-a3-8v-3d-front-red.jpg\",\n      \"bytes\": 263947,\n      \"sha256\": \"bb9e151bfe358eaa015bb934df0893e2c71ced5bba1ed2e09bcc7b44aec2fbf5\",\n      \"role\": \"изображение\"\n    },\n    {\n      \"path\": \"assets/vehicle-audi-a3-8v-3d-rear-black.jpg\",\n      \"bytes\": 174647,\n      \"sha256\": \"c2546fc0ea83771177c5fa8c148c35228afabb3679e9449f800f20f7560a2a09\",\n      \"role\": \"изображение\"\n    },\n    {\n      \"path\": \"assets/vehicle-audi-a3-8v-3d-rear-red.jpg\",\n      \"bytes\": 260233,\n      \"sha256\": \"e18bf7264b95f87c11aa37e8f2aeec65913412e6c19cf85ba9acfed982c5f797\",\n      \"role\": \"изображение\"\n    },\n    {\n      \"path\": \"compendium.md\",\n      \"bytes\": 2353,\n      \"sha256\": \"4224c6d1d7e964b27dfd475166fb3f313d43e5a1159cc341d6bd452cf757aeca\",\n      \"role\": \"чистовой текст\"\n    },\n    {\n      \"path\": \"data.json\",\n      \"bytes\": 8000,\n      \"sha256\": \"6aaae742bef5ef5bf2591ec04b921b7bc524fc424360c983ed8e096d56e8a586\",\n      \"role\": \"данные\"\n    },\n    {\n      \"path\": \"meta.yaml\",\n      \"bytes\": 750,\n      \"sha256\": \"4c17ff318f1edb4d7842275d83a69ae3bd51c132c9a0424e1e51d5c81469e4cc\",\n      \"role\": \"метаданные\"\n    },\n    {\n      \"path\": \"part-dossier-714081050801-v1.0.md\",\n      \"bytes\": 8733,\n      \"sha256\": \"125da1f0692910974cd02428e3ecafb0b95f155a2b1d939282544267388bfa25\",\n      \"role\": \"Markdown-карточка\"\n    },\n    {\n      \"path\": \"part-dossier-714081050801-v1.0.pdf\",\n      \"bytes\": 932587,\n      \"sha256\": \"3af3a56d50cdc28578005337f364cd0b7a2a4d7a5746004ba626a9fafd62192e\",\n      \"role\": \"PDF для человека\"\n    },\n    {\n      \"path\": \"pricing-rtda.json\",\n      \"bytes\": 2570,\n      \"sha256\": \"e3c2d20c2c46f4182a27365a6d917f9b492f5d496774072b7e7cc96c4ad78425\",\n      \"role\": \"ценовой контур RTDA\"\n    },\n    {\n      \"path\": \"schema.json\",\n      \"bytes\": 7435,\n      \"sha256\": \"c14472f4a6bcd88aa186eff60fa703b008e4e44d1f6697b787bd2affe694640e\",\n      \"role\": \"схема\"\n    },\n    {\n      \"path\": \"sources.json\",\n      \"bytes\": 10840,\n      \"sha256\": \"80b9db0328e4f43a395c8333d071bb79b05a98afc3c0f170d169775da2b730e6\",\n      \"role\": \"источники\"\n    },\n    {\n      \"path\": \"technical_discrepancies.json\",\n      \"bytes\": 8710,\n      \"sha256\": \"09913e33f186ab30726c7efb02c286f148fc4d35ff1a821ff83170712c8be2b8\",\n      \"role\": \"лист разногласий (внутр.)\"\n    },\n    {\n      \"path\": \"technical_discrepancies.md\",\n      \"bytes\": 5910,\n      \"sha256\": \"9bc17c6758d04245b4716baecac21b73d6bf5b6cf32f2ca65af95220fd33857a\",\n      \"role\": \"лист разногласий (внутр.)\"\n    },\n    {\n      \"path\": \"validation-report.json\",\n      \"bytes\": 2471,\n      \"sha256\": \"e4eea0b84e1c53d703f9e953b554bccedd269adc41e4e25f4cee93a865dc91db\",\n      \"role\": \"отчёт валидации\"\n    },\n    {\n      \"path\": \"validation-report.md\",\n      \"bytes\": 3385,\n      \"sha256\": \"65e77149639c460c1489b91cac673bb22c1f2b88c54ccb01475d9bf0122bf176\",\n      \"role\": \"отчёт валидации\"\n    }\n  ]\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/meta.yaml",
+          "sha256": "4c17ff318f1edb4d7842275d83a69ae3bd51c132c9a0424e1e51d5c81469e4cc",
+          "bytes": 750,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/meta.yaml",
+          "text": "dossier_id: part-dossier-714081050801-v1.0\nnumber: '714081050801'\nbrand: Hyundai / Kia\npart_type: Фонарь задний правый внутренний (в крышке багажника)\nversion: v1.0\ndate: '2026-11-29'\nstatus: approved\nresearch_status: partial\nlanguage: ru\nregulations:\n- Bloodhound Gang v1.0\n- PART-DOSSIER EPIS v1.0\n- Research-to-EPIS Handoff Standard\n- Technical Disagreement Regulation\n- Regulatory Conflict Register\n- SINGER RTDA\nuser_note_checked: '«задний внешний правый» не подтверждено: по каталогам — внутренний\n  правый'\ncounts:\n  applicability_ru: 1\n  cross_references: 2\n  sources: 23\n  tc_records: 14\n  images_downloaded: 3\n  images_link_only: 2\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/part-dossier-714081050801-v1.0.md",
+          "sha256": "125da1f0692910974cd02428e3ecafb0b95f155a2b1d939282544267388bfa25",
+          "bytes": 8733,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/part-dossier-714081050801-v1.0.md",
+          "text": "# Фонарь задний правый внутренний Magneti Marelli 714081050801\n\n**Каталожный номер:** 714081050801  \n**Бренд:** Magneti Marelli  \n**Тип детали:** Фонарь задний правый внутренний (в крышке багажника)  \n**Конструкция:** Галогенный (ламповый) фонарь с держателем ламп; функции: задний противотуманный огонь и фонарь заднего хода, без подсветки номерного знака  \n**Версия досье:** v1.0 от 2026-11-29\n\n## Технические параметры\n\n| Параметр | Значение | Источники |\n|---|---|---|\n| Сторона установки | правая | S01, S03, S04 |\n| Секция / положение | внутренняя часть (в крышке багажника) | S01, S03, S11, S15, S22 |\n| Число дверей кузова | 3 | S03, S04, S11, S14 |\n| Тип исполнения | галогенный (ламповый) | S01, S02 |\n| Тип лампы | H6W | S01, S03, S04, S05 |\n| Функции | задний противотуманный огонь, фонарь заднего хода; без подсветки номерного знака | S01, S03, S04 |\n| Комплектация | с держателем ламп | S01, S03, S04 |\n| PR-код комплектации Audi | 8SA (стандартные задние фонари) | S06 |\n| Парный артикул (левый) | Magneti Marelli 714081050701 | S01, S03, S05 |\n| Торговые номера Magneti Marelli | LLH991; 000081050202504 | S01, S05 |\n| EAN | 8001063637594 | S01, S04, S05 |\n\n## Оригинальные номера (OE)\n\n| Номер | Связь | Источники |\n|---|---|---|\n| Magneti Marelli 714081050801 | Исходный номер | S01, S03 |\n| Audi 8V3945094 | Оригинальный номер Audi, которому соответствует 714081050801 | S01, S02, S03, S05, S06, S13 |\n\n## Аналоги\n\n| Бренд | Номер | Источники |\n|---|---|---|\n| VAN WEZEL | 0335924 | S02, S05, S13 |\n| KLOKKERHOLM | 00270710A1 | S11, S12, S05 |\n\n## Применяемость (Россия)\n\n| № | Автомобиль | Поколение | Кузов | Годы | Исполнение фонарей | Источники |\n|---|---|---|---|---|---|---|\n| A1 | Audi A3 | 3-е поколение (8V), дорестайлинг | хэтчбек 3 дв. | 2012–2016 | галогенные задние фонари (PR-код 8SA), не LED | S01, S02, S03, S06, S11, S14 |\n\n## Как ищут в России\n\n- Названия: фонарь задний правый в крышке багажника Audi A3 8V 3-дверный; задний правый внутренний фонарь А3 8В; фонарь в крышку багажника Ауди А3; стоп правый в крышке А3 8V (S15, S16, S21)\n- Формы номера: 714081050801, 714 081 050 801, 8V3945094, 8V3 945 094, LLH991\n\n## Иллюстрации\n\n![Audi A3 (8V) хэтчбек 3 дв., дорестайлинг — вид сзади: фонари в крышке багажника](assets/vehicle-audi-a3-8v-3d-rear-black.jpg)  \n*Audi A3 (8V) хэтчбек 3 дв., дорестайлинг — вид сзади: фонари в крышке багажника. Фото: M 93, CC BY-SA 3.0 DE, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Audi_A3_1.8_TFSI_Ambition_(8V)_%E2%80%93_Heckansicht,_17._Mai_2013,_M%C3%BCnster.jpg*\n\n![Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид сзади](assets/vehicle-audi-a3-8v-3d-rear-red.jpg)  \n*Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид сзади. Фото: Thomas doerfer, CC BY 3.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot_Heck.JPG*\n\n![Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид спереди](assets/vehicle-audi-a3-8v-3d-front-red.jpg)  \n*Audi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид спереди. Фото: Thomas doerfer, CC BY 3.0, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot.JPG*\n\nФото детали (только ссылки):\n\n- Фото детали Magneti Marelli 714081050801 (фото производителя в каталоге): https://www.autodoc.co.uk/magneti-marelli/7013187\n- Фото оригинального фонаря Audi 8V3945094 (б/у, 3D): https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094\n\n## Источники\n\n- **S01** — AUTODOC (UK): MAGNETI MARELLI 714081050801: https://www.autodoc.co.uk/magneti-marelli/7013187 (доступ 2026-11-29)\n- **S02** — AUTODOC (IT): OEM 8V3945094: https://www.autodoc24.it/car-parts/oem/8v3945094 (доступ 2026-11-29)\n- **S03** — Avtokach.ru (рус.): 714081050801 MAGNETI MARELLI Задний фонарь: https://avtokach.ru/elektrika/fonar-zadnij/714081050801-magneti-marelli-zadnij-fonar (доступ 2026-11-29)\n- **S04** — Renix (рус.): Задний правый фонарь Magneti Marelli 714081050801: https://renix.ua/ru/part/magneti-marelli/714081050801/ (доступ 2026-11-29)\n- **S05** — Cars245 (рус.): MAGNETI MARELLI 714081050801: https://cars245.com/ru/item/magneti-marelli-714081050801-combination-rearlight/ (доступ 2026-11-29)\n- **S06** — Cars245 (DE): AUDI 8V3945094 Schlussleuchte: https://cars245.com/de/item/audi-volkswagen-8V3945094-light/ (доступ 2026-11-29)\n- **S07** — Cars245 (EN): AUDI 8V3945094A LED Tail Light: https://cars245.com/en/item/audi-volkswagen-8V3945094A-led-tail-light-right/ (доступ 2026-11-29)\n- **S08** — Alvadi: Tail light AL 8V3945094B: https://alvadi.ch/en/item/product-30977855 (доступ 2026-11-29)\n- **S09** — Eurowagens: Magneti Marelli Rear Light Inner LED Right (LLI011): https://eurowagens.com/products/rear-light-inner-led-right-lli011 (доступ 2026-11-29)\n- **S10** — Originalteilemarkt: LED-Schlussleuchte rechts 8V3945094E: https://originalteilemarkt.de/led-schlussleuchte-rechts-8v3945094e-2812477 (доступ 2026-11-29)\n- **S11** — AMCarParts: KLOKKERHOLM 00270710A1: https://www.amcarparts.co.uk/klokkerholm/149640-rear-tail-light-kk-00270710a1-5714270355108 (доступ 2026-11-29)\n- **S12** — eAutoParts: KLOKKERHOLM 00270710A1 OE Ref 8V3945094: https://www.eautoparts.co.uk/rear-tail-light-klokkerholm-00270710a1-oe-ref-8v3945094 (доступ 2026-11-29)\n- **S13** — CarParts247: MAGNETI MARELLI 714081050801: https://carparts247.co.uk/magneti-marelli-121743015.html (доступ 2026-11-29)\n- **S14** — Davicar: AUDI A3 8V 3D lampa tył prawa 8V3945094: https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094 (доступ 2026-11-29)\n- **S15** — Restauto (рус.): фонарь Audi A3 8V правый задний: https://restauto.com.ua/ru/product/255119-13448334277/ (доступ 2026-11-29)\n- **S16** — Xbaz.ru (РФ): фонарь правый задний Audi A3 8V 8V5945094A: https://xbaz.ru/balashiha/zapchasti/product-fonar-audi-a3-8v-1-8-cjsa-zadnii-pravyi-0100000064afc8b9ce0df483/ (доступ 2026-11-29)\n- **S17** — DEPO / fdauto.ru (РФ): 446-1326R-UE: https://depo.fdauto.ru/shop/UID_s111905.html (доступ 2026-11-29)\n- **S18** — AUTODOC (UK): OEM 8V4945096: https://www.autodoc.co.uk/car-parts/oem/8v4945096 (доступ 2026-11-29)\n- **S19** — Колёса.ру: «Новый Audi A3 доехал до России» (08.08.2012): https://www.kolesa.ru/news/novyy-audi-a3-doehal-do-rossii-2012-08-08 (доступ 2026-11-29)\n- **S20** — Автосреда: «Названы российские цены новой трехдверки Audi»: https://www.avtosreda.ru/news-common/nazvani-rossiiskie-ceni-novoi-trehdverki-audi/ (доступ 2026-11-29)\n- **S21** — DRIVE2: «Установка задних LED фонарей Ауди А3 8v рестайлинг»: https://www.drive2.ru/l/553645887100813406/ (доступ 2026-11-29)\n- **S22** — B-Parts: Right tailgate light AUDI A3 (8V1, 8VK): https://www.b-parts.co.uk/auto-parts/lights/right-tailgate-light-audi-a3-8v1-8vk-2012-2013-2014-2015-2016-2017-2018-2019-2020-32207780 (доступ 2026-11-29)\n- **S23** — Krik.bg: комплект задних фонарей Audi A3 8V3945093/094, 8V3945095C/096C: https://krik.bg/products/audi-a3-komplekt-zadni-farove-8v3945093-8v3945094-41f05924a (доступ 2026-11-29)\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/part-dossier-714081050801-v1.0.pdf",
+          "sha256": "3af3a56d50cdc28578005337f364cd0b7a2a4d7a5746004ba626a9fafd62192e",
+          "bytes": 932587,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/part-dossier-714081050801-v1.0.pdf",
+          "text": "part-dossier-714081050801-v1.0 · стр. 1\nФонарь задний правый внутренний Magneti\nMarelli 714081050801\nКаталожный номер: 714081050801 · Бренд: Magneti Marelli · Досье v1.0 от 2026-11-29\nФонарь задний правый внутренний (в крышке багажника). Галогенный (ламповый) фонарь с\nдержателем ламп; функции: задний противотуманный огонь и фонарь заднего хода, без\nподсветки номерного знака.\nТехнические параметры\nПараметр Значение Источники\nСторона установки правая S01, S03, S04\nСекция / положение внутренняя часть (в крышке\nбагажника)\nS01, S03, S11, S15, S22\nЧисло дверей кузова 3 S03, S04, S11, S14\nТип исполнения галогенный (ламповый) S01, S02\nТип лампы H6W S01, S03, S04, S05\nФункции задний противотуманный огонь,\nфонарь заднего хода; без\nподсветки номерного знака\nS01, S03, S04\nКомплектация с держателем ламп S01, S03, S04\nPR-код комплектации Audi 8SA (стандартные задние\nфонари)\nS06\nПарный артикул (левый) Magneti Marelli 714081050701 S01, S03, S05\nТорговые номера Magneti Marelli LLH991; 000081050202504 S01, S05\nEAN 8001063637594 S01, S04, S05\nОригинальные номера (OE)\nНомер Связь Источники\nMagneti Marelli\n714081050801\nИсходный номер S01, S03\nAudi 8V3945094 Оригинальный номер Audi, которому соответствует\n714081050801\nS01, S02, S03, S05,\nS06, S13\nАналоги\nБренд Номер Источники\nVAN WEZEL 0335924 S02, S05, S13\nKLOKKERHOLM 00270710A1 S11, S12, S05\nПрименяемость (Россия)\n№ Автомобиль Поколение / кузов Годы Исполнение фонарей Источники\nA\n1\nAudi A3 3-е поколение (8V),\nдорестайлинг; хэтчбек\n3 дв.\n2012–2016 галогенные задние\nфонари (PR-код 8SA), не\nLED\nS01, S02, S03,\nS06, S11, S14\nКак ищут в России\nфонарь задний правый в крышке багажника Audi A3 8V 3-дверный; задний правый внутренний\nфонарь А3 8В; фонарь в крышку багажника Ауди А3; стоп правый в крышке А3 8V. Формы номера:\n714081050801, 714 081 050 801, 8V3945094, 8V3 945 094, LLH991 (S15, S16, S21).\nАвтомобили\npart-dossier-714081050801-v1.0 · стр. 2\nAudi A3 (8V) хэтчбек 3 дв., дорестайлинг — вид сзади: фонари в крышке багажника — кузов 8V1,\n2012–2016\nФото: M 93, CC BY-SA 3.0 DE, Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Audi_A3_1.8_TFSI_Ambition_(8V)_%\nE2%80%93_Heckansicht,_17._Mai_2013,_M%C3%BCnster.jpg\nAudi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид сзади — кузов 8V1, 2012–2016\nФото: Thomas doerfer, CC BY 3.0, Wikimedia Commons —\nhttps://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot_Heck.JPG\nAudi A3 (8V) хэтчбек 3 дв. 1.4 TFSI, дорестайлинг — вид спереди — кузов 8V1, 2012–2016\nФото: Thomas doerfer, CC BY 3.0, Wikimedia Commons —\nhttps://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot.JPG\nФото детали (ссылки)\nФото детали Magneti Marelli 714081050801 (фото производителя в каталоге):\nhttps://www.autodoc.co.uk/magneti-marelli/7013187\npart-dossier-714081050801-v1.0 · стр. 3\nФото оригинального фонаря Audi 8V3945094 (б/у, 3D):\nhttps://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094\npart-dossier-714081050801-v1.0 · стр. 4\nИсточники\nID Источник URL\nS01 AUTODOC (UK): MAGNETI MARELLI\n714081050801\nhttps://www.autodoc.co.uk/magneti-marelli/7013187\nS02 AUTODOC (IT): OEM 8V3945094 https://www.autodoc24.it/car-parts/oem/8v3945094\nS03 Avtokach.ru (рус.): 714081050801 MAGNETI\nMARELLI Задний фонарь\nhttps://avtokach.ru/elektrika/fonar-zadnij/714081050801-m\nagneti-marelli-zadnij-fonar\nS04 Renix (рус.): Задний правый фонарь\nMagneti Marelli 714081050801\nhttps://renix.ua/ru/part/magneti-marelli/714081050801/\nS05 Cars245 (рус.): MAGNETI MARELLI\n714081050801\nhttps://cars245.com/ru/item/magneti-marelli-714081050801\n-combination-rearlight/\nS06 Cars245 (DE): AUDI 8V3945094\nSchlussleuchte\nhttps://cars245.com/de/item/audi-volkswagen-8V3945094-li\nght/\nS07 Cars245 (EN): AUDI 8V3945094A LED Tail\nLight\nhttps://cars245.com/en/item/audi-volkswagen-8V3945094A-\nled-tail-light-right/\nS08 Alvadi: Tail light AL 8V3945094B https://alvadi.ch/en/item/product-30977855\nS09 Eurowagens: Magneti Marelli Rear Light\nInner LED Right (LLI011)\nhttps://eurowagens.com/products/rear-light-inner-led-right-ll\ni011\nS10 Originalteilemarkt: LED-Schlussleuchte\nrechts 8V3945094E\nhttps://originalteilemarkt.de/led-schlussleuchte-rechts-8v39\n45094e-2812477\nS11 AMCarParts: KLOKKERHOLM 00270710A1 https://www.amcarparts.co.uk/klokkerholm/149640-rear-tail\n-light-kk-00270710a1-5714270355108\nS12 eAutoParts: KLOKKERHOLM 00270710A1 OE\nRef 8V3945094\nhttps://www.eautoparts.co.uk/rear-tail-light-klokkerholm-00\n270710a1-oe-ref-8v3945094\nS13 CarParts247: MAGNETI MARELLI\n714081050801\nhttps://carparts247.co.uk/magneti-marelli-121743015.html\nS14 Davicar: AUDI A3 8V 3D lampa tył prawa\n8V3945094\nhttps://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8\nv3945094\nS15 Restauto (рус.): фонарь Audi A3 8V правый\nзадний\nhttps://restauto.com.ua/ru/product/255119-13448334277/\nS16 Xbaz.ru (РФ): фонарь правый задний Audi\nA3 8V 8V5945094A\nhttps://xbaz.ru/balashiha/zapchasti/product-fonar-audi-a3-8\nv-1-8-cjsa-zadnii-pravyi-0100000064afc8b9ce0df483/\nS17 DEPO / fdauto.ru (РФ): 446-1326R-UE https://depo.fdauto.ru/shop/UID_s111905.html\nS18 AUTODOC (UK): OEM 8V4945096 https://www.autodoc.co.uk/car-parts/oem/8v4945096\nS19 Колёса.ру: «Новый Audi A3 доехал до\nРоссии» (08.08.2012)\nhttps://www.kolesa.ru/news/novyy-audi-a3-doehal-do-rossii-\n2012-08-08\nS20 Автосреда: «Названы российские цены\nновой трехдверки Audi»\nhttps://www.avtosreda.ru/news-common/nazvani-rossiiskie-\nceni-novoi-trehdverki-audi/\nS21 DRIVE2: «Установка задних LED фонарей\nАуди А3 8v рестайлинг»\nhttps://www.drive2.ru/l/553645887100813406/\nS22 B-Parts: Right tailgate light AUDI A3 (8V1,\n8VK)\nhttps://www.b-parts.co.uk/auto-parts/lights/right-tailgate-lig\nht-audi-a3-8v1-8vk-2012-2013-2014-2015-2016-2017-2018-\n2019-2020-32207780\nS23 Krik.bg: комплект задних фонарей Audi A3\n8V3945093/094, 8V3945095C/096C\nhttps://krik.bg/products/audi-a3-komplekt-zadni-farove-8v3\n945093-8v3945094-41f05924a\nВсе источники открыты 2026-11-29."
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/pricing-rtda.json",
+          "sha256": "e3c2d20c2c46f4182a27365a6d917f9b492f5d496774072b7e7cc96c4ad78425",
+          "bytes": 2570,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/pricing-rtda.json",
+          "text": "{\n  \"contour\": \"SINGER RTDA — отдельный ценовой контур, не связан с технической применимостью\",\n  \"number\": \"714081050801\",\n  \"observed\": \"2026-11-29\",\n  \"rub_prices_available\": false,\n  \"note\": \"Цены в рублях в открытых источниках РФ не найдены (Autolic, Avtokach — «уточните у менеджера»; Exist/Emex не отдают цену без JS/входа). Ниже ориентиры в иностранных валютах.\",\n  \"offers\": [\n    {\n      \"brand\": \"Magneti Marelli\",\n      \"number\": \"714081050801\",\n      \"price\": 56.51,\n      \"currency\": \"USD\",\n      \"seller\": \"Cars245 (рус. версия)\",\n      \"source_id\": \"S05\",\n      \"source_url\": \"https://cars245.com/ru/item/magneti-marelli-714081050801-combination-rearlight/\",\n      \"date\": \"2026-11-29\",\n      \"note\": \"без НДС\"\n    },\n    {\n      \"brand\": \"Audi (оригинал)\",\n      \"number\": \"8V3945094\",\n      \"price\": 121.65,\n      \"currency\": \"USD\",\n      \"seller\": \"Cars245 (рус. версия)\",\n      \"source_id\": \"S05\",\n      \"source_url\": \"https://cars245.com/ru/item/magneti-marelli-714081050801-combination-rearlight/\",\n      \"date\": \"2026-11-29\",\n      \"note\": \"без НДС\"\n    },\n    {\n      \"brand\": \"Magneti Marelli\",\n      \"number\": \"714081050801\",\n      \"price\": 59.99,\n      \"currency\": \"GBP\",\n      \"seller\": \"AUTODOC UK\",\n      \"source_id\": \"S01\",\n      \"source_url\": \"https://www.autodoc.co.uk/magneti-marelli/7013187\",\n      \"date\": \"2026-11-29\",\n      \"note\": \"с НДС 20%\"\n    },\n    {\n      \"brand\": \"Magneti Marelli\",\n      \"number\": \"714081050801\",\n      \"price\": 90.49,\n      \"currency\": \"EUR\",\n      \"seller\": \"AUTODOC IT\",\n      \"source_id\": \"S02\",\n      \"source_url\": \"https://www.autodoc24.it/car-parts/oem/8v3945094\",\n      \"date\": \"2026-11-29\",\n      \"note\": \"с НДС 22%\"\n    },\n    {\n      \"brand\": \"VAN WEZEL (аналог)\",\n      \"number\": \"0335924\",\n      \"price\": 101.99,\n      \"currency\": \"EUR\",\n      \"seller\": \"AUTODOC IT\",\n      \"source_id\": \"S02\",\n      \"source_url\": \"https://www.autodoc24.it/car-parts/oem/8v3945094\",\n      \"date\": \"2026-11-29\",\n      \"note\": \"с НДС 22%\"\n    },\n    {\n      \"brand\": \"Magneti Marelli\",\n      \"number\": \"714081050801\",\n      \"price\": 4629,\n      \"currency\": \"UAH\",\n      \"seller\": \"Renix (Украина)\",\n      \"source_id\": \"S04\",\n      \"source_url\": \"https://renix.ua/ru/part/magneti-marelli/714081050801/\",\n      \"date\": \"2026-11-29\",\n      \"note\": \"под заказ\"\n    }\n  ]\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/schema.json",
+          "sha256": "c14472f4a6bcd88aa186eff60fa703b008e4e44d1f6697b787bd2affe694640e",
+          "bytes": 7435,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/schema.json",
+          "text": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"$id\": \"part-dossier-714081050801-v1.0/schema.json\",\n  \"title\": \"PART-DOSSIER data.json (EPIS v1.0)\",\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\n    \"dossier_id\",\n    \"version\",\n    \"date\",\n    \"input_number\",\n    \"normalized_number\",\n    \"brand\",\n    \"part\",\n    \"technical_parameters\",\n    \"oem_alternates\",\n    \"cross_references\",\n    \"applicability_ru\",\n    \"user_language\",\n    \"images\"\n  ],\n  \"properties\": {\n    \"dossier_id\": {\n      \"type\": \"string\",\n      \"pattern\": \"^part-dossier-[0-9A-Z-]+-v[0-9]+\\\\.[0-9]+$\"\n    },\n    \"version\": {\n      \"type\": \"string\"\n    },\n    \"date\": {\n      \"type\": \"string\",\n      \"format\": \"date\"\n    },\n    \"input_number\": {\n      \"type\": \"string\",\n      \"const\": \"714081050801\"\n    },\n    \"normalized_number\": {\n      \"type\": \"string\"\n    },\n    \"brand\": {\n      \"type\": \"string\"\n    },\n    \"part\": {\n      \"type\": \"object\",\n      \"required\": [\n        \"type\",\n        \"construction\",\n        \"manufacturer\"\n      ],\n      \"properties\": {\n        \"type\": {\n          \"type\": \"string\"\n        },\n        \"type_short\": {\n          \"type\": \"string\"\n        },\n        \"construction\": {\n          \"type\": \"string\"\n        },\n        \"manufacturer\": {\n          \"type\": \"string\"\n        }\n      },\n      \"additionalProperties\": false\n    },\n    \"technical_parameters\": {\n      \"type\": \"array\",\n      \"minItems\": 1,\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"key\",\n          \"name\",\n          \"value\",\n          \"unit\",\n          \"source_ids\"\n        ],\n        \"properties\": {\n          \"key\": {\n            \"type\": \"string\"\n          },\n          \"name\": {\n            \"type\": \"string\"\n          },\n          \"value\": {\n            \"type\": \"string\"\n          },\n          \"unit\": {\n            \"type\": [\n              \"string\",\n              \"null\"\n            ]\n          },\n          \"source_ids\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"string\",\n              \"pattern\": \"^S[0-9]{2}$\"\n            },\n            \"minItems\": 1\n          }\n        }\n      }\n    },\n    \"oem_alternates\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"number\",\n          \"relation\",\n          \"source_ids\"\n        ],\n        \"properties\": {\n          \"number\": {\n            \"type\": \"string\"\n          },\n          \"relation\": {\n            \"type\": \"string\"\n          },\n          \"source_ids\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"string\",\n              \"pattern\": \"^S[0-9]{2}$\"\n            },\n            \"minItems\": 1\n          }\n        }\n      }\n    },\n    \"cross_references\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"brand\",\n          \"number\",\n          \"source_ids\"\n        ],\n        \"properties\": {\n          \"brand\": {\n            \"type\": \"string\"\n          },\n          \"number\": {\n            \"type\": \"string\"\n          },\n          \"source_ids\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"string\",\n              \"pattern\": \"^S[0-9]{2}$\"\n            },\n            \"minItems\": 2\n          }\n        }\n      }\n    },\n    \"applicability_ru\": {\n      \"type\": \"array\",\n      \"minItems\": 1,\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\n          \"id\",\n          \"make\",\n          \"model\",\n          \"generation\",\n          \"body\",\n          \"body_code\",\n          \"years_from\",\n          \"years_to\",\n          \"lighting_variant\",\n          \"engines\",\n          \"market\",\n          \"fitment_sources\",\n          \"ru_relevance\",\n          \"ru_relevance_sources\",\n          \"ru_frequency\",\n          \"image_id\"\n        ],\n        \"properties\": {\n          \"id\": {\n            \"type\": \"string\",\n            \"pattern\": \"^A[0-9]+$\"\n          },\n          \"make\": {\n            \"type\": \"string\"\n          },\n          \"model\": {\n            \"type\": \"string\"\n          },\n          \"generation\": {\n            \"type\": \"string\"\n          },\n          \"body\": {\n            \"type\": \"string\"\n          },\n          \"body_code\": {\n            \"type\": \"string\"\n          },\n          \"years_from\": {\n            \"type\": \"integer\",\n            \"minimum\": 1990\n          },\n          \"years_to\": {\n            \"type\": [\n              \"integer\",\n              \"null\"\n            ]\n          },\n          \"lighting_variant\": {\n            \"type\": \"string\"\n          },\n          \"engines\": {\n            \"type\": \"string\"\n          },\n          \"market\": {\n            \"type\": \"string\",\n            \"const\": \"Россия\"\n          },\n          \"fitment_sources\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"string\",\n              \"pattern\": \"^S[0-9]{2}$\"\n            },\n            \"minItems\": 2\n          },\n          \"ru_relevance\": {\n            \"type\": \"string\"\n          },\n          \"ru_relevance_sources\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"string\",\n              \"pattern\": \"^S[0-9]{2}$\"\n            },\n            \"minItems\": 1\n          },\n          \"ru_frequency\": {\n            \"enum\": [\n              \"высокая\",\n              \"средняя\",\n              \"низкая\"\n            ]\n          },\n          \"image_id\": {\n            \"type\": [\n              \"string\",\n              \"null\"\n            ]\n          }\n        }\n      }\n    },\n    \"user_language\": {\n      \"type\": \"object\",\n      \"additionalProperties\": false,\n      \"required\": [\n        \"names\",\n        \"search_forms\",\n        \"source_ids\"\n      ],\n      \"properties\": {\n        \"names\": {\n          \"type\": \"array\",\n          \"items\": {\n            \"type\": \"string\"\n          }\n        },\n        \"search_forms\": {\n          \"type\": \"array\",\n          \"items\": {\n            \"type\": \"string\"\n          }\n        },\n        \"source_ids\": {\n          \"type\": \"array\",\n          \"items\": {\n            \"type\": \"string\",\n            \"pattern\": \"^S[0-9]{2}$\"\n          },\n          \"minItems\": 1\n        }\n      }\n    },\n    \"images\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"required\": [\n          \"id\",\n          \"file\",\n          \"caption\",\n          \"source_url\",\n          \"status\"\n        ],\n        \"properties\": {\n          \"id\": {\n            \"type\": \"string\"\n          },\n          \"file\": {\n            \"type\": [\n              \"string\",\n              \"null\"\n            ]\n          },\n          \"caption\": {\n            \"type\": \"string\"\n          },\n          \"source_url\": {\n            \"type\": \"string\"\n          },\n          \"author\": {\n            \"type\": [\n              \"string\",\n              \"null\"\n            ]\n          },\n          \"license\": {\n            \"type\": [\n              \"string\",\n              \"null\"\n            ]\n          },\n          \"applicability_id\": {\n            \"type\": [\n              \"string\",\n              \"null\"\n            ]\n          },\n          \"status\": {\n            \"enum\": [\n              \"downloaded\",\n              \"link_only\"\n            ]\n          },\n          \"note\": {\n            \"type\": \"string\"\n          }\n        }\n      }\n    }\n  }\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/sources.json",
+          "sha256": "80b9db0328e4f43a395c8333d071bb79b05a98afc3c0f170d169775da2b730e6",
+          "bytes": 10840,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/sources.json",
+          "text": "{\n  \"dossier_id\": \"part-dossier-714081050801-v1.0\",\n  \"accessed_default\": \"2026-11-29\",\n  \"sources\": [\n    {\n      \"id\": \"S01\",\n      \"url\": \"https://www.autodoc.co.uk/magneti-marelli/7013187\",\n      \"title\": \"AUTODOC (UK): MAGNETI MARELLI 714081050801\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Правый, внутренняя секция; галогенный; лампа H6W; с держателем ламп; с фонарём заднего хода и задним противотуманным, без подсветки номера; качество O.E. (Original); парный левый 714081050701; торговые номера LLH991, 000081050202504; EAN 8001063637594; OE Audi 8V3945094; Audi A3 8V 04.2012–10.2020\"\n    },\n    {\n      \"id\": \"S02\",\n      \"url\": \"https://www.autodoc24.it/car-parts/oem/8v3945094\",\n      \"title\": \"AUTODOC (IT): OEM 8V3945094\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"8V3945094 ↔ MM 714081050801 (галоген, H6W, внутренняя секция, правый); VAN WEZEL 0335924 — OES, производитель AL, «not for facelift», парный 0335923\"\n    },\n    {\n      \"id\": \"S03\",\n      \"url\": \"https://avtokach.ru/elektrika/fonar-zadnij/714081050801-magneti-marelli-zadnij-fonar\",\n      \"title\": \"Avtokach.ru (рус.): 714081050801 MAGNETI MARELLI Задний фонарь\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Русскоязычные характеристики: справа, внутренняя часть, число дверей 3, H6W, с держателем лампы, со светом заднего хода и противотуманным, без подсветки номера, O.E. (Original), парный 714081050701; A3 (8V1, 8VK)\"\n    },\n    {\n      \"id\": \"S04\",\n      \"url\": \"https://renix.ua/ru/part/magneti-marelli/714081050801/\",\n      \"title\": \"Renix (рус.): Задний правый фонарь Magneti Marelli 714081050801\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Правая сторона, внутренняя часть, 3 двери, H6W, функции, EAN 8001063637594; цена в UAH\"\n    },\n    {\n      \"id\": \"S05\",\n      \"url\": \"https://cars245.com/ru/item/magneti-marelli-714081050801-combination-rearlight/\",\n      \"title\": \"Cars245 (рус.): MAGNETI MARELLI 714081050801\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"OE Audi 8V3945094; кроссы VAN WEZEL 0335924, KLOKKERHOLM 00270710A1, BINDER 1317,645,1; парный 714081050701; цена в USD\"\n    },\n    {\n      \"id\": \"S06\",\n      \"url\": \"https://cars245.com/de/item/audi-volkswagen-8V3945094-light/\",\n      \"title\": \"Cars245 (DE): AUDI 8V3945094 Schlussleuchte\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Оригинал Audi 8V3945094, правый, PR-код 8SA (стандартные задние фонари); раздел EPC 2013–2016\"\n    },\n    {\n      \"id\": \"S07\",\n      \"url\": \"https://cars245.com/en/item/audi-volkswagen-8V3945094A-led-tail-light-right/\",\n      \"title\": \"Cars245 (EN): AUDI 8V3945094A LED Tail Light\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"LED-исполнение правого внутреннего фонаря — номер 8V3945094A, PR-код 8SK\"\n    },\n    {\n      \"id\": \"S08\",\n      \"url\": \"https://alvadi.ch/en/item/product-30977855\",\n      \"title\": \"Alvadi: Tail light AL 8V3945094B\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"LED-исполнение (H21W+H6W+LED), 3D, A3 (8V) 06.12–07.16, внутренний правый — номера 8V3945094A/B, производитель MAGNETI MARELLI (AL)\"\n    },\n    {\n      \"id\": \"S09\",\n      \"url\": \"https://eurowagens.com/products/rear-light-inner-led-right-lli011\",\n      \"title\": \"Eurowagens: Magneti Marelli Rear Light Inner LED Right (LLI011)\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"LED-внутренний правый — OE 8V3945094A, 8V3945094B\"\n    },\n    {\n      \"id\": \"S10\",\n      \"url\": \"https://originalteilemarkt.de/led-schlussleuchte-rechts-8v3945094e-2812477\",\n      \"title\": \"Originalteilemarkt: LED-Schlussleuchte rechts 8V3945094E\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Рестайлинговое LED-исполнение 8V3945094E для A3 (8V) с 2017 г.\"\n    },\n    {\n      \"id\": \"S11\",\n      \"url\": \"https://www.amcarparts.co.uk/klokkerholm/149640-rear-tail-light-kk-00270710a1-5714270355108\",\n      \"title\": \"AMCarParts: KLOKKERHOLM 00270710A1\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Кросс 00270710A1 ↔ 8V3945094 / 714081050801; «COMBINATION REARLIGHT - 3-DRS - RIGHT», внутренняя секция, 3 двери; «Fits to A3 (8V1/8VA)»; список модификаций до 12/2017\"\n    },\n    {\n      \"id\": \"S12\",\n      \"url\": \"https://www.eautoparts.co.uk/rear-tail-light-klokkerholm-00270710a1-oe-ref-8v3945094\",\n      \"title\": \"eAutoParts: KLOKKERHOLM 00270710A1 OE Ref 8V3945094\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Подтверждение кросса 00270710A1 ↔ 8V3945094; 3 двери, правый, внутренняя секция\"\n    },\n    {\n      \"id\": \"S13\",\n      \"url\": \"https://carparts247.co.uk/magneti-marelli-121743015.html\",\n      \"title\": \"CarParts247: MAGNETI MARELLI 714081050801\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"OE 8V3945094; связь с VAN WEZEL 0335924; качество O.E. (Original); A3 (8V1, 8VK)\"\n    },\n    {\n      \"id\": \"S14\",\n      \"url\": \"https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094\",\n      \"title\": \"Davicar: AUDI A3 8V 3D lampa tył prawa 8V3945094\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"8V3945094 — оригинальный правый задний фонарь Audi A3 8V в версии 3 двери\"\n    },\n    {\n      \"id\": \"S15\",\n      \"url\": \"https://restauto.com.ua/ru/product/255119-13448334277/\",\n      \"title\": \"Restauto (рус.): фонарь Audi A3 8V правый задний\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Объявления «Фонарь задний правый в крышке audi a3 8v 3-дверный 8v3945094»; для седана — MM 714081200801 / Audi 8V5945094 (H6W, W16W)\"\n    },\n    {\n      \"id\": \"S16\",\n      \"url\": \"https://xbaz.ru/balashiha/zapchasti/product-fonar-audi-a3-8v-1-8-cjsa-zadnii-pravyi-0100000064afc8b9ce0df483/\",\n      \"title\": \"Xbaz.ru (РФ): фонарь правый задний Audi A3 8V 8V5945094A\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Седан 8VS: внутренний фонарь «в крышку багажника» — номер 8V5945094A (светодиодный)\"\n    },\n    {\n      \"id\": \"S17\",\n      \"url\": \"https://depo.fdauto.ru/shop/UID_s111905.html\",\n      \"title\": \"DEPO / fdauto.ru (РФ): 446-1326R-UE\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Фонарь задний внутренний правый LED (хэтчбэк) Audi A3 8V — OE 8V4945094A, 2012–2015\"\n    },\n    {\n      \"id\": \"S18\",\n      \"url\": \"https://www.autodoc.co.uk/car-parts/oem/8v4945096\",\n      \"title\": \"AUTODOC (UK): OEM 8V4945096\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Правый внешний фонарь (Outer section) — Audi 8V4945096, Magneti Marelli 714081080801 (парный 714081080701), лампа W21W\"\n    },\n    {\n      \"id\": \"S19\",\n      \"url\": \"https://www.kolesa.ru/news/novyy-audi-a3-doehal-do-rossii-2012-08-08\",\n      \"title\": \"Колёса.ру: «Новый Audi A3 доехал до России» (08.08.2012)\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Трёхдверный Audi A3 нового поколения доступен в России, продажи с сентября 2012 г.\"\n    },\n    {\n      \"id\": \"S20\",\n      \"url\": \"https://www.avtosreda.ru/news-common/nazvani-rossiiskie-ceni-novoi-trehdverki-audi/\",\n      \"title\": \"Автосреда: «Названы российские цены новой трехдверки Audi»\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Российские цены трёхдверного Audi A3 1.8 TFSI — от 1 082 000 руб.\"\n    },\n    {\n      \"id\": \"S21\",\n      \"url\": \"https://www.drive2.ru/l/553645887100813406/\",\n      \"title\": \"DRIVE2: «Установка задних LED фонарей Ауди А3 8v рестайлинг»\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Терминология владельцев РФ: «задний правый внешний / внутренний фонарь»; у рестайлинга свои номера фонарей\"\n    },\n    {\n      \"id\": \"S22\",\n      \"url\": \"https://www.b-parts.co.uk/auto-parts/lights/right-tailgate-light-audi-a3-8v1-8vk-2012-2013-2014-2015-2016-2017-2018-2019-2020-32207780\",\n      \"title\": \"B-Parts: Right tailgate light AUDI A3 (8V1, 8VK)\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Правый фонарь в крышке багажника (tailgate light) для A3 8V1\"\n    },\n    {\n      \"id\": \"S23\",\n      \"url\": \"https://krik.bg/products/audi-a3-komplekt-zadni-farove-8v3945093-8v3945094-41f05924a\",\n      \"title\": \"Krik.bg: комплект задних фонарей Audi A3 8V3945093/094, 8V3945095C/096C\",\n      \"accessed\": \"2026-11-29\",\n      \"supports\": \"Комплект для 3-дверного хэтчбека 2014–2018: внутренние 8V3945093/094 + внешние 8V3945095C/096C\"\n    }\n  ],\n  \"image_sources\": [\n    {\n      \"id\": \"IMG-01\",\n      \"url\": \"https://commons.wikimedia.org/wiki/File:Audi_A3_1.8_TFSI_Ambition_(8V)_%E2%80%93_Heckansicht,_17._Mai_2013,_M%C3%BCnster.jpg\",\n      \"author\": \"M 93\",\n      \"license\": \"CC BY-SA 3.0 DE\",\n      \"accessed\": \"2026-11-29\",\n      \"file\": \"assets/vehicle-audi-a3-8v-3d-rear-black.jpg\"\n    },\n    {\n      \"id\": \"IMG-02\",\n      \"url\": \"https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot_Heck.JPG\",\n      \"author\": \"Thomas doerfer\",\n      \"license\": \"CC BY 3.0\",\n      \"accessed\": \"2026-11-29\",\n      \"file\": \"assets/vehicle-audi-a3-8v-3d-rear-red.jpg\"\n    },\n    {\n      \"id\": \"IMG-03\",\n      \"url\": \"https://commons.wikimedia.org/wiki/File:Audi_A3_8V_1.4_TFSI_Ambiente_Misanorot.JPG\",\n      \"author\": \"Thomas doerfer\",\n      \"license\": \"CC BY 3.0\",\n      \"accessed\": \"2026-11-29\",\n      \"file\": \"assets/vehicle-audi-a3-8v-3d-front-red.jpg\"\n    },\n    {\n      \"id\": \"IMG-L01\",\n      \"url\": \"https://www.autodoc.co.uk/magneti-marelli/7013187\",\n      \"author\": null,\n      \"license\": null,\n      \"accessed\": \"2026-11-29\",\n      \"file\": null\n    },\n    {\n      \"id\": \"IMG-L02\",\n      \"url\": \"https://davicar.pl/products/audi-a3-8v-3d-lampa-tyl-prawa-8v3945094\",\n      \"author\": null,\n      \"license\": null,\n      \"accessed\": \"2026-11-29\",\n      \"file\": null\n    }\n  ]\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/technical_discrepancies.json",
+          "sha256": "09913e33f186ab30726c7efb02c286f148fc4d35ff1a821ff83170712c8be2b8",
+          "bytes": 8710,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/technical_discrepancies.json",
+          "text": "{\n  \"dossier_id\": \"part-dossier-714081050801-v1.0\",\n  \"regulation\": \"Technical Disagreement Regulation (TC-записи)\",\n  \"date\": \"2026-11-29\",\n  \"records\": [\n    {\n      \"id\": \"TC-001\",\n      \"subject\": \"Положение фонаря (заметка пользователя)\",\n      \"claim_a\": {\n        \"text\": \"«Фонарь задний внешний правый» (заметка к заказу)\",\n        \"sources\": \"заметка пользователя\"\n      },\n      \"claim_b\": {\n        \"text\": \"Все каталоги: внутренняя секция, в крышке багажника, 3 двери; правый внешний — Magneti Marelli 714081080801 / Audi 8V4945096\",\n        \"sources\": \"S01, S03, S11, S18\"\n      },\n      \"reason_excluded\": \"Заметка противоречит каталогам; в выдаче — внутренний\",\n      \"status\": \"решено в пользу каталогов\"\n    },\n    {\n      \"id\": \"TC-002\",\n      \"subject\": \"Рестайлинг A3 8V (2016–2020)\",\n      \"claim_a\": {\n        \"text\": \"TecDoc-применяемость 04.2012–10.2020; в списке Klokkerholm есть моторы рестайлинга (2.0 TFSI 190 л.с. CZPB, S3 310 л.с.) до 12/2017\",\n        \"sources\": \"S01, S03, S11\"\n      },\n      \"claim_b\": {\n        \"text\": \"VAN WEZEL 0335924 «not for facelift»; у рестайлинга свои фонари (LED 8V3945094E с 2017 г.)\",\n        \"sources\": \"S02, S10, S21\"\n      },\n      \"reason_excluded\": \"Применимость к рестайлингу не подтверждена\",\n      \"status\": \"исключено\"\n    },\n    {\n      \"id\": \"TC-003\",\n      \"subject\": \"LED-исполнение дорестайлинга (PR 8SK)\",\n      \"claim_a\": {\n        \"text\": \"Внутренний правый LED для 3D — 8V3945094A / 8V3945094B\",\n        \"sources\": \"S07, S08, S09\"\n      },\n      \"claim_b\": {\n        \"text\": \"TecDoc-агрегаторы показывают 714081050801 для всего A3 8V без разделения по типу фонарей\",\n        \"sources\": \"S01, S05\"\n      },\n      \"reason_excluded\": \"Другой номер и тип; галогенный фонарь в LED-комплектацию не входит\",\n      \"status\": \"исключено\"\n    },\n    {\n      \"id\": \"TC-004\",\n      \"subject\": \"Кузов Sportback 5 дв. (8VA)\",\n      \"claim_a\": {\n        \"text\": \"Klokkerholm: «Fits to A3 (8V1/8VA)»\",\n        \"sources\": \"S11\"\n      },\n      \"claim_b\": {\n        \"text\": \"«3-DRS», 3 двери; внутренний фонарь хэтчбека 5 дв. — номер серии 8V4945094\",\n        \"sources\": \"S11, S03, S17\"\n      },\n      \"reason_excluded\": \"Другой кузов и номер\",\n      \"status\": \"исключено\"\n    },\n    {\n      \"id\": \"TC-005\",\n      \"subject\": \"Седан (8VS) и кабриолет (8V7)\",\n      \"claim_a\": {\n        \"text\": \"В каталоге Cars245 у 8V3945094 есть строки A3 Limousine и группа EPC «A3/S3/Sportback/Limousine»\",\n        \"sources\": \"S06\"\n      },\n      \"claim_b\": {\n        \"text\": \"Внутренний фонарь седана — 8V5945094 (MM 714081200801); 3 двери у 714081050801\",\n        \"sources\": \"S15, S16, S03\"\n      },\n      \"reason_excluded\": \"Групповой заголовок EPC, не применяемость; другой кузов\",\n      \"status\": \"исключено\"\n    },\n    {\n      \"id\": \"TC-006\",\n      \"subject\": \"Поставщик OE\",\n      \"claim_a\": {\n        \"text\": \"Magneti Marelli 714081050801 указан с качеством O.E. (Original)\",\n        \"sources\": \"S01, S03\"\n      },\n      \"claim_b\": {\n        \"text\": \"VAN WEZEL 0335924 (OES) указан с производителем AL (Automotive Lighting); Hella-вариант в открытых источниках не найден\",\n        \"sources\": \"S02\"\n      },\n      \"reason_excluded\": \"Не установлено, кто делал фонарь для конвейера Audi (Marelli/AL или другой)\",\n      \"status\": \"не решено\"\n    },\n    {\n      \"id\": \"TC-007\",\n      \"subject\": \"Полный набор ламп\",\n      \"claim_a\": {\n        \"text\": \"Каталоги указывают только H6W\",\n        \"sources\": \"S01, S03, S04\"\n      },\n      \"claim_b\": {\n        \"text\": \"Есть функции заднего хода и противотуманного огня; для аналогичного фонаря седана MM указывает H6W + W16W\",\n        \"sources\": \"S15\"\n      },\n      \"reason_excluded\": \"Типы остальных ламп для 714081050801 не подтверждены\",\n      \"status\": \"не решено\"\n    },\n    {\n      \"id\": \"TC-008\",\n      \"subject\": \"Разъём / число контактов\",\n      \"claim_a\": {\n        \"text\": \"—\",\n        \"sources\": \"—\"\n      },\n      \"claim_b\": {\n        \"text\": \"В открытых источниках данных нет\",\n        \"sources\": \"—\"\n      },\n      \"reason_excluded\": \"Параметр неизвестен\",\n      \"status\": \"не решено\"\n    },\n    {\n      \"id\": \"TC-009\",\n      \"subject\": \"Цепочка замен 8V3945094\",\n      \"claim_a\": {\n        \"text\": \"Индексы A/B/E относятся к LED-исполнениям\",\n        \"sources\": \"S07, S08, S10\"\n      },\n      \"claim_b\": {\n        \"text\": \"Замена для галогенного 8V3945094 открыто не найдена\",\n        \"sources\": \"—\"\n      },\n      \"reason_excluded\": \"Замены не подтверждены\",\n      \"status\": \"не решено\"\n    },\n    {\n      \"id\": \"TC-010\",\n      \"subject\": \"Внешний фонарь для 3D\",\n      \"claim_a\": {\n        \"text\": \"Правый внешний — 8V4945096 (MM 714081080801)\",\n        \"sources\": \"S18\"\n      },\n      \"claim_b\": {\n        \"text\": \"В комплекте 3-дв. 2014–2018 внешние указаны как 8V3945095C/096C\",\n        \"sources\": \"S23\"\n      },\n      \"reason_excluded\": \"Противоречие по внешнему фонарю (к этому номеру не относится, но влияет на подбор пары)\",\n      \"status\": \"к сведению, не решено\"\n    },\n    {\n      \"id\": \"TC-011\",\n      \"subject\": \"Аналоги Depo / TYC / Ulo / Hella и BINDER\",\n      \"claim_a\": {\n        \"text\": \"DEPO 446-1326R-UE — внутренний LED хэтчбека под 8V4945094A; BINDER 1317,645,1 в одном кросс-листинге\",\n        \"sources\": \"S17, S05\"\n      },\n      \"claim_b\": {\n        \"text\": \"Подтверждённого номера Depo/TYC/Ulo/Hella под 8V3945094 не найдено; BINDER — один источник\",\n        \"sources\": \"—\"\n      },\n      \"reason_excluded\": \"Нет подтверждения\",\n      \"status\": \"исключено\"\n    },\n    {\n      \"id\": \"TC-012\",\n      \"subject\": \"Данные VAN WEZEL 0335924\",\n      \"claim_a\": {\n        \"text\": \"«Number of Doors: 2-phase» (искажённое поле)\",\n        \"sources\": \"S02\"\n      },\n      \"claim_b\": {\n        \"text\": \"Кросс к 8V3945094 и 714081050801 подтверждён в трёх источниках\",\n        \"sources\": \"S02, S05, S13\"\n      },\n      \"reason_excluded\": \"Ошибка поля не влияет на кросс; кросс оставлен\",\n      \"status\": \"решено\"\n    },\n    {\n      \"id\": \"TC-013\",\n      \"subject\": \"Границы годов\",\n      \"claim_a\": {\n        \"text\": \"TecDoc: 04.2012→; раздел EPC 8SA: 2013–2016; LED-дорестайлинг 06.12–07.16; моторы дорестайлинга в списках до 08/2016\",\n        \"sources\": \"S01, S06, S08, S11\"\n      },\n      \"claim_b\": {\n        \"text\": \"Агрегаторы: до 10.2020\",\n        \"sources\": \"S03, S11\"\n      },\n      \"reason_excluded\": \"В выдаче — 2012–2016 (дорестайлинг)\",\n      \"status\": \"решено\"\n    },\n    {\n      \"id\": \"TC-014\",\n      \"subject\": \"Частота в РФ\",\n      \"claim_a\": {\n        \"text\": \"Кузов продавался в РФ с 09.2012\",\n        \"sources\": \"S19, S20\"\n      },\n      \"claim_b\": {\n        \"text\": \"Тем DRIVE2 именно об этом галогенном фонаре 3D не найдено; доля 3D с галогенными фонарями в РФ неизвестна\",\n        \"sources\": \"—\"\n      },\n      \"reason_excluded\": \"Низкая частота; на применимость не влияет\",\n      \"status\": \"к сведению\"\n    }\n  ]\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/technical_discrepancies.md",
+          "sha256": "9bc17c6758d04245b4716baecac21b73d6bf5b6cf32f2ca65af95220fd33857a",
+          "bytes": 5910,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/technical_discrepancies.md",
+          "text": "# Лист разногласий — 714081050801\n\nВнутренний документ. В чистую выдачу не входит.\n\n| ID | Предмет | Утверждение A (источник) | Утверждение B (источник) | Причина исключения | Статус |\n|---|---|---|---|---|---|\n| TC-001 | Положение фонаря (заметка пользователя) | «Фонарь задний внешний правый» (заметка к заказу) (заметка пользователя) | Все каталоги: внутренняя секция, в крышке багажника, 3 двери; правый внешний — Magneti Marelli 714081080801 / Audi 8V4945096 (S01, S03, S11, S18) | Заметка противоречит каталогам; в выдаче — внутренний | решено в пользу каталогов |\n| TC-002 | Рестайлинг A3 8V (2016–2020) | TecDoc-применяемость 04.2012–10.2020; в списке Klokkerholm есть моторы рестайлинга (2.0 TFSI 190 л.с. CZPB, S3 310 л.с.) до 12/2017 (S01, S03, S11) | VAN WEZEL 0335924 «not for facelift»; у рестайлинга свои фонари (LED 8V3945094E с 2017 г.) (S02, S10, S21) | Применимость к рестайлингу не подтверждена | исключено |\n| TC-003 | LED-исполнение дорестайлинга (PR 8SK) | Внутренний правый LED для 3D — 8V3945094A / 8V3945094B (S07, S08, S09) | TecDoc-агрегаторы показывают 714081050801 для всего A3 8V без разделения по типу фонарей (S01, S05) | Другой номер и тип; галогенный фонарь в LED-комплектацию не входит | исключено |\n| TC-004 | Кузов Sportback 5 дв. (8VA) | Klokkerholm: «Fits to A3 (8V1/8VA)» (S11) | «3-DRS», 3 двери; внутренний фонарь хэтчбека 5 дв. — номер серии 8V4945094 (S11, S03, S17) | Другой кузов и номер | исключено |\n| TC-005 | Седан (8VS) и кабриолет (8V7) | В каталоге Cars245 у 8V3945094 есть строки A3 Limousine и группа EPC «A3/S3/Sportback/Limousine» (S06) | Внутренний фонарь седана — 8V5945094 (MM 714081200801); 3 двери у 714081050801 (S15, S16, S03) | Групповой заголовок EPC, не применяемость; другой кузов | исключено |\n| TC-006 | Поставщик OE | Magneti Marelli 714081050801 указан с качеством O.E. (Original) (S01, S03) | VAN WEZEL 0335924 (OES) указан с производителем AL (Automotive Lighting); Hella-вариант в открытых источниках не найден (S02) | Не установлено, кто делал фонарь для конвейера Audi (Marelli/AL или другой) | не решено |\n| TC-007 | Полный набор ламп | Каталоги указывают только H6W (S01, S03, S04) | Есть функции заднего хода и противотуманного огня; для аналогичного фонаря седана MM указывает H6W + W16W (S15) | Типы остальных ламп для 714081050801 не подтверждены | не решено |\n| TC-008 | Разъём / число контактов | — (—) | В открытых источниках данных нет (—) | Параметр неизвестен | не решено |\n| TC-009 | Цепочка замен 8V3945094 | Индексы A/B/E относятся к LED-исполнениям (S07, S08, S10) | Замена для галогенного 8V3945094 открыто не найдена (—) | Замены не подтверждены | не решено |\n| TC-010 | Внешний фонарь для 3D | Правый внешний — 8V4945096 (MM 714081080801) (S18) | В комплекте 3-дв. 2014–2018 внешние указаны как 8V3945095C/096C (S23) | Противоречие по внешнему фонарю (к этому номеру не относится, но влияет на подбор пары) | к сведению, не решено |\n| TC-011 | Аналоги Depo / TYC / Ulo / Hella и BINDER | DEPO 446-1326R-UE — внутренний LED хэтчбека под 8V4945094A; BINDER 1317,645,1 в одном кросс-листинге (S17, S05) | Подтверждённого номера Depo/TYC/Ulo/Hella под 8V3945094 не найдено; BINDER — один источник (—) | Нет подтверждения | исключено |\n| TC-012 | Данные VAN WEZEL 0335924 | «Number of Doors: 2-phase» (искажённое поле) (S02) | Кросс к 8V3945094 и 714081050801 подтверждён в трёх источниках (S02, S05, S13) | Ошибка поля не влияет на кросс; кросс оставлен | решено |\n| TC-013 | Границы годов | TecDoc: 04.2012→; раздел EPC 8SA: 2013–2016; LED-дорестайлинг 06.12–07.16; моторы дорестайлинга в списках до 08/2016 (S01, S06, S08, S11) | Агрегаторы: до 10.2020 (S03, S11) | В выдаче — 2012–2016 (дорестайлинг) | решено |\n| TC-014 | Частота в РФ | Кузов продавался в РФ с 09.2012 (S19, S20) | Тем DRIVE2 именно об этом галогенном фонаре 3D не найдено; доля 3D с галогенными фонарями в РФ неизвестна (—) | Низкая частота; на применимость не влияет | к сведению |\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/validation-report.json",
+          "sha256": "e4eea0b84e1c53d703f9e953b554bccedd269adc41e4e25f4cee93a865dc91db",
+          "bytes": 2471,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/validation-report.json",
+          "text": "{\n  \"dossier_id\": \"part-dossier-714081050801-v1.0\",\n  \"date\": \"2026-11-29\",\n  \"overall\": \"PASS\",\n  \"checks\": [\n    {\n      \"check\": \"data.json валиден по schema.json\",\n      \"result\": \"PASS\",\n      \"detail\": \"Draft 2020-12\"\n    },\n    {\n      \"check\": \"Все ссылки на источники в data.json существуют в sources.json\",\n      \"result\": \"PASS\",\n      \"detail\": \"использовано 14 источников\"\n    },\n    {\n      \"check\": \"Каждый автомобиль чистой выдачи имеет ≥2 источника применимости и ≥1 источник релевантности РФ\",\n      \"result\": \"PASS\",\n      \"detail\": \"позиций применяемости: 1\"\n    },\n    {\n      \"check\": \"Каждый параметр и аналог имеет источник\",\n      \"result\": \"PASS\",\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"Чистые файлы не ссылаются на лист разногласий\",\n      \"result\": \"PASS\",\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"Чистая применяемость: только кузов 8V1, дорестайлинг, галогенное исполнение\",\n      \"result\": \"PASS\",\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"PDF открывается, содержит кириллицу и изображения\",\n      \"result\": \"PASS\",\n      \"detail\": \"изображений в PDF: 3\"\n    },\n    {\n      \"check\": \"Изображения из data.json существуют в assets/\",\n      \"result\": \"PASS\",\n      \"detail\": \"3 файлов\"\n    },\n    {\n      \"check\": \"Глубина вложенности ≤ 1 подпапки (assets/)\",\n      \"result\": \"PASS\",\n      \"detail\": \"максимальная глубина: 1\"\n    },\n    {\n      \"check\": \"Имена основного PDF/MD/архива содержат исходный номер\",\n      \"result\": \"PASS\",\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"Ценовой контур отделён от data.json\",\n      \"result\": \"PASS\",\n      \"detail\": \"\"\n    },\n    {\n      \"check\": \"Обязательный состав (до manifest) на месте\",\n      \"result\": \"PASS\",\n      \"detail\": \"data.json, schema.json, sources.json, compendium.md, part-dossier-714081050801-v1.0.pdf, part-dossier-714081050801-v1.0.md, technical_discrepancies.json, technical_discrepancies.md, meta.yaml, pricing-rtda.json\"\n    }\n  ]\n}\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/validation-report.md",
+          "sha256": "65e77149639c460c1489b91cac673bb22c1f2b88c54ccb01475d9bf0122bf176",
+          "bytes": 3385,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/validation-report.md",
+          "text": "# Validation report — part-dossier-714081050801-v1.0\n\nДата: 2026-11-29 · Итог: **PASS**\n\n| Проверка | Результат | Детали |\n|---|---|---|\n| data.json валиден по schema.json | PASS | Draft 2020-12 |\n| Все ссылки на источники в data.json существуют в sources.json | PASS | использовано 14 источников |\n| Каждый автомобиль чистой выдачи имеет ≥2 источника применимости и ≥1 источник релевантности РФ | PASS | позиций применяемости: 1 |\n| Каждый параметр и аналог имеет источник | PASS |  |\n| Чистые файлы не ссылаются на лист разногласий | PASS |  |\n| Чистая применяемость: только кузов 8V1, дорестайлинг, галогенное исполнение | PASS |  |\n| PDF открывается, содержит кириллицу и изображения | PASS | изображений в PDF: 3 |\n| Изображения из data.json существуют в assets/ | PASS | 3 файлов |\n| Глубина вложенности ≤ 1 подпапки (assets/) | PASS | максимальная глубина: 1 |\n| Имена основного PDF/MD/архива содержат исходный номер | PASS |  |\n| Ценовой контур отделён от data.json | PASS |  |\n| Обязательный состав (до manifest) на месте | PASS | data.json, schema.json, sources.json, compendium.md, part-dossier-714081050801-v1.0.pdf, part-dossier-714081050801-v1.0.md, technical_discrepancies.json, technical_discrepancies.md, meta.yaml, pricing-rtda.json |\n\n## Статус исследования\n\nСтатус исследования: partial (частично). Применяемость, OE-номер, сторона/секция, кузов, поколение и тип исполнения установлены и подтверждены; не установлены по открытым источникам: разъём и число контактов, полный набор ламп (кроме H6W), конвейерный поставщик OE (Marelli/AL или другой), цены в рублях. Закрытый EPC Audi ETKA (по VIN) не использовался; заметка пользователя «внешний правый» проверена и не подтвердилась (деталь — внутренний правый); спорные позиции вынесены в лист разногласий (technical_discrepancies.*).\n\n## Ценовой контур (SINGER RTDA)\n\nЦены в рублях в открытых источниках РФ НЕ найдены (Autolic/Avtokach — «уточните у менеджера», Exist/Emex недоступны без JS/входа). В pricing-rtda.json — 6 ориентиров в USD/GBP/EUR/UAH на 2026-11-29. В data.json цен нет.\n\n## Целостность\n\nmanifest.json и checksums.sha256 формируются после этого отчёта и включают его; сверка контрольных сумм выполнена повторно после упаковки архива.\n"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/assets/vehicle-audi-a3-8v-3d-front-red.jpg",
+          "sha256": "bb9e151bfe358eaa015bb934df0893e2c71ced5bba1ed2e09bcc7b44aec2fbf5",
+          "bytes": 263947,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/assets/vehicle-audi-a3-8v-3d-front-red.jpg"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/assets/vehicle-audi-a3-8v-3d-rear-black.jpg",
+          "sha256": "c2546fc0ea83771177c5fa8c148c35228afabb3679e9449f800f20f7560a2a09",
+          "bytes": 174647,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/assets/vehicle-audi-a3-8v-3d-rear-black.jpg"
+        },
+        {
+          "path": "packages/part-dossier-714081050801-v1.0 (1)/assets/vehicle-audi-a3-8v-3d-rear-red.jpg",
+          "sha256": "e18bf7264b95f87c11aa37e8f2aeec65913412e6c19cf85ba9acfed982c5f797",
+          "bytes": 260233,
+          "href": "/catalog/714081050801/packages/part-dossier-714081050801-v1.0 (1)/assets/vehicle-audi-a3-8v-3d-rear-red.jpg"
         }
       ]
     }

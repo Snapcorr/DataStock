@@ -1,0 +1,25 @@
+dossier_id: part-dossier-714081050801-v1.0
+number: '714081050801'
+brand: Hyundai / Kia
+part_type: Фонарь задний правый внутренний (в крышке багажника)
+version: v1.0
+date: '2026-11-29'
+status: approved
+research_status: partial
+language: ru
+regulations:
+- Bloodhound Gang v1.0
+- PART-DOSSIER EPIS v1.0
+- Research-to-EPIS Handoff Standard
+- Technical Disagreement Regulation
+- Regulatory Conflict Register
+- SINGER RTDA
+user_note_checked: '«задний внешний правый» не подтверждено: по каталогам — внутренний
+  правый'
+counts:
+  applicability_ru: 1
+  cross_references: 2
+  sources: 23
+  tc_records: 14
+  images_downloaded: 3
+  images_link_only: 2
