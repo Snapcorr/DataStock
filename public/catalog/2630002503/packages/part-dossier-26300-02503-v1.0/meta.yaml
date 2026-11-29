@@ -1,0 +1,23 @@
+dossier_id: part-dossier-26300-02503-v1.0
+number: 26300-02503
+brand: Hyundai / Kia
+part_type: Фильтр масляный двигателя
+version: v1.0
+date: '2026-11-29'
+status: approved
+research_status: complete
+language: ru
+regulations:
+- Bloodhound Gang v1.0
+- PART-DOSSIER EPIS v1.0
+- Research-to-EPIS Handoff Standard
+- Technical Disagreement Regulation
+- Regulatory Conflict Register
+- SINGER RTDA
+counts:
+  applicability_ru: 5
+  cross_references: 2
+  sources: 27
+  tc_records: 20
+  images_downloaded: 5
+  images_link_only: 2

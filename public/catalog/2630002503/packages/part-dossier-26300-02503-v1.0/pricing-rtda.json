@@ -1,0 +1,81 @@
+{
+  "contour": "SINGER RTDA — отдельный ценовой контур, не связан с технической применимостью",
+  "number": "26300-02503",
+  "currency": "RUB",
+  "observed": "2026-11-29",
+  "offers": [
+    {
+      "brand": "Hyundai/Kia (Mobis)",
+      "number": "26300-02503",
+      "price": 532,
+      "currency": "RUB",
+      "seller": "Service-NSK, Новосибирск",
+      "source_id": "S23",
+      "source_url": "https://service-nsk.com/product/%d0%bc%d0%b0%d1%81%d0%bb%d1%8f%d0%bd%d1%8b%d0%b9-%d1%84%d0%b8%d0%bb%d1%8c%d1%82%d1%80-%d0%b4%d0%bb%d1%8f-sa-ta-ja-fb",
+      "date": "2026-11-29",
+      "note": "наличие: в наличии"
+    },
+    {
+      "brand": "Hyundai/Kia (Mobis)",
+      "number": "26300-02503",
+      "price": 572,
+      "currency": "RUB",
+      "seller": "АвтоТК (продавец АвтоАльянс)",
+      "source_id": "S22",
+      "source_url": "https://autotc.ru/product/filytr-maslyanyy-hyundai-getz-02-kia-picanto-oe-hyundaikia-26300-02503-1000440112/automodel/391/",
+      "date": "2026-11-29",
+      "note": "цена без скидки первого заказа; зачёркнутая 638 ₽"
+    },
+    {
+      "brand": "Hyundai/Kia (Mobis)",
+      "number": "26300-02503",
+      "price": 910,
+      "currency": "RUB",
+      "seller": "Склад59, Пермь",
+      "source_id": "S01",
+      "source_url": "https://sklad59.ru/product/51750-filtr_maslyanii_HyundaiKia_2630002503",
+      "date": "2026-11-29",
+      "note": "цена на сайте"
+    },
+    {
+      "brand": "MANN-FILTER (аналог)",
+      "number": "W 7023",
+      "price": 634,
+      "currency": "RUB",
+      "seller": "Тачка.Ру, Москва",
+      "source_id": "S07",
+      "source_url": "https://tachka.ru/mann-filter/W7023",
+      "date": "2026-11-29",
+      "note": "аналог"
+    },
+    {
+      "brand": "BOSCH (аналог)",
+      "number": "F 026 407 142",
+      "price": 630,
+      "currency": "RUB",
+      "seller": "Тачка.Ру, Москва",
+      "source_id": "S11",
+      "source_url": "https://tachka.ru/bosch/F026407142",
+      "date": "2026-11-29",
+      "note": "аналог"
+    }
+  ],
+  "historical": [
+    {
+      "brand": "Hyundai/Kia (Mobis)",
+      "number": "26300-02503",
+      "price": 628,
+      "currency": "RUB",
+      "source_id": "S16",
+      "source_url": "https://www.drive2.ru/l/613177294919327984/",
+      "date": "2022-03-17",
+      "note": "цена, указанная владельцем"
+    }
+  ],
+  "summary": {
+    "oem_min": 532,
+    "oem_max": 910,
+    "analog_min": 630,
+    "analog_max": 634
+  }
+}

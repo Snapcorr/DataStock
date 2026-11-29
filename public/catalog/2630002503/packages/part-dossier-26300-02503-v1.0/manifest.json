@@ -1,0 +1,111 @@
+{
+  "dossier_id": "part-dossier-26300-02503-v1.0",
+  "number": "26300-02503",
+  "version": "v1.0",
+  "date": "2026-11-29",
+  "standard": "PART-DOSSIER EPIS v1.0",
+  "files": [
+    {
+      "path": "assets/vehicle-hyundai-solaris-ii.jpg",
+      "bytes": 265368,
+      "sha256": "4d024dbc63dbfcc699533c97cfcfb72900109e4acc3c8a1a1e4b3020de847ba7",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-kia-ceed-iii-cd.jpg",
+      "bytes": 132491,
+      "sha256": "17dc25b26293102704e8996aceaadaab31192933ea3e0aea3cbb96e0473f8fbc",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-kia-picanto-ii-ta.jpg",
+      "bytes": 224492,
+      "sha256": "d15425298cab92543c6dadc2d7106ab69455364e6a970bda5c39b4246098dbf2",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-kia-picanto-iii-ja.jpg",
+      "bytes": 473937,
+      "sha256": "e312c7b3c0691522abb9a8d560adf4a3f9710eb9ab6336daf4410dfe995099df",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-kia-rio-iv-fb.jpg",
+      "bytes": 243280,
+      "sha256": "dd692f739134d5d9c61dc89c7e92ec475bc86b857df4bda0cdc61b27ad2bf26b",
+      "role": "изображение"
+    },
+    {
+      "path": "compendium.md",
+      "bytes": 3976,
+      "sha256": "efeb771a1dca3bf7c648cab95e4b819738b3784d32083a59147527e7fc05b5b4",
+      "role": "чистовой текст"
+    },
+    {
+      "path": "data.json",
+      "bytes": 11253,
+      "sha256": "94671732ab404391b071c76fe431ca3f5ec3b6aa1fd21572ca09944232a02182",
+      "role": "данные"
+    },
+    {
+      "path": "meta.yaml",
+      "bytes": 538,
+      "sha256": "85de25465ede564e30a5e6086432965046488ff340cd4d2d5d243b80afbe88da",
+      "role": "метаданные"
+    },
+    {
+      "path": "part-dossier-26300-02503-v1.0.md",
+      "bytes": 9990,
+      "sha256": "cabbd45c0d6310826802aedcf6d4f25a3a80e0c1283049929b5a723bdc9729df",
+      "role": "Markdown-карточка"
+    },
+    {
+      "path": "part-dossier-26300-02503-v1.0.pdf",
+      "bytes": 1737657,
+      "sha256": "66cf6eb49babef60657f645fc62012e1ac775fef740674dcfcaa21f5d5e96398",
+      "role": "PDF для человека"
+    },
+    {
+      "path": "pricing-rtda.json",
+      "bytes": 2651,
+      "sha256": "ab3d9e2fbbfba492f15086d62d0241fd5f81f9e92f37edb1cc9845e7b3b4967e",
+      "role": "ценовой контур RTDA"
+    },
+    {
+      "path": "schema.json",
+      "bytes": 7617,
+      "sha256": "0142b02b76cda0f31cf82c0f91de0049a90d56513a4b4ebb867cdc7e2f700082",
+      "role": "схема"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 13286,
+      "sha256": "349d59ca1aac7e9b9236bd7ff69313759b27d4c8595255dfa04551e5d235d8ac",
+      "role": "источники"
+    },
+    {
+      "path": "technical_discrepancies.json",
+      "bytes": 12146,
+      "sha256": "d57b5092fafdfe1eff3af6f967ef168a161083ccbd01cc4913eb7209123f3ae4",
+      "role": "лист разногласий (внутр.)"
+    },
+    {
+      "path": "technical_discrepancies.md",
+      "bytes": 8074,
+      "sha256": "1936eea3eb819ba8ca1ab0381566f96a313a3cf28f3ef240c8ee02d32ef4126b",
+      "role": "лист разногласий (внутр.)"
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 2412,
+      "sha256": "aa465abe44e8a2e6cdfb77359d19fe7f4c4956df80ac5333a15b7aeb1f595087",
+      "role": "отчёт валидации"
+    },
+    {
+      "path": "validation-report.md",
+      "bytes": 2597,
+      "sha256": "59b23ad81ef322b902a7106e938c847c43f380beed036f31d501416611ee99aa",
+      "role": "отчёт валидации"
+    }
+  ]
+}

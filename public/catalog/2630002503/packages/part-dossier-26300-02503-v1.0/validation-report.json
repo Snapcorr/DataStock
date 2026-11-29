@@ -1,0 +1,67 @@
+{
+  "dossier_id": "part-dossier-26300-02503-v1.0",
+  "date": "2026-11-29",
+  "overall": "PASS",
+  "checks": [
+    {
+      "check": "data.json валиден по schema.json",
+      "result": "PASS",
+      "detail": "Draft 2020-12"
+    },
+    {
+      "check": "Все ссылки на источники в data.json существуют в sources.json",
+      "result": "PASS",
+      "detail": "использовано 17 источников"
+    },
+    {
+      "check": "Каждый автомобиль чистой выдачи имеет ≥2 источника применимости и ≥1 источник релевантности РФ",
+      "result": "PASS",
+      "detail": "5 автомобилей"
+    },
+    {
+      "check": "Каждый параметр и аналог имеет источник",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Чистые файлы не ссылаются на лист разногласий",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Исключённые модели отсутствуют в чистой применяемости",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "PDF открывается, содержит кириллицу и изображения",
+      "result": "PASS",
+      "detail": "изображений в PDF: 5"
+    },
+    {
+      "check": "Изображения из data.json существуют в assets/",
+      "result": "PASS",
+      "detail": "5 файлов"
+    },
+    {
+      "check": "Глубина вложенности ≤ 1 подпапки (assets/)",
+      "result": "PASS",
+      "detail": "максимальная глубина: 1"
+    },
+    {
+      "check": "Имена основного PDF/MD/архива содержат исходный номер",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Ценовой контур отделён от data.json",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "Обязательный состав (до manifest) на месте",
+      "result": "PASS",
+      "detail": "data.json, schema.json, sources.json, compendium.md, part-dossier-26300-02503-v1.0.pdf, part-dossier-26300-02503-v1.0.md, technical_discrepancies.json, technical_discrepancies.md, meta.yaml, pricing-rtda.json"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "dossier_id": "part-dossier-26300-02503-v1.0",
+  "regulation": "Technical Disagreement Regulation (TC-записи)",
+  "date": "2026-11-29",
+  "records": [
+    {
+      "id": "TC-001",
+      "subject": "Kia Picanto II/III 1.0 G3LA",
+      "claim_a": {
+        "text": "Для Picanto III 1.0 G3LA указан номер 2630002502 (регламент ТО РФ)",
+        "sources": "S15"
+      },
+      "claim_b": {
+        "text": "W 7023 / F 026 407 142 (кроссы 26300-02503) заявлены и для 1.0 G3LA",
+        "sources": "S06, S11"
+      },
+      "reason_excluded": "Разные OEM-номера для одного мотора в источниках; применимость именно 26300-02503 к 1.0 не подтверждена",
+      "status": "исключено, не решено"
+    },
+    {
+      "id": "TC-002",
+      "subject": "Kia Ceed III (CD) 1.4 T-GDI (турбо)",
+      "claim_a": {
+        "text": "На Ceed III 1.4 турбо владелец РФ ставит 2630035505",
+        "sources": "S19"
+      },
+      "claim_b": {
+        "text": "Продавцы и форумы обозначают Ceed III «1.4» без уточнения мотора",
+        "sources": "S25"
+      },
+      "reason_excluded": "Риск смешения с атмосферным 1.4 MPI G4LC; для турбоверсии 26300-02503 не применяется",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-003",
+      "subject": "Kia Cee'd II (JD) 2015–2018 1.4 MPI",
+      "claim_a": {
+        "text": "Кросс-каталоги указывают JD 1.4 MPI (G4LC, 101 л.с.)",
+        "sources": "S07, S11, S03"
+      },
+      "claim_b": {
+        "text": "Российский открытый источник, подтверждающий G4LC на JD для рынка РФ, не найден",
+        "sources": "—"
+      },
+      "reason_excluded": "Нет подтверждения рыночной версии для РФ",
+      "status": "исключено, не решено"
+    },
+    {
+      "id": "TC-004",
+      "subject": "Hyundai i30 (GD) / Elantra GT 1.4 G4LC",
+      "claim_a": {
+        "text": "Указаны i30 GD 1.4 G4LC и Elantra GT 1.4",
+        "sources": "S03, S07, S11"
+      },
+      "claim_b": {
+        "text": "Российский источник по i30 GD с G4LC отсутствует; Elantra GT — рынок США",
+        "sources": "—"
+      },
+      "reason_excluded": "Не подтверждена продажа данной версии в РФ",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-005",
+      "subject": "Hyundai i20 (PB, GB/IB), i20 Coupe, i20 Active",
+      "claim_a": {
+        "text": "Указаны в кросс-каталогах (1.0 T-GDI, 1.2 G4LA, 1.4 G4LC)",
+        "sources": "S03, S07, S11"
+      },
+      "claim_b": {
+        "text": "Подтверждения продаж и обсуждений в РФ не найдено",
+        "sources": "—"
+      },
+      "reason_excluded": "Модели не релевантны для РФ по открытым данным",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-006",
+      "subject": "Hyundai i10 (PA, BA/IA, AC3)",
+      "claim_a": {
+        "text": "Указаны 1.0 G3LA и 1.0 T-GDi",
+        "sources": "S06, S07, S11"
+      },
+      "claim_b": {
+        "text": "Подтверждения продаж и обсуждений в РФ не найдено",
+        "sources": "—"
+      },
+      "reason_excluded": "Не релевантно для РФ по открытым данным",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-007",
+      "subject": "Kia Rio III (UB) 1.2/1.25 G4LA",
+      "claim_a": {
+        "text": "Европейские UB 1.2/1.25 G4LA указаны в каталогах",
+        "sources": "S06, S07, S03"
+      },
+      "claim_b": {
+        "text": "Российские Rio III/Solaris I оснащались моторами Gamma 1.4/1.6 с фильтром 26300-35503",
+        "sources": "S02"
+      },
+      "reason_excluded": "Европейская версия; для российских машин этого поколения номер другой",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-008",
+      "subject": "Kia Rio IV (YB), Stonic, XCeed, Ceed CD 1.0 T-GDI, Hyundai Bayon, i30 (PD)",
+      "claim_a": {
+        "text": "Указаны в каталогах MANN/BOSCH/FILTRON",
+        "sources": "S06, S07, S09, S11"
+      },
+      "claim_b": {
+        "text": "Моторы 1.0 T-GDI / 1.2–1.25 и модели не представлены на рынке РФ по открытым данным",
+        "sources": "—"
+      },
+      "reason_excluded": "Рынки вне РФ",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-009",
+      "subject": "Kia Picanto I (SA/BA) 2004–2011 1.0/1.1 Epsilon",
+      "claim_a": {
+        "text": "Указаны SA 1.0/1.1",
+        "sources": "S03, S07, S11"
+      },
+      "claim_b": {
+        "text": "Иные родственные OEM-номера (26300-02500/02501) в листингах, без привязки к мотору",
+        "sources": "S24"
+      },
+      "reason_excluded": "Неоднозначная связка номер/мотор, нет EPC-подтверждения",
+      "status": "исключено, не решено"
+    },
+    {
+      "id": "TC-010",
+      "subject": "Hyundai Getz (TB) 1.1, Atos (MX) 1.0",
+      "claim_a": {
+        "text": "Bosch-кросс и продавцы указывают Getz/Atos",
+        "sources": "S11, S22, S25"
+      },
+      "claim_b": {
+        "text": "Продавец ограничивает Getz только дорестайлингом 2002–2005 без кода мотора; прочие — без двигателя",
+        "sources": "S22"
+      },
+      "reason_excluded": "Противоречивые границы применимости, нет подтверждения по EPC",
+      "status": "исключено, не решено"
+    },
+    {
+      "id": "TC-011",
+      "subject": "Hyundai HB20/HB20S, Kia Morning",
+      "claim_a": {
+        "text": "Указаны HB20 1.0 Flex (Бразилия), Morning (Корея)",
+        "sources": "S03"
+      },
+      "claim_b": {
+        "text": "Модели не продаются в РФ",
+        "sources": "—"
+      },
+      "reason_excluded": "Рыночные модели вне РФ",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-012",
+      "subject": "Kia Rio X-Line (FB) 1.4 G4LC",
+      "claim_a": {
+        "text": "Платформа и мотор совпадают с Rio IV FB 1.4",
+        "sources": "S04"
+      },
+      "claim_b": {
+        "text": "Открытый источник, прямо называющий X-Line 1.4 с номером 26300-02503, не найден",
+        "sources": "—"
+      },
+      "reason_excluded": "Нет прямого подтверждения",
+      "status": "исключено до подтверждения"
+    },
+    {
+      "id": "TC-013",
+      "subject": "Ошибочная межмарочная применяемость",
+      "claim_a": {
+        "text": "Примечание «OPEL/NISSAN/MAZDA/MITSUBISHI/KIA 95>», «625 авто» (Acura, BMW…); комментарий «Mazda 323S…, Hyundai Lantra»; Fiat/Citroën в списке",
+        "sources": "S05, S03, S01"
+      },
+      "claim_b": {
+        "text": "Каталоги MANN/FILTRON дают применяемость только Hyundai/Kia",
+        "sources": "S06, S09"
+      },
+      "reason_excluded": "Шум агрегаторов (подбор по размеру резьбы), не применяемость номера",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-014",
+      "subject": "Родственные OEM-номера 26300-02500/02501/02502/03000/03001/2Y500, S2630-003001",
+      "claim_a": {
+        "text": "Номера приведены как взаимозаменяемые в кросс-таблицах",
+        "sources": "S06, S20, S24"
+      },
+      "claim_b": {
+        "text": "26300-2Y500 «не бьётся в каталогах как замена»; направление и статус замен в EPC Mobis открыто не подтверждены",
+        "sources": "S14"
+      },
+      "reason_excluded": "Цепочка замен не подтверждена",
+      "status": "исключено, не решено"
+    },
+    {
+      "id": "TC-015",
+      "subject": "Высота фильтра",
+      "claim_a": {
+        "text": "77 мм (оригинал, MANN W 7023)",
+        "sources": "S01, S06"
+      },
+      "claim_b": {
+        "text": "79 мм (Castrol CO0156); 76 мм (Bosch F 026 407 142)",
+        "sources": "S20, S11"
+      },
+      "reason_excluded": "В чистой выдаче — 77 мм; Castrol CO0156 исключён из кроссов (+2 мм); Bosch в пределах 1 мм оставлен",
+      "status": "решено"
+    },
+    {
+      "id": "TC-016",
+      "subject": "Кросс FILTRON OP 595/2",
+      "claim_a": {
+        "text": "Производитель заявляет применимость к Solaris II, Rio IV, Ceed CD, Picanto TA/JA",
+        "sources": "S09"
+      },
+      "claim_b": {
+        "text": "Размеры 69 × 73,5 мм против 66 × 77 мм у оригинала",
+        "sources": "S09, S06"
+      },
+      "reason_excluded": "Существенное расхождение габаритов",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-017",
+      "subject": "Кроссы MAHLE/KNECHT OC 1566, RIDEX 7O0026",
+      "claim_a": {
+        "text": "OC 1566 содержит 2630002503 в OE-таблице; на форуме ставили на Kappa 1.4",
+        "sources": "S21, S18"
+      },
+      "claim_b": {
+        "text": "Габариты 65,3–65,5 × 66,5 мм — на ~10 мм ниже оригинала",
+        "sources": "S21, S27"
+      },
+      "reason_excluded": "Существенное расхождение габаритов",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-018",
+      "subject": "Форумные и одиночные аналоги",
+      "claim_a": {
+        "text": "VIC C-901, Nitto 4RS-103, Hengst H97W06, Mahle OC 196 (форум); Herth+Buss Jakoparts J1310500; Carville Racing CRL7023; Sakura C9002",
+        "sources": "S18, S03, S26, S21"
+      },
+      "claim_b": {
+        "text": "Нет подтверждения минимум двумя независимыми каталожными источниками",
+        "sources": "—"
+      },
+      "reason_excluded": "Недостаточное подтверждение",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-019",
+      "subject": "Мощность G4LC",
+      "claim_a": {
+        "text": "99 л.с. (73 кВт, европейские каталоги)",
+        "sources": "S06"
+      },
+      "claim_b": {
+        "text": "100 л.с. (ПТС/источники РФ)",
+        "sources": "S01, S18"
+      },
+      "reason_excluded": "Разные системы обозначения; в чистой выдаче — 100 л.с. по данным РФ, идентификация по коду мотора G4LC",
+      "status": "решено"
+    },
+    {
+      "id": "TC-020",
+      "subject": "Границы годов выпуска",
+      "claim_a": {
+        "text": "Solaris II 2017–2022; Picanto III JA 2017–2022 (рынок РФ)",
+        "sources": "S02, S15"
+      },
+      "claim_b": {
+        "text": "Каталоги MANN/Bosch-ритейла: до 2023 или «→»",
+        "sources": "S07, S11"
+      },
+      "reason_excluded": "В чистой выдаче — период рынка РФ",
+      "status": "решено"
+    }
+  ]
+}

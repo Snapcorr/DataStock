@@ -1,0 +1,376 @@
+{
+  "dossier_id": "part-dossier-26300-02503-v1.0",
+  "version": "1.0",
+  "date": "2026-11-29",
+  "input_number": "26300-02503",
+  "normalized_number": "2630002503",
+  "brand": "Hyundai / Kia",
+  "part": {
+    "type": "Фильтр масляный двигателя",
+    "type_short": "масляный фильтр",
+    "construction": "Накручиваемый (полнопоточный, spin-on) с противодренажным и перепускным клапанами",
+    "manufacturer": "Hyundai Mobis (оригинальная запчасть Hyundai/Kia)"
+  },
+  "technical_parameters": [
+    {
+      "key": "thread",
+      "name": "Присоединительная резьба",
+      "value": "M20×1,5",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "key": "height",
+      "name": "Высота",
+      "value": "77",
+      "unit": "мм",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S08"
+      ]
+    },
+    {
+      "key": "outer_diameter",
+      "name": "Наружный диаметр корпуса",
+      "value": "66",
+      "unit": "мм",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S08"
+      ]
+    },
+    {
+      "key": "gasket_outer_diameter",
+      "name": "Наружный диаметр уплотнительного кольца",
+      "value": "65",
+      "unit": "мм",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S08"
+      ]
+    },
+    {
+      "key": "gasket_inner_diameter",
+      "name": "Внутренний диаметр уплотнительного кольца",
+      "value": "55",
+      "unit": "мм",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S08"
+      ]
+    },
+    {
+      "key": "bypass_valve_pressure",
+      "name": "Давление открытия перепускного клапана",
+      "value": "1,0",
+      "unit": "бар",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S10"
+      ]
+    },
+    {
+      "key": "anti_drain_valve",
+      "name": "Противодренажный (обратный) клапан",
+      "value": "1 шт.",
+      "unit": null,
+      "source_ids": [
+        "S06",
+        "S07",
+        "S10"
+      ]
+    },
+    {
+      "key": "change_interval",
+      "name": "Интервал замены (регламент для РФ, нормальные условия)",
+      "value": "15 000 км или 12 месяцев",
+      "unit": null,
+      "source_ids": [
+        "S15"
+      ]
+    }
+  ],
+  "oem_alternates": [
+    {
+      "number": "S26300-02503",
+      "relation": "Исполнение того же номера линейки PRODUCT LINE 2 (префикс S), поставляемое Hyundai/Kia",
+      "source_ids": [
+        "S05",
+        "S14"
+      ]
+    }
+  ],
+  "cross_references": [
+    {
+      "brand": "MANN-FILTER",
+      "number": "W 7023",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S08",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "brand": "BOSCH",
+      "number": "F 026 407 142",
+      "source_ids": [
+        "S11",
+        "S12"
+      ]
+    }
+  ],
+  "applicability_ru": [
+    {
+      "id": "A1",
+      "make": "Hyundai",
+      "model": "Solaris II",
+      "generation": "2-е поколение (HCr), включая рестайлинг 2020",
+      "body": "седан",
+      "years_from": 2017,
+      "years_to": 2022,
+      "engine_code": "G4LC",
+      "engine_family": "Kappa 1.4 MPI",
+      "displacement_cc": 1368,
+      "power_hp": 100,
+      "fuel": "бензин",
+      "market": "Россия",
+      "fitment_sources": [
+        "S01",
+        "S02",
+        "S06",
+        "S07",
+        "S18"
+      ],
+      "ru_relevance": "Массовая модель российского рынка (производство в РФ), высокая частота обсуждений замены фильтра на DRIVE2",
+      "ru_relevance_sources": [
+        "S02",
+        "S18",
+        "S03"
+      ],
+      "ru_frequency": "высокая",
+      "image_id": "IMG-01"
+    },
+    {
+      "id": "A2",
+      "make": "Kia",
+      "model": "Rio IV",
+      "generation": "4-е поколение (FB), включая рестайлинг 2020",
+      "body": "седан",
+      "years_from": 2017,
+      "years_to": 2022,
+      "engine_code": "G4LC",
+      "engine_family": "Kappa 1.4 MPI",
+      "displacement_cc": 1368,
+      "power_hp": 100,
+      "fuel": "бензин",
+      "market": "Россия",
+      "fitment_sources": [
+        "S01",
+        "S04",
+        "S06",
+        "S07",
+        "S13",
+        "S14"
+      ],
+      "ru_relevance": "Массовая модель российского рынка; регламент ТО для рынка РФ указывает этот номер; частые обсуждения на DRIVE2",
+      "ru_relevance_sources": [
+        "S04",
+        "S13",
+        "S14"
+      ],
+      "ru_frequency": "высокая",
+      "image_id": "IMG-02"
+    },
+    {
+      "id": "A3",
+      "make": "Kia",
+      "model": "Ceed III",
+      "generation": "3-е поколение (CD)",
+      "body": "хэтчбек, универсал",
+      "years_from": 2018,
+      "years_to": null,
+      "engine_code": "G4LC",
+      "engine_family": "Kappa 1.4 MPI (атмосферный)",
+      "displacement_cc": 1368,
+      "power_hp": 100,
+      "fuel": "бензин",
+      "market": "Россия",
+      "fitment_sources": [
+        "S01",
+        "S06",
+        "S07",
+        "S09"
+      ],
+      "ru_relevance": "Продавалась в РФ; российский магазин указывает исполнение 1,4 (100 л.с.) G4LC",
+      "ru_relevance_sources": [
+        "S01"
+      ],
+      "ru_frequency": "средняя",
+      "image_id": "IMG-03"
+    },
+    {
+      "id": "A4",
+      "make": "Kia",
+      "model": "Picanto III",
+      "generation": "3-е поколение (JA)",
+      "body": "хэтчбек",
+      "years_from": 2017,
+      "years_to": 2022,
+      "engine_code": "G4LA",
+      "engine_family": "Kappa 1.2 MPI",
+      "displacement_cc": 1248,
+      "power_hp": 84,
+      "fuel": "бензин",
+      "market": "Россия",
+      "fitment_sources": [
+        "S15",
+        "S06",
+        "S07",
+        "S09"
+      ],
+      "ru_relevance": "Регламент ТО для рынка Россия/СНГ указывает этот номер для 1.2 G4LA",
+      "ru_relevance_sources": [
+        "S15"
+      ],
+      "ru_frequency": "средняя",
+      "image_id": "IMG-04"
+    },
+    {
+      "id": "A5",
+      "make": "Kia",
+      "model": "Picanto II",
+      "generation": "2-е поколение (TA)",
+      "body": "хэтчбек",
+      "years_from": 2011,
+      "years_to": 2017,
+      "engine_code": "G4LA",
+      "engine_family": "Kappa 1.2 MPI",
+      "displacement_cc": 1248,
+      "power_hp": 85,
+      "fuel": "бензин",
+      "market": "Россия",
+      "fitment_sources": [
+        "S06",
+        "S07",
+        "S11",
+        "S16"
+      ],
+      "ru_relevance": "Владельцы в РФ применяют оригинал 2630002503 на 1.2 (DRIVE2); модель продавалась в РФ",
+      "ru_relevance_sources": [
+        "S16"
+      ],
+      "ru_frequency": "средняя",
+      "image_id": "IMG-05"
+    }
+  ],
+  "user_language": {
+    "names": [
+      "масляный фильтр Солярис 1.4",
+      "фильтр масляный Рио 4 1.4",
+      "маслофильтр на каппу 1.4",
+      "маленький масляный фильтр Kappa",
+      "фильтр 02503",
+      "фильтр масляный Пиканто 1.2",
+      "оригинал Mobis 2630002503"
+    ],
+    "search_forms": [
+      "26300-02503",
+      "2630002503",
+      "26300 02503",
+      "S26300-02503",
+      "S2630002503"
+    ],
+    "source_ids": [
+      "S02",
+      "S03",
+      "S13",
+      "S16",
+      "S18"
+    ]
+  },
+  "images": [
+    {
+      "id": "IMG-01",
+      "file": "assets/vehicle-hyundai-solaris-ii.jpg",
+      "caption": "Hyundai Solaris II (HCr), седан",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Solaris_(HC).jpg",
+      "author": "Milhouse35",
+      "license": "CC BY-SA 4.0",
+      "applicability_id": "A1",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-02",
+      "file": "assets/vehicle-kia-rio-iv-fb.jpg",
+      "caption": "Kia Rio IV (FB), седан, российский рынок",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kia_Rio_2017_(Russia).jpg",
+      "author": "Milhouse35",
+      "license": "CC BY-SA 4.0",
+      "applicability_id": "A2",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-03",
+      "file": "assets/vehicle-kia-ceed-iii-cd.jpg",
+      "caption": "Kia Ceed III (CD), хэтчбек",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kia_Ceed,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1901).jpg",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "applicability_id": "A3",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-04",
+      "file": "assets/vehicle-kia-picanto-iii-ja.jpg",
+      "caption": "Kia Picanto III (JA), хэтчбек",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kia_Picanto_(JA;_2017).jpg",
+      "author": "Jakub CA",
+      "license": "CC BY 4.0",
+      "applicability_id": "A4",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-05",
+      "file": "assets/vehicle-kia-picanto-ii-ta.jpg",
+      "caption": "Kia Picanto II (TA), хэтчбек 5 дв.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kia_Picanto_(front_quarter).jpg",
+      "author": "Overlaet",
+      "license": "CC BY-SA 3.0",
+      "applicability_id": "A5",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-L01",
+      "file": null,
+      "caption": "Фото детали: оригинальный фильтр Hyundai/Kia 26300-02503 (коробка Mobis, корпус, вскрытие)",
+      "source_url": "https://www.drive2.ru/l/734634297125777692/",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Авторские фото владельца на DRIVE2 без свободной лицензии; каталожные фото Mobis/магазинов РФ несут водяные знаки или защищены. Свободно лицензированного чистого фото детали не найдено — дано описание и ссылка."
+    },
+    {
+      "id": "IMG-L02",
+      "file": null,
+      "caption": "Фото аналога MANN-FILTER W 7023 (официальное изображение производителя)",
+      "source_url": "https://www.mann-filter.com/en/catalog/search-results/product.html/w7023_mann-filter.html",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Изображение принадлежит MANN+HUMMEL, свободной лицензии нет — только ссылка."
+    }
+  ]
+}
