@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "source_id": "s-001",
+      "title": "Toyota EPC interface — Land Cruiser EU front drive shaft; PNC 43410/43420, 43430-60071 from 01/2008, supersedes 60070",
+      "publisher": "ToyotaEPC",
+      "url": "https://toyotaepc.com/toyota/land-cruiser/EU/front-drive-shaft?model_dir=791560",
+      "source_type": "Toyota EPC-derived catalogue interface",
+      "supports": "LC200 applicability, both PNC positions, production period, predecessor",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-002",
+      "title": "Toyota EPC interface — Land Cruiser US front drive shaft; URJ200 43430-60071 from 01/2008 to 04/2021",
+      "publisher": "ToyotaEPC",
+      "url": "https://toyotaepc.com/toyota/land-cruiser/US/front-drive-shaft?model_dir=791460",
+      "source_type": "Toyota EPC-derived catalogue interface",
+      "supports": "URJ200, PNC 43410 and 43420, supersession 60070",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-003",
+      "title": "Toyota EPC interface — Land Cruiser JP front drive shaft; UZJ200/URJ202",
+      "publisher": "ToyotaEPC",
+      "url": "https://toyotaepc.com/toyota/land-cruiser/JP/front-drive-shaft?model_dir=791160",
+      "source_type": "Toyota EPC-derived catalogue interface",
+      "supports": "Japanese model codes and left/right PNC references",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-004",
+      "title": "Toyota Land Cruiser 2007 VDJ200L-GPMNZ front drive shaft",
+      "publisher": "PartSouq",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/VDJ200L-GPMNZ/catalog/791360/category/2/diagram/4302/illustration/431921K",
+      "source_type": "Third-party interface to Toyota EPC data",
+      "supports": "LC200 frame, 2007-09 to 2012-01; early 43430-60070 entries",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-005",
+      "title": "Toyota Land Cruiser 2007 VDJ200L-GNTEZW front drive shaft",
+      "publisher": "PartSouq",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/EU/2007/LAND-CRUISER/VDJ200L-GNTEZW/catalog/791560/category/2/diagram/4302/illustration/431921L",
+      "source_type": "Third-party interface to Toyota EPC data",
+      "supports": "LC200 VDJ200; RH/LH PNC positions",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-006",
+      "title": "Toyota 2008 Land Cruiser 43-02 front drive shaft",
+      "publisher": "Toyodiy",
+      "url": "https://www.toyodiy.com/parts/p_G_2008_TOYOTA_LAND%2BCRUISER_VDJ200L-GNTEZ_4302.html",
+      "source_type": "Toyota EPC mirror",
+      "supports": "43430-60071 LH/RH PNCs from 01/2008 to 12/2011 in selected frame",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-007",
+      "title": "Lexus LX570 2008 front drive shaft",
+      "publisher": "LexusPartsNow",
+      "url": "https://www.lexuspartsnow.com/parts-list/2008-lexus-lx570/power_train_chassis/front_drive_shaft.html",
+      "source_type": "OEM parts dealer catalogue",
+      "supports": "43430-60071 LH, production date 01/2008–01/2012",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-008",
+      "title": "Front Drive Shaft Assembly 43430-60071 — Toyota Genuine",
+      "publisher": "Toyota official autoparts portal",
+      "url": "https://autoparts.toyota.com/products/product/shaft-assy-fr-drive-4343060071",
+      "source_type": "Toyota Genuine product page",
+      "supports": "Toyota description and previous version 43430-60070",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-019",
+      "title": "Drom listing — front drive shaft Toyota Land Cruiser 200 43430-60071",
+      "publisher": "Drom",
+      "url": "https://baza.drom.ru/moskva/sell_spare_parts/privodnoj-val-perednij-toyota-land-cruiser-200-110137180.html",
+      "source_type": "Russian classifieds / field-market signal",
+      "supports": "Seller claims fit both left/right; references 60070 predecessor; not proof of fitment",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-020",
+      "title": "Drom listing — Toyota Land Cruiser 200 front drive 43430-60071",
+      "publisher": "Drom",
+      "url": "https://baza.drom.ru/g18543499773.html",
+      "source_type": "Russian classifieds / field-market signal",
+      "supports": "Russian naming: приводной вал, полуось, ШРУС в сборе; seller claims LC200/LX570",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-024",
+      "title": "UB Parts — Toyota Land Cruiser 200 axle shaft assembly number listing",
+      "publisher": "UB Parts",
+      "url": "https://www.ub-p.com/en/products/maker/toyota/land-cruiser-200",
+      "source_type": "Aftermarket cross-reference catalogue",
+      "supports": "Lists 43430-60071 in Land Cruiser 200 axle shaft assembly family",
+      "accessed_at": "2026-11-29"
+    }
+  ]
+}

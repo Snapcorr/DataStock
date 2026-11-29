@@ -1,0 +1,179 @@
+{
+  "identity": {
+    "catalog_number_original": "43430-60061",
+    "catalog_number_slug": "43430-60061",
+    "brand": "Toyota",
+    "operator_supplied_name": "Привод передний правый (ШРУС в сборе)",
+    "catalogue_name": "SHAFT ASSY, FRONT DRIVE, RH",
+    "part_type": "complete_front_drive_shaft_cv_axle",
+    "position_as_submitted": "front_right",
+    "status": "supported_with_application_limits"
+  },
+  "technical": {
+    "assembly_type": "complete front drive shaft / CV axle assembly",
+    "confirmed": [
+      "front drive shaft assembly",
+      "integrated CV joints/axle shaft assembly naming in supplier and catalogue sources"
+    ],
+    "unconfirmed": [
+      "shaft length and spline counts per exact vehicle configuration",
+      "inner/outer joint dimensions",
+      "ABS tone ring / sensor configuration",
+      "boot material and clamp details",
+      "interchangeability beyond source-supported OE links"
+    ]
+  },
+  "applications": [
+    {
+      "make": "Toyota",
+      "model": "Land Cruiser Prado 120",
+      "generation": "J120",
+      "codes": [
+        "GRJ12#",
+        "KDJ120",
+        "KZJ120",
+        "LJ12#",
+        "RZJ12#",
+        "TRJ12#"
+      ],
+      "years": "from 2002-09; catalog entries vary by regional catalog and continue in EPC data",
+      "position": "front RH (PNC 43410)",
+      "engine_codes": [
+        "1GR-FE",
+        "1KD-FTV",
+        "2TR-FE and other engine/model codes within listed variant family; VIN-specific check required"
+      ],
+      "status": "supported_by_Toyota_EPC_catalog_interface",
+      "source_ids": [
+        "s-009",
+        "s-010",
+        "s-011",
+        "s-015"
+      ]
+    },
+    {
+      "make": "Toyota",
+      "model": "4Runner",
+      "generation": "N210",
+      "codes": [
+        "GRN210",
+        "GRN215",
+        "UZN210",
+        "UZN215"
+      ],
+      "years": "2003–2009 (catalog fitment)",
+      "position": "front axle assembly; some parts catalogs specify LH and RH",
+      "engine_codes": [
+        "1GR-FE",
+        "2UZ-FE"
+      ],
+      "status": "secondary_oem_parts_catalog_supported",
+      "source_ids": [
+        "s-012",
+        "s-013",
+        "s-014"
+      ]
+    },
+    {
+      "make": "Toyota",
+      "model": "FJ Cruiser",
+      "generation": "GSJ10/15",
+      "codes": [
+        "GSJ10",
+        "GSJ15"
+      ],
+      "years": "2007–2009 (catalog fitment)",
+      "position": "front axle assembly; some parts catalogs specify LH and RH",
+      "engine_codes": [
+        "1GR-FE"
+      ],
+      "status": "secondary_oem_parts_catalog_supported",
+      "source_ids": [
+        "s-012",
+        "s-013",
+        "s-014"
+      ]
+    },
+    {
+      "make": "Lexus",
+      "model": "GX470",
+      "generation": "UZJ120",
+      "codes": [
+        "UZJ120"
+      ],
+      "years": "2003–2009",
+      "position": "front RH in Toyota/Lexus EPC listing",
+      "engine_codes": [
+        "2UZ-FE"
+      ],
+      "status": "secondary_oem_parts_catalog_supported",
+      "source_ids": [
+        "s-016",
+        "s-017"
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "number": "43430-60060",
+      "relationship": "predecessor_replaced_by_43430-60061_in_prado_120_catalog_context",
+      "source_ids": [
+        "s-009",
+        "s-010",
+        "s-011"
+      ]
+    },
+    {
+      "number": "43430-60062",
+      "relationship": "successor_replaces_43430-60061",
+      "source_ids": [
+        "s-012",
+        "s-013",
+        "s-014"
+      ]
+    }
+  ],
+  "market_language": {
+    "terms": [
+      "привод передний",
+      "привод в сборе",
+      "приводной вал",
+      "полуось",
+      "ШРУС в сборе",
+      "граната"
+    ],
+    "community_frequency": "not_quantified",
+    "search_volume": null
+  },
+  "assets": [
+    {
+      "asset_id": "img-43430-60061-001",
+      "category": "exact_part",
+      "subject": "SHAFT ASSY, FRONT DRIVE, RH",
+      "status": "not_saved_locally",
+      "reason": "No exact OEM image binary was verified and saved"
+    }
+  ],
+  "source_ids": [
+    "s-009",
+    "s-010",
+    "s-011",
+    "s-012",
+    "s-013",
+    "s-014",
+    "s-015",
+    "s-016",
+    "s-017",
+    "s-018",
+    "s-021",
+    "s-022",
+    "s-023"
+  ],
+  "metadata": {
+    "dossier_version": "1.0-draft",
+    "generated_at": "2026-11-28T23:43:13Z",
+    "research_status": "incomplete",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  }
+}

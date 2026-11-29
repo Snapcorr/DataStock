@@ -1,0 +1,42 @@
+{
+  "claims": [
+    {
+      "claim_id": "batch-claim-001",
+      "claim": "43430-60071 is catalogued for Land Cruiser 200; Toyota EPC-derived data show PNC 43410 and 43420 positions",
+      "source_ids": [
+        "s-001",
+        "s-002",
+        "s-003",
+        "s-006"
+      ]
+    },
+    {
+      "claim_id": "batch-claim-002",
+      "claim": "43430-60061 is catalogued as RH for Prado 120",
+      "source_ids": [
+        "s-009",
+        "s-010",
+        "s-011"
+      ]
+    },
+    {
+      "claim_id": "batch-claim-003",
+      "claim": "43430-60061 is also catalogued for 4Runner/FJ Cruiser and Lexus GX470",
+      "source_ids": [
+        "s-012",
+        "s-014",
+        "s-016",
+        "s-017"
+      ]
+    },
+    {
+      "claim_id": "batch-claim-004",
+      "claim": "The two input numbers are not established as one matched LH/RH pair",
+      "source_ids": [
+        "s-001",
+        "s-009",
+        "s-012"
+      ]
+    }
+  ]
+}

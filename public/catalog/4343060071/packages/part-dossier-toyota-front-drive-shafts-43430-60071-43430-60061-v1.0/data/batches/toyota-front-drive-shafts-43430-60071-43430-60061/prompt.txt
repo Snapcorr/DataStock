@@ -1,0 +1,7 @@
+Next assistant:
+- Treat the ZIP as a combined batch, not a single combined fitment record.
+- Read batch compendium and each independent dossier.
+- Preserve exact original part numbers and separate their applications.
+- Do not assume 43430-60071 and 43430-60061 are a matched L/R pair.
+- Complete exact OEM image acquisition, Russian community frequency and technical dimensions from sourced evidence.
+- No price research or price fields.

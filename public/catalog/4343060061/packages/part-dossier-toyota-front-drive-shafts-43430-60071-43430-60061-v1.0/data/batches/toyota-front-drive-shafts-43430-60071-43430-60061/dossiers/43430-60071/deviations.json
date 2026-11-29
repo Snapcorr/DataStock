@@ -1,0 +1,28 @@
+{
+  "deviations": [
+    {
+      "id": "dev-image",
+      "type": "image_not_local",
+      "status": "open",
+      "detail": "Exact OEM image not locally saved."
+    },
+    {
+      "id": "dev-frequency",
+      "type": "community_frequency_unquantified",
+      "status": "open",
+      "detail": "Exact-number forum and model discussion counts not fully quantified."
+    },
+    {
+      "id": "dev-search-volume",
+      "type": "search_volume_not_measured",
+      "status": "open",
+      "detail": "Wordstat / Google Keyword Planner numeric volumes not obtained."
+    },
+    {
+      "id": "dev-technical-detail",
+      "type": "technical_dimensions_not_verified",
+      "status": "open",
+      "detail": "Detailed spline, length, joint dimensions and ABS configuration not fully verified."
+    }
+  ]
+}

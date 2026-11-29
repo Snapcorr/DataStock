@@ -1,0 +1,26 @@
+{
+  "claims": [
+    {
+      "claim_id": "claim-001",
+      "claim": "Toyota Land Cruiser 200 application",
+      "source_ids": [
+        "s-001",
+        "s-002",
+        "s-003",
+        "s-004",
+        "s-005",
+        "s-006"
+      ],
+      "destination": "data.json#/applications/0"
+    },
+    {
+      "claim_id": "claim-002",
+      "claim": "Lexus LX570 application",
+      "source_ids": [
+        "s-007",
+        "s-008"
+      ],
+      "destination": "data.json#/applications/1"
+    }
+  ]
+}

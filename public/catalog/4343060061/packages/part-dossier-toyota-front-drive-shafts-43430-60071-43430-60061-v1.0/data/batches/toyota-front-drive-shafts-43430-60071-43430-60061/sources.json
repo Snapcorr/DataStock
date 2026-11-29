@@ -1,0 +1,220 @@
+{
+  "sources": [
+    {
+      "source_id": "s-001",
+      "title": "Toyota EPC interface — Land Cruiser EU front drive shaft; PNC 43410/43420, 43430-60071 from 01/2008, supersedes 60070",
+      "publisher": "ToyotaEPC",
+      "url": "https://toyotaepc.com/toyota/land-cruiser/EU/front-drive-shaft?model_dir=791560",
+      "source_type": "Toyota EPC-derived catalogue interface",
+      "supports": "LC200 applicability, both PNC positions, production period, predecessor",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-002",
+      "title": "Toyota EPC interface — Land Cruiser US front drive shaft; URJ200 43430-60071 from 01/2008 to 04/2021",
+      "publisher": "ToyotaEPC",
+      "url": "https://toyotaepc.com/toyota/land-cruiser/US/front-drive-shaft?model_dir=791460",
+      "source_type": "Toyota EPC-derived catalogue interface",
+      "supports": "URJ200, PNC 43410 and 43420, supersession 60070",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-003",
+      "title": "Toyota EPC interface — Land Cruiser JP front drive shaft; UZJ200/URJ202",
+      "publisher": "ToyotaEPC",
+      "url": "https://toyotaepc.com/toyota/land-cruiser/JP/front-drive-shaft?model_dir=791160",
+      "source_type": "Toyota EPC-derived catalogue interface",
+      "supports": "Japanese model codes and left/right PNC references",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-004",
+      "title": "Toyota Land Cruiser 2007 VDJ200L-GPMNZ front drive shaft",
+      "publisher": "PartSouq",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2007/LAND-CRUISER/VDJ200L-GPMNZ/catalog/791360/category/2/diagram/4302/illustration/431921K",
+      "source_type": "Third-party interface to Toyota EPC data",
+      "supports": "LC200 frame, 2007-09 to 2012-01; early 43430-60070 entries",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-005",
+      "title": "Toyota Land Cruiser 2007 VDJ200L-GNTEZW front drive shaft",
+      "publisher": "PartSouq",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/EU/2007/LAND-CRUISER/VDJ200L-GNTEZW/catalog/791560/category/2/diagram/4302/illustration/431921L",
+      "source_type": "Third-party interface to Toyota EPC data",
+      "supports": "LC200 VDJ200; RH/LH PNC positions",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-006",
+      "title": "Toyota 2008 Land Cruiser 43-02 front drive shaft",
+      "publisher": "Toyodiy",
+      "url": "https://www.toyodiy.com/parts/p_G_2008_TOYOTA_LAND%2BCRUISER_VDJ200L-GNTEZ_4302.html",
+      "source_type": "Toyota EPC mirror",
+      "supports": "43430-60071 LH/RH PNCs from 01/2008 to 12/2011 in selected frame",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-007",
+      "title": "Lexus LX570 2008 front drive shaft",
+      "publisher": "LexusPartsNow",
+      "url": "https://www.lexuspartsnow.com/parts-list/2008-lexus-lx570/power_train_chassis/front_drive_shaft.html",
+      "source_type": "OEM parts dealer catalogue",
+      "supports": "43430-60071 LH, production date 01/2008–01/2012",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-008",
+      "title": "Front Drive Shaft Assembly 43430-60071 — Toyota Genuine",
+      "publisher": "Toyota official autoparts portal",
+      "url": "https://autoparts.toyota.com/products/product/shaft-assy-fr-drive-4343060071",
+      "source_type": "Toyota Genuine product page",
+      "supports": "Toyota description and previous version 43430-60070",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-009",
+      "title": "Toyota Land Cruiser Prado 2003 GRJ120L-GKMGK front drive shaft",
+      "publisher": "PartSouq",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2003/LAND-CRUISER-PRADO/GRJ120L-GKMGK/catalog/781350/category/2/diagram/4302/illustration/431700B",
+      "source_type": "Third-party interface to Toyota EPC data",
+      "supports": "43430-60061 SHAFT ASSY FRONT DRIVE RH; GRJ12#/KDJ120 etc.; from 2002-09; predecessor 60060",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-010",
+      "title": "Toyota Land Cruiser Prado 2003 KDJ120L-GKMEYW front drive shaft",
+      "publisher": "PartSouq",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/EU/2003/LAND-CRUISER-PRADO/KDJ120L-GKMEYW/category/2/diagram/4302/illustration/432957C/vin/JTEBZ29J300009826",
+      "source_type": "Third-party interface to Toyota EPC data",
+      "supports": "KDJ120 LHD; 43430-60061 RH",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-011",
+      "title": "Toyota Land Cruiser Prado 2005 GRJ120L-GKAGK front drive shaft",
+      "publisher": "PartSouq",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/2005/LAND-CRUISER-PRADO/GRJ120L-GKAGK/category/2/diagram/4302/illustration/431700B/vin/JTEBU25J265028366",
+      "source_type": "Third-party interface to Toyota EPC data",
+      "supports": "43430-60061 RH; GRJ12#/KDJ120 etc.",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-012",
+      "title": "Toyota 43430-60061 OEM axle assembly fitment and replacement 60062",
+      "publisher": "ToyotaPartsNow",
+      "url": "https://www.toyotapartsnow.com/oem/toyota~shaft-assembly-front-drive~43430-60061",
+      "source_type": "OEM parts dealer catalogue",
+      "supports": "4Runner 2003-2009, FJ Cruiser 2007-2009; replacement 60062; side details vary",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-013",
+      "title": "Toyota 43430-60062 replacement for 43430-60061",
+      "publisher": "ToyotaPartsNow",
+      "url": "https://www.toyotapartsnow.com/oem/toyota~shaft-assy-fr-drive~43430-60062",
+      "source_type": "OEM parts dealer catalogue",
+      "supports": "Successor 60062 and 4Runner/FJ fitment",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-014",
+      "title": "2006 Toyota 4Runner carrier and front axles catalogue",
+      "publisher": "ToyotaPartsNow",
+      "url": "https://www.toyotapartsnow.com/parts-list/2006-toyota-4runner/suspension/carrier-front-axles",
+      "source_type": "OEM parts dealer catalogue",
+      "supports": "43430-60061 front drive shaft listed driver and passenger side; replaced by 60062",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-015",
+      "title": "Toyota Land Cruiser Prado 2007 front drive shaft diagram",
+      "publisher": "PartSouq",
+      "url": "https://partsouq.com/catalogs/toyota/diagram/vin/jtebl29j485091601/ch481/chassis-driveline-s6g0g1/front-drive-shaft-d6g4ht/plain/",
+      "source_type": "Third-party interface to Toyota EPC data",
+      "supports": "RH/LH diagram split; 60061 replacement shown in Prado context",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-016",
+      "title": "Lexus GX470 2008 UZJ120L-GKAZKA front drive shaft",
+      "publisher": "PartSouq",
+      "url": "https://partsouq.com/en/catalog/toyota/diagram/NA/2008/LEXUS-GX470/UZJ120L-GKAZKA/category/2/diagram/4302/illustration/432957A/vin/JTJBT20X990174586",
+      "source_type": "Third-party interface to Toyota/Lexus EPC data",
+      "supports": "43430-60061 SHAFT ASSY FRONT DRIVE RH; UZJ120",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-017",
+      "title": "Lexus 43430-60061 fitment 2003–2009 GX470",
+      "publisher": "LexusPartsNow",
+      "url": "https://www.lexuspartsnow.com/parts/lexus-shaft-assy-fr-drive~43430-60061.html",
+      "source_type": "OEM parts dealer catalogue",
+      "supports": "Lexus GX470 UZJ120L 2003–2009; replaces 43430-60060",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-018",
+      "title": "Toyota Prado Club — Вопросы по приводам",
+      "publisher": "Prado Club forum",
+      "url": "https://prado-club.su/forum/index.php?topic=158302.10",
+      "source_type": "Russian owner community",
+      "supports": "Discussion of interchangeability of Prado 120 and Prado 150 drives; 13,775 reads reported by page",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-019",
+      "title": "Drom listing — front drive shaft Toyota Land Cruiser 200 43430-60071",
+      "publisher": "Drom",
+      "url": "https://baza.drom.ru/moskva/sell_spare_parts/privodnoj-val-perednij-toyota-land-cruiser-200-110137180.html",
+      "source_type": "Russian classifieds / field-market signal",
+      "supports": "Seller claims fit both left/right; references 60070 predecessor; not proof of fitment",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-020",
+      "title": "Drom listing — Toyota Land Cruiser 200 front drive 43430-60071",
+      "publisher": "Drom",
+      "url": "https://baza.drom.ru/g18543499773.html",
+      "source_type": "Russian classifieds / field-market signal",
+      "supports": "Russian naming: приводной вал, полуось, ШРУС в сборе; seller claims LC200/LX570",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-021",
+      "title": "Drom listing — Toyota Land Cruiser Prado J120 front right drive",
+      "publisher": "Drom",
+      "url": "https://baza.drom.ru/nizhnii-tagil/sell_spare_parts/privod-perednij-pravyj-land-cruiser-prado-j120-g17817480918.html",
+      "source_type": "Russian classifieds / field-market signal",
+      "supports": "Mentions 43430-60061 in Prado 120 right-drive compatibility list; seller/used condition not technical proof",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-022",
+      "title": "Drom listing — Toyota Land Cruiser Prado 120 drive 43430-60061/60062",
+      "publisher": "Drom",
+      "url": "https://baza.drom.ru/moskva/sell_spare_parts/privodnoj-val-perednij-toyota-lcp120-4343060062-132721892.html",
+      "source_type": "Russian classifieds / field-market signal",
+      "supports": "Shows Russian naming and supersession chain 60060/60061 to 60062",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-023",
+      "title": "Toyota 4Runner Forum — 5th Gen Brake Upgrade and CV Axle + Part Numbers",
+      "publisher": "Toyota 4Runner Forum",
+      "url": "https://www.toyota-4runner.org/threads/5th-gen-brake-upgrade-and-cv-axle-part-numbers.317283/",
+      "source_type": "Owner forum",
+      "supports": "Community identifies 43430-60062 as replacement for 60061 in 4th-gen 4Runner context; not same part family as LC200",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "source_id": "s-024",
+      "title": "UB Parts — Toyota Land Cruiser 200 axle shaft assembly number listing",
+      "publisher": "UB Parts",
+      "url": "https://www.ub-p.com/en/products/maker/toyota/land-cruiser-200",
+      "source_type": "Aftermarket cross-reference catalogue",
+      "supports": "Lists 43430-60071 in Land Cruiser 200 axle shaft assembly family",
+      "accessed_at": "2026-11-29"
+    }
+  ]
+}

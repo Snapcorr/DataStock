@@ -1,0 +1,44 @@
+{
+  "claims": [
+    {
+      "claim_id": "claim-001",
+      "claim": "Toyota Land Cruiser Prado 120 application",
+      "source_ids": [
+        "s-009",
+        "s-010",
+        "s-011",
+        "s-015"
+      ],
+      "destination": "data.json#/applications/0"
+    },
+    {
+      "claim_id": "claim-002",
+      "claim": "Toyota 4Runner application",
+      "source_ids": [
+        "s-012",
+        "s-013",
+        "s-014"
+      ],
+      "destination": "data.json#/applications/1"
+    },
+    {
+      "claim_id": "claim-003",
+      "claim": "Toyota FJ Cruiser application",
+      "source_ids": [
+        "s-012",
+        "s-013",
+        "s-014"
+      ],
+      "destination": "data.json#/applications/2"
+    },
+    {
+      "claim_id": "claim-004",
+      "claim": "Lexus GX470 application",
+      "source_ids": [
+        "s-016",
+        "s-017"
+      ],
+      "destination": "data.json#/applications/3"
+    }
+  ]
+}

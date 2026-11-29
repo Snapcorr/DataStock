@@ -1,0 +1,268 @@
+{
+  "manifest_version": "1.0",
+  "batch": {
+    "batch_id": "0dfb9342-1fac-40eb-9646-d12d8ba7d520",
+    "batch_slug": "toyota-front-drive-shafts-43430-60071-43430-60061",
+    "version": "1.0-draft",
+    "generated_at": "2026-11-28T23:43:13Z",
+    "research_status": "incomplete",
+    "package_status": "draft",
+    "catalog_numbers": [
+      "43430-60071",
+      "43430-60061"
+    ],
+    "pair_relationship": "not_established"
+  },
+  "hashing": {
+    "algorithm": "SHA-256"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 612,
+      "sha256": "3a3d6a016be59dccfc4d51031f330b60a7f501032e824c538b391288c5f0d544",
+      "required": true
+    },
+    {
+      "path": "batch-data.json",
+      "size_bytes": 695,
+      "sha256": "9da8f4c361f2e6b7e324c158b873fc47b7a639e05647a236b8789c70b0a519b5",
+      "required": true
+    },
+    {
+      "path": "checksums/validation-report.json",
+      "size_bytes": 478,
+      "sha256": "d8115377295e449aa87c9632d28dc5d644d8423ba783e01e0156dd5e0df1c091",
+      "required": true
+    },
+    {
+      "path": "compendium.md",
+      "size_bytes": 2311,
+      "sha256": "a56359641869b1c2d18695336aa4213a84e01d61c831540b4534ec69a197b783",
+      "required": true
+    },
+    {
+      "path": "crosscheck.md",
+      "size_bytes": 852,
+      "sha256": "b175ae50c90b0c08cc741b64bf7a05944e47a346780d7915ae00a736cdfc9e7d",
+      "required": true
+    },
+    {
+      "path": "deviations.json",
+      "size_bytes": 739,
+      "sha256": "855e12f8ea0ae0d93d199bbe877a780e76a0e4cb694a194582ef3c05b028603d",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/bundle.jsonl",
+      "size_bytes": 3485,
+      "sha256": "727dfbacdae66f3756915d93389d157fd758b17dceb8e9432f12f27c410257f3",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/checksums/validation-report.json",
+      "size_bytes": 587,
+      "sha256": "5f8b8c550c653ca721a67b9719e34070728bfbd219b3b4c45d0a79b09a20fda2",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/compendium.md",
+      "size_bytes": 6304,
+      "sha256": "33cd27d74e96d58c03f8d9cca809fc52db4295da000b76981e19e360c06540dc",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/crosscheck.md",
+      "size_bytes": 861,
+      "sha256": "62d831b82734b14bcf82ed9838bba322ace382fe69638a97287645d781b9908a",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/data.json",
+      "size_bytes": 4457,
+      "sha256": "8157e8a0300ea7ae9019a75ed4ff2f16bd5cae0f390e6a9522ea9d96da3624a2",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/deviations.json",
+      "size_bytes": 797,
+      "sha256": "3dca6e90ebee92dbc3c74eea226e3f6ad0cb5220610fa7058634ef5e51968eed",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/image-register.csv",
+      "size_bytes": 128,
+      "sha256": "ad29f33d760604415ba9ac0fd3b9210f8b97d05647213307e537efcbc77570f3",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/meta.yaml",
+      "size_bytes": 261,
+      "sha256": "19a94c4d3b06c7474af5f9e51e70d637b1a4baf425fed70e3efdf4fd6c13a173",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/pdf/43430-60061.pdf",
+      "size_bytes": 52119,
+      "sha256": "52738f703972f23f1e62a9f7f1f96e153a9645a71e95cd213b62091bc854f08f",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/prompt.txt",
+      "size_bytes": 751,
+      "sha256": "b5e536827d926f986f8a7ceae5571f54e79b32f479c2bb385656275bf93da948",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/provenance.json",
+      "size_bytes": 911,
+      "sha256": "ada431a3f87f378df4f92d9153da35593ac0753d29ef773417597da86995254a",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/schema.json",
+      "size_bytes": 847,
+      "sha256": "7af4739c526b3fc5ea0d85671f451c31bcce5f51d9cdd5789b69ef5ebe2b9b4c",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/search-log.csv",
+      "size_bytes": 564,
+      "sha256": "a2369ed2c29c694f128b3eacab77ab6512cc85cdc765b8e4e7f1ed100694df9f",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60061/sources.json",
+      "size_bytes": 6028,
+      "sha256": "f23724b953916241462e75c0c509b49b890016026dc3840658502d984ca9858f",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/bundle.jsonl",
+      "size_bytes": 2739,
+      "sha256": "793cf6fb6b4d4f0f05aaded12faddc55acd1c0f23ce9c51aa9371dfd02ca607c",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/checksums/validation-report.json",
+      "size_bytes": 587,
+      "sha256": "5f8b8c550c653ca721a67b9719e34070728bfbd219b3b4c45d0a79b09a20fda2",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/compendium.md",
+      "size_bytes": 5634,
+      "sha256": "7ddfbf8c4756a7fdd254aba187ddd16510b07575beec67578039c080ba6eeeaf",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/crosscheck.md",
+      "size_bytes": 861,
+      "sha256": "9f5fcaa13bb250f2a4b1f09cc436c778c27573ab998b7403c36b95ad259f111f",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/data.json",
+      "size_bytes": 3363,
+      "sha256": "c246e1779b758a11a506f8ea3f60cfa0bb8041d070cdbbcc38d6f77ddb561cc8",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/deviations.json",
+      "size_bytes": 797,
+      "sha256": "3dca6e90ebee92dbc3c74eea226e3f6ad0cb5220610fa7058634ef5e51968eed",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/image-register.csv",
+      "size_bytes": 128,
+      "sha256": "741ee7bca5d03b095419b30498e2602b06f79d8c25055188615729e1c350c3da",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/meta.yaml",
+      "size_bytes": 261,
+      "sha256": "cc792d3d778193c1354bf07e9bd2989859af77fdecb708aaf4623bb06d181dab",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/pdf/43430-60071.pdf",
+      "size_bytes": 51904,
+      "sha256": "2ff94b2ea4f5485df73d30d332d1110430b6f9b9c98c66e97d386481fda16787",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/prompt.txt",
+      "size_bytes": 751,
+      "sha256": "a2fcb3ca1041401d3e443526e74cb7f1e080023ba8b178f23fa635fa541f8010",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/provenance.json",
+      "size_bytes": 498,
+      "sha256": "9ca3658fa7656c799c3960aa3ec1dcbf2af1792beb4fa2e70fbdb1643ada10f0",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/schema.json",
+      "size_bytes": 847,
+      "sha256": "7af4739c526b3fc5ea0d85671f451c31bcce5f51d9cdd5789b69ef5ebe2b9b4c",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/search-log.csv",
+      "size_bytes": 540,
+      "sha256": "78f65f27203fba76575a37ca8d78d19dd471615e782602642ba63056120258e8",
+      "required": true
+    },
+    {
+      "path": "dossiers/43430-60071/sources.json",
+      "size_bytes": 4928,
+      "sha256": "134997f5446e6687e8905b306732ccb7ff0cc26c594f4a65042728a6dffd547d",
+      "required": true
+    },
+    {
+      "path": "meta.yaml",
+      "size_bytes": 360,
+      "sha256": "2d7b82da180c6af4f07b8c4376af3b6d68d189e5ee17d542a3339c250e7ae177",
+      "required": true
+    },
+    {
+      "path": "pdf/toyota-front-drive-shafts-batch.pdf",
+      "size_bytes": 931,
+      "sha256": "3886a5326c99a0563817fabeb419688af98424a160c2fbae612a178f0b11f941",
+      "required": true
+    },
+    {
+      "path": "prompt.txt",
+      "size_bytes": 438,
+      "sha256": "72c21dcd496aa1b00cad807f700531cd24b10934160cef0b1f5bbe8a3962b808",
+      "required": true
+    },
+    {
+      "path": "provenance.json",
+      "size_bytes": 937,
+      "sha256": "7354842295160297432667ef75a8c447eae702b7c9ed9ae8d078d012f9004a3d",
+      "required": true
+    },
+    {
+      "path": "sources.json",
+      "size_bytes": 10935,
+      "sha256": "56af4f849c2d061ccafcc9f8d39ea8be76a40453695bf19feebe8bcb4b430a3d",
+      "required": true
+    },
+    {
+      "path": "manifest.json",
+      "size_bytes": null,
+      "sha256": null,
+      "required": true
+    },
+    {
+      "path": "checksums/sha256sums.txt",
+      "size_bytes": null,
+      "sha256": null,
+      "required": true
+    }
+  ],
+  "content_fingerprint": "95ae55c894b075f6032c683bbd5b131c1de1568ad91f1bf99a850d2cc998cfb2"
+}

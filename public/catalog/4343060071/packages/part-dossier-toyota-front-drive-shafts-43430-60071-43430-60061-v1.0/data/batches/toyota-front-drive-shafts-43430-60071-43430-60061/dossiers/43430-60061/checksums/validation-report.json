@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "id": "json-parse",
+      "status": "PASS"
+    },
+    {
+      "id": "schema-file-present",
+      "status": "PASS"
+    },
+    {
+      "id": "pdf-created",
+      "status": "PASS"
+    },
+    {
+      "id": "source-links-present",
+      "status": "PASS"
+    },
+    {
+      "id": "exact-image",
+      "status": "NOT_FOUND"
+    },
+    {
+      "id": "community-frequency",
+      "status": "NOT_COMPLETED"
+    },
+    {
+      "id": "search-volume",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "json-schema-validation",
+      "status": "NOT_TESTED"
+    }
+  ]
+}

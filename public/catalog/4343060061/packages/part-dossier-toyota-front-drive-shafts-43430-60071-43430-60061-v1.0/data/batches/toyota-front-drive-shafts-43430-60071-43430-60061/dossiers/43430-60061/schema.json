@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FULLSTOCKSP Part Dossier Data",
+  "type": "object",
+  "required": [
+    "identity",
+    "technical",
+    "applications",
+    "numbers",
+    "source_ids",
+    "metadata"
+  ],
+  "properties": {
+    "identity": {
+      "type": "object"
+    },
+    "technical": {
+      "type": "object"
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "numbers": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "market_language": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "array"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

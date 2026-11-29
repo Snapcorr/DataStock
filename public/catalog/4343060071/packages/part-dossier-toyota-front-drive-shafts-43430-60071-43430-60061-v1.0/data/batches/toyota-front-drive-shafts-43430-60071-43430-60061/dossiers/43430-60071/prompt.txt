@@ -1,0 +1,9 @@
+Next assistant instructions — Toyota 43430-60071
+1. Preserve original number exactly: 43430-60071.
+2. Do not merge this item with the other batch member as a matched pair unless VIN/EPC proves it.
+3. Continue exact OEM/EPC application by region, engine, chassis, production date and steering.
+4. Verify all related numbers independently; do not infer cross compatibility from numeric proximity.
+5. Complete Russian owner-community frequency and search-language analysis.
+6. Obtain exact-part images only from a verifiable OEM or identified supplier source; keep generic aftermarket photos separate.
+7. Complete dimensions, spline counts, joint configuration and ABS details only from sourced technical records.
+8. Do not research or include prices.

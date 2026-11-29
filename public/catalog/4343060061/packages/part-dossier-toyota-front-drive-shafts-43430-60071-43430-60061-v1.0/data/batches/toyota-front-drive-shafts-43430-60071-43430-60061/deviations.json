@@ -1,0 +1,22 @@
+{
+  "deviations": [
+    {
+      "id": "batch-dev-001",
+      "type": "multi_item_zip",
+      "status": "operator_requested",
+      "detail": "EPIS default is one ZIP per catalog number; Operator explicitly requested one combined block. Implemented one batch ZIP containing two independent dossier folders."
+    },
+    {
+      "id": "batch-dev-002",
+      "type": "pair_not_confirmed",
+      "status": "open",
+      "detail": "Do not assume 43430-60071 LH and 43430-60061 RH form a matched pair."
+    },
+    {
+      "id": "batch-dev-003",
+      "type": "research_incomplete",
+      "status": "open",
+      "detail": "Exact OEM images, quantified community frequency, numeric search volume, and technical dimensions remain open."
+    }
+  ]
+}

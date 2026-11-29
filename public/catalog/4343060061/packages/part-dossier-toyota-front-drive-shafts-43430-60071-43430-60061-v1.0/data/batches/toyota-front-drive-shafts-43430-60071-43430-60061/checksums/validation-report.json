@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "id": "json-parse",
+      "status": "PASS"
+    },
+    {
+      "id": "pdf-created",
+      "status": "PASS"
+    },
+    {
+      "id": "dossier-folders",
+      "status": "PASS"
+    },
+    {
+      "id": "zip-safety",
+      "status": "PASS"
+    },
+    {
+      "id": "zip-crc",
+      "status": "PENDING"
+    },
+    {
+      "id": "pair-confirmation",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "id": "prices",
+      "status": "EXCLUDED"
+    }
+  ]
+}

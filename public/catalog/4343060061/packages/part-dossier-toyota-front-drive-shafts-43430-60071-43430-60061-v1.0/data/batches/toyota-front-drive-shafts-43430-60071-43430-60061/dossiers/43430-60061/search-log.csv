@@ -1,0 +1,5 @@
+date,query,platform,source_ids,result,status
+2026-11-29,43430-60061 Toyota EPC,web search,s-009;s-010;s-011;s-012;s-013;s-014;s-015;s-016;s-017;s-018;s-021;s-022;s-023,Exact number and primary catalogue family traced,DONE
+2026-11-29,43430-60061 forum Drive2 Drom,owner communities,s-018;s-021;s-022;s-023,Russian-language signals found; exact discussion counts incomplete,PARTIAL
+2026-11-29,43430-60061 photo,OEM parts pages,,No exact binary saved,NOT_COMPLETED
+2026-11-29,43430-60061 Wordstat search volume,search analytics,,No numeric volume verified,NOT_TESTED

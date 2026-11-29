@@ -1,0 +1,25 @@
+{
+  "batch_id": "0dfb9342-1fac-40eb-9646-d12d8ba7d520",
+  "batch_slug": "toyota-front-drive-shafts-43430-60071-43430-60061",
+  "brand": "Toyota",
+  "items": [
+    {
+      "catalog_number": "43430-60071",
+      "dossier_path": "dossiers/43430-60071/",
+      "status": "supported_with_application_limits"
+    },
+    {
+      "catalog_number": "43430-60061",
+      "dossier_path": "dossiers/43430-60061/",
+      "status": "supported_with_application_limits"
+    }
+  ],
+  "pair_relationship": "not_established",
+  "prices_included": false,
+  "metadata": {
+    "generated_at": "2026-11-28T23:43:13Z",
+    "version": "1.0-draft",
+    "research_status": "incomplete",
+    "package_status": "draft"
+  }
+}
