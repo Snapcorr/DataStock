@@ -1,0 +1,55 @@
+{
+  "dossier_id": "8a78690d-9160-4c73-b9ef-76caf61ae77d",
+  "deviations": [
+    {
+      "deviation_id": "DEV-001",
+      "type": "visual_asset_substitution",
+      "status": "documented",
+      "description": "No exact photograph of Isuzu 1-37151-897-1 was found in the accessible search set. A generated generic category illustration is included and explicitly labelled as non-exact. External pages showing other OEM numbers are retained as links only.",
+      "impact": "Category-level visual orientation only; it does not identify the subject part or its configuration.",
+      "related_asset_ids": [
+        "ASSET-001"
+      ],
+      "related_source_ids": [
+        "SRC-009",
+        "SRC-010"
+      ]
+    },
+    {
+      "deviation_id": "DEV-002",
+      "type": "vehicle_preview_omitted",
+      "status": "not_applicable",
+      "description": "No vehicle preview is included because no vehicle application for the subject number has been technically confirmed.",
+      "impact": "No model-specific visual preview can be responsibly selected.",
+      "related_asset_ids": [],
+      "related_source_ids": [
+        "SRC-002",
+        "SRC-003"
+      ]
+    },
+    {
+      "deviation_id": "DEV-003",
+      "type": "technical_drawing_not_available",
+      "status": "documented",
+      "description": "No exact OEM exploded view or technical drawing tied to 1-37151-897-1 was obtained. The local schematic is a generic explanatory diagram.",
+      "impact": "The schematic must not be used to infer exact composition or interchangeability.",
+      "related_asset_ids": [
+        "ASSET-002"
+      ],
+      "related_source_ids": [
+        "SRC-002",
+        "SRC-004",
+        "SRC-005"
+      ]
+    },
+    {
+      "deviation_id": "DEV-004",
+      "type": "standard_internal_naming_inconsistency",
+      "status": "documented",
+      "description": "EPIS v1.0 lists README.md in the canonical ZIP tree and in the required reading order, while section 06 and acceptance criteria require lowercase ASCII for all paths. This package follows the explicitly named canonical file README.md.",
+      "impact": "The filename case rule should be clarified in a future EPIS revision. No case-collision duplicate was created.",
+      "related_asset_ids": [],
+      "related_source_ids": []
+    }
+  ]
+}
