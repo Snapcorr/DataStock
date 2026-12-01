@@ -1,0 +1,259 @@
+{
+  "dossier_id": "part-dossier-88320-6A081-v1.0",
+  "regulation": "Technical Disagreement Regulation (TC-записи)",
+  "date": "2026-11-29",
+  "records": [
+    {
+      "id": "TC-001",
+      "subject": "Заметка пользователя: LC100 / LX470",
+      "claim_a": {
+        "text": "Пользователь: компрессор для Land Cruiser 100 / Lexus LX470",
+        "sources": "заметка пользователя"
+      },
+      "claim_b": {
+        "text": "Каталог Toyota: 88320-6A081 — Land Cruiser Prado 120 с 1KD-FTV (Dual Auto); для LC100/LX470 — другие компрессоры (88320-60691/60690; DCP50087 10PA20C, 88320-60680/60681)",
+        "sources": "S01, S02, S03, S17, S18"
+      },
+      "reason": "Источники опровергают заметку",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-002",
+      "subject": "Однозонный ручной кондиционер",
+      "claim_a": {
+        "text": "Prado 120 1KD-FTV без климат-контроля Dual Auto",
+        "sources": "S01, S02"
+      },
+      "claim_b": {
+        "text": "Для него в каталоге — компрессор 88320-35730 с отдельными муфтой 88410-35400 и шайбой 88335-14020",
+        "sources": "S01, S02"
+      },
+      "reason": "Другое исполнение",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-003",
+      "subject": "88320-6A080 → 88320-6A081",
+      "claim_a": {
+        "text": "Даты в каталоге: 6A080 — 09/2002–02/2005, 6A081 — с 04/2005; DCP50085 под оба номера",
+        "sources": "S01, S02, S06, S07, S08"
+      },
+      "claim_b": {
+        "text": "Прямой пометки Toyota «заменён на» в открытых копиях каталога нет",
+        "sources": "—"
+      },
+      "reason": "Взаимозаменяемость принята по Denso DCP50085 (5 источников)",
+      "status": "к сведению"
+    },
+    {
+      "id": "TC-004",
+      "subject": "DENSO DCP50076 / Toyota 88310-6A140, 88310-6A141",
+      "claim_a": {
+        "text": "DCP50076 указан под OE 88320-6A081",
+        "sources": "S06, S12"
+      },
+      "claim_b": {
+        "text": "«For vehicles with front and rear air conditioning», масса 6300 г против 5270 г у DCP50085",
+        "sources": "S12, S10"
+      },
+      "reason": "Другое исполнение; в подтверждённые аналоги не включён",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-005",
+      "subject": "Масса",
+      "claim_a": {
+        "text": "5,158 кг (Toyota)",
+        "sources": "S03"
+      },
+      "claim_b": {
+        "text": "5,27 кг (DENSO DCP50085); 6,4 кг (KTC); 5,02 кг с упаковкой",
+        "sources": "S10, S14, S11"
+      },
+      "reason": "Разные способы указания; масса в чистую выдачу не включена",
+      "status": "не решено"
+    },
+    {
+      "id": "TC-006",
+      "subject": "Масло",
+      "claim_a": {
+        "text": "ND-8",
+        "sources": "S06, S09"
+      },
+      "claim_b": {
+        "text": "PAG 46",
+        "sources": "S07, S08"
+      },
+      "reason": "ND-OIL 8 — масло Denso класса PAG 46; в выдаче «ND-OIL 8 (PAG 46)»",
+      "status": "решено"
+    },
+    {
+      "id": "TC-007",
+      "subject": "Конечный год выпуска",
+      "claim_a": {
+        "text": "Prado 120 1KD-FTV до 2009 (смена на 150 серию)",
+        "sources": "S08"
+      },
+      "claim_b": {
+        "text": "В части каталогов до 12/2010; у Trail-Setter — «2002–2007»",
+        "sources": "S08, S09, S11"
+      },
+      "reason": "В выдаче 2005–2009; поздние экземпляры — по VIN",
+      "status": "не решено"
+    },
+    {
+      "id": "TC-008",
+      "subject": "Японский рынок KDJ121W",
+      "claim_a": {
+        "text": "PartsNext: KDJ121W (TZ, Japan) с 2005/04",
+        "sources": "S03"
+      },
+      "claim_b": {
+        "text": "Праворульный японский рынок, нет данных о частоте в РФ",
+        "sources": "—"
+      },
+      "reason": "Вне фильтра РФ",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-009",
+      "subject": "Hiace, Hilux, Dyna, Picnic, Alphard, LC 90, Prado 150",
+      "claim_a": {
+        "text": "Сводные списки KTC и NRF",
+        "sources": "S14, S33"
+      },
+      "claim_b": {
+        "text": "Каталог Toyota указывает для этих машин другие номера; списки аналогов охватывают целое семейство 10S17C",
+        "sources": "S01, S02"
+      },
+      "reason": "Сводные списки, не применимость номера",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-010",
+      "subject": "Prado 120 с бензиновым 1GR-FE",
+      "claim_a": {
+        "text": "Тот же тип 10S17C",
+        "sources": "S28"
+      },
+      "claim_b": {
+        "text": "Шкив 110/125 мм, 200 мл масла; другие номера (88320-35700, 88320-6A540)",
+        "sources": "S28, S32"
+      },
+      "reason": "Другой компрессор",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-011",
+      "subject": "Другие номера для Prado 120",
+      "claim_a": {
+        "text": "88320-6A150, 88320-6A190 (объявление, «машина ОАЭ»); 88320-6A470 (статья)",
+        "sources": "S31, S32"
+      },
+      "claim_b": {
+        "text": "В каталоге Toyota для KDJ12* Европы/General их нет",
+        "sources": "S01, S02"
+      },
+      "reason": "Не подтверждены каталогом",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-012",
+      "subject": "Аналоги без чистого подтверждения",
+      "claim_a": {
+        "text": "NRF 32896 / 32896G, SANDO SAC86024.0, DENSO 447180-5420 / 247300-1950, MEAT & DORIA K15351 / K15351A, ALANKO 10550605 (шкив 119 мм, 200 мл), AKS DASIS 852853N / 852868N, ELSTOCK 51-0879 (восстановленный), STARK, KTC 18888",
+        "sources": "S06, S08, S09, S12, S14, S33"
+      },
+      "claim_b": {
+        "text": "Одиночный источник, разные суффиксы номеров или отличия параметров",
+        "sources": "—"
+      },
+      "reason": "Одиночный источник",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-013",
+      "subject": "Wiesmann в списке производителей",
+      "claim_a": {
+        "text": "Autodoc: «original number of WIESMANN»",
+        "sources": "S06"
+      },
+      "claim_b": {
+        "text": "Применимости Wiesmann нет ни в одном другом источнике",
+        "sources": "—"
+      },
+      "reason": "Ошибка базы",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-014",
+      "subject": "Подшипник муфты",
+      "claim_a": {
+        "text": "NSK 30BD5222T1XDDU (1GR); KOYO DAC3052-3RR9X 52×30×22 (Camry 3RZ); NSK 35BD5222T1XDDUM2CG01",
+        "sources": "S29, S26, S25"
+      },
+      "claim_b": {
+        "text": "Для 1KD-FTV / 88320-6A081 размер не найден",
+        "sources": "—"
+      },
+      "reason": "Не относится к 1KD напрямую",
+      "status": "не решено"
+    },
+    {
+      "id": "TC-015",
+      "subject": "Отдельная муфта для Dual Auto",
+      "claim_a": {
+        "text": "88410-35400 в списках OE для DCP50085/DCP50076",
+        "sources": "S07, S08, S09, S12"
+      },
+      "claim_b": {
+        "text": "В каталоге Toyota 88410-35400 указана только для 88320-35730 (single manual)",
+        "sources": "S01, S02"
+      },
+      "reason": "Отдельная муфта для 6A081 не показана каталогом",
+      "status": "не решено"
+    },
+    {
+      "id": "TC-016",
+      "subject": "Lexus",
+      "claim_a": {
+        "text": "Бренд в каталоге — Toyota / Lexus",
+        "sources": "S03, S04"
+      },
+      "claim_b": {
+        "text": "Применимости Lexus (GX470 — бензин 2UZ-FE) у номера нет",
+        "sources": "S01, S03"
+      },
+      "reason": "Связь Lexus — только каталожная",
+      "status": "к сведению"
+    },
+    {
+      "id": "TC-017",
+      "subject": "Кронштейн разъёма",
+      "claim_a": {
+        "text": "На 1GR: компрессор с одной маркировкой бывает с верхним и нижним кронштейном разъёма",
+        "sources": "S28"
+      },
+      "claim_b": {
+        "text": "Для 1KD-FTV / 88320-6A081 данных нет",
+        "sources": "—"
+      },
+      "reason": "Не относится к 1KD напрямую",
+      "status": "к сведению"
+    },
+    {
+      "id": "TC-018",
+      "subject": "Тип компрессора у BOSCH",
+      "claim_a": {
+        "text": "BOSCH 1 986 AD1 157 под 88320-6A081 — Compressor ID 10S15",
+        "sources": "S06"
+      },
+      "claim_b": {
+        "text": "Toyota/Denso и остальные аналоги — 10S17C",
+        "sources": "S07, S08, S09, S14"
+      },
+      "reason": "Одиночное расхождение карточки Bosch; Bosch в аналоги не включён",
+      "status": "исключено"
+    }
+  ]
+}

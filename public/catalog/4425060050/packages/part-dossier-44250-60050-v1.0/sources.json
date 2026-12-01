@@ -1,0 +1,393 @@
+{
+  "dossier_id": "part-dossier-44250-60050-v1.0",
+  "accessed_default": "2026-11-29",
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.partsnext.com/toyota/44250-60050-gear-assy-power-steering-for-rack-and-pinion/",
+      "title": "PartsNext: Toyota 44250-60050 GEAR ASSY, POWER STEERING (FOR RACK & PINION)",
+      "accessed": "2026-11-29",
+      "supports": "Бренд Toyota / Lexus; группа FRONT STEERING GEAR & LINK; масса 15 kg; применимость: Land Cruiser 100 и Lexus LX470, 2UZFE, кузов UZJ100L — США (GNPEKA, GNPGKA) 1998/01–2002/08, Европа (GNPEKA, GNPEKW) 1998/01–2002/08, общий рынок VX (GNMEK, GNPEK) 1998/01–2002/08, прочие кузова общего рынка и LX470 GNPGKV — 1998/01–1999/03"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.partsnext.com/toyota/44250-60070-gear-assy-power-steering-for-rack-and-pinion/",
+      "title": "PartsNext: Toyota 44250-60070 GEAR ASSY, POWER STEERING (FOR RACK & PINION)",
+      "accessed": "2026-11-29",
+      "supports": "44250-60070: Land Cruiser 100 VX и Lexus LX470, 2UZFE, UZJ100L (GCMEKV, GCPEKV, GNMEKV, GNPEKV, GNPGKV), общий рынок, 1999/03–2002/08; масса 14.6 kg"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.toyodiy.com/parts/p_E_199810_TOYOTA_LAND+CRUISER_UZJ100L-GNPEKA_4505.html",
+      "title": "ToyoDIY: каталог Toyota (Европа), Land Cruiser UZJ100L-GNPEKA 10/1998, схема 45-05 FRONT STEERING GEAR & LINK",
+      "accessed": "2026-11-29",
+      "supports": "Позиция 44250 GEAR ASSY, POWER STEERING (FOR RACK & PINION): 44250-60050, 1 шт.; ремкомплект прокладок 04445-60080; наконечники 45046-69195 / 45047-69100; втулка 45517-60010"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.toyodiy.com/parts/p_G_199801_TOYOTA_LAND+CRUISER_HDJ100L-GCMEX_4505.html",
+      "title": "ToyoDIY: каталог Toyota (общий рынок), Land Cruiser HDJ100L-GCMEX 01/1998, схема 45-05",
+      "accessed": "2026-11-29",
+      "supports": "Для дизельного HDJ100L позиция 44250 — номер 44250-60060; ремкомплект 04445-60080 тот же"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.toyodiy.com/parts/p_E_1999_TOYOTA_LAND+CRUISER_HDJ100L-GNMEZW_4505.html",
+      "title": "ToyoDIY: каталог Toyota (Европа), Land Cruiser HDJ100L-GNMEZW 1999, схема 45-05",
+      "accessed": "2026-11-29",
+      "supports": "Для HDJ100L (Европа) позиция 44250 — номер 44250-60060"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.amayama.com/en/part/toyota/4425060050",
+      "title": "Amayama: Toyota 4425060050 (44250-60050) GEAR ASSY, POWER STEERING (FOR RACK & PINION)",
+      "accessed": "2026-11-29",
+      "supports": "Масса 14.5 kg; модели Lexus LX470, Toyota Land Cruiser; двигатель 2UZFE"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.cruiserpatch.com/products/100-series-44250-60050-power-steering-rack",
+      "title": "Cruiser Patch: OEM 100 Series 1998-2002 Toyota Land Cruiser LX470 LHD Power Steering Rack and Pinion Gear Assembly",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальная рейка для ранних (1998–2002) леворульных Land Cruiser 100 и Lexus LX470: 01.1998–07.2002 UZJ100L; 44250-60060 — для LHD FZJ100, HDJ100 01.1998–08.2002; 44250-60070 — для LHD UZJ100 03.1999–08.2002; 44250-60050-84 — восстановленная; передаточное число 19.8:1; Made in Japan"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.toyotapartsdeal.com/oem-toyota-land_cruiser-steering_gear_box.html",
+      "title": "ToyotaPartsDeal: Toyota Land Cruiser Steering Gear Box",
+      "accessed": "2026-11-29",
+      "supports": "44250-60050 — Land Cruiser 1998–2003, 2UZFE, UZJ100L-GNAEKA, UZJ100L-GNPEKA; 44250-60100 — Land Cruiser 2002–2003, 2UZFE"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.lexuspartsnow.com/oem-lexus-rack_and_pinion.html",
+      "title": "LexusPartsNow: Genuine Lexus Rack And Pinion",
+      "accessed": "2026-11-29",
+      "supports": "44250-60050 — LX470 1998–2003, 8 Cyl 4.7L; 44250-60120 — LX470 2002–2003"
+    },
+    {
+      "id": "S10",
+      "url": "https://autoparts.toyota.com/products/product/gear-assy-power-ste-4425060050",
+      "title": "Toyota Genuine Parts (autoparts.toyota.com): Power Steering Gear Assembly #44250-60050",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальная деталь Toyota 44250-60050; фото каталога Toyota (epc-images.toyota.com/4425060050_1.jpg, _2.jpg)"
+    },
+    {
+      "id": "S11",
+      "url": "https://autoparts.toyota.com/products/product/reman-rack-and-pinion-442506005084",
+      "title": "Toyota Genuine Parts: Remanufactured Rack and Pinion #44250-60050-84",
+      "accessed": "2026-11-29",
+      "supports": "Восстановленная рейка Toyota 44250-60050-84, оригинальная деталь Toyota"
+    },
+    {
+      "id": "S12",
+      "url": "https://parts.lexus.com/products/product/remanufactured-rack-and-pinion-442506005084",
+      "title": "Lexus Genuine Parts (parts.lexus.com): Remanufactured Rack and Pinion #44250-60050-84",
+      "accessed": "2026-11-29",
+      "supports": "Восстановленная рейка Lexus 44250-60050-84; фото каталога Lexus (epc-images.lexus.com/442506005084-1…3.jpg)"
+    },
+    {
+      "id": "S13",
+      "url": "https://www.lexuspartsnow.com/parts/lexus-reman-rack-and-pinio~44250-60050-84.html",
+      "title": "LexusPartsNow: 44250-60050-84 Genuine Lexus Reman Rack And Pinion",
+      "accessed": "2026-11-29",
+      "supports": "44250-60050-84 Reman Rack And Pinion, бренд Genuine Lexus; размеры 48.4 x 10.3 x 7.1 in; вес 38.10 lb"
+    },
+    {
+      "id": "S14",
+      "url": "https://nbrauto.com/products/nsr-60060-hydraulic-power-steering-rack-lhd-nbr-nsr-60060",
+      "title": "NBR Auto Parts: Hydraulic Power Steering Rack, LHD NSR-60060",
+      "accessed": "2026-11-29",
+      "supports": "Аналог для LHD Land Cruiser 100 / LX470 UZJ100L, HDJ100L, FZJ100L 1998–2002; кросс 44250-60050, 44250-60060, 44250-60070"
+    },
+    {
+      "id": "S15",
+      "url": "https://autoemirat.ru/katalog/rulevye-reyki/jtc-438/",
+      "title": "Автоэмират: рулевая рейка JTEC JTC438",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальный номер 44250-60050; также под 44250-60060, 44250-60070; Land Cruiser 100 / Lexus LX470"
+    },
+    {
+      "id": "S16",
+      "url": "https://audirazbor.net/brands/jtec/catalog/rulevaya-reyka-land-cruiser-100-98-07-lexus-lx470-98-02-jtc438-jtec",
+      "title": "Аудиразбор: рулевая рейка JTEC JTC438 (Land Cruiser 100, Lexus LX470)",
+      "accessed": "2026-11-29",
+      "supports": "Возможные заменители: Gelzer H7934A, Krauf HNQ2149KW, Motorherz R21491NW, General Ricambi TY9031, Reikanen R1419, Dominant TO44025060050, Masuma SR1055, Masterkit 77R445, Hemen HR56355, SAT ST4425060060; Toyota / Lexus 4425060050, 4425060060, 4425060070"
+    },
+    {
+      "id": "S17",
+      "url": "https://pstrussia.ru/catalog/rulevye-reyki/12534/",
+      "title": "PST Service Russia: рулевая рейка Toyota Land Cruiser 100 1998-2002, Lexus LX470 1998-2002 (PSGTY211R)",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальная восстановленная рейка, производитель агрегата Toyoda; OEM 4425060050, 4425060060, 4425060070; кроссы 2GS6731, H7934A, TY9031, JTC-438, HNQ2149KW, TY211R, R21491NW, R1419; тип L, длина 1160, 3,8 оборота"
+    },
+    {
+      "id": "S18",
+      "url": "https://reikanen.ru/catalog/reyki-s-gur/reyka-rulevaya-vosst-dlya-toyota-land-cruiser-100-98-02-gar-1-god-r1419/",
+      "title": "Reikanen: рейка рулевая восстановленная Toyota Land Cruiser 100 98-02 (R1419)",
+      "accessed": "2026-11-29",
+      "supports": "Восстановленная оригинальная рейка R1419, Land Cruiser 100 1998–2002; номера: Toyota 4425060050, 4425060060, 4425060070, General Ricambi TY9031, GS 2GS6731, Cardone 262603"
+    },
+    {
+      "id": "S19",
+      "url": "https://autotc.ru/product/rem-komplekt-rulevoy-reyki-ty-lcr-hdj100-uzj100-lx470-98-02-sat-k04445-60080-1000503328",
+      "title": "Автотехцентр: ремкомплект рулевой рейки SAT K04445-60080 (HDJ100, UZJ100, LX470 98-02)",
+      "accessed": "2026-11-29",
+      "supports": "Ремкомплект рейки под оригинальный номер 04445-60080 для Land Cruiser HDJ100 / UZJ100 и LX470 1998–2002"
+    },
+    {
+      "id": "S20",
+      "url": "https://www.marklines.com/en/top500/cf/s500_167_exhibit",
+      "title": "MarkLines: архив выставок JTEKT",
+      "accessed": "2026-11-29",
+      "supports": "2006–2007: компания JTEKT образована слиянием Toyoda (Toyoda Machine Works) и Koyo; рулевые системы для Toyota, в том числе Land Cruiser 100"
+    },
+    {
+      "id": "S21",
+      "url": "https://forum.ih8mud.com/threads/all-the-reasons-why-you-dont-buy-a-steering-rack-anywhere-else-but-toyota.1155663/",
+      "title": "IH8MUD: «All the reasons why you don't buy a steering rack anywhere else but Toyota»",
+      "accessed": "2026-11-29",
+      "supports": "Владелец LX470 2002 после неудачного аналога вернулся к оригиналу Toyota; участник: на оригинальной рейке Toyota должен быть логотип Toyoda"
+    },
+    {
+      "id": "S22",
+      "url": "https://forum.ih8mud.com/threads/steering-rack-replacement-whats-the-latest-word.1273994/",
+      "title": "IH8MUD: «Steering Rack Replacement, What's the Latest Word?»",
+      "accessed": "2026-11-29",
+      "supports": "В 100-й серии три разных рейки: 98–02 LC и LX; 03–07 LC; 03–07 LX с VGRS; для 03–07 указан номер 44200-60100; LX и LC 98–02 взаимозаменяемы"
+    },
+    {
+      "id": "S23",
+      "url": "https://tlcfaq.com/main/2016/03/parts-list-for-steering-rack-replacement-1998-2003/",
+      "title": "TLC FAQ: Parts List for Steering Rack Replacement (1998-2003)",
+      "accessed": "2026-11-29",
+      "supports": "Рейка 44250-60050 для Land Cruiser 100 1998–2003; при замене обычно меняют и втулку 45517-60010; наконечники 45046-69195 / 45047-69100; тяги 45503-69015"
+    },
+    {
+      "id": "S24",
+      "url": "https://carpartstore.net/products/power-steering-rack-and-pinion-use-for-toyota-44200-60060-44250-60060-44250-60050lhd",
+      "title": "Carpartstore: рейка под 44200-60060 / 44250-60060 / 44250-60050 LHD",
+      "accessed": "2026-11-29",
+      "supports": "Перечень моделей из каталога: General 01/1998–08/2007 FZJ10*, HDJ100, HZJ105, UZJ100; Europe HDJ100, UZJ100; Lexus LX470 UZJ100"
+    },
+    {
+      "id": "S25",
+      "url": "https://avtoclubkms.ru/lexus-toyota/lx470-land-cruiser/rulevaya-reyka/rulevaya-reyka-lexus-lx470-uzj100-2uzfe-57319/",
+      "title": "Автоклуб КМС: рулевая рейка Lexus LX470 UZJ100 2UZFE (Standart)",
+      "accessed": "2026-11-29",
+      "supports": "Номер производителя 44250-60050; кросс-номера 44250-60060, 44200-60050, 44200-60060; 1998–2002, левый руль; список моделей включает FZJ100, HDJ100, HZJ105"
+    },
+    {
+      "id": "S26",
+      "url": "https://shop.cruiserparts.net/index.php?cPath=7_4187_5786_3172&main_page=product_info&products_id=94018",
+      "title": "CruiserParts: Steering Rack & Pinion 98-02 [44250-60050]",
+      "accessed": "2026-11-29",
+      "supports": "Рейка для Land Cruiser 100 и LX470 1998–2002; новая оригинальная Toyota; метки 44250-60050, 44200-60100"
+    },
+    {
+      "id": "S27",
+      "url": "https://www.land-cruiser.ru/index.php?/topic/295655-potekla-rulevaya-reykanuzhen-sovet/",
+      "title": "Land-Cruiser.RU (тех. вопросы LC 80/100/105, Lexus LX 450/470): «Потекла рулевая рейка, нужен совет»",
+      "accessed": "2026-11-29",
+      "supports": "«потекла рулевая рейка с левой стороны»; владелец тлк 100 рестайл: предлагают оригинал 4425060100, по VIN — 4425060120; с левой стороны в рейке три сальника; можно начать с ремкомплекта",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S28",
+      "url": "https://www.drive2.ru/l/470843040802537670/",
+      "title": "DRIVE2: «Ремонт рулевой рейки» — Toyota Land Cruiser 100 бензин 4,7 л, 1998",
+      "accessed": "2026-11-29",
+      "supports": "«стала подтекать рулевая рейка», стук впереди; Китай не рассматривался; «левак» вернул; ремонт оригинальной рейки, реечный вал с гребёнкой; заменены тяги 45503-69015, наконечники 45046-69195 / 45047-69100, пыльники 45535-60010, втулка 45517-60010",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S29",
+      "url": "https://www.drive2.ru/l/645880619020061801/",
+      "title": "DRIVE2: «кЕтайская рейка Alnsu на тлк 100» — Toyota Land Cruiser 100 бензин 4,7 л, 1998",
+      "accessed": "2026-11-29",
+      "supports": "Рейка люфтила, капали оба сальника; поставлена кЕтайская рейка «на дорестайловскую сотку»; у китайских тяг не хватило хода — поставлены тяги 555; «на кочках рейка не стучит»",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S30",
+      "url": "https://www.drive2.ru/l/593518851648396983/",
+      "title": "DRIVE2: «Впечатления от тайваньской рулевой рейки» — Toyota Land Cruiser 100 дизель 4,2 л, 2001",
+      "accessed": "2026-11-29",
+      "supports": "Тайваньская рейка за два года разболталась, порвались пыльники; владелец смотрел «оригинальную японскую из ребилда» и в итоге восстановил родную рейку"
+    },
+    {
+      "id": "S31",
+      "url": "https://www.drive2.ru/l/486299975265812913/",
+      "title": "DRIVE2: «Работы с подвеской, замена рулевой рейки» — Toyota Land Cruiser 100 дизель 4,2 л, 2002",
+      "accessed": "2026-11-29",
+      "supports": "Течь из района рулевого вала; поставлена «кЕтайская рейка от итальянского упаковщика»; старую — восстановить и в зип"
+    },
+    {
+      "id": "S32",
+      "url": "https://www.drive2.ru/l/708806768989321049/",
+      "title": "DRIVE2: «Замена рулевой рейки и насоса ГУР» — Lexus LX (UZJ100) бензин 4,7 л, 2002",
+      "accessed": "2026-11-29",
+      "supports": "«люфт в рулевой рейке»; стояла «рулевая рейка оригинал, но похоже контрактная»; поставлена рейка Motorherz R21491NW, втулка рейки Jikiu GS21005",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S33",
+      "url": "https://www.drive2.ru/l/675556987609556085/",
+      "title": "DRIVE2: «Рейка UZJ100 или LX470» — Lexus LX (UZJ100) бензин 4,7 л, 2006",
+      "accessed": "2026-11-29",
+      "supports": "Пыльники на рулевой рейке потели; владелец решил: «переберу рейку»; самодельные ключи для разборки"
+    },
+    {
+      "id": "S34",
+      "url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=59345",
+      "title": "Клуб Лексус Россия (Lexus LX): «рулевая рейка... ремонт? б/у? новая?»",
+      "accessed": "2026-11-29",
+      "supports": "LX 2001: «течет рулевая рейка», вопрос — «одинаковая ли у них рейка ... с 100 кой»; советы: проще перебрать, есть рем комплект; рейка течёт, когда разбиваются сайлентблоки на рейке",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S35",
+      "url": "http://www.landcruiser.4wd.ru/news/materials/16_10_2002.php",
+      "title": "Landcruiser.4wd.ru: «Начало официальных продаж нового Land Cruiser 100 на российском рынке с 16 октября 2002 года»",
+      "accessed": "2026-11-29",
+      "supports": "ООО «Тойота Мотор» начало официальные продажи обновлённого Land Cruiser 100 в РФ с 16.10.2002 (4,2 дизель, 4,2 турбодизель, 4,7 бензин)"
+    },
+    {
+      "id": "S36",
+      "url": "https://www.autonews.ru/news/5825a1289a79474743121ed8",
+      "title": "Autonews: «Лексус — Бизнес Кар» представил Lexus LX 470 (06.11.2002)",
+      "accessed": "2026-11-29",
+      "supports": "1 ноября 2002 года единственный официальный дилер Lexus в России начал продажи Lexus LX470"
+    },
+    {
+      "id": "S37",
+      "url": "https://auto.drom.ru/toyota/land_cruiser/?minyear=1998&maxyear=2002&fueltype=1",
+      "title": "Drom.ru: Toyota Land Cruiser с бензиновым двигателем, 1998–2002 (объявления по России)",
+      "accessed": "2026-11-29",
+      "supports": "На 29.11.2026 — 426 объявлений Toyota Land Cruiser 1998–2002 с бензиновым двигателем по России (все модификации)",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S38",
+      "url": "https://auto.drom.ru/lexus/lx470/?minyear=1998&maxyear=2002",
+      "title": "Drom.ru: Lexus LX470 1998–2002 (объявления по России)",
+      "accessed": "2026-11-29",
+      "supports": "На 29.11.2026 — 183 объявления Lexus LX470 1998–2002 по России",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S39",
+      "url": "https://www.amazon.com/Toyota-44250-60050-Rack-Pinion-Complete/dp/B00KTJKRVO",
+      "title": "Amazon: Toyota Genuine Parts — Gear Assy, Power Ste (44250-60050)",
+      "accessed": "2026-11-29",
+      "supports": "Карточка 44250-60050; изображение с надписью STOCK PICTURE"
+    },
+    {
+      "id": "S40",
+      "url": "https://cruiseryard.com/toyota-land-cruiser-98-02-uzj100-power-steering-rack-pinion-44250-60050/",
+      "title": "CruiserYard: Toyota Land Cruiser 98-02 UZJ100 Power Steering Rack Pinion 44250-60050",
+      "accessed": "2026-11-29",
+      "supports": "Б/у оригинальная рейка 44250-60050 для 1998–2002, с наклейкой восстановленной; фото с водяным знаком продавца"
+    },
+    {
+      "id": "S41",
+      "url": "https://partsouq.com/en/search/all?q=44250-60050",
+      "title": "PartSouq: поиск 4425060050",
+      "accessed": "2026-11-29",
+      "supports": "GEAR ASSY, POWER STEERING (FOR RACK & PINION), номер 4425060050; Made in Japan; Land Cruiser 100"
+    }
+  ],
+  "image_sources": [
+    {
+      "id": "IMG-01",
+      "url": "https://epc-images.toyota.com/4425060050_1.jpg",
+      "author": "Toyota (фото каталога Toyota Genuine Parts, autoparts.toyota.com)",
+      "license": "Фото каталога Toyota / Lexus; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "accessed": "2026-11-29",
+      "file": "assets/part-toyota-44250-60050-new-front.jpg",
+      "preview": "assets/part-toyota-44250-60050-new-front-preview.jpg"
+    },
+    {
+      "id": "IMG-02",
+      "url": "https://epc-images.toyota.com/4425060050_2.jpg",
+      "author": "Toyota (фото каталога Toyota Genuine Parts, autoparts.toyota.com)",
+      "license": "Фото каталога Toyota / Lexus; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "accessed": "2026-11-29",
+      "file": "assets/part-toyota-44250-60050-new-rear.jpg",
+      "preview": "assets/part-toyota-44250-60050-new-rear-preview.jpg"
+    },
+    {
+      "id": "IMG-03",
+      "url": "https://epc-images.lexus.com/442506005084-2.jpg",
+      "author": "Lexus (фото каталога Lexus Genuine Parts, parts.lexus.com)",
+      "license": "Фото каталога Toyota / Lexus; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "accessed": "2026-11-29",
+      "file": "assets/part-lexus-44250-60050-84-reman-valve.jpg",
+      "preview": "assets/part-lexus-44250-60050-84-reman-valve-preview.jpg"
+    },
+    {
+      "id": "IMG-04",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_100_from_Finland.jpg",
+      "author": "Rutger van der Maar",
+      "license": "CC BY 2.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-toyota-land-cruiser-100-1998-2002.jpg",
+      "preview": "assets/vehicle-toyota-land-cruiser-100-1998-2002-preview.jpg"
+    },
+    {
+      "id": "IMG-05",
+      "url": "https://commons.wikimedia.org/wiki/File:Lexus-LX-470.jpg",
+      "author": "IFCAR",
+      "license": "Public domain",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-lexus-lx470-1998-2002.jpg",
+      "preview": "assets/vehicle-lexus-lx470-1998-2002-preview.jpg"
+    },
+    {
+      "id": "IMG-L01",
+      "url": "https://www.cruiserpatch.com/products/100-series-44250-60050-power-steering-rack",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    },
+    {
+      "id": "IMG-L02",
+      "url": "https://cruiseryard.com/toyota-land-cruiser-98-02-uzj100-power-steering-rack-pinion-44250-60050/",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    },
+    {
+      "id": "IMG-L03",
+      "url": "https://shop.cruiserparts.net/index.php?cPath=7_4187_5786_3172&main_page=product_info&products_id=94018",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    },
+    {
+      "id": "IMG-L04",
+      "url": "https://www.amazon.com/Toyota-44250-60050-Rack-Pinion-Complete/dp/B00KTJKRVO",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    }
+  ]
+}

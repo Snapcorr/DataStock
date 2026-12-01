@@ -1,0 +1,30 @@
+dossier_id: part-dossier-11927ED000-v1.0
+number: 11927ED000
+aliases:
+- 11927-ED000
+brand: Nissan
+part_type: Ролик натяжителя (натяжной шкив) поликлинового ремня привода навесного
+  оборудования
+version: v1.0
+date: '2026-11-29'
+status: approved
+research_status: partial
+language: ru
+regulations:
+- Bloodhound Gang v1.0
+- PART-DOSSIER EPIS v1.0
+- Research-to-EPIS Handoff Standard
+- Technical Disagreement Regulation
+- Regulatory Conflict Register
+counts:
+  applicability_ru: 4
+  forum_names: 9
+  cross_verified: 8
+  alliance_links: 2
+  supplier_links: 3
+  forum_mentions: 15
+  seo_queries: 8
+  sources: 39
+  part_photos: 4
+  vehicle_photos: 5
+  images_link_only: 2

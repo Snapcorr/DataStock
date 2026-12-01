@@ -1,0 +1,362 @@
+{
+  "dossier_id": "part-dossier-43430-60071-v1.0",
+  "accessed_default": "2026-11-29",
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.partsnext.com/toyota/43430-60071-shaft-assy-front-drive-rh-lh/",
+      "title": "PartsNext: Toyota 43430-60071 SHAFT ASSY, FRONT DRIVE, RH/LH",
+      "accessed": "2026-11-29",
+      "supports": "Бренд Toyota / Lexus; одна позиция для RH и LH; масса 13.11 kg, упаковка 75 x 15 x 15 cm; применимость по каталогу: Land Cruiser 200 — Европа VDJ200L/R 1VD-FTV 2008/01–2015/08 и далее, UZJ200L/R 2UZ-FE 2008/01–2012/01, URJ202L/R 1UR-FE с 2012/01; США URJ200L 3UR-FE; общий рынок GRJ200 1GR-FE; Lexus LX570 URJ201L 3UR-FE; Lexus LX450d/570 VDJ201L 1VD-FTV и URJ201L с 2015/09"
+    },
+    {
+      "id": "S02",
+      "url": "https://autoparts.toyota.com/products/product/shaft-assy-fr-drive-4343060071",
+      "title": "Toyota Genuine Parts (autoparts.toyota.com): Front Drive Shaft Assembly #43430-60071",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальная деталь Toyota 43430-60071; Previous Version(s): 43430-60070"
+    },
+    {
+      "id": "S03",
+      "url": "https://parts.lexus.com/products/product/front-drive-shaft-assembly-4343060071",
+      "title": "Lexus Genuine Parts (parts.lexus.com): Front Drive Shaft Assembly #43430-60071",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальная деталь Lexus 43430-60071; Previous Version(s): 43430-60070"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.toyodiy.com/parts/p_E_201509_LEXUS_LX450D~570_URJ201L-GNZGKW_4302.html",
+      "title": "ToyoDIY: каталог Lexus (Европа), LX450D/570 URJ201L-GNZGKW 09/2015, схема 43-02 FRONT DRIVE SHAFT",
+      "accessed": "2026-11-29",
+      "supports": "Позиции 43410 SHAFT ASSY, FRONT DRIVE, RH и 43420 SHAFT ASSY, FRONT DRIVE, LH — обе 43430-60071; внутренний ШРУС JOINT SET, FRONT AXLE INBOARD 43403-60030; вал с наружным ШРУСом 43460-69175; пыльники 04427-60090, 04437-60050; сальник RH 90311-47013, сальник LH 90311-47012"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.toyodiy.com/parts/p_G_202102_TOYOTA_LAND+CRUISER_VDJ200L-GNTAZ_4302.html",
+      "title": "ToyoDIY: каталог Toyota (общий рынок), Land Cruiser VDJ200L-GNTAZ 02/2021, схема 43-02 FRONT DRIVE SHAFT",
+      "accessed": "2026-11-29",
+      "supports": "Позиции 43410 (RH) и 43420 (LH) — обе 43430-60071; JOINT SET, FRONT AXLE INBOARD 43403-60030; SHAFT ASSY, FRONT DRIVE OUTBOARD JOINT 43460-69236; пыльники RH 04427-60092 / 04437-60052, LH 04427-60090 / 04437-60050"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.toyotapartsnow.com/oem/toyota~shaft-assembly-front-drive-left~43430-60071",
+      "title": "ToyotaPartsNow: 43430-60071 Shaft Assembly, Front Drive",
+      "accessed": "2026-11-29",
+      "supports": "Replaces 43430-60070; в описании среди названий есть «Front Drive, Driver Side», адрес страницы содержит «front-drive-left»"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.allfourx4.com.au/Front-CV-Drive-Shaft-suitable-for-Lexus-Landcruiser-200-URJ-UZJ-VDJ-Genuine-43430-60071/",
+      "title": "All Four x 4 Spares: Genuine Front CV Joint & Axle, Landcruiser 200 URJ UZJ VDJ (43430-60071)",
+      "accessed": "2026-11-29",
+      "supports": "Toyota 43430-60071, Supersedes 43430-60070; Landcruiser 200 URJ202, UZJ200, VDJ200 09/2007–06/2021; Lexus LX450D, LX460, LX570, VDJ201 09/2015–11/2021; рассчитан на машины без лифта подвески и больших колёс"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.trail-setter.com/en/products/complete-front-driveshaft-toyota-land-cruiser-200-43430-60071",
+      "title": "Trail-Setter: Genuine Toyota Complete Front Driveshaft — Land Cruiser 200 (43430-60071)",
+      "accessed": "2026-11-29",
+      "supports": "Новая оригинальная деталь Toyota; fits left or right; двигатели 1GR-FE, 1VD-FTV, 2UZ-FE, 3UR-FE; масса 13.11 kg, упаковка 75 x 15 x 15 cm"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.fredauto.com.au/43430-60071-m-drive-shaft-right-left-for-grj200-vd",
+      "title": "Fred Auto Parts: CV Drive Shaft for Toyota Land Cruiser / Lexus LX450 LX570 2007–2021 (43430-60070)",
+      "accessed": "2026-11-29",
+      "supports": "Аналог, LEFT=RIGHT; Common / Equivalent Part Numbers: 43430-60070, 43430-60071, TDS1014, NPW-TY-147; LC200 1VD-FTV 09.2007–04.2021, 1UR-FE 05.2009–04.2021, 2UZ-FE 09.2007–03.2012; LX450d 09.2015–"
+    },
+    {
+      "id": "S10",
+      "url": "https://parts.elmhursttoyota.com/oem-parts/toyota-cv-axle-assembly-4343060071",
+      "title": "Elmhurst Toyota Parts: 43430-60071 CV Axle Assembly",
+      "accessed": "2026-11-29",
+      "supports": "Superseded 4343060070; Position: Left, Right, Front Left, Front Right; в заголовке страницы среди моделей указан Tacoma 2005–2023"
+    },
+    {
+      "id": "S11",
+      "url": "https://www.autoservice-toyota.ru/inf/land-cruiser/remont-podveski/zamena-privoda/",
+      "title": "Автосервис Toyota (Москва): замена привода Тойота Ленд Крузер",
+      "accessed": "2026-11-29",
+      "supports": "43430-60071 (правый и левый одинаковые) – Крузер 200; 43430-60040 – Крузер 100; оригинальные валы собираются из деталей от нескольких поставщиков; аналоги для 100 и 200: BGA, Dominant, Masuma, Jtec, SAT"
+    },
+    {
+      "id": "S12",
+      "url": "https://tachka.ru/poluos-privod/toyota/land-cruiser/200",
+      "title": "Тачка.Ру: полуось (привод в сборе, приводной вал) для Toyota Land Cruiser 200 2007–2021",
+      "accessed": "2026-11-29",
+      "supports": "Toyota 4343060071 и 4343060070 — привод передний; аналоги в разделе: Febest 0114-200, Masuma DS1013, NTY NPW-TY-147, EAI T97115, ZZVF ZVPV096, HDK DSTO38; модификации 4.5 D V8 (VDJ200), 4.6 V8 (URJ202), 4.7 V8 (UZJ200)"
+    },
+    {
+      "id": "S13",
+      "url": "https://part-kom.ru/products/3446294138",
+      "title": "Part-Kom: MASUMA DS1013 — привод в сборе Toyota Land Cruiser 200 / UZJ200, VDJ200",
+      "accessed": "2026-11-29",
+      "supports": "Masuma DS1013, категория «Приводные валы в сборе», Land Cruiser 200 UZJ200, VDJ200"
+    },
+    {
+      "id": "S14",
+      "url": "https://xn--80aaecloh4cmz4l.xn--p1ai/autopart-product/0100000064afc655ce0fe30d/",
+      "title": "Азия Авто (Краснодар): привод передний Toyota Land Cruiser 2007–2021, Masuma DS1013",
+      "accessed": "2026-11-29",
+      "supports": "Привод в сборе Masuma DS1013; кросс-номера 43430-60070, 43430-60071"
+    },
+    {
+      "id": "S15",
+      "url": "https://febest.com.au/0114-200-febest-drive-shaft-front-left-right.html",
+      "title": "Febest Australia: 0114-200 Febest Drive Shaft Front Left/Right",
+      "accessed": "2026-11-29",
+      "supports": "OEM cross-reference: 43430-60071; Lexus LX450D/460/570 (URJ201, VDJ201), Toyota Land Cruiser (GRJ200, URJ200, URJ202, UZJ200, VDJ200)"
+    },
+    {
+      "id": "S16",
+      "url": "https://elartcom.eu/products/drive-shaft-npw-ty-147-nty",
+      "title": "Elart: NTY NPW-TY-147 Drive Shaft — OE 43430-60070",
+      "accessed": "2026-11-29",
+      "supports": "Аналог NTY NPW-TY-147 под OE 43430-60070; Toyota Land Cruiser 200 4.6 V8 (URJ202W), 4.5 D4-D (VDJ200)"
+    },
+    {
+      "id": "S17",
+      "url": "https://blokirovka.ru/product/toy-43430-60070/",
+      "title": "Blokirovka.ru: привод в сборе 43430-60070 для Toyota Land Cruiser 200 / Lexus LX570",
+      "accessed": "2026-11-29",
+      "supports": "Замена для Toyota 43430-60070, 43430-60071; наружный ШРУС: 43460-69115, 43460-69175, 43460-69176, 43460-69177; привод Tundra длиннее и используется на TLC 200 для компенсации лифта подвески"
+    },
+    {
+      "id": "S18",
+      "url": "https://koyo.jtekt.co.jp/en/support/catalog-download/uploads/Aftermarket_CVJ_en.pdf",
+      "title": "JTEKT (Koyo): Aftermarket CVJ catalog",
+      "accessed": "2026-11-29",
+      "supports": "Приводы Toyota в каталоге JTEKT: 43430-60040 (JC010-002040) — Land Cruiser 100 / LX470; 43430-60083 (JC010-002051) — Prado 150 / 4Runner; номер 43430-60071 в каталоге не указан"
+    },
+    {
+      "id": "S19",
+      "url": "https://www.toyotapartsnow.com/oem/toyota~shaft-assembly-front-drive~43430-60061",
+      "title": "ToyotaPartsNow: 43430-60061 Axle Assembly",
+      "accessed": "2026-11-29",
+      "supports": "CV Axle Assembly, Front Left, Front Right; Replaced By 43430-60062; 4Runner 2003–2009, FJ Cruiser 2007–2009"
+    },
+    {
+      "id": "S20",
+      "url": "https://app.kamsiparts.com/products/toyota-front-cv-axle-shaft-left-or-right-43430-60061",
+      "title": "Kamsiparts: Toyota Front CV Axle Shaft Left or Right 43430-60061",
+      "accessed": "2026-11-29",
+      "supports": "Left or Right; Toyota 4Runner 2003–2009, FJ Cruiser 2007–2009, Tacoma 2005–2009; Lexus GX470 2003–2009"
+    },
+    {
+      "id": "S21",
+      "url": "https://www.toyota-4runner.org/threads/front-diff-replace-axle-seal-or-both-seal-and-cv.281734/",
+      "title": "Toyota 4Runner Forum: «Front Diff: Replace Axle Seal? or Both Seal and CV?»",
+      "accessed": "2026-11-29",
+      "supports": "4Runner 4-го поколения: CV Axle Shaft 43430-60061 (both sides)"
+    },
+    {
+      "id": "S22",
+      "url": "https://parts.lakelandtoyota.com/p/__/CV-Axle-Assembly-Front/15931718/4343060061.html",
+      "title": "Lakeland Toyota Parts: OEM Toyota 4343060061 (43430-60061, 4343060060) CV Axle Assembly (Front)",
+      "accessed": "2026-11-29",
+      "supports": "4-Runner, FJ Cruiser, GX470; номер 4343060061 с предыдущим 4343060060"
+    },
+    {
+      "id": "S23",
+      "url": "https://www.drive2.ru/l/578664724435044126/",
+      "title": "DRIVE2: «Замена внешнего и внутреннего Шрус переднего привода Land Cruiser 200» — Toyota Land Cruiser 200 дизель 4,5 л, 2011",
+      "accessed": "2026-11-29",
+      "supports": "Год назад заменён «привод переднего левого колеса»; потом поставлен «контрактный тойотовский привод» с разборки, через 40 тыс. км «опять стал брякать»; лифт 2\" и колёса 35\" увеличивают углы приводов; Masuma «привода в сборе они не продают, только внешний и внутренний Шрусы» — поставлены Masuma TO-106 и TO-588; «разобрать гранату»",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S24",
+      "url": "https://www.drive2.ru/l/633769773318021915/",
+      "title": "DRIVE2: «287 тыс. км. — Замена ШРУС (левый внешний)» — Toyota Land Cruiser 200 бензин 4,7 л, 2008 (Москва)",
+      "accessed": "2026-11-29",
+      "supports": "Треск при левом повороте, вибрация переднего левого колеса; «Отчего он затрекотал — остается загадкой»; вместо оригинального наружного ШРУСа поставлен SAT TO-204 с пыльником SAT C-1543; «поведение ходовой части Крузака»; через 80 тыс. км ШРУСы в порядке",
+      "ru_frequency_evidence_for": [
+        "A4"
+      ]
+    },
+    {
+      "id": "S25",
+      "url": "https://www.land-cruiser.ru/index.php?/topic/234373-hrust-pri-povorote-nalevo/",
+      "title": "Land-Cruiser.RU (тех. вопросы Landcruiser 200 / Lexus LX 570): «Хруст при повороте налево»",
+      "accessed": "2026-11-29",
+      "supports": "Хруст впереди при повороте налево на холоде; «может ли граната на 200-ке, помирая, еще и по кузову отдавать?»; ответ: «если граната хрустит, то ей всё равно в какую сторону поворачиваешь»; пыльник на ШРУСе целый",
+      "ru_frequency_evidence_for": [
+        "A4"
+      ]
+    },
+    {
+      "id": "S26",
+      "url": "https://www.drive2.ru/l/9087269/",
+      "title": "DRIVE2: «замена привода и ступ. подшипника» — Lexus LX (URJ200/URJ201) бензин 5,7 л, 2008",
+      "accessed": "2026-11-29",
+      "supports": "Постукивание при слабом повороте; заменены привод на новый оригинальный и ступичный подшипник; запчасти на фото: 4343060071; пробег 87 000 км",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S27",
+      "url": "https://www.drive2.ru/l/660337547657874569/",
+      "title": "DRIVE2: «Замена сальника привода + замена жидкостей трансмиссии» — Lexus LX (URJ200/URJ201) бензин 5,7 л, 2008 (Улан-Удэ)",
+      "accessed": "2026-11-29",
+      "supports": "«потекший сальник правого привода»; «сальник левого привода (он другой)»; сальник левого привода 90311-47012, правого 90311-47013, защитная шайба 41336-35020; привод снимают через нижнюю шаровую",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S28",
+      "url": "https://www.drive2.ru/l/719131183174124571/",
+      "title": "DRIVE2: «То» — Toyota Land Cruiser 200 бензин 4,6 л, 2014 (Иркутск)",
+      "accessed": "2026-11-29",
+      "supports": "При замене передних подшипников: «Сальник привода совсем устал»; меняют три сальника и резиновое кольцо; подшипник Koyo",
+      "ru_frequency_evidence_for": [
+        "A3"
+      ]
+    },
+    {
+      "id": "S29",
+      "url": "https://www.drive2.ru/l/664294690006246656/",
+      "title": "DRIVE2: «Замена прокладки заднего редуктора» — Lexus LX (URJ200/URJ201) дизель 4,5 л (LX 450D), 2019 (Коломна)",
+      "accessed": "2026-11-29",
+      "supports": "Владелец LX 450D в РФ ведёт бортжурнал по трансмиссии: снятие полуосей и редуктора",
+      "ru_frequency_evidence_for": [
+        "A5"
+      ]
+    },
+    {
+      "id": "S30",
+      "url": "https://www.kolesa.ru/news/v-rf-startovali-prodazhi-toyota-land-cruiser-200-2007-12-04",
+      "title": "Колёса.ру: «В РФ стартовали продажи Toyota Land Cruiser 200» (04.12.2007)",
+      "accessed": "2026-11-29",
+      "supports": "ООО «Тойота Мотор» начало продажи Land Cruiser 200 в РФ; основной двигатель для РФ — бензиновый V8 4,7 л, также новый дизель V8 4,5 л D-4D"
+    },
+    {
+      "id": "S31",
+      "url": "https://www.dp.ru/a/2007/11/26/PRESS-RELIZ_Tojota_Moto",
+      "title": "Деловой Петербург: пресс-релиз «Тойота Мотор» о Lexus LX 570 (26.11.2007)",
+      "accessed": "2026-11-29",
+      "supports": "LX 570 с V8 5,7 л представлен в РФ 22.11.2007; в салонах официальных дилеров — с начала 2008 года"
+    },
+    {
+      "id": "S32",
+      "url": "https://auto.drom.ru/toyota/land_cruiser/?minyear=2008&maxyear=2020&fueltype=2",
+      "title": "Drom.ru: Toyota Land Cruiser 2008–2020, дизель (объявления по России)",
+      "accessed": "2026-11-29",
+      "supports": "На 29.11.2026 — 2 267 объявлений",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S33",
+      "url": "https://auto.drom.ru/toyota/land_cruiser/?minyear=2008&maxyear=2011&fueltype=1",
+      "title": "Drom.ru: Toyota Land Cruiser 2008–2011, бензин (объявления по России)",
+      "accessed": "2026-11-29",
+      "supports": "На 29.11.2026 — 597 объявлений",
+      "ru_frequency_evidence_for": [
+        "A4"
+      ]
+    },
+    {
+      "id": "S34",
+      "url": "https://auto.drom.ru/toyota/land_cruiser/?minyear=2012&maxyear=2020&fueltype=1",
+      "title": "Drom.ru: Toyota Land Cruiser 2012–2020, бензин (объявления по России)",
+      "accessed": "2026-11-29",
+      "supports": "На 29.11.2026 — 796 объявлений",
+      "ru_frequency_evidence_for": [
+        "A3"
+      ]
+    },
+    {
+      "id": "S35",
+      "url": "https://auto.drom.ru/lexus/lx570/",
+      "title": "Drom.ru: Lexus LX570 (объявления по России)",
+      "accessed": "2026-11-29",
+      "supports": "На 29.11.2026 — 1 600 объявлений",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S36",
+      "url": "https://auto.drom.ru/lexus/lx450d/",
+      "title": "Drom.ru: Lexus LX450d (объявления по России)",
+      "accessed": "2026-11-29",
+      "supports": "На 29.11.2026 — 225 объявлений",
+      "ru_frequency_evidence_for": [
+        "A5"
+      ]
+    },
+    {
+      "id": "S37",
+      "url": "https://www.rexbo.co.uk/gsp/cv-joint-kit-859336",
+      "title": "Rexbo: GSP 859336 CV joint kit (4343060070)",
+      "accessed": "2026-11-29",
+      "supports": "GSP 859336 — комплект ШРУСа (CV joint kit), а не привод в сборе; OE 4343060070"
+    },
+    {
+      "id": "S38",
+      "url": "https://www.auto2.ru/tcd/toyota/7806/29492/10171/",
+      "title": "AUTO2.RU: ШРУС Toyota Land Cruiser 200 4.7 V8 (UZJ200)",
+      "accessed": "2026-11-29",
+      "supports": "В одном разделе ШРУС LOEBRO 306108, наружные ШРУСы STELLOX 1501870SX, SUFIX ST1312 и TOYOTA 4343060071 «Привод передний в сборе»"
+    }
+  ],
+  "image_sources": [
+    {
+      "id": "IMG-01",
+      "url": "https://www.allfourx4.com.au/Front-CV-Drive-Shaft-suitable-for-Lexus-Landcruiser-200-URJ-UZJ-VDJ-Genuine-43430-60071/",
+      "author": "All Four x 4 Spares (фото карточки товара)",
+      "license": "Фото магазина; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "accessed": "2026-11-29",
+      "file": "assets/part-toyota-43430-60071-genuine-side.jpg",
+      "preview": "assets/part-toyota-43430-60071-genuine-side-preview.jpg"
+    },
+    {
+      "id": "IMG-02",
+      "url": "https://www.trail-setter.com/en/products/complete-front-driveshaft-toyota-land-cruiser-200-43430-60071",
+      "author": "Trail-Setter (фото карточки товара)",
+      "license": "Фото магазина; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "accessed": "2026-11-29",
+      "file": "assets/part-toyota-43430-60071-genuine-box-label.jpg",
+      "preview": "assets/part-toyota-43430-60071-genuine-box-label-preview.jpg"
+    },
+    {
+      "id": "IMG-03",
+      "url": "https://commons.wikimedia.org/wiki/File:TOYOTA_LAND_CRUISER_200_China_(2).jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-toyota-land-cruiser-200-2007-2015.jpg",
+      "preview": "assets/vehicle-toyota-land-cruiser-200-2007-2015-preview.jpg"
+    },
+    {
+      "id": "IMG-04",
+      "url": "https://commons.wikimedia.org/wiki/File:Lexus_LX_570_(URJ201W)_IMG_4913.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-lexus-lx570-2015-2021.jpg",
+      "preview": "assets/vehicle-lexus-lx570-2015-2021-preview.jpg"
+    },
+    {
+      "id": "IMG-L01",
+      "url": "https://www.allfourx4.com.au/Front-CV-Drive-Shaft-suitable-for-Lexus-Landcruiser-200-URJ-UZJ-VDJ-Genuine-43430-60071/",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    },
+    {
+      "id": "IMG-L02",
+      "url": "https://tachka.ru/poluos-privod/toyota/land-cruiser/200",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "dossier_id": "part-dossier-43430-60061-v1.0",
+  "number": "43430-60061",
+  "version": "v1.0",
+  "date": "2026-11-29",
+  "standard": "PART-DOSSIER EPIS v1.0",
+  "files": [
+    {
+      "path": "assets/part-toyota-43430-60061-genuine-side-preview.jpg",
+      "bytes": 7348,
+      "sha256": "64b00485b45e9d60d1db392ac746b697dcaa5487ef1059d0d364e27d28a55a69",
+      "role": "превью"
+    },
+    {
+      "path": "assets/part-toyota-43430-60061-genuine-side.jpg",
+      "bytes": 34392,
+      "sha256": "ed0a6e9ad3a14dcc0344dc9f0060e6f0a9c8306bd926cf619649cc268e4f79db",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/part-toyota-43430-60062-genuine-with-seal-preview.jpg",
+      "bytes": 7170,
+      "sha256": "50f7391bf8111b63747422e122e47c10b2476d98572c7649b7f7f00598709610",
+      "role": "превью"
+    },
+    {
+      "path": "assets/part-toyota-43430-60062-genuine-with-seal.jpg",
+      "bytes": 31880,
+      "sha256": "a468b102041e0b8b4752cd051f9b4908c00b08fb3ed12352eb7d9ed86ff6c766",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-lexus-gx470-j120-preview.jpg",
+      "bytes": 23309,
+      "sha256": "cdf4fadffefe18afd486d41386a44f1fff7c8b6317f2b2ad4e42ece207eb63bd",
+      "role": "превью"
+    },
+    {
+      "path": "assets/vehicle-lexus-gx470-j120.jpg",
+      "bytes": 180018,
+      "sha256": "ae64e30e0b9d878bee139c81f64eecd84c3b1539bdbda92ff4d7874394215978",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-toyota-hilux-surf-215-preview.jpg",
+      "bytes": 24174,
+      "sha256": "d69ae4fe94f91920848faa8da97bc6589030154c8e599d875e9d16e94347273f",
+      "role": "превью"
+    },
+    {
+      "path": "assets/vehicle-toyota-hilux-surf-215.jpg",
+      "bytes": 200463,
+      "sha256": "c39ad8628874f99aff30aaf66e78cd35ff12816107b602c68765a666209ca5c4",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-toyota-land-cruiser-prado-120-preview.jpg",
+      "bytes": 25867,
+      "sha256": "22d723404b1ce03a1aea38d1dd435c42010b5a2d6ab1c12ba86f36ecf8c7752e",
+      "role": "превью"
+    },
+    {
+      "path": "assets/vehicle-toyota-land-cruiser-prado-120.jpg",
+      "bytes": 190349,
+      "sha256": "d0a81b69092e3072e8f316e88eb16cdf761ff39dfbfcf4fa9f09ce75a69e779f",
+      "role": "изображение"
+    },
+    {
+      "path": "compendium.md",
+      "bytes": 19024,
+      "sha256": "b717ab2398aebe17047c1a374a98aacf75a2b3aa471b893ff9a8dba01e83b0c6",
+      "role": "чистовой текст"
+    },
+    {
+      "path": "data.json",
+      "bytes": 33123,
+      "sha256": "1622a9e76eb1486358803628b8a33b5df04b8d94e555e690adf22a108ebdb250",
+      "role": "данные"
+    },
+    {
+      "path": "meta.yaml",
+      "bytes": 710,
+      "sha256": "b9949da51acd1caf55036052baf75086c2d5c9956ec3a7abb8edfbfb6a20f4bb",
+      "role": "метаданные"
+    },
+    {
+      "path": "part-dossier-43430-60061-v1.0.md",
+      "bytes": 31673,
+      "sha256": "ec95cc0c528f02d80eb5ce79740de6e283fc8c9f584eaff6f025a5af63715419",
+      "role": "Markdown-карточка"
+    },
+    {
+      "path": "part-dossier-43430-60061-v1.0.pdf",
+      "bytes": 877772,
+      "sha256": "c7d55d8a00ce249c6143bb385219e3cf58ceb0c6af6ef9ddbabb528a2834613f",
+      "role": "PDF для человека"
+    },
+    {
+      "path": "schema.json",
+      "bytes": 14728,
+      "sha256": "27df01f3c24c26ca67342433eb0c76a5b30973651a6819c5fc3e5681d0f9a9bc",
+      "role": "схема"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 24451,
+      "sha256": "d2a0ae5cd6a79f67987830a89df4b5f3c40a28783fa77682f94572b92aa5f9df",
+      "role": "источники"
+    },
+    {
+      "path": "technical_discrepancies.json",
+      "bytes": 10923,
+      "sha256": "2678a9f0a481cbd624c77bd4618bc7b732a59646bc399d6f15145db5567152c3",
+      "role": "лист разногласий (внутр.)"
+    },
+    {
+      "path": "technical_discrepancies.md",
+      "bytes": 8228,
+      "sha256": "1610e6c244f0b1f802b4d4f5f8c70ad94c4df0c5eef5038f602382367095032c",
+      "role": "лист разногласий (внутр.)"
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 8442,
+      "sha256": "e8aedad1404c148e22778ae0aedfccb5d96eeba856fbd384014ac01d1ee857bb",
+      "role": "отчёт валидации"
+    },
+    {
+      "path": "validation-report.md",
+      "bytes": 8193,
+      "sha256": "2cba9d8895ade163f5504f1e91a60af904f8658e4806ec468b4e4b65afc98ae4",
+      "role": "отчёт валидации"
+    }
+  ]
+}

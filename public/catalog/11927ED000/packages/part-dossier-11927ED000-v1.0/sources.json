@@ -1,0 +1,405 @@
+{
+  "dossier_id": "part-dossier-11927ED000-v1.0",
+  "accessed_default": "2026-11-29",
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://plentycar.ru/autopart/3471193",
+      "title": "Plentycar.ru (РФ): NISSAN 11927ED000 «Ролик натяжной Nissan HR16»",
+      "accessed": "2026-11-29",
+      "supports": "Бренд Nissan; тип — ролик натяжной; комментарии поставщиков РФ («РОЛИК НАТЯЖНОЙ J10E», «Ролик натяжной Nissan HR16»); OEM 11927ED000 / 11927-ED00B; кроссы SKF VKM62022, INA 532078010, Blue Print ADN196506, Ruville 56839, Optimal 0-N2240, Kavo DIP-6503; применяемость Qashqai J10 1.6 HR16DE 114/117 л.с., Note E11 1.6 HR16DE, Tiida C11 1.6 HR16DE",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S02",
+      "url": "https://plentycar.ru/autopart/308623",
+      "title": "Plentycar.ru (РФ): NISSAN 11927ED00B «Ролик натяжной»",
+      "accessed": "2026-11-29",
+      "supports": "11927ED00B ↔ 11927-ED000 ↔ 11927-1HC0A в одной OEM-группе; комментарий «Натяжитель ремня … HR16DE, HR15DE»; кроссы Dayco APV3073, Febest 0287-J10, Gates T36608 и др.; Juke F15 1.6 HR16DE 94/117 л.с."
+    },
+    {
+      "id": "S03",
+      "url": "https://tachka.ru/miles/AG03356",
+      "title": "Тачка.Ру (РФ): Miles AG03356 (торговый номер VKM 62022)",
+      "accessed": "2026-11-29",
+      "supports": "Диаметр шкива 70 мм, внутренний диаметр 10,2 мм, ширина 33,5 мм; кросс-коды Nissan 11927ED000/ED00B, 1HC0A–1HC0D; применяемость Juke F15 1.6 117/94 л.с., Note E11 1.6, Qashqai/Qashqai+2 J10 1.6, Tiida SC11 1.6"
+    },
+    {
+      "id": "S04",
+      "url": "https://tachka.ru/skf/VKM62022",
+      "title": "Тачка.Ру (РФ): SKF VKM 62022",
+      "accessed": "2026-11-29",
+      "supports": "Натяжной ролик, ручная регулировка; диаметр 70 мм, ширина 33 мм; кросс-коды Nissan 11927ED000 и др."
+    },
+    {
+      "id": "S05",
+      "url": "https://superstor.ru/shop/h-zapchasti-pod-zakaz/rolik-natyagitelya-privodnogo-remnya-nissan-guk-11927-ed000-skf/",
+      "title": "Superstor (РФ): ролик натяжителя приводного ремня 11927ED000 Nissan Juke — SKF VKM62022",
+      "accessed": "2026-11-29",
+      "supports": "SKF VKM62022 ↔ 11927-ED000; диаметр 70 мм, ширина 33 мм, режим — ручной; Juke; оригинальные номера Nissan 11927-ED000/ED00B, 1HC0A–1HC0D, Renault «11 92 71H C0A»"
+    },
+    {
+      "id": "S06",
+      "url": "https://elartcom.eu/products/deflection-guide-pulley-v-ribbed-belt-129129-japko",
+      "title": "Elart: JAPKO 129129 (OE 11927-ED000)",
+      "accessed": "2026-11-29",
+      "supports": "Ø70 мм, высота 33 мм, отверстие 10 мм; применяемость Qashqai I J10 1.6 HR16DE 84 kW, Note E11 1.6 HR16DE, Tiida C11/SC11 1.6 HR16DE, Juke F15 1.6 HR16DE 86/69 kW; кроссы Blue Print ADN196506, Ruville 56839, Dayco APV3073, SKF VKM 62022, Kavo DIP-6503; упоминание INA 529 0274 10"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.niparts.com/s_19A9A2/11927ED00B.html",
+      "title": "Niparts: кросс-таблица 11927-ED00B",
+      "accessed": "2026-11-29",
+      "supports": "INA 532 0780 10, SKF VKM 62022, Dayco APV3073, Blue Print ADN196506, Febest 0287-J10, Ruville 56839, Gates T36608, Magneti Marelli 331316171127 и др."
+    },
+    {
+      "id": "S08",
+      "url": "https://forwardauto.ru/catalog/product_skf_vkm62022_rolik_privodnogo_remnya_11927ed000_11927ed00b_119271hc0a_80577/",
+      "title": "Форвард Авто (РФ): SKF VKM 62022",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальные замены 11927-ED000, 11927-ED00B, 11927-1HC0A; кроссы APV3073, 0287-J10, T36608, 532 0780 10, 0-N2240, 56839; двигатели HR12DE/HR15DE/HR16DE"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.napaautoparts.co.uk/gates-t36608-aux-belt-idler-pulley",
+      "title": "NAPA UK: Gates T36608",
+      "accessed": "2026-11-29",
+      "supports": "Ширина 27 мм, Ø70 мм, отверстие 10 мм, гладкая поверхность"
+    },
+    {
+      "id": "S10",
+      "url": "https://nemeckimaster163.ru/zapchasti/product/NISSAN/11927ED000",
+      "title": "Немецкий Мастер (Самара): Nissan 11927ED000",
+      "accessed": "2026-11-29",
+      "supports": "Наименование «паразитный/ведущий ролик»; болт 10 мм, Ø70,2 мм, высота 37,2 мм; кросс SKF VKM 62022"
+    },
+    {
+      "id": "S11",
+      "url": "https://euroauto.ru/firms/nissan/11927ed00b/",
+      "title": "Евроавто (РФ): Nissan 11927-ED00B «Ролик-натяжитель»",
+      "accessed": "2026-11-29",
+      "supports": "Аналоги-номера Nissan 11927-ED00B, 11927-ED000, 11927-1HC0A; Micra K12E / Note E11"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.nissanpartsdeal.com/oem-nissan-a_c_idler_pulley.html",
+      "title": "NissanPartsDeal: Idler Pulley 11927-1HC0A",
+      "accessed": "2026-11-29",
+      "supports": "11927-1HC0A заменён на 11927-1HC0D (Versa/Versa Note, рынок США)"
+    },
+    {
+      "id": "S13",
+      "url": "https://parts.nissanusa.com/v-nissan-versa/cooling-system--belts-and-pulleys",
+      "title": "Nissan USA Parts: Versa Belts & Pulleys",
+      "accessed": "2026-11-29",
+      "supports": "11927-ED00B — «For A/C Belt. 1.6L, with ac»"
+    },
+    {
+      "id": "S14",
+      "url": "https://carmanuals.ru/nissan/nissan-juke/remen-privoda-navesnogo-oborudovaniya-regulirovka-zamenadvigatelya-hr15de-i-hr16de",
+      "title": "Руководство Nissan Juke (рус.): ремень привода навесного оборудования HR15DE/HR16DE",
+      "accessed": "2026-11-29",
+      "supports": "Натяжной шкив, регулировка болтом; стопорную гайку отпускать не более чем на 45°; момент затяжки 34,8 Н·м; схема привода с кондиционером и без"
+    },
+    {
+      "id": "S15",
+      "url": "https://3ruk.ru/vehicle/odothebay/qut/glasthiri",
+      "title": "Руководство Nissan Tiida (рус.): натяжение ремня HR16DE",
+      "accessed": "2026-11-29",
+      "supports": "Натяжной механизм: гайка, шайба, натяжной ролик, дистанционная шайба, ось, прижимная планка, регулировочный болт; прогиб ремня 4,2–4,5 мм (новый) при 10 кгс"
+    },
+    {
+      "id": "S16",
+      "url": "https://www.drive2.ru/l/598744280659409885/",
+      "title": "DRIVE2: «Замена ремня генератора и его натяжного ролика», Nissan Qashqai+2 1,6 л, 2012",
+      "accessed": "2026-11-29",
+      "supports": "Владелец РФ: «ролик натяжной ремня генератора» SKF VKM62022, ремень Contitech 7PK1153; внутри 2 подшипника NSK 6301DULX (аналог 6301-2RS); на HR16DE замена проще, чем на 2.0 HR20DE",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S17",
+      "url": "https://www.drive2.ru/l/702058241495947950/",
+      "title": "DRIVE2: «Ролик натяжителя ремня приводов + Ремень (Замена)», Nissan Tiida (1G) 1,6 л, 2011",
+      "accessed": "2026-11-29",
+      "supports": "Шелест на холодную, подклинивание в сырую погоду; регулировочный болт труднодоступен, под генератором; ключ на 13",
+      "ru_frequency_evidence_for": [
+        "A3"
+      ]
+    },
+    {
+      "id": "S18",
+      "url": "https://www.drive2.ru/l/655675068600302939/",
+      "title": "DRIVE2: «Замена ремня привода вспомогательных агрегатов и натяжного ролика», Nissan Tiida (1G) 1,6 л 110 л.с., 2012",
+      "accessed": "2026-11-29",
+      "supports": "Владелец поставил оригинал 11927-1HC0A и ремень 11720ED00C; писк на холодную",
+      "ru_frequency_evidence_for": [
+        "A3"
+      ]
+    },
+    {
+      "id": "S19",
+      "url": "https://www.drive2.ru/l/664566819134113266/",
+      "title": "DRIVE2: «Заменил ремень + ролик генератора, не помогло свист остался», Nissan Juke (1G) 1,6 л, 2014",
+      "accessed": "2026-11-29",
+      "supports": "Название «ролик генератора»; SKF VKM62022; причиной свиста оказалась помпа; также подшипники и обгонная муфта генератора",
+      "ru_frequency_evidence_for": [
+        "A4"
+      ]
+    },
+    {
+      "id": "S20",
+      "url": "https://nissan-org.ru/threads/byl-svist-pod-kapotom-pri-zavodke-dvigatelja-1-6-mkpp-na-xolodnuju-tut-posovetovali-pomenjat-podshipniki-natjazhnogo-rolika-zamenil-svist-polnostju.34266/",
+      "title": "Nissan Клуб (nissan-org.ru): «Был свист под капотом при заводке двигателя (1.6. мкпп) на холодную, тут посоветовали поменять подшипники натяжного ролика, заменил»",
+      "accessed": "2026-11-29",
+      "supports": "«Подшипники натяжного ролика»; свист чаще от ремня или подшипника генератора; J10 1.6 МТ",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S21",
+      "url": "http://www.clubnote.ru/forum/lofiversion/index.php/t1952-750.html",
+      "title": "Nissan Note Клуб: «Свист приводного ремня»",
+      "accessed": "2026-11-29",
+      "supports": "В ролике HR16DE — два подшипника 6301; «болтался натяжной ролик», подозрение на кронштейн генератора; ремни Gates 7PK1140",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S22",
+      "url": "http://www.clubnote.ru/forum/lofiversion/index.php/t2304-150.html",
+      "title": "Nissan Note Клуб: «Меняем (подтягиваем) ремешок на 1,6 / 1,4»",
+      "accessed": "2026-11-29",
+      "supports": "«На 1,6 один ремень и один ролик натяжителя» (на 1.4 — два ремня 4PK1065 и 3PK670); SKF VKM 62022 продаётся с гайкой; срыв граней гайки ролика; подшипники 6301ZZ; путаница «клиновый/поликлиновый» по ремню 11720-ED00C",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S23",
+      "url": "https://www.zr.ru/content/articles/912535-test-remont-nissan-juke/",
+      "title": "За рулём: «Проверяем Nissan Juke»",
+      "accessed": "2026-11-29",
+      "supports": "Juke для РФ производился в Англии (HR16DE 1.6 117 л.с.); у английского мотора есть ролик-натяжитель, у HR16DE российских моделей (Kaptur, XRAY) его нет; регулировочный болт закрыт генератором",
+      "ru_frequency_evidence_for": [
+        "A4"
+      ]
+    },
+    {
+      "id": "S24",
+      "url": "https://www.nissan-vsem.ru/collection/juke/Rolik_Natjazhitel_remnja/",
+      "title": "Nissan-vsem (РФ): ролики и натяжители ремня Juke F15",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальный ролик HR16DE для Note E11, Tiida C11, Qashqai J10, Juke F15; для Juke 1.6 turbo — другой узел 119551KC0A; SKF VKM62022"
+    },
+    {
+      "id": "S25",
+      "url": "https://www.union-motors.ru/f15/parts/vkm62022_hr16de",
+      "title": "Union Motors (РФ): SKF VKM62022 на Nissan Juke 1.6",
+      "accessed": "2026-11-29",
+      "supports": "SKF VKM62022 для Juke F15 1.6 HR16DE"
+    },
+    {
+      "id": "S26",
+      "url": "https://part-kom.ru/products/106693784",
+      "title": "Part-Kom (РФ): SAT ST11927ED000",
+      "accessed": "2026-11-29",
+      "supports": "Аналог SAT для HR15/HR16 (одиночный источник)"
+    },
+    {
+      "id": "S27",
+      "url": "http://carzip.biz/search/search-other-site/search_other_site/11927ed000/analoges/1/brand/PATRON",
+      "title": "CarZip (РФ): поиск аналогов 11927ed000",
+      "accessed": "2026-11-29",
+      "supports": "Упоминание SAT «Nissan AD 06-16 / Almera 12-19»; Trialli CM 1402 «Лада XRay / Qashqai 1.6 [H4M; HR16]»"
+    },
+    {
+      "id": "S28",
+      "url": "https://www.atp-autoteile.de/de/product/684644-skf-spannrolle-keilrippenriemen",
+      "title": "ATP Autoteile (DE): SKF VKM62022 — OE-номера по маркам альянса",
+      "accessed": "2026-11-29",
+      "supports": "Ø70/10 мм, ручной натяжитель; OE: Nissan 11927ED000/ED00B, 1HC0A–1HC0D; Renault 11927ED000, 11927ED00B, 119271HC0A, 119271HC0D; Dacia 11927ED00B, 119271HC0A; Samsung 11927ED00B, 119271HC0A; Datsun 119271HC0A/1HC0D"
+    },
+    {
+      "id": "S29",
+      "url": "https://www.rexbo.co.uk/ridex/tensioner-pulley-310t0283",
+      "title": "Rexbo (UK): RIDEX 310T0283 — OE по маркам альянса",
+      "accessed": "2026-11-29",
+      "supports": "OE: Dacia 11927ED00B, 119271HC0A; Nissan 11927ED000, 11927ED00B, 119271HC0A, 119271HC0D; Renault 11927ED00B, 119271HC0A; Ø70 мм, ширина 36,5 мм; Renault Fluence 1.6 K4M"
+    },
+    {
+      "id": "S30",
+      "url": "https://www.autodoc.ee/auto-osad/oem/11927ed00b",
+      "title": "Autodoc (EE): OEM 11927ED00B",
+      "accessed": "2026-11-29",
+      "supports": "Номер «11 92 7ED 00B» указан как оригинальный номер Nissan, Renault и Dacia; марки: Nissan, Renault, Dacia, Samsung, Datsun, Nissan (DFAC)"
+    },
+    {
+      "id": "S31",
+      "url": "https://renozapchast.ru/razdely-kataloga/rolik-natyazhitelya-privodnogo-remnya-motor-h4-analog-11927ed000-11927ed00b-117201618r",
+      "title": "Всерено (РФ): ролик натяжителя приводного ремня, мотор H4, Renault Fluence",
+      "accessed": "2026-11-29",
+      "supports": "Аналог с OEM 11927ED000 / 11927ED00B / 117201618R для Renault Fluence (одиночный источник по 117201618R)"
+    },
+    {
+      "id": "S32",
+      "url": "https://www.niparts.com/Fac/DD45B5/RUVILLE/56839.html",
+      "title": "Niparts: RUVILLE 56839 — применяемость по маркам",
+      "accessed": "2026-11-29",
+      "supports": "Ø70 мм, ширина 33 мм; OE Nissan 11927-1HC0A/ED000/ED00B; Dodge Trazo, Mitsubishi Lancer Estate (CV_1), Nissan, Renault Fluence/Pulse"
+    },
+    {
+      "id": "S33",
+      "url": "https://plenty.parts/parts/nissan/belt-drive/119271HC0A",
+      "title": "Plenty.Parts: Nissan 11927-1HC0A — «Roller belt Nissan / Mitsubishi Lancer»",
+      "accessed": "2026-11-29",
+      "supports": "OE Nissan 11927-1HC0A, 11927-ED000, 11927-ED00B; Mitsubishi Lancer CV1 Cargo 1.5/1.6 (HR15DE/HR16DE); кроссы и комплекты SKF VKMA62130/62076/62133"
+    },
+    {
+      "id": "S34",
+      "url": "https://www.autoparts-bearing.com.tw/idler-pulley/products-1167.html",
+      "title": "Queen Jen (Тайвань, производитель роликов): QJ-22330",
+      "accessed": "2026-11-29",
+      "supports": "«10-70-33 DIA. PULLEY»; OE 11927ED000/ED00B/1HC0A; Nissan, Renault Fluence, Mitsubishi Lancer Estate (CV_1); кроссы VKM62022, 56839, T36608, APV3073, 532078010"
+    },
+    {
+      "id": "S35",
+      "url": "https://www.mister-auto.ie/v-ribbed-belt-set-skf-050-vkma62130-p/",
+      "title": "Mister-Auto (IE): комплект SKF VKMA 62130",
+      "accessed": "2026-11-29",
+      "supports": "Состав: 1 × ролик SKF VKM 62022 + 1 × ремень SKF VKMV 7PK1127; HR16DE; Nissan 11927-ED000/ED00B, Renault «11 92 71H C0A»"
+    },
+    {
+      "id": "S36",
+      "url": "https://www.autodoc.parts/skf/8112252",
+      "title": "Autodoc: комплект SKF VKMA 62130",
+      "accessed": "2026-11-29",
+      "supports": "Состав: ремень VKMV 7PK1127 + ролик VKM 62022; OE Nissan 11927-ED000/ED00B, «11 92 71H C0A — Renault / Nissan / Nissan (DFAC)»"
+    },
+    {
+      "id": "S37",
+      "url": "https://www.nissan-autoparts.nl/en_US/a-99319044/multi-belts-v-belts-idler-pulleys/pulley-idler-nissan-11927-ed00b-ck12-e11-e12-f15-k12-k13-m20m-z12-original/",
+      "title": "Nissan-autoparts.nl (NL): Pulley-idler Nissan 11927-ED00B, original",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальный ролик Nissan 11927-ED00B (этикетка «PULLEY-IDLER 11927-ED00B, Nissan Motor Co., Made in Japan»); кузова CK12/E11/E12/F15/K12/K13/M20M/Z12; фото продавца"
+    },
+    {
+      "id": "S38",
+      "url": "https://size.name/en/products/vkm62022",
+      "title": "Size.name: SKF VKM 62022 — размеры и фото",
+      "accessed": "2026-11-29",
+      "supports": "Ролик SKF VKM 62022: Ø70 мм, ширина 33 мм; аналоги, применяемость; фото"
+    },
+    {
+      "id": "S39",
+      "url": "https://www.niparts.com/s_C0EB07/11927ED000.html",
+      "title": "Niparts: кросс-таблица 11927-ED000",
+      "accessed": "2026-11-29",
+      "supports": "INA 532 0780 10, KAVO DIP-6503, OPTIMAL 0-N2240, RUVILLE 56839, SKF VKM 62022; комплекты SKF VKMA 62076 (+VKMV 7PK1140), VKMA 62130 (+VKMV 7PK1125), VKMA 62133"
+    }
+  ],
+  "image_sources": [
+    {
+      "id": "IMG-01",
+      "url": "https://www.nissan-autoparts.nl/en_US/a-99319044/multi-belts-v-belts-idler-pulleys/pulley-idler-nissan-11927-ed00b-ck12-e11-e12-f15-k12-k13-m20m-z12-original/",
+      "author": "Продавец nissan-autoparts.nl (NL)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник",
+      "accessed": "2026-11-29",
+      "file": "assets/part-nissan-11927-ed00b-front.jpg",
+      "preview": "assets/part-nissan-11927-ed00b-front-preview.jpg"
+    },
+    {
+      "id": "IMG-02",
+      "url": "https://www.nissan-autoparts.nl/en_US/a-99319044/multi-belts-v-belts-idler-pulleys/pulley-idler-nissan-11927-ed00b-ck12-e11-e12-f15-k12-k13-m20m-z12-original/",
+      "author": "Продавец nissan-autoparts.nl (NL)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник",
+      "accessed": "2026-11-29",
+      "file": "assets/part-nissan-11927-ed00b-angle.jpg",
+      "preview": "assets/part-nissan-11927-ed00b-angle-preview.jpg"
+    },
+    {
+      "id": "IMG-03",
+      "url": "https://www.nissan-autoparts.nl/en_US/a-99319044/multi-belts-v-belts-idler-pulleys/pulley-idler-nissan-11927-ed00b-ck12-e11-e12-f15-k12-k13-m20m-z12-original/",
+      "author": "Продавец nissan-autoparts.nl (NL)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник",
+      "accessed": "2026-11-29",
+      "file": "assets/part-nissan-11927-ed00b-label.jpg",
+      "preview": "assets/part-nissan-11927-ed00b-label-preview.jpg"
+    },
+    {
+      "id": "IMG-04",
+      "url": "https://size.name/en/products/vkm62022",
+      "author": "Size.name (каталог)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник; лучшее доступное разрешение 640×480",
+      "accessed": "2026-11-29",
+      "file": "assets/part-skf-vkm62022.jpg",
+      "preview": "assets/part-skf-vkm62022-preview.jpg"
+    },
+    {
+      "id": "IMG-05",
+      "url": "https://commons.wikimedia.org/wiki/File:Nissan_Qashqai,_Bj._2008_-_Front_(2008-09-21_ret).jpg",
+      "author": "Lothar Spurzem",
+      "license": "CC BY-SA 2.0 DE",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-nissan-qashqai-j10.jpg",
+      "preview": "assets/vehicle-nissan-qashqai-j10-preview.jpg"
+    },
+    {
+      "id": "IMG-06",
+      "url": "https://commons.wikimedia.org/wiki/File:Nissan_Note_front_20081206.jpg",
+      "author": "Rudolf Stricker",
+      "license": "Attribution (указание автора)",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-nissan-note-e11.jpg",
+      "preview": "assets/vehicle-nissan-note-e11-preview.jpg"
+    },
+    {
+      "id": "IMG-07",
+      "url": "https://commons.wikimedia.org/wiki/File:Nissan_Tiida_C11_003.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-nissan-tiida-c11.jpg",
+      "preview": "assets/vehicle-nissan-tiida-c11-preview.jpg"
+    },
+    {
+      "id": "IMG-08",
+      "url": "https://commons.wikimedia.org/wiki/File:Nissan_Juke_1.6_DOHC_F15_Sapphire_Black.jpg",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-nissan-juke-f15.jpg",
+      "preview": "assets/vehicle-nissan-juke-f15-preview.jpg"
+    },
+    {
+      "id": "IMG-09",
+      "url": "https://commons.wikimedia.org/wiki/File:Qashqai_motor.jpg",
+      "author": "Michał Sulczyński (загрузил Niedźwiadek78, польская Википедия)",
+      "license": "CC BY-SA 3.0",
+      "accessed": "2026-11-29",
+      "file": "assets/engine-hr16de-qashqai-j10.jpg",
+      "preview": "assets/engine-hr16de-qashqai-j10-preview.jpg"
+    },
+    {
+      "id": "IMG-L01",
+      "url": "https://www.drive2.ru/l/598744280659409885/",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    },
+    {
+      "id": "IMG-L02",
+      "url": "https://euroauto.ru/firms/nissan/11927ed00b/",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    }
+  ]
+}

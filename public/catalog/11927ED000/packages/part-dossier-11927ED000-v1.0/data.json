@@ -1,0 +1,783 @@
+{
+  "dossier_id": "part-dossier-11927ED000-v1.0",
+  "version": "1.0",
+  "date": "2026-11-29",
+  "input_number": "11927ED000",
+  "aliases": [
+    "11927-ED000"
+  ],
+  "brand": "Nissan",
+  "part": {
+    "type": "Ролик натяжителя (натяжной шкив) поликлинового ремня привода навесного оборудования",
+    "type_short": "натяжной ролик",
+    "construction": "Гладкий металлический ролик на двух шарикоподшипниках, ставится на ось натяжного механизма с ручной регулировкой регулировочным болтом",
+    "manufacturer": "Nissan (оригинальная запчасть)"
+  },
+  "summary": "Номер 11927ED000 (пишут и как 11927-ED000) — оригинальный ролик натяжителя Nissan для поликлинового ремня привода навесного оборудования бензинового двигателя HR16DE 1.6 (S01, S04, S05, S24). Ролик гладкий, металлический, наружный диаметр 70 мм, отверстие под ось 10 мм (S03, S06, S09). Внутри два закрытых шарикоподшипника 6301 (S16, S21).",
+  "device": [
+    "Ролик стоит на оси натяжного механизма: гайка, шайба, ролик, дистанционная шайба, ось, прижимная планка и регулировочный болт (S15).",
+    "Натяжение ремня выставляют вручную регулировочным болтом; стопорную гайку ролика затягивают моментом 34,8 Н·м (S14). Прогиб нового ремня при усилии 98 Н — 4,2–4,5 мм (S15)."
+  ],
+  "technical_parameters": [
+    {
+      "key": "alias",
+      "name": "Написание номера с дефисом",
+      "value": "11927-ED000",
+      "unit": null,
+      "source_ids": [
+        "S05",
+        "S08",
+        "S11"
+      ]
+    },
+    {
+      "key": "diameter",
+      "name": "Наружный диаметр ролика",
+      "value": "70",
+      "unit": "мм",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S09"
+      ]
+    },
+    {
+      "key": "bore",
+      "name": "Диаметр отверстия (под ось)",
+      "value": "10",
+      "unit": "мм",
+      "source_ids": [
+        "S06",
+        "S09",
+        "S10"
+      ]
+    },
+    {
+      "key": "surface",
+      "name": "Рабочая поверхность",
+      "value": "гладкая",
+      "unit": null,
+      "source_ids": [
+        "S09"
+      ]
+    },
+    {
+      "key": "bearings",
+      "name": "Подшипники",
+      "value": "2 шт., радиальные шариковые 6301 закрытого типа",
+      "unit": null,
+      "source_ids": [
+        "S16",
+        "S21"
+      ]
+    },
+    {
+      "key": "tension",
+      "name": "Регулировка натяжения",
+      "value": "ручная, регулировочным болтом натяжного механизма",
+      "unit": null,
+      "source_ids": [
+        "S04",
+        "S05",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "key": "nut_torque",
+      "name": "Момент затяжки стопорной гайки ролика",
+      "value": "34,8",
+      "unit": "Н·м",
+      "source_ids": [
+        "S14"
+      ]
+    },
+    {
+      "key": "belt_deflection",
+      "name": "Прогиб нового ремня при 98 Н (10 кгс)",
+      "value": "4,2–4,5",
+      "unit": "мм",
+      "source_ids": [
+        "S15"
+      ]
+    }
+  ],
+  "forum_names": [
+    {
+      "phrase": "натяжной ролик",
+      "source_id": "S16",
+      "source_url": "https://www.drive2.ru/l/598744280659409885/"
+    },
+    {
+      "phrase": "ролик натяжной ремня генератора",
+      "source_id": "S16",
+      "source_url": "https://www.drive2.ru/l/598744280659409885/"
+    },
+    {
+      "phrase": "ролик натяжителя ремня приводов",
+      "source_id": "S17",
+      "source_url": "https://www.drive2.ru/l/702058241495947950/"
+    },
+    {
+      "phrase": "натяжитель (про узел с регулировочным болтом)",
+      "source_id": "S18",
+      "source_url": "https://www.drive2.ru/l/655675068600302939/"
+    },
+    {
+      "phrase": "обводной ролик",
+      "source_id": "S17",
+      "source_url": "https://www.drive2.ru/l/702058241495947950/"
+    },
+    {
+      "phrase": "ролик генератора",
+      "source_id": "S19",
+      "source_url": "https://www.drive2.ru/l/664566819134113266/"
+    },
+    {
+      "phrase": "подшипники натяжного ролика",
+      "source_id": "S20",
+      "source_url": "https://nissan-org.ru/threads/byl-svist-pod-kapotom-pri-zavodke-dvigatelja-1-6-mkpp-na-xolodnuju-tut-posovetovali-pomenjat-podshipniki-natjazhnogo-rolika-zamenil-svist-polnostju.34266/"
+    },
+    {
+      "phrase": "ролик натяжителя",
+      "source_id": "S22",
+      "source_url": "http://www.clubnote.ru/forum/lofiversion/index.php/t2304-150.html"
+    },
+    {
+      "phrase": "ремешок и ролик (просторечное — «поменял ремешки и ролики»)",
+      "source_id": "S22",
+      "source_url": "http://www.clubnote.ru/forum/lofiversion/index.php/t2304-150.html"
+    }
+  ],
+  "cross_numbers": {
+    "summary": "Оригинальный номер Nissan 11927ED000 пишут и как 11927-ED000; взаимозаменяемый номер того же ролика в каталогах Nissan — 11927-ED00B (S01, S02, S08, S11). Внутри альянса Renault–Nissan–Mitsubishi у ролика нет отдельного номера Renault: в каталогах Renault, Dacia и Renault Samsung он записан тем же номером Nissan, только в формате Renault — «11 92 7ED 00B» вместо «11927-ED00B» (S28, S29, S30). Для Mitsubishi Lancer Cargo / Estate (CV1) — японского варианта Nissan AD — каталоги тоже дают номера Nissan (S32, S33, S34). Самый распространённый аналог — SKF VKM 62022; его же ставят владельцы Qashqai+2 и Juke (S16, S19). Тот же ролик подходит под номерами INA 532 0780 10, Dayco APV3073, Blue Print ADN196506, Ruville 56839, Febest 0287-J10, Optimal 0-N2240 и Kavo DIP-6503. SKF продаёт ролик и отдельно, и в комплекте с ремнём (VKMA 62130, VKMA 62076, VKMA 62133), а Nissan — только отдельно от ремня (S35, S36, S39). Вместо замены ролика на форумах часто перепрессовывают два подшипника 6301 (S16, S21, S22). Путают на форумах в основном схему ремней Note 1.6 и 1.4 и «ролик генератора», под которым понимают то шкив генератора, то сам натяжной ролик (S17, S19, S22). Свист после замены ролика нередко даёт соседний узел — помпа, подшипник или обгонная муфта генератора (S19, S20).",
+    "oem_alternates": [
+      {
+        "number": "11927-ED000",
+        "relation": "Тот же номер в написании с дефисом",
+        "source_ids": [
+          "S05",
+          "S08",
+          "S11"
+        ]
+      },
+      {
+        "number": "11927-ED00B",
+        "relation": "Взаимозаменяемый номер Nissan той же OEM-группы",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S08",
+          "S11"
+        ]
+      }
+    ],
+    "renault_nissan_markings": [
+      {
+        "nissan": "11927-ED00B",
+        "renault": "11 92 7ED 00B",
+        "brands": [
+          "Renault",
+          "Dacia",
+          "Renault Samsung"
+        ],
+        "source_ids": [
+          "S28",
+          "S29",
+          "S30"
+        ]
+      }
+    ],
+    "alliance_links": [
+      {
+        "brand": "Renault / Dacia / Renault Samsung",
+        "relation": "В каталогах этих марок ролик идёт под тем же номером Nissan 11927ED00B; в записи Renault номер пишут с пробелами — «11 92 7ED 00B»",
+        "source_ids": [
+          "S28",
+          "S29",
+          "S30"
+        ]
+      },
+      {
+        "brand": "Mitsubishi",
+        "relation": "Mitsubishi Lancer Cargo / Lancer Estate (CV1) японского рынка — это Nissan AD с моторами HR15DE/HR16DE; в каталогах ролик для него указан под номерами Nissan 11927-ED000 / 11927-ED00B, собственный номер Mitsubishi в открытых каталогах не найден",
+        "source_ids": [
+          "S32",
+          "S33",
+          "S34"
+        ]
+      }
+    ],
+    "supplier_links": [
+      {
+        "supplier": "SKF",
+        "relation": "Отдельный ролик — VKM 62022; комплект VKMA 62130 = ролик VKM 62022 + поликлиновой ремень SKF",
+        "source_ids": [
+          "S35",
+          "S36",
+          "S39"
+        ]
+      },
+      {
+        "supplier": "SKF",
+        "relation": "Ролик VKM 62022 входит также в комплекты VKMA 62076 и VKMA 62133",
+        "source_ids": [
+          "S33",
+          "S39"
+        ]
+      },
+      {
+        "supplier": "Подшипники",
+        "relation": "Внутри ролика — два закрытых шарикоподшипника 6301; их меняют отдельно",
+        "source_ids": [
+          "S16",
+          "S21"
+        ]
+      }
+    ],
+    "catalog_split": [
+      {
+        "catalog": "Nissan",
+        "note": "Ролик (11927-ED000 / 11927-ED00B) и поликлиновой ремень — отдельные позиции; ремень владельцы заказывают отдельно (например, 11720-ED00C)",
+        "source_ids": [
+          "S11",
+          "S18",
+          "S22"
+        ]
+      },
+      {
+        "catalog": "SKF",
+        "note": "Ролик продаётся и отдельно (VKM 62022), и в комплекте с ремнём (VKMA 62130, VKMA 62076, VKMA 62133)",
+        "source_ids": [
+          "S35",
+          "S36",
+          "S39"
+        ]
+      },
+      {
+        "catalog": "Renault / Dacia",
+        "note": "Своей позиции с номером формата Renault для ролика нет — используется номер Nissan в записи «11 92 7ED 00B»",
+        "source_ids": [
+          "S28",
+          "S30"
+        ]
+      }
+    ],
+    "verified": [
+      {
+        "brand": "SKF",
+        "number": "VKM 62022",
+        "source_ids": [
+          "S01",
+          "S03",
+          "S04",
+          "S05",
+          "S07",
+          "S08"
+        ]
+      },
+      {
+        "brand": "INA",
+        "number": "532 0780 10",
+        "source_ids": [
+          "S01",
+          "S07",
+          "S08"
+        ]
+      },
+      {
+        "brand": "DAYCO",
+        "number": "APV3073",
+        "source_ids": [
+          "S02",
+          "S06",
+          "S07",
+          "S08"
+        ]
+      },
+      {
+        "brand": "BLUE PRINT",
+        "number": "ADN196506",
+        "source_ids": [
+          "S01",
+          "S06",
+          "S07"
+        ]
+      },
+      {
+        "brand": "RUVILLE",
+        "number": "56839",
+        "source_ids": [
+          "S01",
+          "S06",
+          "S07",
+          "S08"
+        ]
+      },
+      {
+        "brand": "FEBEST",
+        "number": "0287-J10",
+        "source_ids": [
+          "S02",
+          "S07",
+          "S08"
+        ]
+      },
+      {
+        "brand": "OPTIMAL",
+        "number": "0-N2240",
+        "source_ids": [
+          "S01",
+          "S08"
+        ]
+      },
+      {
+        "brand": "KAVO PARTS",
+        "number": "DIP-6503",
+        "source_ids": [
+          "S01",
+          "S06"
+        ]
+      }
+    ],
+    "forum_mentions": [
+      {
+        "kind": "fitted",
+        "text": "SKF VKM 62022 — поставлен владельцем Qashqai+2 1.6 вместе с ремнём Contitech 7PK1153",
+        "source_id": "S16",
+        "source_url": "https://www.drive2.ru/l/598744280659409885/"
+      },
+      {
+        "kind": "fitted",
+        "text": "SKF VKM 62022 — поставлен на Juke 1.6 вместе с новым ремнём",
+        "source_id": "S19",
+        "source_url": "https://www.drive2.ru/l/664566819134113266/"
+      },
+      {
+        "kind": "fitted",
+        "text": "На Note 1.6 SKF VKM 62022 берут комплектом — ролик сразу с гайкой",
+        "source_id": "S22",
+        "source_url": "http://www.clubnote.ru/forum/lofiversion/index.php/t2304-150.html"
+      },
+      {
+        "kind": "fitted",
+        "text": "На Tiida 2012 1.6 владелец поставил оригинал 11927-1HC0A вместе с ремнём 11720ED00C",
+        "source_id": "S18",
+        "source_url": "https://www.drive2.ru/l/655675068600302939/"
+      },
+      {
+        "kind": "fitted",
+        "text": "Вместо замены ролика перепрессовывают два подшипника 6301 (NSK 6301DULX, 6301-2RS, 6301ZZ)",
+        "source_id": "S16",
+        "source_url": "https://www.drive2.ru/l/598744280659409885/"
+      },
+      {
+        "kind": "confused",
+        "text": "Note 1.6 и Note 1.4: «на 1,6 один ремень и один ролик натяжителя», на 1.4 — два ремня (4PK1065 и 3PK670)",
+        "source_id": "S22",
+        "source_url": "http://www.clubnote.ru/forum/lofiversion/index.php/t2304-150.html"
+      },
+      {
+        "kind": "confused",
+        "text": "Ремень 11720-ED00C, найденный по VIN, путают «клиновый или поликлиновый»",
+        "source_id": "S22",
+        "source_url": "http://www.clubnote.ru/forum/lofiversion/index.php/t2304-150.html"
+      },
+      {
+        "kind": "confused",
+        "text": "«Ролик генератора» в одном отчёте — это шкив генератора («накидываем ремень на ролик генератора»), а натяжной ролик там назван «обводным роликом»",
+        "source_id": "S17",
+        "source_url": "https://www.drive2.ru/l/702058241495947950/"
+      },
+      {
+        "kind": "confused",
+        "text": "В другом отчёте «ролик генератора» — это сам натяжной ролик (заголовок «Заменил ремень + ролик генератора»)",
+        "source_id": "S19",
+        "source_url": "https://www.drive2.ru/l/664566819134113266/"
+      },
+      {
+        "kind": "naming",
+        "text": "При замене пишут «ролик натяжной ремня генератора», «ролик натяжителя ремня приводов», «подшипники натяжного ролика»",
+        "source_id": "S16",
+        "source_url": "https://www.drive2.ru/l/598744280659409885/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Свист после замены ролика оказался от помпы; также «приговаривали» подшипники и обгонную муфту генератора",
+        "source_id": "S19",
+        "source_url": "https://www.drive2.ru/l/664566819134113266/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Свист на холодную чаще даёт сам ремень или подшипник генератора, а не ролик",
+        "source_id": "S20",
+        "source_url": "https://nissan-org.ru/threads/byl-svist-pod-kapotom-pri-zavodke-dvigatelja-1-6-mkpp-na-xolodnuju-tut-posovetovali-pomenjat-podshipniki-natjazhnogo-rolika-zamenil-svist-polnostju.34266/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Срыв граней стопорной гайки ролика при подтяжке ремня",
+        "source_id": "S22",
+        "source_url": "http://www.clubnote.ru/forum/lofiversion/index.php/t2304-150.html"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Гайку ролика снизу не достать трещоткой — нужен изогнутый накидной ключ на 13; регулировочный болт труднодоступен",
+        "source_id": "S17",
+        "source_url": "https://www.drive2.ru/l/702058241495947950/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "«Болтающийся» ролик и перекос — подозрение на кронштейн генератора",
+        "source_id": "S21",
+        "source_url": "http://www.clubnote.ru/forum/lofiversion/index.php/t1952-750.html"
+      }
+    ]
+  },
+  "applicability_ru": [
+    {
+      "id": "A1",
+      "make": "Nissan",
+      "model": "Qashqai I / Qashqai+2",
+      "generation": "1-е поколение (J10, JJ10), включая рестайлинг 2010",
+      "body": "кроссовер",
+      "years_from": 2007,
+      "years_to": 2013,
+      "engine_code": "HR16DE",
+      "engine": "1.6 бензиновый, 114/117 л.с.",
+      "market": "Россия (импорт, Великобритания)",
+      "fitment_sources": [
+        "S01",
+        "S03",
+        "S06",
+        "S24"
+      ],
+      "ru_relevance": "Массовая модель в РФ; замену ролика на 1.6 обсуждают на DRIVE2 и в клубе nissan-org.ru",
+      "ru_relevance_sources": [
+        "S16",
+        "S20",
+        "S24"
+      ],
+      "ru_frequency": "высокая",
+      "ru_frequency_sources": [
+        "S16",
+        "S20",
+        "S01"
+      ],
+      "image_id": "IMG-01"
+    },
+    {
+      "id": "A2",
+      "make": "Nissan",
+      "model": "Note",
+      "generation": "1-е поколение (E11)",
+      "body": "хэтчбек (минивэн)",
+      "years_from": 2006,
+      "years_to": 2013,
+      "engine_code": "HR16DE",
+      "engine": "1.6 бензиновый, 110 л.с.",
+      "market": "Россия",
+      "fitment_sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S06",
+        "S24"
+      ],
+      "ru_relevance": "Продавалась в РФ; в Nissan Note Клубе есть многостраничные темы о ремне и ролике 1.6",
+      "ru_relevance_sources": [
+        "S21",
+        "S22",
+        "S11"
+      ],
+      "ru_frequency": "высокая",
+      "ru_frequency_sources": [
+        "S21",
+        "S22"
+      ],
+      "image_id": "IMG-02"
+    },
+    {
+      "id": "A3",
+      "make": "Nissan",
+      "model": "Tiida",
+      "generation": "1-е поколение (C11), седан и хэтчбек",
+      "body": "седан, хэтчбек",
+      "years_from": 2007,
+      "years_to": 2013,
+      "engine_code": "HR16DE",
+      "engine": "1.6 бензиновый, 110 л.с.",
+      "market": "Россия",
+      "fitment_sources": [
+        "S01",
+        "S03",
+        "S06",
+        "S15",
+        "S24"
+      ],
+      "ru_relevance": "Продавалась в РФ; отчёты владельцев о замене ролика на DRIVE2",
+      "ru_relevance_sources": [
+        "S17",
+        "S18",
+        "S24"
+      ],
+      "ru_frequency": "высокая",
+      "ru_frequency_sources": [
+        "S17",
+        "S18"
+      ],
+      "image_id": "IMG-03"
+    },
+    {
+      "id": "A4",
+      "make": "Nissan",
+      "model": "Juke",
+      "generation": "1-е поколение (F15), включая рестайлинг 2014",
+      "body": "кроссовер",
+      "years_from": 2011,
+      "years_to": 2019,
+      "engine_code": "HR16DE",
+      "engine": "1.6 бензиновый атмосферный, 94/117 л.с.",
+      "market": "Россия (импорт, Великобритания)",
+      "fitment_sources": [
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S25"
+      ],
+      "ru_relevance": "Официально продавался в РФ с атмосферным 1.6 HR16DE; обсуждения свиста ремня и замены ролика на DRIVE2",
+      "ru_relevance_sources": [
+        "S23",
+        "S19",
+        "S25"
+      ],
+      "ru_frequency": "средняя",
+      "ru_frequency_sources": [
+        "S19",
+        "S23"
+      ],
+      "image_id": "IMG-04"
+    }
+  ],
+  "seo_queries": [
+    {
+      "query": "замена ремня генератора и его натяжного ролика Nissan Qashqai 1.6",
+      "forum_basis": "замена ремня генератора и его натяжного ролика",
+      "source_id": "S16",
+      "source_url": "https://www.drive2.ru/l/598744280659409885/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "ролик натяжной ремня генератора SKF VKM62022 Qashqai",
+      "forum_basis": "ролик натяжной ремня генератора",
+      "source_id": "S16",
+      "source_url": "https://www.drive2.ru/l/598744280659409885/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "свист на холодную поменять подшипники натяжного ролика Qashqai 1.6",
+      "forum_basis": "поменять подшипники натяжного ролика",
+      "source_id": "S20",
+      "source_url": "https://nissan-org.ru/threads/byl-svist-pod-kapotom-pri-zavodke-dvigatelja-1-6-mkpp-na-xolodnuju-tut-posovetovali-pomenjat-podshipniki-natjazhnogo-rolika-zamenil-svist-polnostju.34266/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "свист приводного ремня Nissan Note 1.6",
+      "forum_basis": "свист приводного ремня",
+      "source_id": "S21",
+      "source_url": "http://www.clubnote.ru/forum/lofiversion/index.php/t1952-750.html",
+      "applicability_id": "A2"
+    },
+    {
+      "query": "меняем ремешок на 1,6 Nissan Note натяжной ролик",
+      "forum_basis": "ремешок на 1,6",
+      "source_id": "S22",
+      "source_url": "http://www.clubnote.ru/forum/lofiversion/index.php/t2304-150.html",
+      "applicability_id": "A2"
+    },
+    {
+      "query": "ролик натяжителя ремня приводов Nissan Tiida 1.6 замена",
+      "forum_basis": "ролик натяжителя ремня приводов",
+      "source_id": "S17",
+      "source_url": "https://www.drive2.ru/l/702058241495947950/",
+      "applicability_id": "A3"
+    },
+    {
+      "query": "замена ремня привода вспомогательных агрегатов и натяжного ролика Tiida",
+      "forum_basis": "замена ремня привода вспомогательных агрегатов и натяжного ролика",
+      "source_id": "S18",
+      "source_url": "https://www.drive2.ru/l/655675068600302939/",
+      "applicability_id": "A3"
+    },
+    {
+      "query": "заменил ремень и ролик генератора Nissan Juke 1.6 свист остался",
+      "forum_basis": "ролик генератора",
+      "source_id": "S19",
+      "source_url": "https://www.drive2.ru/l/664566819134113266/",
+      "applicability_id": "A4"
+    }
+  ],
+  "limitations": [
+    "Ширина ролика в каталогах приводится по-разному, поэтому в досье она не указана. При подборе сравнивайте со снятой деталью наружный диаметр (70 мм), отверстие (10 мм) и гладкую рабочую поверхность.",
+    "Применяемость дана только для четырёх самых распространённых в России автомобилей с бензиновым мотором HR16DE 1.6. Другие модели и моторы из иностранных каталогов в список не вошли.",
+    "Окончательный подбор — по VIN в каталоге Nissan; закрытый EPC Nissan при подготовке досье не использовался.",
+    "Производитель ролика для конвейера Nissan в открытых источниках не назван.",
+    "Фото оригинального ролика и аналога SKF — фото продавцов без свободной лицензии; они приведены как иллюстрация со ссылкой на источник. Фото автомобилей и двигателя — Wikimedia Commons, лицензии указаны под фото."
+  ],
+  "images": [
+    {
+      "id": "IMG-01",
+      "kind": "part",
+      "file": "assets/part-nissan-11927-ed00b-front.jpg",
+      "preview": "assets/part-nissan-11927-ed00b-front-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Оригинальный ролик Nissan 11927-ED00B (взаимозаменяем с 11927-ED000): вид спереди, видны подшипник и гладкая рабочая поверхность",
+      "source_url": "https://www.nissan-autoparts.nl/en_US/a-99319044/multi-belts-v-belts-idler-pulleys/pulley-idler-nissan-11927-ed00b-ck12-e11-e12-f15-k12-k13-m20m-z12-original/",
+      "author": "Продавец nissan-autoparts.nl (NL)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-02",
+      "kind": "part",
+      "file": "assets/part-nissan-11927-ed00b-angle.jpg",
+      "preview": "assets/part-nissan-11927-ed00b-angle-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Оригинальный ролик Nissan 11927-ED00B: вид сбоку на рабочую поверхность",
+      "source_url": "https://www.nissan-autoparts.nl/en_US/a-99319044/multi-belts-v-belts-idler-pulleys/pulley-idler-nissan-11927-ed00b-ck12-e11-e12-f15-k12-k13-m20m-z12-original/",
+      "author": "Продавец nissan-autoparts.nl (NL)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-03",
+      "kind": "part",
+      "file": "assets/part-nissan-11927-ed00b-label.jpg",
+      "preview": "assets/part-nissan-11927-ed00b-label-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Заводская этикетка Nissan: «PULLEY-IDLER 11927-ED00B», Nissan Motor Co., Ltd., Made in Japan",
+      "source_url": "https://www.nissan-autoparts.nl/en_US/a-99319044/multi-belts-v-belts-idler-pulleys/pulley-idler-nissan-11927-ed00b-ck12-e11-e12-f15-k12-k13-m20m-z12-original/",
+      "author": "Продавец nissan-autoparts.nl (NL)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-04",
+      "kind": "part",
+      "file": "assets/part-skf-vkm62022.jpg",
+      "preview": "assets/part-skf-vkm62022-preview.jpg",
+      "width": 640,
+      "height": 480,
+      "caption": "Аналог SKF VKM 62022 (Ø70 мм)",
+      "source_url": "https://size.name/en/products/vkm62022",
+      "author": "Size.name (каталог)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник; лучшее доступное разрешение 640×480",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-05",
+      "kind": "vehicle",
+      "file": "assets/vehicle-nissan-qashqai-j10.jpg",
+      "preview": "assets/vehicle-nissan-qashqai-j10-preview.jpg",
+      "width": 1280,
+      "height": 853,
+      "caption": "Nissan Qashqai I (J10)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_Qashqai,_Bj._2008_-_Front_(2008-09-21_ret).jpg",
+      "author": "Lothar Spurzem",
+      "license": "CC BY-SA 2.0 DE",
+      "applicability_id": "A1",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-06",
+      "kind": "vehicle",
+      "file": "assets/vehicle-nissan-note-e11.jpg",
+      "preview": "assets/vehicle-nissan-note-e11-preview.jpg",
+      "width": 1280,
+      "height": 780,
+      "caption": "Nissan Note I (E11)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_Note_front_20081206.jpg",
+      "author": "Rudolf Stricker",
+      "license": "Attribution (указание автора)",
+      "applicability_id": "A2",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-07",
+      "kind": "vehicle",
+      "file": "assets/vehicle-nissan-tiida-c11.jpg",
+      "preview": "assets/vehicle-nissan-tiida-c11-preview.jpg",
+      "width": 1242,
+      "height": 620,
+      "caption": "Nissan Tiida I (C11), хэтчбек",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_Tiida_C11_003.JPG",
+      "author": "Tennen-Gas",
+      "license": "CC BY-SA 3.0",
+      "applicability_id": "A3",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-08",
+      "kind": "vehicle",
+      "file": "assets/vehicle-nissan-juke-f15.jpg",
+      "preview": "assets/vehicle-nissan-juke-f15-preview.jpg",
+      "width": 1280,
+      "height": 960,
+      "caption": "Nissan Juke I (F15) 1.6",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_Juke_1.6_DOHC_F15_Sapphire_Black.jpg",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "applicability_id": "A4",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-09",
+      "kind": "engine",
+      "file": "assets/engine-hr16de-qashqai-j10.jpg",
+      "preview": "assets/engine-hr16de-qashqai-j10-preview.jpg",
+      "width": 1024,
+      "height": 683,
+      "caption": "Двигатель HR16DE в моторном отсеке Nissan Qashqai (J10)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qashqai_motor.jpg",
+      "author": "Michał Sulczyński (загрузил Niedźwiadek78, польская Википедия)",
+      "license": "CC BY-SA 3.0",
+      "applicability_id": "A1",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-L01",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Фото ролика SKF VKM 62022 и старого ролика с подшипниками NSK 6301DULX в отчёте владельца (DRIVE2)",
+      "source_url": "https://www.drive2.ru/l/598744280659409885/",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Авторские фото владельца без лицензии — только ссылка."
+    },
+    {
+      "id": "IMG-L02",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Фото оригинального ролика Nissan 11927-ED00B в каталоге Евроавто",
+      "source_url": "https://euroauto.ru/firms/nissan/11927ed00b/",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Фото магазина без свободной лицензии — только ссылка."
+    }
+  ]
+}

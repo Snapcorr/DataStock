@@ -1,0 +1,123 @@
+{
+  "dossier_id": "part-dossier-43430-60071-v1.0",
+  "number": "43430-60071",
+  "version": "v1.0",
+  "date": "2026-11-29",
+  "standard": "PART-DOSSIER EPIS v1.0",
+  "files": [
+    {
+      "path": "assets/part-toyota-43430-60071-genuine-box-label-preview.jpg",
+      "bytes": 11768,
+      "sha256": "bffae8cafc50f000ab866de2c23dc20148bac034d4739889c19f9d86258d4eaa",
+      "role": "превью"
+    },
+    {
+      "path": "assets/part-toyota-43430-60071-genuine-box-label.jpg",
+      "bytes": 73327,
+      "sha256": "82379f1a7523d47034f5fb0f7f5b81e8a714b64b6f7ba54c31f9374c7210273b",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/part-toyota-43430-60071-genuine-side-preview.jpg",
+      "bytes": 5502,
+      "sha256": "6ed3009617db4e8141b484049b1be47ad72a9379d285c0a45d07ed525cb78963",
+      "role": "превью"
+    },
+    {
+      "path": "assets/part-toyota-43430-60071-genuine-side.jpg",
+      "bytes": 33220,
+      "sha256": "7ffbb8f6adf509f968c2223cb0c19a5bbe48b41a180c391e8de28dbfc1020446",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-lexus-lx570-2015-2021-preview.jpg",
+      "bytes": 17083,
+      "sha256": "e02116a6206364e25b9c700957dd0ab1d14bb071d5e6d488eacd66949ea39b5e",
+      "role": "превью"
+    },
+    {
+      "path": "assets/vehicle-lexus-lx570-2015-2021.jpg",
+      "bytes": 138205,
+      "sha256": "92d17af2bd66c868e2d92e251bfbe37f444d1241eb5af0f164bdc9e867a9b40c",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-toyota-land-cruiser-200-2007-2015-preview.jpg",
+      "bytes": 22332,
+      "sha256": "b764606ab028e226c10b2508310ea905d05082096d9f9cab702956d10b624d5b",
+      "role": "превью"
+    },
+    {
+      "path": "assets/vehicle-toyota-land-cruiser-200-2007-2015.jpg",
+      "bytes": 157899,
+      "sha256": "f0fee5d803a33cdb7cc3a75559aa8b7f115005b4b4ad62f515e9c45665c3ea3a",
+      "role": "изображение"
+    },
+    {
+      "path": "compendium.md",
+      "bytes": 16489,
+      "sha256": "accbc5c881a9bb2b55e900de5a0191fac53801409a366bc809f9b309c21ad195",
+      "role": "чистовой текст"
+    },
+    {
+      "path": "data.json",
+      "bytes": 29728,
+      "sha256": "0527e9738c8e0059212e10096486543fc7ffcb54bf151b5984558c90af6d554b",
+      "role": "данные"
+    },
+    {
+      "path": "meta.yaml",
+      "bytes": 719,
+      "sha256": "036ccf340ff46318a00aab86b4d15bbc0a9d636288a014df63c7040f92f0ddeb",
+      "role": "метаданные"
+    },
+    {
+      "path": "part-dossier-43430-60071-v1.0.md",
+      "bytes": 28659,
+      "sha256": "d28a88d76c5a6e138b97432fdae4839a486e357e13f91b16b94e91c018db1eb0",
+      "role": "Markdown-карточка"
+    },
+    {
+      "path": "part-dossier-43430-60071-v1.0.pdf",
+      "bytes": 581930,
+      "sha256": "e113949f3dfc5227bdbb65f98681a734a1ea5f6b7752fec71dab9465ce7b6434",
+      "role": "PDF для человека"
+    },
+    {
+      "path": "schema.json",
+      "bytes": 14830,
+      "sha256": "49be6db562cd36da43619cb4915434488cd61ae0e1da88c9fa9a0a1ebb5551af",
+      "role": "схема"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 21695,
+      "sha256": "f344a21276352fa9e6dcdf6a52cfc278194b9151b080a312a8bdbad6e667c887",
+      "role": "источники"
+    },
+    {
+      "path": "technical_discrepancies.json",
+      "bytes": 10114,
+      "sha256": "e12db9315ab2b13083c0b248ce5be1ef4d0f3381b40c97968871719ad4562f78",
+      "role": "лист разногласий (внутр.)"
+    },
+    {
+      "path": "technical_discrepancies.md",
+      "bytes": 7419,
+      "sha256": "84715a0fd673d8bb58dc2b053f8cc1c05f8e80f89b288d1a0084464223afb423",
+      "role": "лист разногласий (внутр.)"
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 8392,
+      "sha256": "a8fe7875e04fbc42b87fe9ae39fe9f5ff3a0b1f92fdb06b45be312e603c14a24",
+      "role": "отчёт валидации"
+    },
+    {
+      "path": "validation-report.md",
+      "bytes": 7343,
+      "sha256": "9e9deff54e830633e4a5830502b91484cbc4a965cb14f56aa6b536482cff73c1",
+      "role": "отчёт валидации"
+    }
+  ]
+}

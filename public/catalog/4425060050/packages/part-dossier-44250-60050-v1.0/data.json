@@ -1,0 +1,689 @@
+{
+  "dossier_id": "part-dossier-44250-60050-v1.0",
+  "version": "1.0",
+  "date": "2026-11-29",
+  "input_number": "44250-60050",
+  "aliases": [
+    "4425060050"
+  ],
+  "brand": "Toyota / Lexus",
+  "part": {
+    "type": "Рулевая рейка с гидроусилителем в сборе (Toyota / Lexus: GEAR ASSY, POWER STEERING (FOR RACK & PINION))",
+    "type_short": "рулевая рейка с ГУР",
+    "construction": "Реечный рулевой механизм с гидроусилителем, левый руль; Land Cruiser 100 / Lexus LX470 UZJ100L, 2UZ-FE, 1998–2002",
+    "manufacturer": "Toyota / Lexus"
+  },
+  "summary": "Номер 44250-60050 (пишут и слитно — 4425060050) — оригинальная рулевая рейка Toyota / Lexus с гидроусилителем в сборе, в каталоге «GEAR ASSY, POWER STEERING (FOR RACK & PINION)» (S01, S03, S06, S41). Ставится на Toyota Land Cruiser 100 и Lexus LX470 с кузовом UZJ100L — левый руль, бензиновый V8 2UZ-FE 4,7 л — выпуска 01/1998–08/2002, то есть до обновления модели (S01, S03, S07, S09). Тот же номер есть и в восстановленном исполнении Toyota / Lexus — 44250-60050-84 (S11, S12, S13).",
+  "device": [
+    "Реечный рулевой механизм с гидроусилителем: распределитель на входном валу, гидроцилиндр в корпусе рейки, трубки ГУР; на той же схеме каталога Toyota отдельными позициями идут ремкомплект прокладок 04445-60080, наконечники 45046-69195 / 45047-69100 и втулка крепления 45517-60010 (S03, S23).",
+    "Типичные жалобы — течь сальников, люфт и стук в рейке; рейку перебирают с ремкомплектом или меняют целиком. Владельцы советуют при переборке менять сайлентблоки (втулки) крепления рейки: из-за них рейка «ходит» и начинают течь сальники (S27, S28, S34).",
+    "После замены рейки систему прокачивают и делают развал-схождение; при установке аналогов встречается нехватка хода тяг (S29, S32)."
+  ],
+  "technical_parameters": [
+    {
+      "key": "alias",
+      "name": "Запись номера без дефиса",
+      "value": "4425060050",
+      "unit": null,
+      "source_ids": [
+        "S06",
+        "S16",
+        "S41"
+      ]
+    },
+    {
+      "key": "toyota_name",
+      "name": "Наименование в каталоге",
+      "value": "GEAR ASSY, POWER STEERING (FOR RACK & PINION)",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S03",
+        "S06"
+      ]
+    },
+    {
+      "key": "drive",
+      "name": "Руль",
+      "value": "левый (кузов UZJ100L, LHD)",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S07",
+        "S14"
+      ]
+    },
+    {
+      "key": "engine",
+      "name": "Двигатель",
+      "value": "2UZ-FE, бензин V8 4,7 л",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S06",
+        "S09"
+      ]
+    },
+    {
+      "key": "period",
+      "name": "Период выпуска по каталогу",
+      "value": "01/1998–08/2002",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S07"
+      ]
+    },
+    {
+      "key": "weight",
+      "name": "Масса",
+      "value": "14,5–15",
+      "unit": "кг",
+      "source_ids": [
+        "S01",
+        "S06"
+      ]
+    },
+    {
+      "key": "origin",
+      "name": "Страна производства",
+      "value": "Япония",
+      "unit": null,
+      "source_ids": [
+        "S07",
+        "S41"
+      ]
+    },
+    {
+      "key": "repair_kit",
+      "name": "Ремкомплект прокладок (оригинал)",
+      "value": "04445-60080",
+      "unit": null,
+      "source_ids": [
+        "S03",
+        "S19"
+      ]
+    }
+  ],
+  "forum_names": [
+    {
+      "phrase": "потекла рулевая рейка",
+      "context": "Land Cruiser 100",
+      "source_id": "S27",
+      "source_url": "https://www.land-cruiser.ru/index.php?/topic/295655-potekla-rulevaya-reykanuzhen-sovet/"
+    },
+    {
+      "phrase": "течет рулевая рейка",
+      "context": "Lexus LX470 2001",
+      "source_id": "S34",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=59345"
+    },
+    {
+      "phrase": "стала подтекать рулевая рейка",
+      "context": "Land Cruiser 100 4,7 1998",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/470843040802537670/"
+    },
+    {
+      "phrase": "кЕтайская рейка",
+      "context": "Land Cruiser 100 4,7 1998",
+      "source_id": "S29",
+      "source_url": "https://www.drive2.ru/l/645880619020061801/"
+    },
+    {
+      "phrase": "на дорестайловскую сотку",
+      "context": "Land Cruiser 100 4,7 1998",
+      "source_id": "S29",
+      "source_url": "https://www.drive2.ru/l/645880619020061801/"
+    },
+    {
+      "phrase": "тлк 100",
+      "context": "Land Cruiser 100 4,7 1998",
+      "source_id": "S29",
+      "source_url": "https://www.drive2.ru/l/645880619020061801/"
+    },
+    {
+      "phrase": "люфт в рулевой рейке",
+      "context": "Lexus LX470 2002",
+      "source_id": "S32",
+      "source_url": "https://www.drive2.ru/l/708806768989321049/"
+    },
+    {
+      "phrase": "контрактная (рейка)",
+      "context": "Lexus LX470 2002",
+      "source_id": "S32",
+      "source_url": "https://www.drive2.ru/l/708806768989321049/"
+    },
+    {
+      "phrase": "оригинальная японская из ребилда",
+      "context": "Land Cruiser 100 дизель 2001",
+      "source_id": "S30",
+      "source_url": "https://www.drive2.ru/l/593518851648396983/"
+    },
+    {
+      "phrase": "тайваньская рулевая рейка",
+      "context": "Land Cruiser 100 дизель 2001",
+      "source_id": "S30",
+      "source_url": "https://www.drive2.ru/l/593518851648396983/"
+    },
+    {
+      "phrase": "левак",
+      "context": "Land Cruiser 100 4,7 1998",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/470843040802537670/"
+    },
+    {
+      "phrase": "переберу рейку",
+      "context": "Lexus LX470 2006",
+      "source_id": "S33",
+      "source_url": "https://www.drive2.ru/l/675556987609556085/"
+    }
+  ],
+  "cross_numbers": {
+    "summary": "Toyota / Lexus 44250-60050 (слитно — 4425060050) — оригинальная рулевая рейка с ГУР в сборе «GEAR ASSY, POWER STEERING (FOR RACK & PINION)» для Land Cruiser 100 и Lexus LX470 с кузовом UZJ100L, левый руль, 2UZ-FE, выпуск 01/1998–08/2002 (S01, S03, S06, S07). Номер общий для Toyota и Lexus; восстановленный вариант того же номера — 44250-60050-84, его продают и Toyota, и Lexus (S11, S12, S13). Замены номера (supersession) в открытых каталогах не найдено: 44250-60050 по-прежнему значится у Toyota (S10). Внутри каталога Toyota рядом два номера: 44250-60070 — для UZJ100L общего рынка с 03/1999, 44250-60060 — для дизельных и 1FZ-FE машин HDJ100L / FZJ100L (S02, S04, S05, S07). После обновления 08/2002 рейки другие: 44250-60100 у Land Cruiser, 44250-60120 у LX470 с VGRS, позже 44200-60100 (S08, S09, S22, S27). Изготовитель агрегата — Toyoda (Toyoda Koki), ныне JTEKT: так пишет продавец восстановленных реек PST и владельцы на IH8MUD (S17, S20, S21). Аналоги вторичного рынка, подтверждённые двумя и более каталогами: JTEC JTC438, Motorherz R21491NW, Gelzer H7934A, Krauf HNQ2149KW, General Ricambi TY9031, GS 2GS6731; восстановленные оригиналы — Reikanen R1419 и PST PSGTY211R (S15, S16, S17, S18). Все они идут «под три номера» 60050 / 60060 / 60070, тогда как Toyota эти номера разделяет (S14, S16, S17). Ремкомплект прокладок — 04445-60080, аналог SAT K04445-60080 (S03, S19). На форумах РФ владельцы Land Cruiser 100 и LX470 ставят Motorherz R21491NW и китайские рейки, ремонтируют родные рейки, путают рейки LX470 и Land Cruiser 100 и рейки до и после обновления; течь связывают с износом втулок крепления рейки (S27, S28, S29, S32, S34).",
+    "oem_alternates": [
+      {
+        "number": "44250-60050-84",
+        "relation": "Восстановленная рейка Toyota / Lexus того же номера (Remanufactured Rack and Pinion)",
+        "source_ids": [
+          "S07",
+          "S11",
+          "S12",
+          "S13"
+        ]
+      },
+      {
+        "number": "44250-60070",
+        "relation": "Рейка того же типа для UZJ100L общего рынка (VX, LX470 GNPGKV) выпуска 03/1999–08/2002: на этих кузовах заменила 44250-60050 с 03/1999",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S07"
+        ]
+      },
+      {
+        "number": "44250-60060",
+        "relation": "Соседний номер для леворульных дизельных и 1FZ-FE машин (HDJ100L, FZJ100L) — по каталогу Toyota это другая позиция",
+        "source_ids": [
+          "S04",
+          "S05",
+          "S07"
+        ]
+      },
+      {
+        "number": "04445-60080",
+        "relation": "Ремкомплект прокладок рейки (GASKET KIT, POWER STEERING GEAR); аналог SAT K04445-60080",
+        "source_ids": [
+          "S03",
+          "S19"
+        ]
+      }
+    ],
+    "brand_markings": [
+      {
+        "number": "44250-60050",
+        "marking": "4425060050",
+        "brands": [
+          "Toyota",
+          "Lexus"
+        ],
+        "source_ids": [
+          "S06",
+          "S16",
+          "S17",
+          "S41"
+        ]
+      }
+    ],
+    "alliance_links": [
+      {
+        "brand": "Toyota / Lexus",
+        "relation": "Один номер для Toyota Land Cruiser 100 и Lexus LX470 с кузовом UZJ100L; в каталогах бренд Toyota / Lexus",
+        "source_ids": [
+          "S01",
+          "S06",
+          "S08",
+          "S09"
+        ]
+      },
+      {
+        "brand": "Toyota / Lexus (восстановленные)",
+        "relation": "Восстановленная рейка 44250-60050-84 продаётся и как Toyota Genuine, и как Lexus Genuine",
+        "source_ids": [
+          "S11",
+          "S12",
+          "S13"
+        ]
+      }
+    ],
+    "supplier_links": [
+      {
+        "supplier": "Toyoda (Toyoda Koki / Toyoda Machine Works), с 2006 г. — JTEKT",
+        "relation": "PST указывает производителя агрегата Toyoda; владельцы на IH8MUD пишут, что на оригинальной рейке Toyota стоит логотип Toyoda; Toyoda и Koyo объединились в JTEKT",
+        "source_ids": [
+          "S17",
+          "S20",
+          "S21"
+        ]
+      },
+      {
+        "supplier": "Reikanen, PST (восстановление оригинала)",
+        "relation": "Восстановленная оригинальная рейка под 4425060050: Reikanen R1419, PST PSGTY211R",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S18"
+        ]
+      }
+    ],
+    "catalog_split": [
+      {
+        "catalog": "Toyota (каталог)",
+        "note": "Внутри 100-й серии до 08/2002 три номера рейки: 44250-60050 — UZJ100L 2UZ-FE (США, Европа, часть общего рынка), 44250-60070 — UZJ100L общего рынка с 03/1999, 44250-60060 — дизельные и 1FZ-FE леворульные HDJ100L / FZJ100L",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S04",
+          "S05",
+          "S07"
+        ]
+      },
+      {
+        "catalog": "Вторичный рынок",
+        "note": "Аналоги объединяют 44250-60050, 44250-60060 и 44250-60070 в одну позицию (одна рейка «под все три номера»)",
+        "source_ids": [
+          "S14",
+          "S15",
+          "S16",
+          "S17"
+        ]
+      },
+      {
+        "catalog": "После обновления (с 08/2002)",
+        "note": "Рейки обновлённых машин — другие номера: 44250-60100 (Land Cruiser), 44250-60120 (LX470, с VGRS), 44200-60100 (2003–2007)",
+        "source_ids": [
+          "S08",
+          "S09",
+          "S22",
+          "S27"
+        ]
+      },
+      {
+        "catalog": "Ремкомплект",
+        "note": "Прокладки и сальники рейки — отдельный номер 04445-60080; аналог SAT K04445-60080",
+        "source_ids": [
+          "S03",
+          "S19"
+        ]
+      }
+    ],
+    "verified": [
+      {
+        "brand": "JTEC",
+        "number": "JTC438",
+        "source_ids": [
+          "S15",
+          "S16",
+          "S17"
+        ]
+      },
+      {
+        "brand": "Motorherz",
+        "number": "R21491NW",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S32"
+        ]
+      },
+      {
+        "brand": "Gelzer",
+        "number": "H7934A",
+        "source_ids": [
+          "S16",
+          "S17"
+        ]
+      },
+      {
+        "brand": "Krauf",
+        "number": "HNQ2149KW",
+        "source_ids": [
+          "S16",
+          "S17"
+        ]
+      },
+      {
+        "brand": "General Ricambi",
+        "number": "TY9031",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S18"
+        ]
+      },
+      {
+        "brand": "Reikanen (восстановленная)",
+        "number": "R1419",
+        "source_ids": [
+          "S16",
+          "S17",
+          "S18"
+        ]
+      },
+      {
+        "brand": "GS",
+        "number": "2GS6731",
+        "source_ids": [
+          "S17",
+          "S18"
+        ]
+      }
+    ],
+    "forum_mentions": [
+      {
+        "kind": "fitted",
+        "text": "Lexus LX470 2002: вместо изношенной оригинальной (похоже, контрактной) рейки поставлена Motorherz R21491NW",
+        "source_id": "S32",
+        "source_url": "https://www.drive2.ru/l/708806768989321049/"
+      },
+      {
+        "kind": "fitted",
+        "text": "Land Cruiser 100 4,7 1998: на дорестайловую машину поставлена китайская рейка Alnsu; у её тяг не хватило хода — поставлены тяги 555",
+        "source_id": "S29",
+        "source_url": "https://www.drive2.ru/l/645880619020061801/"
+      },
+      {
+        "kind": "fitted",
+        "text": "Land Cruiser 100 4,7 1998 (Москва): вместо новой рейки отремонтировали оригинальную; китайскую не рассматривали, неоригинальные запчасти вернули",
+        "source_id": "S28",
+        "source_url": "https://www.drive2.ru/l/470843040802537670/"
+      },
+      {
+        "kind": "confused",
+        "text": "Lexus LX470 2001: владелец спрашивает, одинаковая ли рейка у LX470 и Land Cruiser 100",
+        "source_id": "S34",
+        "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=59345"
+      },
+      {
+        "kind": "confused",
+        "text": "Land Cruiser 100 после обновления: продавец предлагал «оригинал 4425060100», а по VIN машине положена 4425060120",
+        "source_id": "S27",
+        "source_url": "https://www.land-cruiser.ru/index.php?/topic/295655-potekla-rulevaya-reykanuzhen-sovet/"
+      },
+      {
+        "kind": "confused",
+        "text": "Lexus LX470 2006: запись «Рейка UZJ100 или LX470» — путаница между рейками Land Cruiser 100 и LX470 поздних лет",
+        "source_id": "S33",
+        "source_url": "https://www.drive2.ru/l/675556987609556085/"
+      },
+      {
+        "kind": "naming",
+        "text": "«кЕтайская рейка», «тайваньская рулевая рейка» — так называют неоригинальные новые рейки; «левак» — неоригинальные запчасти",
+        "source_id": "S29",
+        "source_url": "https://www.drive2.ru/l/645880619020061801/"
+      },
+      {
+        "kind": "naming",
+        "text": "«оригинальная японская из ребилда» — восстановленная оригинальная рейка",
+        "source_id": "S30",
+        "source_url": "https://www.drive2.ru/l/593518851648396983/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Lexus LX470: рейка начинает течь, когда разбиваются сайлентблоки (втулки) крепления рейки; при ремкомплекте их меняют в первую очередь",
+        "source_id": "S34",
+        "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=59345"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Land Cruiser 100 4,7 1998: вместе с ремонтом рейки меняли тяги, наконечники, пыльники и втулку крепления рейки",
+        "source_id": "S28",
+        "source_url": "https://www.drive2.ru/l/470843040802537670/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Land Cruiser 100 дизель 2001–2002 (другой номер рейки): тайваньская и китайская рейки быстро разбалтывались, родные рейки восстанавливали",
+        "source_id": "S30",
+        "source_url": "https://www.drive2.ru/l/593518851648396983/"
+      }
+    ]
+  },
+  "applicability_ru": [
+    {
+      "id": "A1",
+      "make": "Toyota",
+      "model": "Land Cruiser 100",
+      "generation": "J100, кузов UZJ100L (левый руль), выпуск 01/1998–08/2002, до обновления модели (по VIN)",
+      "body": "внедорожник",
+      "years_from": 1998,
+      "years_to": 2002,
+      "engine_code": "2UZ-FE",
+      "engine": "бензин V8 4,7 л",
+      "market": "Россия: машины 1998–2002 есть в парке РФ; официальные продажи ООО «Тойота Мотор» начались с 16.10.2002 (уже обновлённая модель)",
+      "fitment_sources": [
+        "S01",
+        "S03",
+        "S07"
+      ],
+      "ru_relevance": "Машины 1998–2002 широко продаются на вторичном рынке РФ, у владельцев есть отдельный раздел на форуме Land-Cruiser.RU и отчёты на DRIVE2 о ремонте и замене этой рейки",
+      "ru_relevance_sources": [
+        "S35",
+        "S37",
+        "S27"
+      ],
+      "ru_frequency": "средняя",
+      "ru_frequency_sources": [
+        "S27",
+        "S28",
+        "S29",
+        "S37"
+      ],
+      "image_id": "IMG-04"
+    },
+    {
+      "id": "A2",
+      "make": "Lexus",
+      "model": "LX470",
+      "generation": "J100, кузов UZJ100L (левый руль), выпуск 01/1998–08/2002 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 1998,
+      "years_to": 2002,
+      "engine_code": "2UZ-FE",
+      "engine": "бензин V8 4,7 л",
+      "market": "Россия: официальные продажи LX470 в РФ начались 01.11.2002 — машины 1998–2002 попали в РФ не через дилера",
+      "fitment_sources": [
+        "S01",
+        "S07",
+        "S09"
+      ],
+      "ru_relevance": "LX470 1998–2002 есть на вторичном рынке РФ; владельцы обсуждают течь и замену рейки на Клубе Лексус Россия и DRIVE2",
+      "ru_relevance_sources": [
+        "S36",
+        "S38",
+        "S34"
+      ],
+      "ru_frequency": "низкая",
+      "ru_frequency_sources": [
+        "S34",
+        "S32",
+        "S38"
+      ],
+      "image_id": "IMG-05"
+    }
+  ],
+  "seo_queries": [
+    {
+      "query": "потекла рулевая рейка Land Cruiser 100 2UZ-FE 1998-2002",
+      "forum_basis": "потекла рулевая рейка",
+      "source_id": "S27",
+      "source_url": "https://www.land-cruiser.ru/index.php?/topic/295655-potekla-rulevaya-reykanuzhen-sovet/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "ремонт рулевой рейки Land Cruiser 100 бензин 4,7 1998-2002",
+      "forum_basis": "ремонт рулевой рейки",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/470843040802537670/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "кЕтайская рейка на тлк 100 — Land Cruiser 100 дорестайл 4,7",
+      "forum_basis": "кЕтайская рейка",
+      "source_id": "S29",
+      "source_url": "https://www.drive2.ru/l/645880619020061801/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "течет рулевая рейка Lexus LX470 1998-2002",
+      "forum_basis": "течет рулевая рейка",
+      "source_id": "S34",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=59345",
+      "applicability_id": "A2"
+    },
+    {
+      "query": "люфт в рулевой рейке Lexus LX470 UZJ100",
+      "forum_basis": "люфт в рулевой рейке",
+      "source_id": "S32",
+      "source_url": "https://www.drive2.ru/l/708806768989321049/",
+      "applicability_id": "A2"
+    },
+    {
+      "query": "замена рулевой рейки Lexus LX470 2UZ-FE левый руль",
+      "forum_basis": "замена рулевой рейки",
+      "source_id": "S32",
+      "source_url": "https://www.drive2.ru/l/708806768989321049/",
+      "applicability_id": "A2"
+    }
+  ],
+  "limitations": [
+    "Рейка 44250-60050 — только для левого руля и только для кузова UZJ100L с бензиновым 2UZ-FE до 08/2002; у части машин общего рынка с 03/1999 стоит 44250-60070. Подбор — только по VIN.",
+    "На дизельные и 1FZ-FE машины (другой номер — 44250-60060) и на машины после обновления 08/2002 рейка по каталогу Toyota не идёт.",
+    "Аналоги вторичного рынка выпускаются «под три номера» (60050 / 60060 / 60070); перед покупкой сверяют резьбы, штуцеры и крепления.",
+    "Изготовитель (Toyoda / JTEKT) назван продавцом восстановленных реек и владельцами на форуме; на фото каталога маркировка не читается.",
+    "Машины 1998–2002 продавались до начала официальных продаж в РФ; рынок выпуска конкретной машины определяют по VIN."
+  ],
+  "images": [
+    {
+      "id": "IMG-01",
+      "kind": "part",
+      "file": "assets/part-toyota-44250-60050-new-front.jpg",
+      "preview": "assets/part-toyota-44250-60050-new-front-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Рулевая рейка Toyota 44250-60050 (новая): общий вид, распределитель слева",
+      "source_url": "https://epc-images.toyota.com/4425060050_1.jpg",
+      "author": "Toyota (фото каталога Toyota Genuine Parts, autoparts.toyota.com)",
+      "license": "Фото каталога Toyota / Lexus; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-02",
+      "kind": "part",
+      "file": "assets/part-toyota-44250-60050-new-rear.jpg",
+      "preview": "assets/part-toyota-44250-60050-new-rear-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Рулевая рейка Toyota 44250-60050 (новая): вид с другой стороны",
+      "source_url": "https://epc-images.toyota.com/4425060050_2.jpg",
+      "author": "Toyota (фото каталога Toyota Genuine Parts, autoparts.toyota.com)",
+      "license": "Фото каталога Toyota / Lexus; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-03",
+      "kind": "part",
+      "file": "assets/part-lexus-44250-60050-84-reman-valve.jpg",
+      "preview": "assets/part-lexus-44250-60050-84-reman-valve-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Восстановленная рейка Lexus 44250-60050-84 (тот же номер с суффиксом -84): распределитель и трубки ГУР",
+      "source_url": "https://epc-images.lexus.com/442506005084-2.jpg",
+      "author": "Lexus (фото каталога Lexus Genuine Parts, parts.lexus.com)",
+      "license": "Фото каталога Toyota / Lexus; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-04",
+      "kind": "vehicle",
+      "file": "assets/vehicle-toyota-land-cruiser-100-1998-2002.jpg",
+      "preview": "assets/vehicle-toyota-land-cruiser-100-1998-2002-preview.jpg",
+      "width": 1280,
+      "height": 825,
+      "caption": "Toyota Land Cruiser 100 (J100)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_100_from_Finland.jpg",
+      "author": "Rutger van der Maar",
+      "license": "CC BY 2.0",
+      "applicability_id": "A1",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-05",
+      "kind": "vehicle",
+      "file": "assets/vehicle-lexus-lx470-1998-2002.jpg",
+      "preview": "assets/vehicle-lexus-lx470-1998-2002-preview.jpg",
+      "width": 1280,
+      "height": 860,
+      "caption": "Lexus LX470 1998–2002",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lexus-LX-470.jpg",
+      "author": "IFCAR",
+      "license": "Public domain",
+      "applicability_id": "A2",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-L01",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Cruiser Patch: новая рейка 44250-60050 — на фото логотип магазина и плашка",
+      "source_url": "https://www.cruiserpatch.com/products/100-series-44250-60050-power-steering-rack",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Фото с водяным знаком или наложенной надписью — только ссылка, в досье не включено."
+    },
+    {
+      "id": "IMG-L02",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "CruiserYard: б/у рейка 44250-60050 — фото с водяным знаком",
+      "source_url": "https://cruiseryard.com/toyota-land-cruiser-98-02-uzj100-power-steering-rack-pinion-44250-60050/",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Фото с водяным знаком или наложенной надписью — только ссылка, в досье не включено."
+    },
+    {
+      "id": "IMG-L03",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "CruiserParts: рейка 44250-60050 — надпись и QR-код поверх фото",
+      "source_url": "https://shop.cruiserparts.net/index.php?cPath=7_4187_5786_3172&main_page=product_info&products_id=94018",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Фото с водяным знаком или наложенной надписью — только ссылка, в досье не включено."
+    },
+    {
+      "id": "IMG-L04",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Amazon: Toyota 44250-60050 — надпись STOCK PICTURE поверх фото",
+      "source_url": "https://www.amazon.com/Toyota-44250-60050-Rack-Pinion-Complete/dp/B00KTJKRVO",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Фото с водяным знаком или наложенной надписью — только ссылка, в досье не включено."
+    }
+  ]
+}

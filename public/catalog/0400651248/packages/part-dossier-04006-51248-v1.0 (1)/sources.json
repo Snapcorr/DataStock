@@ -1,0 +1,262 @@
+{
+  "dossier_id": "part-dossier-04006-51248-v1.0",
+  "accessed_default": "2026-11-29",
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.partsnext.com/toyota/04006-51248-kit-air-bag-assy/",
+      "title": "PartsNext: Toyota 04006-51248 KIT, AIR BAG ASSY",
+      "accessed": "2026-11-29",
+      "supports": "Наименование KIT, AIR BAG ASSY; бренд Toyota / Lexus; оригинальная деталь; масса 4.837 kg, размеры 40 x 21 x 16 cm"
+    },
+    {
+      "id": "S02",
+      "url": "https://partsouq.com/en/search/all?q=0400651248",
+      "title": "PartSouq: поиск 0400651248",
+      "accessed": "2026-11-29",
+      "supports": "KIT, AIR BAG ASSY, Part number 0400651248"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.vinboxauto.com/lexus-oem-parts/electrical.html",
+      "title": "VINBOX: список оригинальных номеров Lexus (электрика)",
+      "accessed": "2026-11-29",
+      "supports": "В списке номеров Lexus: 04006-51248 «Auxiliary Driver Seat Airbag Assembly» (перевод китайского «副驾驶座气囊总成» — подушка переднего пассажира в сборе)"
+    },
+    {
+      "id": "S04",
+      "url": "https://media.salvex.com/auction/d/1830190/183018983_871946.pdf",
+      "title": "Salvex: перечень лота оригинальных деталей Lexus",
+      "accessed": "2026-11-29",
+      "supports": "Строка: 0400651248 — PASSENGER AIRBAG ASY, 1 шт. (в списке рядом детали с префиксом LEX-)"
+    },
+    {
+      "id": "S05",
+      "url": "https://moit.gov.vn/tin-tuc/thi-truong-nuoc-ngoai/thu-hoi-20-xe-lexus-rx200t-va-rx350.html",
+      "title": "Министерство промышленности и торговли Вьетнама: «Thu hồi 20 xe Lexus RX200t và RX350» (16.11.2016)",
+      "accessed": "2026-11-29",
+      "supports": "Lexus RX200t (AGL25L-AWTGZ) выпуска 28.11.2015–13.06.2016 и RX350 (GGL25L-AWZGB); замена подушки переднего пассажира, «mã linh kiện thay thế: 04006-51248»; причина — диск в газогенераторе «Hybrid» мог быть неправильно приварен; кампания 02.11.2016–02.02.2017"
+    },
+    {
+      "id": "S06",
+      "url": "https://phunuvietnam.vn/khuyen-cao-thu-hoi-lexus-rx200t-va-rx350-do-loi-19581.htm",
+      "title": "Phụ nữ Việt Nam: «Khuyến cáo thu hồi Lexus RX200t và RX350 do lỗi» (17.11.2016)",
+      "accessed": "2026-11-29",
+      "supports": "RX200t (AGL25L-AWTGZ) и RX350 (GGL25L-AWZGB) выпуска 2015–2016; бесплатная замена подушки переднего пассажира, «mã linh kiện thay thế: 04006-51248»"
+    },
+    {
+      "id": "S07",
+      "url": "https://tuoitre.vn/plo/toyota-trieu-hoi-xe-lexus-rx-350-va-rx-200t-109412239.htm",
+      "title": "Tuổi Trẻ / PLO: «Toyota triệu hồi xe Lexus RX 350 và RX 200T» (04.11.2016)",
+      "accessed": "2026-11-29",
+      "supports": "Lexus RX 350 (GGL25L-AWZGB) и RX 200T (AGL25L-AWTGZ), ввезены из Японии, выпуск 28.11.2015–13.06.2016; при стоянке поверхность подушки переднего пассажира могла местами вздуваться; модуль подушки переднего пассажира меняется полностью (около 4 ч)"
+    },
+    {
+      "id": "S08",
+      "url": "https://lexus.jp/recall/2016/recall_160914.html",
+      "title": "Lexus Japan: отзыв №3892 RX200t, RX450h (14.09.2016)",
+      "accessed": "2026-11-29",
+      "supports": "Газогенератор подушки переднего пассажира: неправильная сварка клапана высокого давления; меняется подушка переднего пассажира в сборе (助手席用エアバッグアッセンブリ); RX200t AGL20W/AGL25W 12/2015–02/2016, RX450h GYL20W/GYL25W 11/2015–05/2016"
+    },
+    {
+      "id": "S09",
+      "url": "https://static.nhtsa.gov/odi/rcl/2016/RCRIT-16V672-2887.pdf",
+      "title": "NHTSA / Toyota: технические инструкции кампании G0W (Prius 2016)",
+      "accessed": "2026-11-29",
+      "supports": "Деталь: 04006-51247 «Kit, Front passenger airbag assembly», 1 шт.; «This campaign only covers the replacement of the passenger air bag module»"
+    },
+    {
+      "id": "S10",
+      "url": "https://static.nhtsa.gov/odi/rcl/2016/RCMN-16V672-3268.pdf",
+      "title": "NHTSA / Toyota: уведомление дилерам по кампании G0W (Prius 2016)",
+      "accessed": "2026-11-29",
+      "supports": "Part Number 04006-51247 — Kit, Front passenger airbag assembly, 1"
+    },
+    {
+      "id": "S11",
+      "url": "https://static.nhtsa.gov/odi/rcl/2016/RCLRPT-16V672-9255.PDF",
+      "title": "NHTSA: отчёт Part 573 по отзыву 16V-672 (Toyota Prius 2016)",
+      "accessed": "2026-11-29",
+      "supports": "«Hybrid» газогенератор подушки переднего пассажира (сжатый газ и топливо в одной камере), диск мог быть неправильно приварен; выпуск 30.11.2015–14.06.2016; Lexus RX350/450h 2016 для США используют газогенератор той же спецификации, но другого завода; изготовитель газогенераторов Prius — ARC Qing Hua (Xi'an)"
+    },
+    {
+      "id": "S12",
+      "url": "https://auto.today/news/5061-avstraliyskoe-otdelenie-lexus-otzyvaet-rx-iz-za-defektivnyh-nagnetateley-podushek-bezopasnosti.html",
+      "title": "Auto.today: «Австралийское отделение Lexus отзывает RX из-за дефективных подушек безопасности» (14.09.2016)",
+      "accessed": "2026-11-29",
+      "supports": "113 Lexus RX (RX200t, RX350, RX450h) выпуска 11/2015–02/2016; гибридный нагнетатель подушки переднего пассажира; частичное надувание без команды на стоянке; замена подушки"
+    },
+    {
+      "id": "S13",
+      "url": "https://autotalk.com.au/industry-news/lexus-recalls-rx200t-rx350-rx450h-models",
+      "title": "Autotalk Australia: «Lexus recalls RX200t, RX350 & RX450h models» (15.09.2016)",
+      "accessed": "2026-11-29",
+      "supports": "Около 113 Lexus RX выпуска 11/2015–02/2016; passenger side front airbag; hybrid type of airbag inflator — compressed gas and propellant"
+    },
+    {
+      "id": "S14",
+      "url": "https://www.lexuspartsnow.com/parts/lexus-air-bag-assy-instr~73960-0e090.html",
+      "title": "LexusPartsNow: 73960-0E090 Air Bag Assy, Instrument Panel Passenger W/O Door",
+      "accessed": "2026-11-29",
+      "supports": "Модуль подушки пассажира 73960-0E090 (заменён на 73960-0E091), RX350 / RX450h 2016–2021; код позиции 73960A"
+    },
+    {
+      "id": "S15",
+      "url": "https://www.lexuspartsnow.com/parts/lexus-air-bag-assy-instr~73960-0e100.html",
+      "title": "LexusPartsNow: 73960-0E100 Air Bag Assy, Instrument Panel Passenger W/O Door",
+      "accessed": "2026-11-29",
+      "supports": "Модуль подушки пассажира 73960-0E100 (заменён на 73960-0E101), RX350 / RX450h 2016–2021, RX350L / RX450hL; код позиции 73960A"
+    },
+    {
+      "id": "S16",
+      "url": "https://yoshiparts.com/parts/lexus-7396048100",
+      "title": "YoshiParts: 73960-48100 Air Bag Assy, Instrument Panel Passenger W/O Door",
+      "accessed": "2026-11-29",
+      "supports": "Lexus RX200T AGL20 4th Gen 2015–2017; модели RX200T, RX450H, RX450HL"
+    },
+    {
+      "id": "S17",
+      "url": "https://shopearl.com/interior/air-bags/airbag/26cec852hb",
+      "title": "ShopEarl: Dash Airbag for 2016-2022 Lexus RX 350 / RX 450h Passenger Side OEM 739600E091 739600E090",
+      "accessed": "2026-11-29",
+      "supports": "Б/у модуль подушки переднего пассажира, номера 73960-0E091 / 73960-0E090"
+    },
+    {
+      "id": "S18",
+      "url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=48864",
+      "title": "Клуб Лексус Россия (Lexus GX): «Подушка безопасности переднего пассажира»",
+      "accessed": "2026-11-29",
+      "supports": "Мигает индикатор эйрбэгов; дилер: «ошибка датчика подушки безопасности переднего пассажира» — датчик в подушке сиденья не определяет, сидит ли пассажир"
+    },
+    {
+      "id": "S19",
+      "url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=94931",
+      "title": "Клуб Лексус Россия (Lexus RX II): «Видны ли следы подушки безопасности на торпедо?»",
+      "accessed": "2026-11-29",
+      "supports": "Вопрос владельца: видны ли следы подушки безопасности пассажира на торпедо, у меня очертания имеются; ответ: у одной из машин проявились после стоянки под солнцем"
+    },
+    {
+      "id": "S20",
+      "url": "https://club-lexus.ru/forum/viewtopic.php?start=90&t=24343",
+      "title": "Клуб Лексус Россия (Lexus RX II): «Вопросы по SRS (ошибки, ремонт)», стр. 90",
+      "accessed": "2026-11-29",
+      "supports": "«устранили ошибку пассажирской подушки (сказали откалибровали датчик веса пассажира)»; перечень подушек: «2. Перед пассажиром»"
+    },
+    {
+      "id": "S21",
+      "url": "https://club-lexus.ru/forum/viewtopic.php?start=180&t=24343",
+      "title": "Клуб Лексус Россия (Lexus RX II): «Вопросы по SRS (ошибки, ремонт)», стр. 180",
+      "accessed": "2026-11-29",
+      "supports": "После ДТП вместо подушек водителя, коленей и пассажира стоят обманки; после срабатывания пиропатрона повредился разъём, менял"
+    },
+    {
+      "id": "S22",
+      "url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=115047",
+      "title": "Клуб Лексус Россия (Lexus RX IV 2015–2022): «Ошибка калибровки пассажирского сидения B165A»",
+      "accessed": "2026-11-29",
+      "supports": "Ошибка возникла после срабатывания подушек безопасности; «Подушки перезарядил. По ним ошибок нет»; калибровка датчика пассажирского сиденья",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S23",
+      "url": "https://club-lexus.ru/forum/viewforum.php?f=377",
+      "title": "Клуб Лексус Россия: раздел «Lexus RX IV (2015-2022)»",
+      "accessed": "2026-11-29",
+      "supports": "Раздел владельцев RX IV в РФ: подразделы «Двигатель» (1 233 сообщения), «Трансмиссия», «Ходовая часть», «Тормозная система» и др.",
+      "ru_frequency_evidence_for": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "id": "S24",
+      "url": "https://www.drive2.ru/l/731463580469170228/",
+      "title": "DRIVE2: «Часть 4. Салон готов на 95%», Lexus RX (4G) 3.5, 2016, Тюмень (раздел «Подушки безопасности»)",
+      "accessed": "2026-11-29",
+      "supports": "«вся безопасность восстановлена с 0» из оригинальных запчастей; ошибка «по аэрбегу сиденья»: сканер показывал левый, а был правый; мастер «обманку повешал»; в подушке сиденья оказался ещё один аэрбег",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S25",
+      "url": "https://www.drive2.ru/b/628226860324502481/",
+      "title": "DRIVE2: «Lexus RX IV 2019 идентификация ошибок SRS»",
+      "accessed": "2026-11-29",
+      "supports": "Коды Techstream: «В1806 и В1816 — подушка переднего пассажира в панели (двухуровневая)»; В1876 — датчик присутствия переднего пассажира; В1651 — датчик ключа выключения подушки переднего пассажира; «глючат обманки с плохим контактом»",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S26",
+      "url": "https://www.autostat.ru/news/34252/",
+      "title": "Автостат: «Более 7,6 тысячи автомобилей Lexus и Toyota попали под отзыв в России» (16.05.2018)",
+      "accessed": "2026-11-29",
+      "supports": "Отзыв в РФ Lexus RX200T, RX 350, RX 450h (и других), реализованных с 30.06.2015 по 29.09.2016, — причина в датчиках давления/ускорения системы подушек"
+    }
+  ],
+  "image_sources": [
+    {
+      "id": "IMG-01",
+      "url": "https://commons.wikimedia.org/wiki/File:2016_Lexus_RX_200t_front_view.jpg",
+      "author": "Kārlis Dambrāns",
+      "license": "CC BY 2.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-lexus-rx200t-2016-front.jpg",
+      "preview": "assets/vehicle-lexus-rx200t-2016-front-preview.jpg"
+    },
+    {
+      "id": "IMG-02",
+      "url": "https://commons.wikimedia.org/wiki/File:Lexus_RX_350_F_Sport_avant_(24489197215).jpg",
+      "author": "Zytonits",
+      "license": "CC BY-SA 2.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-lexus-rx350-2016-front.jpg",
+      "preview": "assets/vehicle-lexus-rx350-2016-front-preview.jpg"
+    },
+    {
+      "id": "IMG-03",
+      "url": "https://commons.wikimedia.org/wiki/File:Lexus_RX_2016_interior_(AL20).jpg",
+      "author": "Kārlis Dambrāns",
+      "license": "CC BY 2.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-lexus-rx200t-2016-interior.jpg",
+      "preview": "assets/vehicle-lexus-rx200t-2016-interior-preview.jpg"
+    },
+    {
+      "id": "IMG-L01",
+      "url": "https://shopearl.com/interior/air-bags/airbag/26cec852hb",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    },
+    {
+      "id": "IMG-L02",
+      "url": "https://www.lexuspartsnow.com/parts/lexus-air-bag-assy-instr~73960-0e090.html",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    },
+    {
+      "id": "IMG-L03",
+      "url": "https://www.lexuspartsnow.com/parts/lexus-air-bag-assy-instr~73960-0e100.html",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    },
+    {
+      "id": "IMG-L04",
+      "url": "https://yoshiparts.com/parts/lexus-7396048100",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    }
+  ]
+}

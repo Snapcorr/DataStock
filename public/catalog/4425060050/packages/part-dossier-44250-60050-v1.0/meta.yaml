@@ -1,0 +1,30 @@
+dossier_id: part-dossier-44250-60050-v1.0
+number: 44250-60050
+aliases:
+- '4425060050'
+brand: Toyota / Lexus
+part_type: 'Рулевая рейка с гидроусилителем в сборе (Toyota / Lexus: GEAR ASSY, POWER
+  STEERING (FOR RACK & PINION))'
+version: v1.0
+date: '2026-11-29'
+status: requires_manual_return
+research_status: partial
+language: ru
+regulations:
+- Bloodhound Gang v1.0
+- PART-DOSSIER EPIS v1.0
+- Research-to-EPIS Handoff Standard
+- Technical Disagreement Regulation
+- Regulatory Conflict Register
+counts:
+  applicability_ru: 2
+  forum_names: 12
+  cross_verified: 7
+  alliance_links: 2
+  supplier_links: 2
+  forum_mentions: 11
+  seo_queries: 6
+  sources: 41
+  part_photos: 3
+  vehicle_photos: 2
+  images_link_only: 4

@@ -1,0 +1,301 @@
+{
+  "dossier_id": "part-dossier-11927ED000-v1.0",
+  "regulation": "Technical Disagreement Regulation (TC-записи)",
+  "date": "2026-11-29",
+  "records": [
+    {
+      "id": "TC-001",
+      "subject": "Тип детали",
+      "claim_a": {
+        "text": "«Ролик натяжной», «ролик натяжителя», ручная регулировка",
+        "sources": "S01, S04, S05"
+      },
+      "claim_b": {
+        "text": "«Паразитный/ведущий ролик» (S10); Gates — «deflection/guide pulley» (S09)",
+        "sources": "S09, S10"
+      },
+      "reason": "По руководствам — натяжной шкив с регулировочным болтом; в выдаче — натяжной",
+      "status": "решено"
+    },
+    {
+      "id": "TC-002",
+      "subject": "Ширина ролика",
+      "claim_a": {
+        "text": "33 / 33,5 мм (SKF, Miles, JAPKO)",
+        "sources": "S04, S03, S06"
+      },
+      "claim_b": {
+        "text": "27 мм (Gates T36608); 36,5 мм (RIDEX 310T0283); 37,2 мм (общая высота)",
+        "sources": "S09, S29, S10"
+      },
+      "reason": "Разные способы измерения; ширина в чистую выдачу не включена",
+      "status": "не решено"
+    },
+    {
+      "id": "TC-003",
+      "subject": "Цепочка замен ED000 / ED00B / 1HC0A / 1HC0D",
+      "claim_a": {
+        "text": "Номера в одной OEM-группе, взаимозаменяемы",
+        "sources": "S02, S08, S11"
+      },
+      "claim_b": {
+        "text": "1HC0A → 1HC0D — это замена в каталоге США; направление ED000 ↔ ED00B ↔ 1HC0A в открытом EPC не найдено",
+        "sources": "S12"
+      },
+      "reason": "Направление замен не подтверждено; 1HC0A/1HC0D в чистые OEM-номера не включены",
+      "status": "не решено"
+    },
+    {
+      "id": "TC-004",
+      "subject": "Связь с комплектацией A/C",
+      "claim_a": {
+        "text": "Nissan USA: 11927-ED00B «For A/C Belt. 1.6L, with ac»",
+        "sources": "S13"
+      },
+      "claim_b": {
+        "text": "По руководству натяжной шкив стоит и с кондиционером, и без; меняется только шкив компрессора/промежуточный шкив",
+        "sources": "S14"
+      },
+      "reason": "Для машин без кондиционера номер прямо не подтверждён",
+      "status": "к сведению"
+    },
+    {
+      "id": "TC-005",
+      "subject": "HR16DE российской сборки / H4M (Sentra B17, Tiida C13R, Almera G15, Kaptur, Lada XRAY, Renault Duster/Fluence)",
+      "claim_a": {
+        "text": "Магазины указывают ролик и для Sentra B17, Tiida C13R; CM 1402 «XRay/Qashqai [H4M; HR16]»; SAT «Almera 12-19»",
+        "sources": "S24, S27"
+      },
+      "claim_b": {
+        "text": "«За рулём»: у HR16DE российских моделей ролика-натяжителя нет",
+        "sources": "S23"
+      },
+      "reason": "Противоречие по конструкции привода",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-006",
+      "subject": "Nissan Juke 1.6 turbo (MR16DDT)",
+      "claim_a": {
+        "text": "Juke F15 указан в применяемости",
+        "sources": "S02, S03"
+      },
+      "claim_b": {
+        "text": "Для Juke 1.6 turbo — другой узел, 119551KC0A",
+        "sources": "S24"
+      },
+      "reason": "Другой мотор и узел",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-007",
+      "subject": "Micra K12 1.6 (160SR)",
+      "claim_a": {
+        "text": "В каталогах есть Micra K12 160SR HR16DE",
+        "sources": "S01, S06"
+      },
+      "claim_b": {
+        "text": "В РФ Micra K12 — в основном 1.2/1.4 (CR); подтверждений на форумах РФ нет",
+        "sources": "—"
+      },
+      "reason": "Низкая релевантность для РФ",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-008",
+      "subject": "Cube Z12, NV200/Evalia, Micra K13, Note E12, Versa, Dualis, March",
+      "claim_a": {
+        "text": "Указаны в каталогах (HR16DE/HR12DE/HR15DE)",
+        "sources": "S01, S03, S06"
+      },
+      "claim_b": {
+        "text": "Официальных продаж в РФ нет / рынки Японии, США, ЕС",
+        "sources": "—"
+      },
+      "reason": "Вне рынка РФ",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-009",
+      "subject": "Двигатели HR15DE и HR12DE",
+      "claim_a": {
+        "text": "Аналоги заявлены для HR12DE/HR15DE",
+        "sources": "S08, S02"
+      },
+      "claim_b": {
+        "text": "В РФ эти моторы на перечисленных моделях не продавались",
+        "sources": "—"
+      },
+      "reason": "Вне рынка РФ",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-010",
+      "subject": "Кросс INA",
+      "claim_a": {
+        "text": "INA 532 0780 10",
+        "sources": "S01, S07, S08"
+      },
+      "claim_b": {
+        "text": "Elart указывает «Schaeffler INA 529 0274 10»",
+        "sources": "S06"
+      },
+      "reason": "Противоречие по номеру INA; в выдаче — 532 0780 10 (3 источника)",
+      "status": "решено"
+    },
+    {
+      "id": "TC-011",
+      "subject": "Кросс Gates T36608",
+      "claim_a": {
+        "text": "Указан в кросс-таблицах",
+        "sources": "S02, S07, S08"
+      },
+      "claim_b": {
+        "text": "Ширина 27 мм против 33 мм у SKF",
+        "sources": "S09, S04"
+      },
+      "reason": "Расхождение размеров",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-012",
+      "subject": "Одиночные и форумные аналоги",
+      "claim_a": {
+        "text": "SAT ST11927ED000, Miles AG03356, JAPKO 129129, Magneti Marelli 331316171127, Stellox, Fenox, Caffaro 500317",
+        "sources": "S26, S03, S06, S01, S07"
+      },
+      "claim_b": {
+        "text": "Подтверждения двумя независимыми каталогами с размерами нет (кроме упоминаний в таблицах)",
+        "sources": "—"
+      },
+      "reason": "Недостаточное подтверждение",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-013",
+      "subject": "Годы выпуска",
+      "claim_a": {
+        "text": "Tiida C11: 2007–2012",
+        "sources": "S03"
+      },
+      "claim_b": {
+        "text": "2007–2013",
+        "sources": "S24"
+      },
+      "reason": "В выдаче 2007–2013 по магазину РФ; финальный год зависит от поставок",
+      "status": "решено"
+    },
+    {
+      "id": "TC-014",
+      "subject": "Qashqai J10 на других моторах (2.0 MR20DE), Note 1.4 (CR14DE)",
+      "claim_a": {
+        "text": "—",
+        "sources": "—"
+      },
+      "claim_b": {
+        "text": "На 2.0 и 1.4 своя конструкция привода (форумы: «в отличие от 2.0», «на 1.4 два ремня»)",
+        "sources": "S16, S22"
+      },
+      "reason": "Другие моторы",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-015",
+      "subject": "Номер Renault 117201618R",
+      "claim_a": {
+        "text": "Всерено: «аналог 11927ED000 / 11927ED00B / 117201618R» для Renault Fluence H4",
+        "sources": "S31"
+      },
+      "claim_b": {
+        "text": "Во всех остальных каталогах альянса номера 117201618R нет",
+        "sources": "S28, S29, S30"
+      },
+      "reason": "Одиночный источник",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-016",
+      "subject": "Записи Renault/Datsun/DFAC через 1HC0A",
+      "claim_a": {
+        "text": "Renault «11 92 71H C0A», 119271HC0D; Renault 11927ED000; Datsun и Dongfeng Nissan — 119271HC0A/1HC0D",
+        "sources": "S28, S35, S36"
+      },
+      "claim_b": {
+        "text": "Связь 1HC0A/1HC0D с ED000 не подтверждена (см. TC-003); Renault 11927ED000 — только в одном каталоге",
+        "sources": "S28"
+      },
+      "reason": "Зависит от TC-003",
+      "status": "не решено"
+    },
+    {
+      "id": "TC-017",
+      "subject": "Mitsubishi Lancer CV1, Dodge Trazo (Stellantis)",
+      "claim_a": {
+        "text": "Каталоги указывают Lancer Estate CV1 и Dodge Trazo (Nissan Tiida для Мексики)",
+        "sources": "S32, S33, S34"
+      },
+      "claim_b": {
+        "text": "Вне рынка РФ; Dodge Trazo — только в одном каталоге",
+        "sources": "S32"
+      },
+      "reason": "Вне рынка РФ",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-018",
+      "subject": "Поставщик Queen Jen QJ-22330",
+      "claim_a": {
+        "text": "Производитель указывает QJ-22330 «10-70-33» под OE 11927ED000/ED00B",
+        "sources": "S34"
+      },
+      "claim_b": {
+        "text": "Второго независимого подтверждения нет",
+        "sources": "—"
+      },
+      "reason": "Одиночный источник",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-019",
+      "subject": "Ремень в комплекте SKF VKMA 62130",
+      "claim_a": {
+        "text": "VKMV 7PK1127",
+        "sources": "S35, S36"
+      },
+      "claim_b": {
+        "text": "VKMV 7PK1125 (S36, S39); владельцы ставят 7PK1153 и 7PK1140",
+        "sources": "S36, S39, S16, S21"
+      },
+      "reason": "Расхождение по длине ремня; в чистую выдачу — только состав «ролик + ремень»",
+      "status": "не решено"
+    },
+    {
+      "id": "TC-020",
+      "subject": "Объявление eBay «Unbranded … No.11927ED00B»",
+      "claim_a": {
+        "text": "Продаётся как замена 11927ED00B",
+        "sources": "https://www.ebay.com/itm/318717068870"
+      },
+      "claim_b": {
+        "text": "Бренд не указан (Unbranded); eBay отдаёт боту заглушку, фото скачать нельзя",
+        "sources": "—"
+      },
+      "reason": "Не использовано ни для кроссов, ни для фото",
+      "status": "исключено"
+    },
+    {
+      "id": "TC-021",
+      "subject": "Kavo для 11927-1HC0A",
+      "claim_a": {
+        "text": "Kavo DIP-6503 для ED000",
+        "sources": "S01, S06"
+      },
+      "claim_b": {
+        "text": "Kavo DIP-6525 для 1HC0A",
+        "sources": "S33"
+      },
+      "reason": "Разные номера Kavo по разным OE; в выдаче — DIP-6503 для ED000",
+      "status": "к сведению"
+    }
+  ]
+}

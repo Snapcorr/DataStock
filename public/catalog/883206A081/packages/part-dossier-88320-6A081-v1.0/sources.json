@@ -1,0 +1,322 @@
+{
+  "dossier_id": "part-dossier-88320-6A081-v1.0",
+  "accessed_default": "2026-11-29",
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.toyodiy.com/parts/p_E_2006_TOYOTA_LAND+CRUISER+PRADO_KDJ120L-GKAEYW_8719.html",
+      "title": "ToyoDIY (копия каталога Toyota): 2006 Land Cruiser Prado KDJ120L-GKAEYW, группа 87-19 «Heating & Air Conditioning — Compressor»",
+      "accessed": "2026-11-29",
+      "supports": "88320 COMPRESSOR ASSY, COOLER: 88320-35730 — AIR CONDITIONER-SINGLE MANUAL AFTER SET; 88320-6A080 — AIR CONDITIONER-DUAL AUTO (09/2002 - 02/2005); 88320-6A081 — AIR CONDITIONER-DUAL AUTO (04/2005 - ); 88335-14020 WASHER и 88410-35400 CLUTCH ASSY, MAGNET — только для SINGLE MANUAL AFTER SET; ролики 88440-35130, 88440-35101"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.toyodiy.com/parts/p_E_2005_TOYOTA_LAND+CRUISER+PRADO_KDJ120L-GKFEYW_8719.html",
+      "title": "ToyoDIY (копия каталога Toyota): 2005 Land Cruiser Prado KDJ120L-GKFEYW, группа 87-19",
+      "accessed": "2026-11-29",
+      "supports": "Тот же состав группы: 88320-6A080 (09/2002 - 02/2005) и 88320-6A081 (04/2005 - ) для DUAL AUTO; 88320-35730, 88410-35400, 88335-14020 — для SINGLE MANUAL AFTER SET"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.partsnext.com/toyota/88320-6a081-compressor-assy-cooler/",
+      "title": "PartsNext: Toyota 88320-6A081 COMPRESSOR ASSY, COOLER",
+      "accessed": "2026-11-29",
+      "supports": "Бренд Toyota / Lexus; группа Heating & Air Conditioning — Compressor; Part Number 883206A081; применимость: Land Cruiser Prado 1KDFTV KDJ120L/KDJ120R (Europe, General) с 2005/04, KDJ121W (Japan)"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.partsnext.com/toyota/88410-35400-clutch-assy-magnet/",
+      "title": "PartsNext: Toyota 88410-35400 CLUTCH ASSY, MAGNET",
+      "accessed": "2026-11-29",
+      "supports": "CLUTCH ASSY, MAGNET 88410-35400, бренд Toyota / Lexus, масса 2,119 кг; применимость в таблице — Hiace 2KD-FTV, Alphard 2AZ-FE, Picnic/Avensis Verso, Previa"
+    },
+    {
+      "id": "S05",
+      "url": "https://ttparts.com.ua/ru/catalog/781350/4/8719",
+      "title": "TTParts (каталог Toyota на русском): Land Cruiser Prado KDJ120, «Печка и кондиционер — компрессор»",
+      "accessed": "2026-11-29",
+      "supports": "Состав группы 87-19 (0608- ) KDJ120: 88320 «Компрессор кондиционера в сборе», 88330A «Шайба (для магнитной муфты)», 88410 «Муфта магнитная в сборе», 88440D/88545 ролики паразитные"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.autodoc.co.uk/car-parts/oem/883206a081",
+      "title": "Autodoc (UK): OEM 88320-6A081",
+      "accessed": "2026-11-29",
+      "supports": "Под OEM 88320-6A081: DENSO DCP50085 «10S17C, 12V, ND-8, R134a, with magnetic clutch», DENSO DCP50076, RIDEX 447K0331, NRF 32896 (10S17C, 7 ручьёв, шкив 120 мм, 180 мл), SANDO SAC86024.0, BOSCH 1 986 AD1 157 (Compressor ID 10S15); «original number of TOYOTA» и «original number of WIESMANN»"
+    },
+    {
+      "id": "S07",
+      "url": "https://alvadi.com/item/denso-dcp50085",
+      "title": "Alvadi: DENSO DCP50085",
+      "accessed": "2026-11-29",
+      "supports": "Compressor ID 10S17C, PAG 46, 180 мл, R134a, 12 В, 7 ручьёв, шкив 120 мм, with magnetic clutch, Bolted; OE Toyota 88320-6A080, 88320-6A081, 88310-6A140, 88410-35400"
+    },
+    {
+      "id": "S08",
+      "url": "https://sklep.dynex.pl/products/card/00RHQ6/kompresor-klimatyzacji-toyota",
+      "title": "Dynex (PL): DENSO DCP50085 «Kompresor klimatyzacji Toyota»",
+      "accessed": "2026-11-29",
+      "supports": "10S17C, R134a, 180 мл, PAG 46, 12 В, 7 рёбер, шкив 120 мм; номера Denso 247300-1950, 447180-5420, 447220-5270; FRIGAIR 92030274; AVA TOK726; Toyota 88320-6A080/6A081, 88310-6A140, 88410-35400; Land Cruiser Prado J12 3.0 D-4D 1KD-FTV 163/166/173 л.с., 2002.09–2009.08 / 2010.12"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.reservdelar24.se/denso-7521854.html",
+      "title": "Reservdelar24 (SE): DENSO DCP50085",
+      "accessed": "2026-11-29",
+      "supports": "ND-8, 180 мл, 10S17C, шкив 120 мм, 7 рёбер, R134a, 12 В, with magnetic clutch; Toyota Prado J120 3.0 D-4D 163–173 л.с., 2002–2010; OE 88310-6A140, 88320-6A080, 883206A081, 88410-35400"
+    },
+    {
+      "id": "S10",
+      "url": "https://carparts247.co.uk/denso-121631264.html",
+      "title": "CarParts247 (UK): DENSO DCP50085 — характеристики и фото производителя",
+      "accessed": "2026-11-29",
+      "supports": "10S17C, 12 В, шкив 120 мм, 180 мл, масса 5270 г; Land Cruiser Prado (J12) 3.0 D-4D 2002–2010; фото DENSO"
+    },
+    {
+      "id": "S11",
+      "url": "https://www.trail-setter.com/products/denso-klimakompressor-mit-magnetkupplung-oe-88320-6a081-toyota-prado-120-2002-2007-1kd-ftv",
+      "title": "Trail-Setter (DE): Denso Klimakompressor mit Magnetkupplung (OE 88320-6A081) — Toyota Prado 120, 1KD-FTV",
+      "accessed": "2026-11-29",
+      "supports": "Denso, OE 88320-6A081; KDJ120/KDJ125 3.0 D-4D 1KD-FTV 163/166/173 л.с.; масса с упаковкой 5,02 кг; фото продавца"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.rexbo.co.uk/denso/air-conditioning-compressor-dcp50076",
+      "title": "Rexbo (UK): DENSO DCP50076",
+      "accessed": "2026-11-29",
+      "supports": "10S17C, ND-8, 180 мл, «for vehicles with front and rear air conditioning», масса 6300 г; OE Toyota 883106A141, 883206A080, 883206A081, 8841035400; аналоги по OE: RIDEX 447K0331, 447K0248, FRIGAIR 920.30274, MEAT & DORIA K15351, LUCAS ACP978, ALANKO 10550605, AKS DASIS 852853N, HC-Cargo 241012, STARK"
+    },
+    {
+      "id": "S14",
+      "url": "https://krts.ru/avto/kompresory-avtomobilnyh-kondicionerov/kompressora-dlya-legkovyh-avtomobiley/18888",
+      "title": "КРТС (Краснодар): «Компрессор Toyota Land Cruiser 88320-6A081 7PK» (KTC 18888)",
+      "accessed": "2026-11-29",
+      "supports": "Тип компрессора 10S17C, ремень 7PK, диаметр 120 мм, 12 В, R134a; OE 88320-6A080/6A081 и др.; Denso 447220-5270, DCP50085; Land Cruiser Prado KDJ120W/KDJ121/KDJ125"
+    },
+    {
+      "id": "S15",
+      "url": "https://partvl.ru/autopart-product/0100000064afcf77ce0fb8a2/",
+      "title": "PartVL (Владивосток): компрессор кондиционера Toyota Land Cruiser Prado 1KDFTV 883206A080",
+      "accessed": "2026-11-29",
+      "supports": "Компрессор 88320-6A080 для Prado с 1KD-FTV у продавца РФ"
+    },
+    {
+      "id": "S16",
+      "url": "https://podkapot.com.ua/kompresor-konditsionera-original-447220-5270-toyota-land-cruiser-120-3-0-d4d-spravniy-denso.html",
+      "title": "PodKapot: компрессор кондиционера Toyota Land Cruiser Prado 120 3.0 D-4D, Denso 447220-5270",
+      "accessed": "2026-11-29",
+      "supports": "Оригинальный компрессор Denso с маркировкой 447220-5270 с Prado 120 3.0 D-4D"
+    },
+    {
+      "id": "S17",
+      "url": "https://www.longtopauto.com/product/ac-compressor-8832060691/",
+      "title": "LongTopAuto: Toyota 88320-60691 — Land Cruiser 100 / Lexus LX470",
+      "accessed": "2026-11-29",
+      "supports": "Для Land Cruiser 100 (FZJ10#, HDJ100, HZJ105, UZJ100) и Lexus LX470 — компрессор 88320-60691 (заменяет 88320-60690)"
+    },
+    {
+      "id": "S18",
+      "url": "https://zapchasti.ria.com/uk/kompressor-kondytsyonera-toyota-land-cruiser-100-98-237493236.html",
+      "title": "Запчасти RIA: Denso DCP50087 — Land Cruiser 100 / Lexus LX470 98–07",
+      "accessed": "2026-11-29",
+      "supports": "Тип компрессора 10PA20C, 6PV, шкив 115 мм; OE 88310-60850/60851, 88320-60680/60681 и др."
+    },
+    {
+      "id": "S19",
+      "url": "https://www.drive2.ru/l/7288282/",
+      "title": "DRIVE2: «Не работает кондиционер (мигает лампа a/c)», Toyota Land Cruiser Prado 120 дизель 3 л, 2003",
+      "accessed": "2026-11-29",
+      "supports": "Владелец Prado 120 3.0 дизель 163 л.с.: «не работает кондиционер», подозревал «умирает компрессор», «проводка на компрессор кондиционера»; причина — реле климата (MG CLT), поменял местами с реле противотуманок (FR FOG)",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S20",
+      "url": "https://www.drive2.ru/l/649827316007963359/",
+      "title": "DRIVE2: «Замена ремня и обводного подшипника кондиционера», Toyota Land Cruiser Prado 120 дизель 3 л, 2008 (Сочи)",
+      "accessed": "2026-11-29",
+      "supports": "Отдельный ремень кондиционера растягивался и свистел; заменён «обводной подшипник кондиционера» — подшипник 6301 (12×37×12)",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S21",
+      "url": "https://www.drive2.ru/l/3759456/",
+      "title": "DRIVE2: «БОЛЬШОЙ ремонт ходовки и ТО», Toyota Land Cruiser Prado 120 дизель 3 л, 2007",
+      "accessed": "2026-11-29",
+      "supports": "В списке работ: «ролик успокоитель компрессора кондиционера (оригинал)», «ремень компрессора (оригинал)»",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S22",
+      "url": "https://www.drive2.ru/l/590456986642948799/",
+      "title": "DRIVE2: «Замена ремня ГРМ и термостата Prado120 1KD-FTV», 2004",
+      "accessed": "2026-11-29",
+      "supports": "Для замены термостата нужно «открутить компрессор кондиционера»; при установке литой помпы пришлось снимать муфту кондиционера, дополнительный отопитель и его держатель",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S23",
+      "url": "https://www.land-cruiser.ru/index.php?/topic/359309-neponyatnyy-zvuk-ot-dvigatelya-1kd%E2%80%93ftv-vnezapno/",
+      "title": "Land-Cruiser.RU: «Непонятный звук от двигателя 1KD–FTV внезапно»",
+      "accessed": "2026-11-29",
+      "supports": "Ответ участника: «похоже на обгонную муфту генератора, или муфту компрессора кондиционера»",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S24",
+      "url": "https://www.land-cruiser.ru/index.php?/topic/212972-ne-mogu-snyat-muftu-kondicionera-prado-120/",
+      "title": "Land-Cruiser.RU: «Не могу снять муфту кондиционера прадо 120»",
+      "accessed": "2026-11-29",
+      "supports": "«Подшипник электромагнитной муфты начал умирать», «этот телефонный диск и так и сяк», «в номеронабирателе»; диск снят после пропитки WD-40, «подшипник поменял»; не потерять регулировочную шайбу между диском и компрессором",
+      "ru_frequency_evidence_for": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S25",
+      "url": "https://prado-club.su/forum/index.php?topic=167281.30",
+      "title": "Прадо-клуб: «Артикулы подшипников для роликов 1KD-FTV»",
+      "accessed": "2026-11-29",
+      "supports": "NSK 35BD5222T1XDDUM2CG01 в отчётах форумчан проходит и как подшипник муфты подогревателя, и как подшипник компрессора кондиционера; вопрос, одинаково ли устройство муфты компрессора кондиционера на 120 и 150 Прадо",
+      "ru_frequency_evidence_for": [
+        "A2"
+      ]
+    },
+    {
+      "id": "S26",
+      "url": "https://prado-club.su/forum/index.php?topic=149562.0",
+      "title": "Прадо-клуб: «подшипник муфты кондиционера LC 120 1GR 2008г»",
+      "accessed": "2026-11-29",
+      "supports": "«подшипник на муфте кондея»; для Camry 3RZ — подшипник 52×30×22, KOYO DAC3052-3RR9X"
+    },
+    {
+      "id": "S27",
+      "url": "https://prado-club.su/forum/index.php?topic=175398.0",
+      "title": "Прадо-клуб: «Отчет по ремонту кондея на 120 4л»",
+      "accessed": "2026-11-29",
+      "supports": "Ремонт кондиционера на Prado 120 с бензиновым 4.0"
+    },
+    {
+      "id": "S28",
+      "url": "https://www.drive2.ru/l/512102764390645921/",
+      "title": "DRIVE2: «Замена компрессора кондиционера», Prado 120 бензин 4 л, 2007",
+      "accessed": "2026-11-29",
+      "supports": "На 1GR — Denso 10S17C, 7 рёбер, шкив 110 мм, PAG46, 200 мл; у компрессора с одинаковой маркировкой бывает верхний и нижний кронштейн разъёма"
+    },
+    {
+      "id": "S29",
+      "url": "https://www.drive2.ru/l/587443775027021882/",
+      "title": "DRIVE2: «Подшипник шкива компрессора кондиционера», Prado 120 бензин 4 л, 2008",
+      "accessed": "2026-11-29",
+      "supports": "Шелест шкива на холодную; подшипник NSK 30BD5222T1XDDU; две регулировочные шайбы под болтом"
+    },
+    {
+      "id": "S30",
+      "url": "https://prado-club.su/forum/index.php?topic=199822.10",
+      "title": "Прадо-клуб: «Не холодит кондиционер, фреон есть»",
+      "accessed": "2026-11-29",
+      "supports": "Перезаправка фреоном: муфта включается и сразу отключается; включение муфты контролируют датчик температуры испарителя и датчик давления"
+    },
+    {
+      "id": "S31",
+      "url": "https://www.land-cruiser.ru/index.php?/topic/413524-kompressor-kondicionera-prado-120-original/",
+      "title": "Land-Cruiser.RU (барахолка): «Компрессор кондиционера Прадо 120 Оригинал»",
+      "accessed": "2026-11-29",
+      "supports": "Объявление: компрессор с номерами 88320-6A150, 88320-6A190 («машина ОАЭ»)"
+    },
+    {
+      "id": "S32",
+      "url": "https://classcar.ru/nomer-kompressora-konditsionera-toyota-land-cruiser-prado-120-1gr.html",
+      "title": "Classcar.ru: номер компрессора кондиционера Prado 120 1GR",
+      "accessed": "2026-11-29",
+      "supports": "Статья: для 1GR — 88320-35700, 88320-6A540, шкив 125 мм; для 1KD — 88320-6A470, 88320-35730, 88320-6A080, шкив 120 мм"
+    },
+    {
+      "id": "S33",
+      "url": "https://www.autodoc.se/nrf/16633485",
+      "title": "Autodoc (SE): NRF 32896",
+      "accessed": "2026-11-29",
+      "supports": "NRF 32896 10S17C, PAG 46 для Toyota Hiace, Land Cruiser, Dyna"
+    },
+    {
+      "id": "S34",
+      "url": "https://www.amcarparts.co.uk/ridex/64308-ac-compressor-ridex-447k0331-4059191732159",
+      "title": "AmCarParts (UK): RIDEX 447K0331 for Toyota 88320-6A080",
+      "accessed": "2026-11-29",
+      "supports": "RIDEX 447K0331 под OE 88320-6A080"
+    }
+  ],
+  "image_sources": [
+    {
+      "id": "IMG-01",
+      "url": "https://www.trail-setter.com/products/denso-klimakompressor-mit-magnetkupplung-oe-88320-6a081-toyota-prado-120-2002-2007-1kd-ftv",
+      "author": "Trail-Setter (магазин, Германия)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник; лучшее доступное разрешение 800×600",
+      "accessed": "2026-11-29",
+      "file": "assets/part-compressor-88320-6a081-trail-setter.jpg",
+      "preview": "assets/part-compressor-88320-6a081-trail-setter-preview.jpg"
+    },
+    {
+      "id": "IMG-02",
+      "url": "https://carparts247.co.uk/denso-121631264.html",
+      "author": "DENSO (фото производителя, опубликовано CarParts247)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник; угол кадра с плашкой-логотипом DENSO обрезан, края дополнены фоном до 4:3",
+      "accessed": "2026-11-29",
+      "file": "assets/part-denso-dcp50085-clutch.jpg",
+      "preview": "assets/part-denso-dcp50085-clutch-preview.jpg"
+    },
+    {
+      "id": "IMG-03",
+      "url": "https://carparts247.co.uk/denso-121631264.html",
+      "author": "DENSO (фото производителя, опубликовано CarParts247)",
+      "license": "Свободная лицензия не указана; права у владельца фото; без водяных знаков; используется как иллюстрация со ссылкой на источник; угол кадра с плашкой-логотипом DENSO обрезан, края дополнены фоном до 4:3",
+      "accessed": "2026-11-29",
+      "file": "assets/part-denso-dcp50085-rear.jpg",
+      "preview": "assets/part-denso-dcp50085-rear-preview.jpg"
+    },
+    {
+      "id": "IMG-04",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_120_D4-D.JPG",
+      "author": "Игоревич",
+      "license": "CC BY-SA 3.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-toyota-prado-120-d4d.jpg",
+      "preview": "assets/vehicle-toyota-prado-120-d4d-preview.jpg"
+    },
+    {
+      "id": "IMG-05",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_120_D-4D_front.jpg",
+      "author": "M 93",
+      "license": "CC BY-SA 3.0",
+      "accessed": "2026-11-29",
+      "file": "assets/vehicle-toyota-land-cruiser-120-d4d-front.jpg",
+      "preview": "assets/vehicle-toyota-land-cruiser-120-d4d-front-preview.jpg"
+    },
+    {
+      "id": "IMG-06",
+      "url": "https://commons.wikimedia.org/wiki/File:Toyota_1KD-FTV_Engine_01.JPG",
+      "author": "Hatsukari715",
+      "license": "Public domain",
+      "accessed": "2026-11-29",
+      "file": "assets/engine-toyota-1kd-ftv.jpg",
+      "preview": "assets/engine-toyota-1kd-ftv-preview.jpg"
+    },
+    {
+      "id": "IMG-L01",
+      "url": "https://krts.ru/avto/kompresory-avtomobilnyh-kondicionerov/kompressora-dlya-legkovyh-avtomobiley/18888",
+      "author": null,
+      "license": null,
+      "accessed": "2026-11-29",
+      "file": null
+    }
+  ]
+}

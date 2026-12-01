@@ -1,0 +1,488 @@
+{
+  "dossier_id": "part-dossier-04006-51248-v1.0",
+  "version": "1.0",
+  "date": "2026-11-29",
+  "input_number": "04006-51248",
+  "aliases": [
+    "0400651248"
+  ],
+  "brand": "Toyota / Lexus",
+  "part": {
+    "type": "Комплект: подушка безопасности переднего пассажира в сборе (Toyota / Lexus: KIT, AIR BAG ASSY)",
+    "type_short": "подушка переднего пассажира",
+    "construction": "Модуль подушки безопасности в панели приборов со стороны переднего пассажира, газогенератор гибридного типа",
+    "manufacturer": "Toyota / Lexus"
+  },
+  "summary": "Номер 04006-51248 (в каталогах также 0400651248) — комплект Toyota / Lexus «KIT, AIR BAG ASSY»: подушка безопасности переднего пассажира в сборе (S01, S02, S03, S04). Номер выдавался как запасная часть для замены подушки переднего пассажира на Lexus RX четвёртого поколения (AL20) — RX200t и RX350 выпуска 11/2015–06/2016 — по сервисной кампании 2016 года (S05, S06, S07).",
+  "device": [
+    "По кампании меняется весь модуль подушки переднего пассажира, а не отдельный газогенератор (S07, S08).",
+    "Газогенератор — «гибридного» типа: сжатый газ и топливо в одной камере. Неправильно приваренный диск мог выпустить газ без команды, и подушка частично надувалась на стоянке (S05, S11, S12, S13).",
+    "На RX IV сканер SRS выдаёт по этой подушке коды B1806 и B1816 — «подушка переднего пассажира в панели (двухуровневая)» (S25)."
+  ],
+  "technical_parameters": [
+    {
+      "key": "alias",
+      "name": "Запись номера без дефиса",
+      "value": "0400651248",
+      "unit": null,
+      "source_ids": [
+        "S02",
+        "S04"
+      ]
+    },
+    {
+      "key": "toyota_name",
+      "name": "Наименование в каталоге",
+      "value": "KIT, AIR BAG ASSY",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "key": "position",
+      "name": "Место установки",
+      "value": "передний пассажир, панель приборов",
+      "unit": null,
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05",
+        "S08"
+      ]
+    },
+    {
+      "key": "contents",
+      "name": "Что меняется по кампании",
+      "value": "модуль подушки переднего пассажира целиком",
+      "unit": null,
+      "source_ids": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "key": "inflator",
+      "name": "Тип газогенератора",
+      "value": "гибридный (сжатый газ и топливо)",
+      "unit": null,
+      "source_ids": [
+        "S05",
+        "S11",
+        "S13"
+      ]
+    },
+    {
+      "key": "campaign",
+      "name": "Кампании с заменой подушки пассажира RX AL20",
+      "value": "Япония №3892 (09/2016), Австралия (09/2016), Вьетнам (11/2016–02/2017)",
+      "unit": null,
+      "source_ids": [
+        "S05",
+        "S08",
+        "S13"
+      ]
+    }
+  ],
+  "forum_names": [
+    {
+      "phrase": "подушка переднего пассажира в панели",
+      "context": "Lexus RX IV",
+      "source_id": "S25",
+      "source_url": "https://www.drive2.ru/b/628226860324502481/"
+    },
+    {
+      "phrase": "подушки перезарядил",
+      "context": "Lexus RX IV",
+      "source_id": "S22",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=115047"
+    },
+    {
+      "phrase": "аэрбег",
+      "context": "Lexus RX 4G 2016",
+      "source_id": "S24",
+      "source_url": "https://www.drive2.ru/l/731463580469170228/"
+    },
+    {
+      "phrase": "обманка (обманку повешал)",
+      "context": "Lexus RX 4G 2016",
+      "source_id": "S24",
+      "source_url": "https://www.drive2.ru/l/731463580469170228/"
+    },
+    {
+      "phrase": "подушка безопасности переднего пассажира",
+      "context": "Lexus GX",
+      "source_id": "S18",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=48864"
+    },
+    {
+      "phrase": "эйрбэг (индикатор эйрбэгов)",
+      "context": "Lexus GX",
+      "source_id": "S18",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=48864"
+    },
+    {
+      "phrase": "подушка безопасности пассажира на торпедо",
+      "context": "Lexus RX II",
+      "source_id": "S19",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=94931"
+    },
+    {
+      "phrase": "пассажирская подушка (ошибку пассажирской подушки)",
+      "context": "Lexus RX II",
+      "source_id": "S20",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=90&t=24343"
+    },
+    {
+      "phrase": "перед пассажиром",
+      "context": "Lexus RX II",
+      "source_id": "S20",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=90&t=24343"
+    },
+    {
+      "phrase": "пиропатрон",
+      "context": "Lexus RX II",
+      "source_id": "S21",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=180&t=24343"
+    }
+  ],
+  "cross_numbers": {
+    "summary": "Toyota / Lexus 04006-51248 (пишут и слитно — 0400651248) — комплект «KIT, AIR BAG ASSY»: подушка безопасности переднего пассажира в сборе (S01, S02, S03, S04). Номер выдан как запасная часть для замены подушки переднего пассажира на Lexus RX200t и RX350 поколения AL20 выпуска 11/2015–06/2016: причина кампании — гибридный газогенератор, у которого диск мог быть неправильно приварен (S05, S06, S07, S08). По кампании меняется весь модуль, отдельный газогенератор не ставится (S07, S08). Аналогов вторичного рынка у комплекта в открытых источниках нет; связи ниже — только оригинальные номера Toyota / Lexus. Ближайшая связь внутри Toyota — комплект 04006-51247 для Toyota Prius 2016 по кампании G0W: та же причина и газогенератор той же спецификации, что у Lexus RX 2016; в комплект Prius входит только модуль подушки переднего пассажира (S09, S10, S11). В каталогах модуль подушки переднего пассажира идёт номерами группы 73960, а комплект для кампании — отдельным номером группы 04006 (S01, S14, S15). На форумах РФ тем именно про этот комплект нет; владельцы RX IV называют деталь «подушка переднего пассажира в панели», после срабатывания «подушки перезаряжают», а вместо снятых подушек ставят «обманки» (S22, S24, S25). Соседние узлы, с которыми путают неисправность подушки: датчик присутствия и датчик веса пассажира, датчик ключа выключения подушки пассажира, подушка в сиденье (S18, S20, S24, S25).",
+    "oem_alternates": [
+      {
+        "number": "04006-51247",
+        "relation": "Toyota: комплект подушки переднего пассажира (Kit, Front passenger airbag assembly) для Toyota Prius 2016 по кампании G0W; газогенератор той же спецификации, что у Lexus RX 2016",
+        "source_ids": [
+          "S09",
+          "S10",
+          "S11"
+        ]
+      }
+    ],
+    "brand_markings": [
+      {
+        "number": "04006-51248",
+        "marking": "0400651248",
+        "brands": [
+          "Toyota",
+          "Lexus"
+        ],
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      }
+    ],
+    "alliance_links": [
+      {
+        "brand": "Toyota / Lexus",
+        "relation": "Номер в общей нумерации Toyota; в каталогах бренд Toyota / Lexus, в списках Lexus — подушка переднего пассажира",
+        "source_ids": [
+          "S01",
+          "S03",
+          "S04"
+        ]
+      },
+      {
+        "brand": "Lexus RX ↔ Toyota Prius",
+        "relation": "Одна причина кампании — гибридный газогенератор подушки переднего пассажира 2015–2016: для Lexus RX номер 04006-51248, для Toyota Prius — 04006-51247",
+        "source_ids": [
+          "S05",
+          "S09",
+          "S11"
+        ]
+      }
+    ],
+    "supplier_links": [],
+    "catalog_split": [
+      {
+        "catalog": "Toyota / Lexus (каталог)",
+        "note": "Модули подушки переднего пассажира идут номерами группы 73960 («Air Bag Assy, Instrument Panel Passenger»), а комплект для замены по кампании — отдельным номером группы 04006",
+        "source_ids": [
+          "S01",
+          "S14",
+          "S15"
+        ]
+      },
+      {
+        "catalog": "Кампания",
+        "note": "Меняется весь модуль подушки переднего пассажира; отдельный газогенератор не ставится",
+        "source_ids": [
+          "S07",
+          "S08",
+          "S09"
+        ]
+      }
+    ],
+    "verified": [],
+    "forum_mentions": [
+      {
+        "kind": "fitted",
+        "text": "RX IV: после срабатывания подушки перезарядили, по ним ошибок нет, но осталась ошибка B165A калибровки пассажирского сиденья",
+        "source_id": "S22",
+        "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=115047"
+      },
+      {
+        "kind": "fitted",
+        "text": "RX 4G 2016 (Тюмень): после ДТП «вся безопасность восстановлена» оригинальными запчастями",
+        "source_id": "S24",
+        "source_url": "https://www.drive2.ru/l/731463580469170228/"
+      },
+      {
+        "kind": "confused",
+        "text": "RX 4G 2016: сканер показывал ошибку левого аэрбега сиденья, а неисправен был правый; в подушке сиденья нашёлся ещё один аэрбег",
+        "source_id": "S24",
+        "source_url": "https://www.drive2.ru/l/731463580469170228/"
+      },
+      {
+        "kind": "confused",
+        "text": "Lexus GX: дилер назвал «ошибку датчика подушки безопасности переднего пассажира», а речь шла о датчике присутствия в сиденье",
+        "source_id": "S18",
+        "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=48864"
+      },
+      {
+        "kind": "confused",
+        "text": "Lexus RX II: владельцы спорят, нормальны ли видимые очертания подушки пассажира на торпедо; у одного проявились после стоянки под солнцем",
+        "source_id": "S19",
+        "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=94931"
+      },
+      {
+        "kind": "naming",
+        "text": "RX IV: «подушка переднего пассажира в панели (двухуровневая)», коды B1806 и B1816",
+        "source_id": "S25",
+        "source_url": "https://www.drive2.ru/b/628226860324502481/"
+      },
+      {
+        "kind": "naming",
+        "text": "Lexus RX II: после ДТП вместо подушек водителя, коленей и пассажира стоят «обманки»",
+        "source_id": "S21",
+        "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=180&t=24343"
+      },
+      {
+        "kind": "neighbour",
+        "text": "RX IV: рядом в той же системе — датчик присутствия переднего пассажира (B1876) и датчик ключа выключения подушки переднего пассажира (B1651)",
+        "source_id": "S25",
+        "source_url": "https://www.drive2.ru/b/628226860324502481/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Lexus RX II: ошибку пассажирской подушки сняли калибровкой датчика веса пассажира",
+        "source_id": "S20",
+        "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=90&t=24343"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Lexus RX II: после срабатывания пиропатрона повредился разъём, его тоже меняли",
+        "source_id": "S21",
+        "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=180&t=24343"
+      }
+    ]
+  },
+  "applicability_ru": [
+    {
+      "id": "A1",
+      "make": "Lexus",
+      "model": "RX 200t",
+      "generation": "RX IV (AL20), AGL20 / AGL25, выпуск 11/2015–06/2016 (по VIN)",
+      "body": "кроссовер",
+      "years_from": 2015,
+      "years_to": 2016,
+      "engine_code": "кузов AGL20 / AGL25",
+      "engine": "бензин, турбо (RX Turbo 200T)",
+      "market": "Россия: модель официально продавалась в РФ в 2015–2016 гг.",
+      "fitment_sources": [
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "ru_relevance": "RX200T официально продавался в РФ (реализация 30.06.2015–29.09.2016); у владельцев RX IV есть отдельный раздел на российском клубном форуме",
+      "ru_relevance_sources": [
+        "S26",
+        "S23"
+      ],
+      "ru_frequency": "средняя",
+      "ru_frequency_sources": [
+        "S23",
+        "S22",
+        "S25"
+      ],
+      "image_id": "IMG-01"
+    },
+    {
+      "id": "A2",
+      "make": "Lexus",
+      "model": "RX 350",
+      "generation": "RX IV (AL20), GGL25, выпуск 11/2015–06/2016 (по VIN)",
+      "body": "кроссовер",
+      "years_from": 2015,
+      "years_to": 2016,
+      "engine_code": "кузов GGL25",
+      "engine": "бензин",
+      "market": "Россия: модель официально продавалась в РФ в 2015–2016 гг.",
+      "fitment_sources": [
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "ru_relevance": "RX 350 официально продавался в РФ (реализация 30.06.2015–29.09.2016); отчёты владельцев RX 2016 о системе SRS на DRIVE2",
+      "ru_relevance_sources": [
+        "S26",
+        "S24"
+      ],
+      "ru_frequency": "средняя",
+      "ru_frequency_sources": [
+        "S24",
+        "S23"
+      ],
+      "image_id": "IMG-02"
+    }
+  ],
+  "seo_queries": [
+    {
+      "query": "подушка переднего пассажира в панели Lexus RX 200t 2016",
+      "forum_basis": "подушка переднего пассажира в панели",
+      "source_id": "S25",
+      "source_url": "https://www.drive2.ru/b/628226860324502481/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "идентификация ошибок SRS подушка переднего пассажира Lexus RX 350 2016",
+      "forum_basis": "идентификация ошибок SRS",
+      "source_id": "S25",
+      "source_url": "https://www.drive2.ru/b/628226860324502481/",
+      "applicability_id": "A2"
+    },
+    {
+      "query": "подушка безопасности переднего пассажира Lexus RX 350 AL20",
+      "forum_basis": "подушка безопасности переднего пассажира",
+      "source_id": "S18",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=48864",
+      "applicability_id": "A2"
+    },
+    {
+      "query": "следы подушки безопасности на торпедо Lexus RX 200t",
+      "forum_basis": "следы подушки безопасности на торпедо",
+      "source_id": "S19",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=94931",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "ошибку пассажирской подушки Lexus RX 350 2016",
+      "forum_basis": "ошибку пассажирской подушки",
+      "source_id": "S20",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=90&t=24343",
+      "applicability_id": "A2"
+    },
+    {
+      "query": "ошибка калибровки пассажирского сидения B165A Lexus RX 200t после замены подушки",
+      "forum_basis": "ошибка калибровки пассажирского сидения",
+      "source_id": "S22",
+      "source_url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=115047",
+      "applicability_id": "A1"
+    }
+  ],
+  "limitations": [
+    "Российская отзывная кампания по этой подушке в открытых источниках не найдена; применимость дана по кампаниям Вьетнама, Японии и Австралии. Подбор — только по VIN.",
+    "Номер модуля внутри комплекта в открытых источниках не указан. Однотипные модули других номеров приведены только ссылками и этой деталью не являются.",
+    "Аналогов вторичного рынка у этого комплекта в открытых источниках нет.",
+    "Фото самого комплекта 04006-51248 в открытых источниках нет; в досье только фото автомобилей (Wikimedia Commons).",
+    "Названия и запросы с форумов РФ — общие для подушки переднего пассажира Lexus; тем именно про этот комплект на форумах РФ нет."
+  ],
+  "images": [
+    {
+      "id": "IMG-01",
+      "kind": "vehicle",
+      "file": "assets/vehicle-lexus-rx200t-2016-front.jpg",
+      "preview": "assets/vehicle-lexus-rx200t-2016-front-preview.jpg",
+      "width": 1280,
+      "height": 720,
+      "caption": "Lexus RX 200t 2016 (AL20)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016_Lexus_RX_200t_front_view.jpg",
+      "author": "Kārlis Dambrāns",
+      "license": "CC BY 2.0",
+      "applicability_id": "A1",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-02",
+      "kind": "vehicle",
+      "file": "assets/vehicle-lexus-rx350-2016-front.jpg",
+      "preview": "assets/vehicle-lexus-rx350-2016-front-preview.jpg",
+      "width": 1280,
+      "height": 960,
+      "caption": "Lexus RX 350 F Sport (AL20), фото 01/2016",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lexus_RX_350_F_Sport_avant_(24489197215).jpg",
+      "author": "Zytonits",
+      "license": "CC BY-SA 2.0",
+      "applicability_id": "A2",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-03",
+      "kind": "vehicle",
+      "file": "assets/vehicle-lexus-rx200t-2016-interior.jpg",
+      "preview": "assets/vehicle-lexus-rx200t-2016-interior-preview.jpg",
+      "width": 1280,
+      "height": 853,
+      "caption": "Салон Lexus RX 200t 2016 (AL20): подушка переднего пассажира стоит в панели приборов",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lexus_RX_2016_interior_(AL20).jpg",
+      "author": "Kārlis Dambrāns",
+      "license": "CC BY 2.0",
+      "applicability_id": "A1",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-L01",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Б/у модуль подушки переднего пассажира Lexus RX 350 / RX 450h 2016–2022, номер 73960-0E090 / 73960-0E091 (ShopEarl) — другой номер, не эта деталь",
+      "source_url": "https://shopearl.com/interior/air-bags/airbag/26cec852hb",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Другой номер, не деталь 04006-51248; только ссылка, изображение в досье не включено."
+    },
+    {
+      "id": "IMG-L02",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Рисунок каталога: модуль 73960-0E090 (LexusPartsNow) — другой номер, не эта деталь",
+      "source_url": "https://www.lexuspartsnow.com/parts/lexus-air-bag-assy-instr~73960-0e090.html",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Другой номер, не деталь 04006-51248; только ссылка, изображение в досье не включено."
+    },
+    {
+      "id": "IMG-L03",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Рисунок каталога: модуль 73960-0E100 (LexusPartsNow) — другой номер, не эта деталь",
+      "source_url": "https://www.lexuspartsnow.com/parts/lexus-air-bag-assy-instr~73960-0e100.html",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Другой номер, не деталь 04006-51248; только ссылка, изображение в досье не включено."
+    },
+    {
+      "id": "IMG-L04",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Схема каталога: модуль 73960-48100 для RX200T AGL20 (YoshiParts) — другой номер, не эта деталь",
+      "source_url": "https://yoshiparts.com/parts/lexus-7396048100",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Другой номер, не деталь 04006-51248; только ссылка, изображение в досье не включено."
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+  "dossier_id": "part-dossier-43430-60061-v1.0",
+  "version": "1.0",
+  "date": "2026-11-29",
+  "input_number": "43430-60061",
+  "aliases": [
+    "4343060061"
+  ],
+  "brand": "Toyota / Lexus",
+  "part": {
+    "type": "Привод передний в сборе с ШРУСами (Toyota / Lexus: SHAFT ASSY, FRONT DRIVE)",
+    "type_short": "привод передний в сборе",
+    "construction": "Вал с наружным и внутренним ШРУСами; один номер на левую и правую сторону; Land Cruiser Prado 120 / Hilux Surf 215 / Lexus GX470",
+    "manufacturer": "Toyota / Lexus"
+  },
+  "summary": "Номер 43430-60061 (пишут и слитно — 4343060061) — оригинальный передний привод Toyota / Lexus в сборе: вал с наружным и внутренним ШРУСами, в каталоге «SHAFT ASSY, FRONT DRIVE» (S03, S04, S08, S13). Левый и правый привод одинаковые: в каталоге обе позиции — RH и LH — закрыты одним номером, магазины пишут «Front Left, Front Right» и «LH=RH» (S03, S06, S08, S09, S12, S20). Номер из цепочки замен 43430-60060 → 43430-60061 → 43430-60062: в каталогах моделей стоит 43430-60060, сейчас Toyota и Lexus поставляют 43430-60062 (S01, S02, S04, S06). Платформа Land Cruiser Prado 120: Prado 120, Hilux Surf 215, Lexus GX470 (S08, S10, S11, S12, S18, S20).",
+  "device": [
+    "Привод в сборе: шлицевой хвостовик в передний редуктор, внутренний ШРУС (трипоид), вал, наружный ШРУС со шлицами ступицы; на схеме каталога отдельными позициями идут внутренний ШРУС 43403-60020, вал с наружным ШРУСом (43460-69055 или 43460-69105 — по комплектации), комплекты пыльников, сальник полуоси и пыльник-кожух 41336-35020 (S08, S10, S11, S12).",
+    "Сальники привода в редукторе разные по сторонам: правый 90311-47013, левый 90311-47012 по каталогу 2002–2006 гг.; владельцы ставят слева 90311-47027 (S08, S09, S12, S29, S32).",
+    "Типичные жалобы — люфт и разрушение внутреннего ШРУСа (трипоида), «пинок» при нажатии газа и при переключении R–D, хруст при поворотах, течь сальников привода (S28, S29, S30, S32).",
+    "Привод Prado 150 ставится на Hilux Surf 215 только вместе со ступицей: наружные ШРУСы отличаются у посадки в ступицу (S33)."
+  ],
+  "technical_parameters": [
+    {
+      "key": "alias",
+      "name": "Запись номера без дефиса",
+      "value": "4343060061",
+      "unit": null,
+      "source_ids": [
+        "S07",
+        "S14",
+        "S17"
+      ]
+    },
+    {
+      "key": "toyota_name",
+      "name": "Наименование в каталоге",
+      "value": "SHAFT ASSY, FRONT DRIVE (RH / LH)",
+      "unit": null,
+      "source_ids": [
+        "S08",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "key": "side",
+      "name": "Сторона установки",
+      "value": "левая и правая — один номер (RH = LH)",
+      "unit": null,
+      "source_ids": [
+        "S03",
+        "S06",
+        "S08",
+        "S09",
+        "S12",
+        "S20"
+      ]
+    },
+    {
+      "key": "position",
+      "name": "Ось",
+      "value": "передняя",
+      "unit": null,
+      "source_ids": [
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "key": "previous",
+      "name": "Прежний номер",
+      "value": "43430-60060",
+      "unit": null,
+      "source_ids": [
+        "S04",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "key": "successor",
+      "name": "Действующий номер-замена Toyota / Lexus",
+      "value": "43430-60062",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    }
+  ],
+  "forum_names": [
+    {
+      "phrase": "левый привод гремит",
+      "context": "Prado 120 4,0, 2005, Москва",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/555087071966921873/"
+    },
+    {
+      "phrase": "сильный люфт во внутренней гранате",
+      "context": "Prado 120 4,0, 2005, Москва",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/555087071966921873/"
+    },
+    {
+      "phrase": "новодел — оригинальная замена",
+      "context": "Prado 120 4,0, 2005, Москва",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/555087071966921873/"
+    },
+    {
+      "phrase": "Трипоид развалился",
+      "context": "Prado 120 4,0, 2005, Москва",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/555087071966921873/"
+    },
+    {
+      "phrase": "шурашал шрус",
+      "context": "Prado 120 дизель 3,0, 2006, Краснодар",
+      "source_id": "S29",
+      "source_url": "https://www.drive2.ru/l/705108011873486887/"
+    },
+    {
+      "phrase": "Лови фашист гранату",
+      "context": "Prado 120 дизель 3,0, 2006, Краснодар",
+      "source_id": "S29",
+      "source_url": "https://www.drive2.ru/l/705108011873486887/"
+    },
+    {
+      "phrase": "трипоид (тройной шарнир) левого привода",
+      "context": "Prado 120 2,7, 2007, Нижневартовск",
+      "source_id": "S30",
+      "source_url": "https://www.drive2.ru/l/530361254481496150/"
+    },
+    {
+      "phrase": "бу привода",
+      "context": "Prado 120 2,7, 2007, Нижневартовск",
+      "source_id": "S30",
+      "source_url": "https://www.drive2.ru/l/530361254481496150/"
+    },
+    {
+      "phrase": "люфт в переднем левом внутреннем шрусе",
+      "context": "Lexus GX470 4,7, 2005, Новосибирск",
+      "source_id": "S32",
+      "source_url": "https://www.drive2.ru/l/692324265055234455/"
+    },
+    {
+      "phrase": "пинает именно левый внутренний ШРУС",
+      "context": "Lexus GX470 4,7, 2005, Новосибирск",
+      "source_id": "S32",
+      "source_url": "https://www.drive2.ru/l/692324265055234455/"
+    },
+    {
+      "phrase": "наружние гранаты разные",
+      "context": "Hilux Surf 215 2,7, 2003, Омск",
+      "source_id": "S33",
+      "source_url": "https://www.drive2.ru/l/745788017955847253/"
+    },
+    {
+      "phrase": "люфт конский",
+      "context": "Hilux Surf 215 2,7, 2003, Омск",
+      "source_id": "S33",
+      "source_url": "https://www.drive2.ru/l/745788017955847253/"
+    },
+    {
+      "phrase": "стал щелкать привод правый",
+      "context": "Hilux Surf 215 4,0, 2005",
+      "source_id": "S44",
+      "source_url": "https://www.drive2.ru/l/6394170/"
+    },
+    {
+      "phrase": "Поменял на контрактный",
+      "context": "Hilux Surf 215 4,0, 2005",
+      "source_id": "S44",
+      "source_url": "https://www.drive2.ru/l/6394170/"
+    }
+  ],
+  "cross_numbers": {
+    "summary": "Toyota / Lexus 43430-60061 (слитно — 4343060061) — оригинальный передний привод в сборе «SHAFT ASSY, FRONT DRIVE» платформы Land Cruiser Prado 120: Prado 120, Hilux Surf 215, Lexus GX470 (S04, S08, S11, S12). Это один номер на обе стороны: в каталоге позиции RH и LH закрыты одним номером, магазины пишут «Front Left, Front Right» и «LH=RH», владельцы на форумах — «привода одинаковые» (S03, S08, S09, S12, S20, S28). Замены номера: 43430-60061 заменил 43430-60060 (именно он стоит в каталогах моделей), а сам заменён на 43430-60062 — так пишут сайты Toyota и Lexus и дилеры (S01, S02, S03, S04, S06, S07). Восстановленного варианта с отдельным номером в открытых каталогах не найдено; на форуме новую деталь под номером-заменой называют «новодел — оригинальная замена» (S28). Номер общий для Toyota и Lexus; изготовитель не назван, страна производства по карточке Armtek — Япония (S02, S14). Аналоги вторичного рынка с двумя и более источниками: NTY NPW-TY-177, GSP 259015, Masuma DS-1004, LYNXauto CD1023 (S15, S16, S17, S18, S19, S20, S21, S22). В тех же кросс-листах стоят номера приводов Prado 150 (43430-60080 … 43430-60090): владелец Hilux Surf 215 пишет, что привод Prado 150 встаёт только со ступицей, наружные ШРУСы разные (S15, S18, S25, S33). Под номером 4343060061 в части магазинов продают и отдельные ШРУСы (Febest 0116-GRJ120, GSP 859107) — это не привод в сборе (S24). Каталог продаёт и узлы привода: внутренний ШРУС 43403-60020, вал с наружным ШРУСом 43460-69055 или 43460-69105 (S08, S10, S12). На форумах РФ владельцы Prado 120, GX470 и Hilux Surf ставят новый оригинал 43430-60061, контрактные приводы с разборки или меняют только ШРУСы GSP и LYNXauto; путают люфт трипоида с карданом и сайлентблоками, а щелчки ступичного подшипника — с гранатой (S28, S29, S30, S32, S33, S44).",
+    "oem_alternates": [
+      {
+        "number": "43430-60060",
+        "relation": "Прежний номер того же привода (в каталогах моделей 2002–2006 гг.); заменён на 43430-60061",
+        "source_ids": [
+          "S04",
+          "S06",
+          "S07",
+          "S13"
+        ]
+      },
+      {
+        "number": "43430-60062",
+        "relation": "Действующий номер-замена Toyota и Lexus для 43430-60061 (Previous Version / Replaces 43430-60061)",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S05",
+          "S06"
+        ]
+      },
+      {
+        "number": "43403-60020",
+        "relation": "Внутренний ШРУС в сборе (JOINT ASSY, FRONT DRIVE INBOARD) — отдельная позиция на схеме привода",
+        "source_ids": [
+          "S08",
+          "S11",
+          "S12",
+          "S32"
+        ]
+      },
+      {
+        "number": "43460-69055",
+        "relation": "Вал с наружным ШРУСом (SHAFT ASSY, FRONT DRIVE OUTBOARD JOINT): Prado KDJ120 Европа, GX470 США",
+        "source_ids": [
+          "S08",
+          "S11"
+        ]
+      },
+      {
+        "number": "43460-69105",
+        "relation": "Вал с наружным ШРУСом: Prado GRJ120 (общий рынок), Hilux Surf KDN215",
+        "source_ids": [
+          "S10",
+          "S12"
+        ]
+      }
+    ],
+    "brand_markings": [
+      {
+        "number": "43430-60061",
+        "marking": "4343060061",
+        "brands": [
+          "Toyota",
+          "Lexus"
+        ],
+        "source_ids": [
+          "S07",
+          "S14",
+          "S17"
+        ]
+      }
+    ],
+    "alliance_links": [
+      {
+        "brand": "Toyota / Lexus",
+        "relation": "Один номер для Toyota (Land Cruiser Prado 120, Hilux Surf 215) и Lexus GX470; продаётся как Toyota Genuine и Lexus Genuine, замена 43430-60062 общая",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S04",
+          "S07",
+          "S11"
+        ]
+      }
+    ],
+    "supplier_links": [],
+    "catalog_split": [
+      {
+        "catalog": "Toyota / Lexus (каталог, стороны)",
+        "note": "Позиции 43410 (RH) и 43420 (LH) закрыты одним номером привода; по сторонам различаются сальник полуоси (RH 90311-47013, LH 90311-47012) и комплекты пыльников (RH 04438-60030 / 04438-60040, LH 04427-60080)",
+        "source_ids": [
+          "S08",
+          "S09",
+          "S12"
+        ]
+      },
+      {
+        "catalog": "Toyota / Lexus (каталог, узлы)",
+        "note": "Привод продаётся в сборе и по узлам: внутренний ШРУС 43403-60020, вал с наружным ШРУСом 43460-69055 или 43460-69105, пыльники, сальники",
+        "source_ids": [
+          "S08",
+          "S10",
+          "S11",
+          "S12"
+        ]
+      },
+      {
+        "catalog": "Вторичный рынок",
+        "note": "Аналоги выпускают как один привод «левый = правый» под 43430-60060 / 43430-60061; в тех же списках стоят номера приводов Prado 150 (43430-60080 … 43430-60090), это другой привод с иным наружным ШРУСом",
+        "source_ids": [
+          "S15",
+          "S16",
+          "S18",
+          "S20",
+          "S25",
+          "S33"
+        ]
+      }
+    ],
+    "verified": [
+      {
+        "brand": "NTY",
+        "number": "NPW-TY-177",
+        "source_ids": [
+          "S15",
+          "S16",
+          "S17"
+        ]
+      },
+      {
+        "brand": "GSP",
+        "number": "259015",
+        "source_ids": [
+          "S16",
+          "S17"
+        ]
+      },
+      {
+        "brand": "Masuma",
+        "number": "DS-1004",
+        "source_ids": [
+          "S18",
+          "S19",
+          "S22"
+        ]
+      },
+      {
+        "brand": "LYNXauto",
+        "number": "CD1023",
+        "source_ids": [
+          "S20",
+          "S21"
+        ]
+      }
+    ],
+    "forum_mentions": [
+      {
+        "kind": "fitted",
+        "text": "Prado 120 4,0 2005 (Москва): прежний номер 43430-60060 не найден, на обе стороны поставлены новые оригинальные приводы 43430-60061 — «новодел — оригинальная замена»",
+        "source_id": "S28",
+        "source_url": "https://www.drive2.ru/l/555087071966921873/"
+      },
+      {
+        "kind": "fitted",
+        "text": "Prado 120 дизель 2006 (Краснодар): вместо привода в сборе заменены наружный ШРУС LYNXauto CO7544, пыльник Masuma MF2805 и сальники приводов 90311-47027 / 90311-47013",
+        "source_id": "S29",
+        "source_url": "https://www.drive2.ru/l/705108011873486887/"
+      },
+      {
+        "kind": "fitted",
+        "text": "Prado 120 2,7 2007 (Нижневартовск): после разрушения трипоида левого привода куплена пара б/у приводов с разборки",
+        "source_id": "S30",
+        "source_url": "https://www.drive2.ru/l/530361254481496150/"
+      },
+      {
+        "kind": "fitted",
+        "text": "Lexus GX470 2005 (Новосибирск): вместо привода в сборе заменён левый внутренний ШРУС на GSP 659049, сальник левый 90311-47027",
+        "source_id": "S32",
+        "source_url": "https://www.drive2.ru/l/692324265055234455/"
+      },
+      {
+        "kind": "fitted",
+        "text": "Hilux Surf 215 2003 (Омск): поставлены контрактные приводы Prado 150 вместе с поворотными кулаками и ступицами Prado 150",
+        "source_id": "S33",
+        "source_url": "https://www.drive2.ru/l/745788017955847253/"
+      },
+      {
+        "kind": "confused",
+        "text": "Hilux Surf 215: привод Prado 150 «подходит на сурфа/раннера», но наружные ШРУСы разные у ступицы — без замены ступицы ШРУС не притягивается полностью",
+        "source_id": "S33",
+        "source_url": "https://www.drive2.ru/l/745788017955847253/"
+      },
+      {
+        "kind": "confused",
+        "text": "Prado 120 2,7: «легкий пинок» при нажатии газа принимали за сайлентблоки и крестовину кардана — оказался люфт трипоида левого привода при целом пыльнике",
+        "source_id": "S30",
+        "source_url": "https://www.drive2.ru/l/530361254481496150/"
+      },
+      {
+        "kind": "confused",
+        "text": "Lexus GX470: пинки при переключении R–D подозревали на задний кардан — оказался левый внутренний ШРУС",
+        "source_id": "S32",
+        "source_url": "https://www.drive2.ru/l/692324265055234455/"
+      },
+      {
+        "kind": "confused",
+        "text": "Hilux Surf 215: щелчки слева приняли за привод, а «Граната оказалась идеальная» — щёлкал ступичный подшипник",
+        "source_id": "S44",
+        "source_url": "https://www.drive2.ru/l/6394170/"
+      },
+      {
+        "kind": "naming",
+        "text": "«граната» — ШРУС; «трипоид (тройной шарнир)» — внутренний ШРУС; «новодел» — новая оригинальная деталь под номером-заменой",
+        "source_id": "S28",
+        "source_url": "https://www.drive2.ru/l/555087071966921873/"
+      },
+      {
+        "kind": "naming",
+        "text": "«контракт», «контрактный» — б/у привод с разборки, обычно из Японии",
+        "source_id": "S33",
+        "source_url": "https://www.drive2.ru/l/745788017955847253/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Сальники привода разные по сторонам: у GX470 левый 90311-47027 — «С правым они разные»",
+        "source_id": "S32",
+        "source_url": "https://www.drive2.ru/l/692324265055234455/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Prado 120 дизель: «сальники приводов вообще не держали масло» — меняют вместе с ШРУСом и пыльниками",
+        "source_id": "S29",
+        "source_url": "https://www.drive2.ru/l/705108011873486887/"
+      }
+    ]
+  },
+  "applicability_ru": [
+    {
+      "id": "A1",
+      "make": "Toyota",
+      "model": "Land Cruiser Prado 120",
+      "generation": "J120, кузов GRJ120, выпуск 2002–2009 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2002,
+      "years_to": 2009,
+      "engine_code": "1GR-FE",
+      "engine": "бензин V6 4,0 л",
+      "market": "Россия: Prado официально продаётся в РФ; Prado 120 — с постоянным полным приводом в версии для России",
+      "fitment_sources": [
+        "S10",
+        "S15",
+        "S18",
+        "S28"
+      ],
+      "ru_relevance": "Самая массовая версия в РФ: 1 294 объявления Prado 2003–2009 с бензиновым 4,0 л на Drom.ru; владелец из Москвы поставил два новых 43430-60061",
+      "ru_relevance_sources": [
+        "S27",
+        "S37",
+        "S28"
+      ],
+      "ru_frequency": "высокая",
+      "ru_frequency_sources": [
+        "S28",
+        "S37"
+      ],
+      "image_id": "IMG-03"
+    },
+    {
+      "id": "A2",
+      "make": "Toyota",
+      "model": "Land Cruiser Prado 120",
+      "generation": "J120, кузов TRJ120, выпуск 2004–2009 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2004,
+      "years_to": 2009,
+      "engine_code": "2TR-FE",
+      "engine": "бензин R4 2,7 л",
+      "market": "Россия: Prado 120 с бензиновым 2,7 л",
+      "fitment_sources": [
+        "S18",
+        "S20",
+        "S26"
+      ],
+      "ru_relevance": "505 объявлений Prado 2003–2009 с бензиновым 2,7 л на Drom.ru; владельцы 2,7 л в РФ описывают ремонт приводов и ШРУСов",
+      "ru_relevance_sources": [
+        "S38",
+        "S30",
+        "S31"
+      ],
+      "ru_frequency": "средняя",
+      "ru_frequency_sources": [
+        "S30",
+        "S31",
+        "S38"
+      ],
+      "image_id": "IMG-03"
+    },
+    {
+      "id": "A3",
+      "make": "Lexus",
+      "model": "GX470",
+      "generation": "J120, кузов UZJ120, выпуск 2002–2009 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2002,
+      "years_to": 2009,
+      "engine_code": "2UZ-FE",
+      "engine": "бензин V8 4,7 л",
+      "market": "Россия: машины на рынке РФ по объявлениям Drom.ru",
+      "fitment_sources": [
+        "S04",
+        "S07",
+        "S11",
+        "S20"
+      ],
+      "ru_relevance": "417 объявлений GX470 на Drom.ru; владелец из Новосибирска менял левый внутренний ШРУС привода",
+      "ru_relevance_sources": [
+        "S39",
+        "S32"
+      ],
+      "ru_frequency": "средняя",
+      "ru_frequency_sources": [
+        "S32",
+        "S39"
+      ],
+      "image_id": "IMG-04"
+    },
+    {
+      "id": "A4",
+      "make": "Toyota",
+      "model": "Hilux Surf",
+      "generation": "N210, кузов 215 (KDN215, TRN215 и др.), выпуск 2002–2009 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2002,
+      "years_to": 2009,
+      "engine_code": "1KD-FTV / 2TR-FE",
+      "engine": "дизель 3,0 л / бензин 2,7 л (прочие моторы — по VIN)",
+      "market": "Россия: праворульные машины японского рынка, в основном Дальний Восток и Сибирь",
+      "fitment_sources": [
+        "S12",
+        "S18",
+        "S20",
+        "S22"
+      ],
+      "ru_relevance": "239 объявлений Hilux Surf 2002–2009 на Drom.ru; владельцы 215-го кузова в Омске и Иркутске ведут бортжурналы по приводам и передней подвеске",
+      "ru_relevance_sources": [
+        "S40",
+        "S33",
+        "S34"
+      ],
+      "ru_frequency": "низкая",
+      "ru_frequency_sources": [
+        "S33",
+        "S34",
+        "S40"
+      ],
+      "image_id": "IMG-05"
+    },
+    {
+      "id": "A5",
+      "make": "Toyota",
+      "model": "Land Cruiser Prado 120",
+      "generation": "J120, кузов KDJ120, выпуск 2002–2009 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2002,
+      "years_to": 2009,
+      "engine_code": "1KD-FTV",
+      "engine": "дизель R4 3,0 л",
+      "market": "Россия: дизельный Prado 120",
+      "fitment_sources": [
+        "S08",
+        "S09",
+        "S15",
+        "S18"
+      ],
+      "ru_relevance": "158 объявлений дизельных Prado 2003–2009 на Drom.ru; владелец из Краснодара менял ШРУС и сальники приводов",
+      "ru_relevance_sources": [
+        "S36",
+        "S29"
+      ],
+      "ru_frequency": "низкая",
+      "ru_frequency_sources": [
+        "S29",
+        "S36"
+      ],
+      "image_id": "IMG-03"
+    }
+  ],
+  "seo_queries": [
+    {
+      "query": "левый привод гремит Prado 120 4.0 привод передний 43430-60061",
+      "forum_basis": "левый привод гремит",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/555087071966921873/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "сильный люфт во внутренней гранате Prado 120 замена привода 4343060061",
+      "forum_basis": "сильный люфт во внутренней гранате",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/555087071966921873/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "трипоид (тройной шарнир) левого привода Prado 120 2.7 привод в сборе",
+      "forum_basis": "трипоид (тройной шарнир) левого привода",
+      "source_id": "S30",
+      "source_url": "https://www.drive2.ru/l/530361254481496150/",
+      "applicability_id": "A2"
+    },
+    {
+      "query": "пинает именно левый внутренний ШРУС Lexus GX470 привод 43430-60061",
+      "forum_basis": "пинает именно левый внутренний ШРУС",
+      "source_id": "S32",
+      "source_url": "https://www.drive2.ru/l/692324265055234455/",
+      "applicability_id": "A3"
+    },
+    {
+      "query": "наружние гранаты разные Hilux Surf 215 привод передний 43430-60061",
+      "forum_basis": "наружние гранаты разные",
+      "source_id": "S33",
+      "source_url": "https://www.drive2.ru/l/745788017955847253/",
+      "applicability_id": "A4"
+    },
+    {
+      "query": "шурашал шрус Prado 120 дизель 3.0 привод передний 4343060061",
+      "forum_basis": "шурашал шрус",
+      "source_id": "S29",
+      "source_url": "https://www.drive2.ru/l/705108011873486887/",
+      "applicability_id": "A5"
+    },
+    {
+      "query": "сальники приводов вообще не держали масло Prado 120 дизель привод 43430-60061",
+      "forum_basis": "сальники приводов вообще не держали масло",
+      "source_id": "S29",
+      "source_url": "https://www.drive2.ru/l/705108011873486887/",
+      "applicability_id": "A5"
+    }
+  ],
+  "limitations": [
+    "Левый и правый привод — один номер; по сторонам различаются сальники полуоси (правый 90311-47013, левый 90311-47012 или 90311-47027) и комплекты пыльников, их подбирают отдельно.",
+    "Цепочка замен 43430-60060 → 43430-60061 → 43430-60062: сейчас Toyota и Lexus поставляют 43430-60062; подбор к конкретной машине — по VIN.",
+    "Приводы Prado 150 (43430-60080 … 43430-60090) встают на машины платформы 120 только вместе со ступицей — наружные ШРУСы различаются у посадки в ступицу.",
+    "Применимость к Prado 120 с мотором 2,7 л (TRJ120) и к Hilux Surf с бензиновыми моторами — по карточкам аналогов и продавцов; уточнять по VIN.",
+    "Аналоги (NTY NPW-TY-177, GSP 259015, Masuma DS-1004, LYNXauto CD1023) указаны как аналоги, без гарантии полной идентичности оригиналу.",
+    "Изготовитель привода для Toyota в открытых источниках не назван."
+  ],
+  "images": [
+    {
+      "id": "IMG-01",
+      "kind": "part",
+      "file": "assets/part-toyota-43430-60061-genuine-side.jpg",
+      "preview": "assets/part-toyota-43430-60061-genuine-side-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Привод Toyota 43430-60061 (оригинальный): общий вид, наружный и внутренний ШРУСы в пыльниках",
+      "source_url": "https://www.autopartsprime.com/toyota/shaft-assembly-front-drive/oe-4343060061",
+      "author": "AutoPartsPrime (фото карточки товара)",
+      "license": "Фото магазина; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-02",
+      "kind": "part",
+      "file": "assets/part-toyota-43430-60062-genuine-with-seal.jpg",
+      "preview": "assets/part-toyota-43430-60062-genuine-with-seal-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Привод Toyota 43430-60062 — действующий номер-замена 43430-60061; в кадре также сальник",
+      "source_url": "https://www.toyotapartsdeal.com/oem/toyota~shaft~assy~fr~drive~43430-60062.html",
+      "author": "ToyotaPartsDeal (фото карточки товара)",
+      "license": "Фото магазина; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-03",
+      "kind": "vehicle",
+      "file": "assets/vehicle-toyota-land-cruiser-prado-120.jpg",
+      "preview": "assets/vehicle-toyota-land-cruiser-prado-120-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Toyota Land Cruiser Prado 120 (J120)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_120_D4-D.JPG",
+      "author": "Игоревич",
+      "license": "CC BY-SA 3.0",
+      "applicability_id": "A1",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-04",
+      "kind": "vehicle",
+      "file": "assets/vehicle-lexus-gx470-j120.jpg",
+      "preview": "assets/vehicle-lexus-gx470-j120-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Lexus GX470 (J120)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lexus_GX470_(J120)_Washington_DC_Metro_Area,_USA.jpg",
+      "author": "OWS Photography",
+      "license": "CC BY 4.0",
+      "applicability_id": "A3",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-05",
+      "kind": "vehicle",
+      "file": "assets/vehicle-toyota-hilux-surf-215.jpg",
+      "preview": "assets/vehicle-toyota-hilux-surf-215-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Toyota Hilux Surf (N210, кузов 215), 2005",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2005_Toyota_Hi-Lux-Surf_01.jpg",
+      "author": "Mytho88",
+      "license": "CC BY-SA 3.0",
+      "applicability_id": "A4",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-L01",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Masuma DS-1004: схема привода с размерами — водяной знак MASUMA поверх фото",
+      "source_url": "https://masuma.parts/product/drive-shaft-masuma-ds-1004-78644/",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Фото с водяным знаком или наложенной надписью — только ссылка, в досье не включено."
+    },
+    {
+      "id": "IMG-L02",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "NTY NPW-TY-177 на Тачка.Ру: схема привода — логотипы-водяные знаки поверх фото",
+      "source_url": "https://tachka.ru/poluos-privod/toyota/land-cruiser-prado/120/nty-NPW-TY-177-6445",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Фото с водяным знаком или наложенной надписью — только ссылка, в досье не включено."
+    }
+  ]
+}

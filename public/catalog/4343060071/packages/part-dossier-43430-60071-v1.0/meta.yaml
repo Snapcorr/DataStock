@@ -1,0 +1,30 @@
+dossier_id: part-dossier-43430-60071-v1.0
+number: 43430-60071
+aliases:
+- '4343060071'
+brand: Toyota / Lexus
+part_type: 'Привод передний в сборе с ШРУСами (Toyota / Lexus: SHAFT ASSY, FRONT DRIVE,
+  RH/LH)'
+version: v1.0
+date: '2026-11-29'
+status: requires_manual_return
+research_status: partial
+language: ru
+regulations:
+- Bloodhound Gang v1.0
+- PART-DOSSIER EPIS v1.0
+- Research-to-EPIS Handoff Standard
+- Technical Disagreement Regulation
+- Regulatory Conflict Register
+counts:
+  applicability_ru: 5
+  forum_names: 12
+  cross_verified: 3
+  alliance_links: 1
+  supplier_links: 0
+  forum_mentions: 10
+  seo_queries: 7
+  sources: 38
+  part_photos: 2
+  vehicle_photos: 2
+  images_link_only: 2

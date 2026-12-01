@@ -1,0 +1,30 @@
+dossier_id: part-dossier-04006-51248-v1.0
+number: 04006-51248
+aliases:
+- 0400651248
+brand: Toyota / Lexus
+part_type: 'Комплект: подушка безопасности переднего пассажира в сборе (Toyota / Lexus:
+  KIT, AIR BAG ASSY)'
+version: v1.0
+date: '2026-11-29'
+status: approved
+research_status: partial
+language: ru
+regulations:
+- Bloodhound Gang v1.0
+- PART-DOSSIER EPIS v1.0
+- Research-to-EPIS Handoff Standard
+- Technical Disagreement Regulation
+- Regulatory Conflict Register
+counts:
+  applicability_ru: 2
+  forum_names: 10
+  cross_verified: 0
+  alliance_links: 2
+  supplier_links: 0
+  forum_mentions: 10
+  seo_queries: 6
+  sources: 26
+  part_photos: 0
+  vehicle_photos: 3
+  images_link_only: 4

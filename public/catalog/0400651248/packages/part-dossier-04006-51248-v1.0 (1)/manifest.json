@@ -1,0 +1,111 @@
+{
+  "dossier_id": "part-dossier-04006-51248-v1.0",
+  "number": "04006-51248",
+  "version": "v1.0",
+  "date": "2026-11-29",
+  "standard": "PART-DOSSIER EPIS v1.0",
+  "files": [
+    {
+      "path": "assets/vehicle-lexus-rx200t-2016-front-preview.jpg",
+      "bytes": 20721,
+      "sha256": "a7836fb796079c60702daf6cd81c3f2e82db12c4f1ba41508aec104af63c03b3",
+      "role": "превью"
+    },
+    {
+      "path": "assets/vehicle-lexus-rx200t-2016-front.jpg",
+      "bytes": 236908,
+      "sha256": "d195034bf7bc68326433163850099e980bc6c6ef572379f049a0580240b4d2fc",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-lexus-rx200t-2016-interior-preview.jpg",
+      "bytes": 20723,
+      "sha256": "f06a84f6140fe703d652705a4e896c7f037b6e780fefd1aa25b8edee2dfb5b59",
+      "role": "превью"
+    },
+    {
+      "path": "assets/vehicle-lexus-rx200t-2016-interior.jpg",
+      "bytes": 271199,
+      "sha256": "bfa07618f1de6958cd06e2ce1468be2ca4fe38db9b38065c8be871cf06e473c4",
+      "role": "изображение"
+    },
+    {
+      "path": "assets/vehicle-lexus-rx350-2016-front-preview.jpg",
+      "bytes": 20880,
+      "sha256": "d4742e559d447293b05814b31048bee13bafe5240873ded1c522159d2100746e",
+      "role": "превью"
+    },
+    {
+      "path": "assets/vehicle-lexus-rx350-2016-front.jpg",
+      "bytes": 255045,
+      "sha256": "b5e406b9285b9f490028d9c7d3e828aa0afe17970f9f147170a9ba6c807bd2af",
+      "role": "изображение"
+    },
+    {
+      "path": "compendium.md",
+      "bytes": 13584,
+      "sha256": "ff837e0ceca623072b79ef4840e201f059119a6621907ffa66b44e65f9ebe01a",
+      "role": "чистовой текст"
+    },
+    {
+      "path": "data.json",
+      "bytes": 23653,
+      "sha256": "9e79a1fa8383b6e6ea1f9e9d52f19f52fd7ef6601d3056e3cf251b3366c7dbcf",
+      "role": "данные"
+    },
+    {
+      "path": "meta.yaml",
+      "bytes": 738,
+      "sha256": "6828221ff97cd3eda0bcf1b3868150d9e385d9b61d09e0f0c388a6f94383e3ed",
+      "role": "метаданные"
+    },
+    {
+      "path": "part-dossier-04006-51248-v1.0.md",
+      "bytes": 22699,
+      "sha256": "e2690bb71fd1a1d059aefc068ac0f5b3d2e3ba4fcde5ac9ed293329a2dab00c8",
+      "role": "Markdown-карточка"
+    },
+    {
+      "path": "part-dossier-04006-51248-v1.0.pdf",
+      "bytes": 1026414,
+      "sha256": "75f5ee9a07dbd5ea107fe357e0b7fcb3a7d34dbde16d6af0dd317f3231f9f759",
+      "role": "PDF для человека"
+    },
+    {
+      "path": "schema.json",
+      "bytes": 14776,
+      "sha256": "d66ae9a7fb548950234102c01b3f8f7a9f7d69850eec56ed4e6cebdb1c4a4e4e",
+      "role": "схема"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 15735,
+      "sha256": "e1838ad290f556647074077ad37a8e318220d78106028fb59995701c2b122187",
+      "role": "источники"
+    },
+    {
+      "path": "technical_discrepancies.json",
+      "bytes": 7661,
+      "sha256": "25389d6c87f0dfa504862b764e863a72feb59dd733b41b4edb147354ff13c6f8",
+      "role": "лист разногласий (внутр.)"
+    },
+    {
+      "path": "technical_discrepancies.md",
+      "bytes": 5169,
+      "sha256": "9aac4135577298a5670942669b91d242f40d9d6fc882d35f5e9882a244b26e52",
+      "role": "лист разногласий (внутр.)"
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 8437,
+      "sha256": "ba0b5b64834c3a7fa30e1cfebadd754d6f62216637b7b137ad3b0b2ed1511e59",
+      "role": "отчёт валидации"
+    },
+    {
+      "path": "validation-report.md",
+      "bytes": 7804,
+      "sha256": "2ad9d561fbe0e676bb2a6aa09b1720350fce391741171baf13d9f34d5dbac420",
+      "role": "отчёт валидации"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+dossier_id: part-dossier-88320-6A081-v1.0
+number: 88320-6A081
+aliases:
+- 883206A081
+brand: Toyota
+part_type: 'Компрессор кондиционера в сборе с электромагнитной муфтой (Toyota: COMPRESSOR
+  ASSY, COOLER)'
+version: v1.0
+date: '2026-11-29'
+status: approved
+research_status: partial
+language: ru
+regulations:
+- Bloodhound Gang v1.0
+- PART-DOSSIER EPIS v1.0
+- Research-to-EPIS Handoff Standard
+- Technical Disagreement Regulation
+- Regulatory Conflict Register
+counts:
+  applicability_ru: 2
+  forum_names: 10
+  cross_verified: 7
+  alliance_links: 2
+  supplier_links: 2
+  forum_mentions: 12
+  seo_queries: 8
+  sources: 33
+  part_photos: 3
+  vehicle_photos: 3
+  images_link_only: 1
