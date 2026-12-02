@@ -1,0 +1,135 @@
+{
+  "version": "0.1",
+  "brand": "Magneti Marelli",
+  "trade_number": "AC 1221",
+  "manufacturer_part_number": "350103122100",
+  "product_name": "Стеклоподъёмник, передний левый с электромотором",
+  "category": "Электрический стеклоподъёмник",
+  "position": "Передняя левая дверь",
+  "operating_mode": "Электрический",
+  "motor_included": true,
+  "comfort_function": false,
+  "number_of_connectors": 2,
+  "weight_g": 1480,
+  "package_dimensions_mm": {
+    "length": 610,
+    "width": 250,
+    "thickness": 70
+  },
+  "oe_numbers": [
+    "6001547149",
+    "8200901099"
+  ],
+  "paired_part": {
+    "brand": "Magneti Marelli",
+    "trade_number": "AC 1222",
+    "manufacturer_part_number": "350103122200",
+    "position": "Передняя правая",
+    "oe_numbers": [
+      "6001547150",
+      "8200901102"
+    ]
+  },
+  "application": {
+    "manufacturer_catalogue": "Magneti Marelli Parts & Services, Parts Window Lifter EN, catalogue page 57 (PDF page 59)",
+    "vehicle": "Dacia/Renault Logan I / Express",
+    "production_from": "09/2004",
+    "doors": "4/5",
+    "note": "Catalogue lists AC1221 for Logan I / Express from 09/04, 4/5 doors. Other catalogues identify Logan I (2004–2012). Exact vehicle fitment must be checked by VIN and connector/geometry."
+  },
+  "cross_references": [
+    {
+      "brand": "VALEO",
+      "number": "850652"
+    },
+    {
+      "brand": "DOGA",
+      "number": "100615"
+    },
+    {
+      "brand": "ELECTRIC LIFE",
+      "number": "ZR RN66 L"
+    },
+    {
+      "brand": "KLOKKERHOLM",
+      "number": "13011803"
+    },
+    {
+      "brand": "LEMFÖRDER",
+      "number": "60.80547.0"
+    },
+    {
+      "brand": "LUCAS",
+      "number": "WRL1231L"
+    },
+    {
+      "brand": "LIFT-TEK",
+      "number": "LT RN66 L"
+    },
+    {
+      "brand": "MIRAGLIO",
+      "number": "30/1350"
+    },
+    {
+      "brand": "SEIM",
+      "number": "970024"
+    },
+    {
+      "brand": "VAN WEZEL",
+      "number": "1514261"
+    },
+    {
+      "brand": "WAI",
+      "number": "WPR3325LM"
+    },
+    {
+      "brand": "ZF",
+      "number": "60805470"
+    }
+  ],
+  "market_snapshot": {
+    "source": "User-provided Exist PDF screenshot, page 1",
+    "requested_item": "Magneti Marelli AC 1221",
+    "requested_item_availability": "Временно нет в продаже",
+    "visible_alternative": "Renault 8200901099",
+    "visible_price_from_rub": 23237,
+    "offers_counter": "2 из 177",
+    "note": "Снимок экрана — не текущая онлайн-котировка. Цена указана как видимая на момент сохранения страницы."
+  },
+  "images": [
+    {
+      "id": "IMG-01",
+      "type": "manufacturer_catalogue_product_illustration",
+      "url": "https://www.magnetimarelli-parts-and-services.com/content/dam/mmamps/italy/products/ricambi/bodyparts/Parts_Window%20lifter_EN.pdf#page=59",
+      "description": "Официальная иллюстрация стеклоподъёмника AC1221/AC1222 и разъёма; каталог связывает изображение с соответствующими позициями."
+    },
+    {
+      "id": "IMG-02",
+      "type": "manufacturer_category_image",
+      "url": "https://www.magnetimarelli-parts-and-services.com/content/dam/mmamps/italy/home/Parts_Windows%20lifters%20_adv_home.png",
+      "description": "Общее изображение линейки стеклоподъёмников Magneti Marelli; не подтверждено как точное фото AC1221."
+    }
+  ],
+  "seo": {
+    "title": "Стеклоподъёмник Magneti Marelli AC1221 передний левый с мотором",
+    "h1": "Стеклоподъёмник передний левый Magneti Marelli AC1221",
+    "description": "Электрический стеклоподъёмник Magneti Marelli AC1221 для передней левой двери, с электромотором, без функции комфорт. OE: Renault/Dacia 6001547149, 8200901099. Проверка применяемости по VIN обязательна.",
+    "keywords": [
+      "Magneti Marelli AC1221",
+      "350103122100",
+      "8200901099",
+      "6001547149",
+      "стеклоподъёмник Renault Logan",
+      "стеклоподъемник Dacia Logan",
+      "передний левый стеклоподъемник с мотором",
+      "Valeo 850652"
+    ]
+  },
+  "warnings": [
+    "Исходные файлы подтверждают характеристики товара и снимок Exist; не содержат полного списка 177 предложений.",
+    "Каталог Magneti Marelli связывает AC1221 с Logan I / Express с 09/2004, 4/5 дверей.",
+    "AC1222 — парная правая деталь, не взаимозаменяема с AC1221 по стороне установки.",
+    "В официальном каталоге AC1221 и AC1222 показаны в одном ряду с общей иллюстрацией механизма/разъёма; перед продажей сверять форму направляющей и разъёма.",
+    "В комплект включены ссылки на изображения. Бинарное фото AC1221 из каталога не извлечено в виде отдельного локального файла."
+  ]
+}

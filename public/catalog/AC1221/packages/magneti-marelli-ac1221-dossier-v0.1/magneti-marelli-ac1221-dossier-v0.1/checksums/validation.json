@@ -1,0 +1,23 @@
+{
+  "source_pdf_pages": 1,
+  "source_txt_lines": 8,
+  "source_txt_characters": 534,
+  "pdfs": {
+    "AC1221-product-master.pdf": {
+      "pages": 1,
+      "extractable": true,
+      "cyrillic": true
+    },
+    "AC1221-research-dossier.pdf": {
+      "pages": 1,
+      "extractable": true,
+      "cyrillic": true
+    }
+  },
+  "product_oem": [
+    "6001547149",
+    "8200901099"
+  ],
+  "official_catalog_match": true,
+  "local_exact_product_photo": false
+}

@@ -1,0 +1,50 @@
+{
+  "dossier_id": "part-dossier-43430-60071-v1.1",
+  "update_date": "2026-12-02",
+  "update_type": "supplemental_research",
+  "source_ids_added": [
+    "S39",
+    "S40",
+    "S41",
+    "S42",
+    "S43",
+    "S44",
+    "S45",
+    "S46",
+    "S47",
+    "S48",
+    "S49",
+    "S50",
+    "S51",
+    "S52"
+  ],
+  "operator_evidence_asset": "assets/source-exist-43430-60071-full.jpg",
+  "operator_evidence_excerpt": "assets/source-exist-43430-60071-excerpt.jpg",
+  "findings": [
+    {
+      "topic": "Статус обновления",
+      "finding": "Дополнительная сверка подтверждает отдельную OEM-цепочку 43430-60070 → 43430-60071 и семейства Land Cruiser 200 / Lexus LX J200. Артикулы 43430-60061 и 43430-60071 остаются разными товарами и не объединяются в кросс-замену."
+    },
+    {
+      "topic": "Матрица применимости 138 строк",
+      "finding": "Исходный файл «Применимость.TXT» содержит 138 конфигурационных строк: 123 строки Land Cruiser и 15 Lexus; engine codes: 1VDFTV — 57, 1GRFE — 34, 1URFE — 20, 3URFE — 16, 2UZFE — 11. Полный массив сохранён в fitment-source-matrix.csv. Пять engine codes имеют representative EPC cross-check; это не означает индивидуальную VIN-проверку всех 138 строк."
+    },
+    {
+      "topic": "Покрытие EPC",
+      "finding": "Representative EPC checks: 2UZ-FE (UZJ200 2010), 1UR-FE (URJ202 2015), 3UR-FE (URJ200 2016), 1VD-FTV (VDJ200 2018), 1GR-FE (GRJ200 2020), plus Lexus LX EPC. Рынок, дата производства, frame code и VIN остаются обязательными для финального подбора."
+    },
+    {
+      "topic": "RH/LH — конфликт каталогов",
+      "finding": "Retailer pages ToyotaPartsDeal/LexusPartsNow label the item LH / Front Driver Side. PartSouq EPC samples show the same number in both RH (PNC 43410) and LH (PNC 43420) positions. До VIN/PNC-подтверждения в карточке не заявлять универсально «только левый»; фиксировать каталожное расхождение."
+    },
+    {
+      "topic": "Кроссы по типу изделия",
+      "finding": "Полные валы-кандидаты: MASUMA DS-1013 (OE 60070/60071), FEBEST 0114200 (OE 60070/60071), KRAUF DSA1470ZQ / DSA9470EM — последний требует дополнительной проверки. FEBEST 0110-200, 0117P200, 0111200, LYNXauto CO-3709, PATRON PCV1319 и SPIDAN 25914 — компоненты ШРУСа/пыльники/ремкомплекты, не полный вал."
+    },
+    {
+      "topic": "Операторские материалы",
+      "finding": "В архив добавлен исходный скриншот Exist, переданный оператором. Он фиксирует торговую выдачу и блоки заменителей/компонентов; усечённые артикулы не восстанавливались догадкой. В исходном TXT не указаны URL и дата выгрузки — это пробел происхождения данных."
+    }
+  ],
+  "separation_rule": "43430-60061 and 43430-60071 are separate product records; no cross-substitution asserted."
+}

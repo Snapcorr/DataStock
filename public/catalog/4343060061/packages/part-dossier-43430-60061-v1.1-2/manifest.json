@@ -1,0 +1,183 @@
+{
+  "dossier_id": "part-dossier-43430-60061-v1.1",
+  "number": "43430-60061",
+  "version": "v1.1",
+  "date": "2026-12-02",
+  "standard": "PART-DOSSIER EPIS v1.0 + research update v1.1",
+  "files": [
+    {
+      "path": "compendium.md",
+      "bytes": 21582,
+      "sha256": "94b92bae90b259ea3c4fbcd0e2325f568075554e3d0a43092d881557ac414ca3",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "data.json",
+      "bytes": 34085,
+      "sha256": "bd2b9a17622f3fcc1ded32532fb88320007a07a826f6c8414f9198e01da65e99",
+      "role": "структурированные данные/реестр"
+    },
+    {
+      "path": "meta.yaml",
+      "bytes": 197,
+      "sha256": "f16b3bbe0d5cc7a52d21c2883827f786a6ef5142bf8abf55a28500bb39f5f631",
+      "role": "ресурс/контрольный файл"
+    },
+    {
+      "path": "part-dossier-43430-60061-v1.1.md",
+      "bytes": 34231,
+      "sha256": "b975c2c53bd8d8979076b6a83e8f4dc5feaacf45975def9b0c3e032e1c140f35",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "part-dossier-43430-60061-v1.1.pdf",
+      "bytes": 1375964,
+      "sha256": "c777561b02a3b2dc25245c8eb431e25f54d8babc2eef71dab4519f91123b701c",
+      "role": "PDF для человека"
+    },
+    {
+      "path": "research_update.json",
+      "bytes": 3324,
+      "sha256": "e63b20db6ad2ac292981da32225b715c5ee1f25f9d49db778b34b4bd66e1ede7",
+      "role": "структурированные данные/реестр"
+    },
+    {
+      "path": "research_update.md",
+      "bytes": 2602,
+      "sha256": "48997ff7a9fd3b78ff64497e02afae93d8d06592fdf5747ae7d80f6b1ef2cc91",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "schema.json",
+      "bytes": 14728,
+      "sha256": "27df01f3c24c26ca67342433eb0c76a5b30973651a6819c5fc3e5681d0f9a9bc",
+      "role": "структурированные данные/реестр"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 28647,
+      "sha256": "bd6da0a951950dc736a68cde1c851921b1c62584b80d38152d5b5c40d2a3819b",
+      "role": "структурированные данные/реестр"
+    },
+    {
+      "path": "technical_discrepancies.json",
+      "bytes": 12023,
+      "sha256": "2bcb8d65ffa1ca4dd01298ec68084753a8c5742dd81da0ee4ca254b4a1664fa5",
+      "role": "структурированные данные/реестр"
+    },
+    {
+      "path": "technical_discrepancies.md",
+      "bytes": 8228,
+      "sha256": "1610e6c244f0b1f802b4d4f5f8c70ad94c4df0c5eef5038f602382367095032c",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 698,
+      "sha256": "ebafebfe1866431eefc9b18e2d336f8ec3d82edfc56c31a5a4c3e284d4819677",
+      "role": "структурированные данные/реестр"
+    },
+    {
+      "path": "validation-report.md",
+      "bytes": 719,
+      "sha256": "2ad302c0cb0c500bfae648efc6459d25ac4d70a8556a2707a34a742b10cb9ea3",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "assets/part-toyota-43430-60061-genuine-side-preview.jpg",
+      "bytes": 7348,
+      "sha256": "64b00485b45e9d60d1db392ac746b697dcaa5487ef1059d0d364e27d28a55a69",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/part-toyota-43430-60061-genuine-side.jpg",
+      "bytes": 34392,
+      "sha256": "ed0a6e9ad3a14dcc0344dc9f0060e6f0a9c8306bd926cf619649cc268e4f79db",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/part-toyota-43430-60062-genuine-with-seal-preview.jpg",
+      "bytes": 7170,
+      "sha256": "50f7391bf8111b63747422e122e47c10b2476d98572c7649b7f7f00598709610",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/part-toyota-43430-60062-genuine-with-seal.jpg",
+      "bytes": 31880,
+      "sha256": "a468b102041e0b8b4752cd051f9b4908c00b08fb3ed12352eb7d9ed86ff6c766",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/source-exist-43430-60061-excerpt.jpg",
+      "bytes": 371499,
+      "sha256": "06168949d37a8140696f7d88ff13d59c9717f7b03f0aacb03a6b22737d3e3d5b",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/source-exist-43430-60061-full.jpg",
+      "bytes": 1188540,
+      "sha256": "0adc8a345d841254d4092853bcd80dcae7fbc135f87ff93342f159af864ad5f1",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/vehicle-lexus-gx470-j120-preview.jpg",
+      "bytes": 23309,
+      "sha256": "cdf4fadffefe18afd486d41386a44f1fff7c8b6317f2b2ad4e42ece207eb63bd",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/vehicle-lexus-gx470-j120.jpg",
+      "bytes": 180018,
+      "sha256": "ae64e30e0b9d878bee139c81f64eecd84c3b1539bdbda92ff4d7874394215978",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/vehicle-toyota-hilux-surf-215-preview.jpg",
+      "bytes": 24174,
+      "sha256": "d69ae4fe94f91920848faa8da97bc6589030154c8e599d875e9d16e94347273f",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/vehicle-toyota-hilux-surf-215.jpg",
+      "bytes": 200463,
+      "sha256": "c39ad8628874f99aff30aaf66e78cd35ff12816107b602c68765a666209ca5c4",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/vehicle-toyota-land-cruiser-prado-120-preview.jpg",
+      "bytes": 25867,
+      "sha256": "22d723404b1ce03a1aea38d1dd435c42010b5a2d6ab1c12ba86f36ecf8c7752e",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "assets/vehicle-toyota-land-cruiser-prado-120.jpg",
+      "bytes": 190349,
+      "sha256": "d0a81b69092e3072e8f316e88eb16cdf761ff39dfbfcf4fa9f09ce75a69e779f",
+      "role": "изображение/превью или операторский источник"
+    },
+    {
+      "path": "history/part-dossier-43430-60061-v1.0.md",
+      "bytes": 34231,
+      "sha256": "b975c2c53bd8d8979076b6a83e8f4dc5feaacf45975def9b0c3e032e1c140f35",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "history/part-dossier-43430-60061-v1.0.pdf",
+      "bytes": 877772,
+      "sha256": "c7d55d8a00ce249c6143bb385219e3cf58ceb0c6af6ef9ddbabb528a2834613f",
+      "role": "PDF для человека"
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 685,
+      "sha256": "bf2a3cc5d256a2200b58696981397fda132190e4cf44280efc2ccf8a65d87e05",
+      "role": "отчёт проверки"
+    },
+    {
+      "path": "validation-report.md",
+      "bytes": 706,
+      "sha256": "3eb6d6a25c3d48192492b856dbce1be0bd40852dbbf6b73d2fdef6368d5c9cf5",
+      "role": "отчёт проверки"
+    }
+  ]
+}

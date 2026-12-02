@@ -1,0 +1,50 @@
+{
+  "version": "0.1",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 1488,
+      "sha256": "c310402b838e941064787c488b82f28878d0c82f600cbbce5e196b758981292a"
+    },
+    {
+      "path": "assets/product/gallery.html",
+      "size": 2323,
+      "sha256": "0c8b937ee2375d7fe9381d03ec8a6244a5e16f84aeb22a62b50cef82677368d6"
+    },
+    {
+      "path": "checksums/validation.json",
+      "size": 453,
+      "sha256": "d74457181c4490dc42b813273a4e795ef20ac58d8b65803b154407c8479d2b50"
+    },
+    {
+      "path": "data/product_master.json",
+      "size": 5542,
+      "sha256": "4397fcb51cdd433329b7aa9f9abc1787af0d0f4b4fdac4ac3a6399ccf108e642"
+    },
+    {
+      "path": "pdf/AC1221-product-master.pdf",
+      "size": 49219,
+      "sha256": "bb89dbaea7a6db70e827c9eaa2c7045c2360fe9d23e33eb75687428078b91bab"
+    },
+    {
+      "path": "pdf/AC1221-research-dossier.pdf",
+      "size": 52518,
+      "sha256": "9ce36dd27c957ef2a7604b9612bbc972881affece3fa09b8a16db91b7e421613"
+    },
+    {
+      "path": "research/sources.md",
+      "size": 1870,
+      "sha256": "30a03b987b15c2f7355688f129c447bc91b01281cdfa448081d8507c9ae3001f"
+    },
+    {
+      "path": "source/Magneti-marelli-AC-1221-Стеклоподъёмник-передний-левый-с-электромотором-12-02-2026_05_46_AM.pdf",
+      "size": 590760,
+      "sha256": "8c97eef47b5806e21d6e0f8eeab5c897e66c850216b32aa21efb4273d6fe7bc8"
+    },
+    {
+      "path": "source/Новый текстовый документ(4).TXT",
+      "size": 927,
+      "sha256": "a6a4738865d9eaeaf58ea1dc9688c80dce1eef7152edb4900db5b1ee231e7e21"
+    }
+  ]
+}
