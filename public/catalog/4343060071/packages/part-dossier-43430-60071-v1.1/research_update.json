@@ -1,0 +1,44 @@
+{
+  "dossier_id": "part-dossier-43430-60071-v1.1",
+  "update_date": "2026-12-02",
+  "status": "PASS_WITH_OPEN_ITEMS",
+  "findings": [
+    {
+      "topic": "OEM chain",
+      "finding": "43430-60070 → 43430-60071; 43430-60061 is separate."
+    },
+    {
+      "topic": "fitment",
+      "finding": "Land Cruiser J200 / Lexus LX J200; 138-row source matrix; representative EPC cross-check only."
+    },
+    {
+      "topic": "RH/LH",
+      "finding": "Retailer LH description conflicts with EPC RH and LH PNC callouts; resolve by VIN/PNC."
+    },
+    {
+      "topic": "aftermarket",
+      "finding": "Separate complete shafts from CV joints, boots and repair kits."
+    }
+  ],
+  "source_ids_added": [
+    "S39",
+    "S40",
+    "S41",
+    "S42",
+    "S43",
+    "S44",
+    "S45",
+    "S46",
+    "S47",
+    "S48",
+    "S49",
+    "S50",
+    "S51",
+    "S52"
+  ],
+  "open_issues": [
+    "VIN/PNC side resolution",
+    "138-row individual VIN checks not completed",
+    "truncated Exist SKUs"
+  ]
+}
