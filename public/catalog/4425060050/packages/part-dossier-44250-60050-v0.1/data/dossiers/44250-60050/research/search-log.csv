@@ -1,0 +1,6 @@
+﻿date_utc,part_number,branch,query,platform,source_id,result,next_action,status
+2026-12-02T03:13:34Z,44250-60050,OEM/EPC,44250-60050 Toyota EPC front steering gear link,ToyotaEPC,SRC-001,Exact row and adjacent OEM variants found,Verify by VIN/build/market,accessed
+2026-12-02T03:13:34Z,44250-60050,catalogue cross-ref,4425060050 ToyoDIY cross reference,ToyoDIY,SRC-004,Land Cruiser 100 and Lexus LX470 model families,Do not treat family-level range as precise OEM application,accessed
+2026-12-02T03:13:34Z,44250-60050,forum,44250-60050 LX470 rack mounting 60100 difference,Club Lexus / IH8MUD,SRC-008; SRC-009,"Mounting, valve and hydraulic line differences discussed",Collect additional vehicle-specific reports if deeper pass required,accessed
+2026-12-02T03:13:34Z,44250-60050,forum,100 Series steering rack 44250-60050 failure bushings,IH8MUD,SRC-010,Off-road failure and bushing discussion,"Anecdotal, do not infer failure rate",accessed
+2026-12-02T03:13:34Z,44250-60050,SEO demand,Wordstat/Google Trends exact and semantic variants,Search demand tools,NOT_CAPTURED,No measured volume captured,Keep terms as analyst_seed,not_measured

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "DEV-001",
+    "severity": "warning",
+    "description": "No standalone product photograph embedded locally; external product image reference retained in image register."
+  },
+  {
+    "id": "DEV-002",
+    "severity": "warning",
+    "description": "No VIN or vehicle option data supplied; fitment remains catalog-level and conditional."
+  },
+  {
+    "id": "DEV-003",
+    "severity": "warning",
+    "description": "Forum research found contextual repair discussions, but no exact OEM-number forum confirmation."
+  }
+]

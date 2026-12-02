@@ -1,0 +1,19 @@
+{
+  "fitment_rows": 104,
+  "unique_model_labels": 16,
+  "pdfs": {
+    "26300-02503-product-master.pdf": {
+      "pages": 1,
+      "cyrillic": true,
+      "bad_I_runs": 0
+    },
+    "26300-02503-research-dossier.pdf": {
+      "pages": 1,
+      "cyrillic": true,
+      "bad_I_runs": 0
+    }
+  },
+  "photo_sources": 4,
+  "photo_binaries_local": 0,
+  "status": "PASS_WITH_PHOTO_BINARY_GAP"
+}

@@ -1,0 +1,33 @@
+{
+  "structural_validation": [
+    {
+      "check": "JSON parse",
+      "status": "PASS"
+    },
+    {
+      "check": "JSONL parse",
+      "status": "PASS"
+    },
+    {
+      "check": "Original uploaded images/PDF/TXT retained",
+      "status": "PASS"
+    },
+    {
+      "check": "PDF exports",
+      "status": "PASS"
+    },
+    {
+      "check": "DOCX exports",
+      "status": "PASS"
+    },
+    {
+      "check": "Research completeness",
+      "status": "PARTIAL",
+      "detail": "VIN-level confirmation and measured SEO volume remain open; forum research qualitative"
+    }
+  ],
+  "research_status": "complete_with_gaps",
+  "operator_approval": "pending",
+  "package_status": "draft",
+  "note": "Structural checks do not certify VIN-specific fitment or full research completeness."
+}

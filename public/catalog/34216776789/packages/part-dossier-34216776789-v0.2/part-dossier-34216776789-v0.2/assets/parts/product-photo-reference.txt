@@ -1,0 +1,3 @@
+Product photo reference URL (not embedded locally):
+https://www.europaparts.com/media/catalog/product/cache/abf26066ecd46d435ee2486b4a5aee03/3/4/34216776789.jpg
+Reason not embedded: remote image retrieval unavailable in the build runtime. See research/image_register.csv.

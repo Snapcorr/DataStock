@@ -1,0 +1,451 @@
+{
+  "dossier_id": "BMW-34216776789",
+  "build_id": "b72cd089-3687-46b1-b9d5-bd7a0b670653",
+  "dossier_version": "0.1",
+  "status": "complete_with_gaps",
+  "generated_at": "2026-12-02T03:24:06.783853+00:00",
+  "identity": {
+    "make": "BMW",
+    "oem": "34216776789",
+    "oem_formatted": "34 21 6 776 789",
+    "description_ru": "Суппорт тормозной, задний левый",
+    "catalog_description": "Caliper housing left",
+    "position": "Rear axle left",
+    "weight_user_source_g": 1637,
+    "category": "Braking system"
+  },
+  "technical_profile": {
+    "caliper_type": "Floating caliper, single piston",
+    "piston_diameter_mm": 44,
+    "brake_disc_diameter_mm": 345,
+    "brake_disc_thickness_mm": 24,
+    "material": "Aluminium",
+    "manufacturer_restriction": "ATE",
+    "source_ids": [
+      "SRC-AK24",
+      "SRC-SPARETO"
+    ]
+  },
+  "fitment": [
+    [
+      "BMW",
+      "X5",
+      "E70",
+      "4.8i / xDrive48i / xDrive50i",
+      "Rear left",
+      "Catalog confirmed; verify VIN/options"
+    ],
+    [
+      "BMW",
+      "X5",
+      "F15",
+      "xDrive50i",
+      "Rear left",
+      "Catalog confirmed; verify VIN/options"
+    ],
+    [
+      "BMW",
+      "X6",
+      "E71",
+      "ActiveHybrid / xDrive35i / xDrive50i",
+      "Rear left",
+      "Catalog/vendor fitment; engine/year boundaries require VIN"
+    ],
+    [
+      "BMW",
+      "X6",
+      "F16",
+      "xDrive50i",
+      "Rear left",
+      "Catalog/vendor fitment; verify VIN/options"
+    ],
+    [
+      "BMW",
+      "X5",
+      "E70",
+      "3.0sd / M57N2",
+      "Rear left",
+      "Conditional: RealOEM/PartSouq show 34216776789 for S212A=No; otherwise 34216776787 appears"
+    ]
+  ],
+  "cross_references": [
+    [
+      "MAXGEAR",
+      "82-1017",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "AK24 / Spareto / Cars245; rear axle left, ATE, 1 piston, 44 mm, 345x24 mm"
+    ],
+    [
+      "ELSTOCK",
+      "86-2133",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "AK24 / Spareto; paired article 87-2133"
+    ],
+    [
+      "BUDWEG CALIPER",
+      "344098",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Oscaro"
+    ],
+    [
+      "NK",
+      "2115233",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Schmiedmann / Oscaro"
+    ],
+    [
+      "BREMBO",
+      "F06182",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Oscaro"
+    ],
+    [
+      "A.B.S.",
+      "431131",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Oscaro / Spareto"
+    ],
+    [
+      "BRAKE ENGINEERING",
+      "CA3226",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Oscaro"
+    ],
+    [
+      "TEXTAR",
+      "38246200",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Oscaro"
+    ],
+    [
+      "TRISCAN",
+      "8170 344098",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Oscaro"
+    ],
+    [
+      "HELLA PAGID",
+      "8AC 355 398-271",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Oscaro"
+    ],
+    [
+      "FTE",
+      "RX449849A0",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Oscaro"
+    ],
+    [
+      "DRI",
+      "4113320",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Oscaro"
+    ],
+    [
+      "METZGER",
+      "6250607",
+      "Complete",
+      "Aftermarket replacement caliper",
+      "Spareto / Oscaro"
+    ],
+    [
+      "OSSCa",
+      "17......47",
+      "Truncated",
+      "Exist masked replacement reference",
+      "Do not reconstruct"
+    ],
+    [
+      "MAXGEAR",
+      "82......17",
+      "Truncated in Exist; full 82-1017 independently corroborated",
+      "Exist masked replacement reference",
+      "Retain raw masked form; full code independently linked by catalog"
+    ],
+    [
+      "MASTERKIT",
+      "77......49",
+      "Truncated",
+      "Exist masked replacement reference",
+      "Do not reconstruct"
+    ],
+    [
+      "BUDWEG",
+      "34......98",
+      "Truncated in Exist; full 344098 independently corroborated",
+      "Exist masked replacement reference",
+      "Retain raw masked form; full code independently linked by catalog"
+    ],
+    [
+      "NK",
+      "21......33",
+      "Truncated in Exist; full 2115233 independently corroborated",
+      "Exist masked replacement reference",
+      "Retain raw masked form; full code independently linked by catalog"
+    ],
+    [
+      "ELSTOCK",
+      "86......33",
+      "Truncated in Exist; full 86-2133 independently corroborated",
+      "Exist masked replacement reference",
+      "Retain raw masked form; full code independently linked by catalog"
+    ]
+  ],
+  "related_components": [
+    [
+      "34216776801",
+      "BMW",
+      "Caliper carrier / скоба суппорта",
+      "Separate component, not the caliper housing"
+    ],
+    [
+      "34216776936",
+      "BMW",
+      "Caliper carrier / скоба суппорта",
+      "Different carrier shown for other brake configuration"
+    ],
+    [
+      "34116778234",
+      "BMW",
+      "Torx bolt with washer",
+      "M12x1.5x43"
+    ],
+    [
+      "34111163435",
+      "BMW",
+      "Dust cap",
+      "Catalog component"
+    ],
+    [
+      "34116768018",
+      "BMW",
+      "Bleeder valve",
+      "M10x1"
+    ],
+    [
+      "34111157041",
+      "BMW",
+      "Guide bolt",
+      "Catalog component"
+    ],
+    [
+      "34111154979",
+      "BMW",
+      "Protective plug",
+      "Catalog component"
+    ],
+    [
+      "34216869617",
+      "BMW",
+      "Guide bush repair kit",
+      "Catalog component"
+    ],
+    [
+      "34216758059",
+      "BMW",
+      "Clip",
+      "Catalog component"
+    ],
+    [
+      "34216769103",
+      "BMW",
+      "Brake caliper repair set",
+      "Repair kit, not complete caliper"
+    ],
+    [
+      "34356789505",
+      "BMW",
+      "Brake pad wear sensor",
+      "From/through 04/2010 catalog boundary"
+    ],
+    [
+      "34356854168",
+      "BMW",
+      "Brake pad wear sensor",
+      "Later/alternate catalog listing"
+    ],
+    [
+      "83192158851",
+      "BMW",
+      "Brake pad paste",
+      "Ancillary material"
+    ]
+  ],
+  "source_masked_references": [
+    {
+      "brand": "Ossca",
+      "raw": "17......47",
+      "status": "truncated_reference",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Maxgear",
+      "raw": "82......17",
+      "status": "truncated_reference",
+      "independently_correlated": "82-1017",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Masterkit",
+      "raw": "77......49",
+      "status": "truncated_reference",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Budweg",
+      "raw": "34......98",
+      "status": "truncated_reference",
+      "independently_correlated": "344098",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "NK",
+      "raw": "21......33",
+      "status": "truncated_reference",
+      "independently_correlated": "2115233",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Elstock",
+      "raw": "86......33",
+      "status": "truncated_reference",
+      "independently_correlated": "86-2133",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Zekkert",
+      "raw": "BR......40",
+      "status": "truncated_reference",
+      "classification": "repair kit, not complete caliper",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Masuma",
+      "raw": "MB......44",
+      "status": "truncated_reference",
+      "classification": "repair kit, not complete caliper",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Ganz",
+      "raw": "GI......27",
+      "status": "truncated_reference",
+      "classification": "guide repair kit",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Frenkit",
+      "raw": "24......12",
+      "status": "truncated_reference",
+      "classification": "repair kit, not complete caliper",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Katsuro",
+      "raw": "KA......SD",
+      "status": "truncated_reference",
+      "classification": "guide bushing kit",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Segmatic",
+      "raw": "SG......62",
+      "status": "truncated_reference",
+      "classification": "repair kit with piston; X5 F15/F85 application text",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Autofren",
+      "raw": "D4......0C",
+      "status": "truncated_reference",
+      "classification": "repair kit",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Ert",
+      "raw": "40......84",
+      "status": "truncated_reference",
+      "classification": "repair kit",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Marshall",
+      "raw": "MR......08",
+      "status": "truncated_reference",
+      "classification": "repair kit",
+      "reconstruction_allowed": false
+    },
+    {
+      "brand": "Longho",
+      "raw": "89......61",
+      "status": "truncated_reference",
+      "classification": "caliper carrier / bracket, separate part",
+      "reconstruction_allowed": false
+    }
+  ],
+  "seo": {
+    "titles": [
+      "Суппорт тормозной задний левый BMW 34216776789 — оригинал",
+      "BMW 34216776789: задний левый тормозной суппорт X5 / X6",
+      "Суппорт задний левый BMW X5 E70 / F15, X6 E71 / F16 — 34216776789"
+    ],
+    "description": "Оригинальный задний левый тормозной суппорт BMW, OEM 34216776789 (34 21 6 776 789). Применяемость зависит от модели, двигателя и комплектации тормозной системы. Перед заказом обязательна проверка по VIN и сверка установленного номера.",
+    "keywords": [
+      "суппорт BMW 34216776789",
+      "34216776789 суппорт задний левый",
+      "34 21 6 776 789",
+      "34216776789 BMW X5 E70",
+      "суппорт задний левый BMW X5 E70 4.8i",
+      "суппорт задний левый BMW X5 F15 50i",
+      "суппорт задний левый BMW X6 E71",
+      "суппорт задний левый BMW X6 F16 50i",
+      "34216776789 аналог",
+      "MAXGEAR 82-1017 суппорт",
+      "ELSTOCK 86-2133 суппорт",
+      "BMW brake caliper left 34216776789",
+      "BMW rear left brake caliper X5 X6",
+      "ремонтный комплект суппорта BMW 34216769103"
+    ]
+  },
+  "forum_analysis": [
+    [
+      "Bimmer Owners Club — Rear knocking, BMW X5 E70 3.0d (2009), May 2024",
+      "Owner describes rear wheel-speed-related metallic knocking; moderator recommends checking rear backing plate/heat shield area, then drivetrain mounts/shaft. Not evidence of caliper defect or exact OEM number.",
+      "https://www.bimmerownersclub.com/forums/topic/20526-rear-knocking/"
+    ],
+    [
+      "Bimmerforums — E70 strange brake problem (2007 E70), Feb–Mar 2021",
+      "Owner reports intermittent brake drag; discussion considers caliper slides, piston and flexible hose. It is a diagnostic anecdote, not an OEM cross-reference.",
+      "https://www.bimmerforums.com/forum/archive/index.php/t-2444174.html"
+    ],
+    [
+      "Xoutpost — Brake caliper (X5 E53), Aug 2009",
+      "Owners discuss seized caliper, piston corrosion and moisture ingress. Older E53 platform; background only, not direct fitment evidence.",
+      "https://xoutpost.com/bmw-sav-forums/x5-e53-forum/64382-brake-caliper.html"
+    ],
+    [
+      "BMW Owners Club — BMW E65 caliper/pedal issue, Feb 2024",
+      "Forum participant suggests caliper or hose issue and possible rebuild. Different BMW chassis; background diagnostic evidence only.",
+      "https://www.bimmerownersclub.com/forums/topic/20335-bmw-e65-2004/"
+    ]
+  ],
+  "limitations": [
+    "No VIN or exact vehicle configuration was provided; fitment remains catalog-level and conditional.",
+    "Exist masked references are preserved verbatim; masked strings are not full part numbers.",
+    "Forum discussions are contextual evidence, not proof of fitment or cross-reference.",
+    "A standalone product photograph could not be embedded locally; an external image URL is recorded.",
+    "ZZAP export contains 1,500 result rows over 31 pages; supplied text includes a visible subset of seller listings and statistics."
+  ]
+}

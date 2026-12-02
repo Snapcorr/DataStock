@@ -1,0 +1,198 @@
+[
+  {
+    "source_id": "SRC-001",
+    "title": "Toyota EPC — Land Cruiser 100, FRONT STEERING GEAR & LINK, General",
+    "publisher": "ToyotaEPC.com (independent catalogue interface)",
+    "type": "EPC_mirror",
+    "url": "https://toyotaepc.com/toyota/land-cruiser/GR/front-steering-gear-link?model_dir=791350",
+    "supports": [
+      "44250-60050: 01/1998–08/2002; UZJ100..GEN; UZJ100..LHD",
+      "Adjacent numbers are separately assigned by model/market/drive: 60030 ARL, 60040 HDJ100 RHD, 60060 FZJ100/HDJ100 LHD, 60070 UZJ100 GCC, 60090 RHD, 60100 LHD"
+    ],
+    "limitations": [
+      "Independent catalogue interface, not Toyota corporate portal; VIN confirmation required"
+    ]
+  },
+  {
+    "source_id": "SRC-002",
+    "title": "PartSouq — 1998 Toyota Land Cruiser 100 UZJ100L-GCPEKV steering diagram",
+    "publisher": "PartSouq",
+    "type": "EPC_mirror",
+    "url": "https://partsouq.com/en/catalog/toyota/diagram/GENERAL/1998/LAND-CRUISER-100/UZJ100L-GCPEKV/catalog/791350/category/2/diagram/4505/illustration/451144D",
+    "supports": [
+      "44250-60050 listed for UZJ100..LHD 1998-01 to 1999-03; 60070 then listed for UZJ100..GCC 1999-03 to 2002-08; 60060 for FZJ100/HDJ100 LHD"
+    ],
+    "limitations": [
+      "One specific catalogue/model record; not blanket applicability"
+    ]
+  },
+  {
+    "source_id": "SRC-003",
+    "title": "Toyota EPC — Land Cruiser 100, US market steering gear",
+    "publisher": "ToyotaEPC.com (independent catalogue interface)",
+    "type": "EPC_mirror",
+    "url": "https://toyotaepc.com/toyota/land-cruiser/US/front-steering-gear-link?model_dir=791450",
+    "supports": [
+      "44250-60050: 01/1998–08/2002 UZJ100; 44250-60100: 08/2002–09/2002 UZJ100"
+    ],
+    "limitations": [
+      "US-market catalogue grouping"
+    ]
+  },
+  {
+    "source_id": "SRC-004",
+    "title": "ToyoDIY cross-reference — 44250-60050",
+    "publisher": "ToyoDIY",
+    "type": "cross_reference_catalogue",
+    "url": "https://www.toyodiy.com/parts/xref?mE=on&mG=on&mJ=on&mU=on&s=+4425060050",
+    "supports": [
+      "Broad family-level records for Toyota Land Cruiser and Lexus LX470; model-family date ranges 1998–2007"
+    ],
+    "limitations": [
+      "Cross-reference page groups model families and ranges; does not override precise EPC part-number rows for individual model/market/steering variants"
+    ]
+  },
+  {
+    "source_id": "SRC-005",
+    "title": "Cruiser Patch — OEM 100 Series 1998–2002 Toyota Land Cruiser / LX470 LHD Power Steering Rack",
+    "publisher": "Cruiser Patch",
+    "type": "specialist_supplier_reference",
+    "url": "https://www.cruiserpatch.com/products/100-series-44250-60050-power-steering-rack",
+    "supports": [
+      "Early 1998–2002 LHD Land Cruiser UZJ100L and Lexus LX470 UZJ100L; ratio 19.8:1; distinguishes 60060 and 60070 by application"
+    ],
+    "limitations": [
+      "Specialist retailer source; not Toyota EPC"
+    ]
+  },
+  {
+    "source_id": "SRC-006",
+    "title": "ToyotaPartsDeal — 44250-60050 genuine Toyota part",
+    "publisher": "ToyotaPartsDeal",
+    "type": "dealer_parts_catalogue",
+    "url": "https://www.toyotapartsdeal.com/oem/toyota~gear~assy~power~steering~for~rack~pinion~44250-60050.html",
+    "supports": [
+      "Description: Gear Assy, Power Steering (For Rack & Pinion); Land Cruiser 1998–2003, UZJ100L 2UZFE variants"
+    ],
+    "limitations": [
+      "Dealer catalogue range is broader/rounded; confirm VIN against EPC"
+    ]
+  },
+  {
+    "source_id": "SRC-007",
+    "title": "LexusPartsNow — 44250-60050",
+    "publisher": "LexusPartsNow",
+    "type": "dealer_parts_catalogue",
+    "url": "https://www.lexuspartsnow.com/parts/lexus-gear-assy-power-steering-for-rack-pinion~44250-60050.html",
+    "supports": [
+      "LX470 UZJ100L 2UZFE, 1998–2003"
+    ],
+    "limitations": [
+      "Dealer catalogue range; exact production/market confirmation needed"
+    ]
+  },
+  {
+    "source_id": "SRC-008",
+    "title": "Club Lexus Russia — Рулевая рейка на LX470 дорестайл от TLC100 2002 г.",
+    "publisher": "Club Lexus Russia",
+    "type": "forum",
+    "url": "https://club-lexus.ru/forum/viewtopic.php?start=0&t=93618",
+    "supports": [
+      "Owner of 2000 US LX470 without VGRS reports original 44250-60050; describes two left bushings and right clamp; later 44250-60100 rack uses two-sided bushings; questions about compatibility of hydraulic lines and valve/bolt changes"
+    ],
+    "limitations": [
+      "Single owner account; not formal interchange approval"
+    ]
+  },
+  {
+    "source_id": "SRC-009",
+    "title": "IH8MUD — Steering Rack Differences",
+    "publisher": "IH8MUD Forum",
+    "type": "forum",
+    "url": "https://forum.ih8mud.com/threads/steering-rack-differences.1033808/",
+    "supports": [
+      "Forum user distinguishes FZJ100 44250-60060 from North American UZJ100 44250-60050 and asks about valve differences"
+    ],
+    "limitations": [
+      "User discussion; exact technical interchange not established"
+    ]
+  },
+  {
+    "source_id": "SRC-010",
+    "title": "IH8MUD — 100 Series steering rack 44250-60050 snaps in half (OEM and Aftermarket)",
+    "publisher": "IH8MUD Forum",
+    "type": "forum",
+    "url": "https://forum.ih8mud.com/threads/100-series-steering-rack-44250-60050-snaps-in-half-oem-and-aftermarket.1371316/",
+    "supports": [
+      "Field report of rack housing failure on heavily modified 100 Series/LX470; discussion of OEM vs aftermarket, polyurethane vs rubber rack bushings; later retrofit discussion"
+    ],
+    "limitations": [
+      "Off-road abuse context; anecdotal, not a general failure rate"
+    ]
+  },
+  {
+    "source_id": "SRC-011",
+    "title": "IH8MUD — Steering Rack Replacement Questions",
+    "publisher": "IH8MUD Forum",
+    "type": "forum",
+    "url": "https://forum.ih8mud.com/threads/steering-rack-replacement-questions.1363985/",
+    "supports": [
+      "Owner reports replacement of 1998 Land Cruiser rack with 44250-60050; describes removal constraints and input spline corrosion"
+    ],
+    "limitations": [
+      "Individual experience, one vehicle"
+    ]
+  },
+  {
+    "source_id": "SRC-012",
+    "title": "Timmy the Toolman — Steering Rack Replacement (LX470 & 100 Series Land Cruiser)",
+    "publisher": "Timmy the Toolman",
+    "type": "repair_video_and_notes",
+    "url": "https://timmythetoolman.com/video/steering-rack-replacement-lx470-100-series-land-cruiser/",
+    "supports": [
+      "Installation walkthrough; lists 44250-60050 for early 1998–2002 application; mounting bolt and pressure-line torque values and associated consumables"
+    ],
+    "limitations": [
+      "Secondary repair guide; check official workshop manual for vehicle-specific torque values"
+    ]
+  },
+  {
+    "source_id": "SRC-013",
+    "title": "YAC Steering Rack Toyota catalogue",
+    "publisher": "YAC",
+    "type": "aftermarket_catalogue",
+    "url": "https://www.yac.com.tw/steeringrack/Toyota.html",
+    "supports": [
+      "Lists 44250-60050 and 44250-60060 in a common aftermarket rack family for 1998–2007 Land Cruiser 100"
+    ],
+    "limitations": [
+      "Aftermarket product-family grouping; not proof OEM interchangeability"
+    ]
+  },
+  {
+    "source_id": "SRC-014",
+    "title": "EU replacement-parts catalogue — 44250-60050",
+    "publisher": "AMCarParts",
+    "type": "aftermarket_catalogue",
+    "url": "https://www.amcarparts.co.uk/aftermarket/564973-steering-rack-for-toyota-land-oe-44250-60050",
+    "supports": [
+      "Aftermarket rack listing compares 44250-60050, 44250-60060 and 44250-60070; Land Cruiser 100 / LX470 1998–2002"
+    ],
+    "limitations": [
+      "Aftermarket cross-reference; should not be treated as OEM direct interchange without dimensions/valve/fitment check"
+    ]
+  },
+  {
+    "source_id": "SRC-015",
+    "title": "Toyota EPC Europe — Land Cruiser 100 steering gear",
+    "publisher": "ToyotaEPC.com (independent catalogue interface)",
+    "type": "EPC_mirror",
+    "url": "https://toyotaepc.com/toyota/land-cruiser/EU/front-steering-gear-link?model_dir=791550",
+    "supports": [
+      "Later 08/2002 rack part numbers split between 60100 LHD, 60110/60120 variants including VGRS; distinct from early 60050"
+    ],
+    "limitations": [
+      "EU catalogue summary; use VIN-specific diagram"
+    ]
+  }
+]

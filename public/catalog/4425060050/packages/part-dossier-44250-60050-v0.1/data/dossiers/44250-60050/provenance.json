@@ -1,0 +1,34 @@
+{
+  "dossier_id": "FS-BH-44250-60050-20261202",
+  "generated_at": "2026-12-02T03:13:34Z",
+  "method": "Operator source materials + EPC/catalogue research + owner forum evidence",
+  "claim_map": [
+    {
+      "claim": "44250-60050 is listed for UZJ100 General/LHD 01/1998–08/2002",
+      "source_ids": [
+        "SRC-001",
+        "SRC-003"
+      ]
+    },
+    {
+      "claim": "60060/60070 and later 60100/60110/60120 are separate OEM applications",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002",
+        "SRC-015"
+      ]
+    },
+    {
+      "claim": "Club Lexus owner reports mounting and hydraulic line differences between 60050 and 60100",
+      "source_ids": [
+        "SRC-008"
+      ]
+    },
+    {
+      "claim": "Operator-provided Prado 120 applicability file quarantined as unconfirmed for this OEM",
+      "asset_ids": [
+        "ASSET-006"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+﻿Keyword;Intent;Priority;Use
+суппорт BMW 34216776789;exact OEM;high;Primary
+34216776789 суппорт задний левый;OEM + position;high;Primary
+34 21 6 776 789;spaced OEM;high;Primary
+34216776789 BMW X5 E70;OEM + chassis;high;Secondary
+суппорт задний левый BMW X5 E70 4.8i;vehicle + position;high;Secondary
+суппорт задний левый BMW X5 F15 50i;vehicle + position;high;Secondary
+суппорт задний левый BMW X6 E71;vehicle + position;medium;VIN/engine gate
+суппорт задний левый BMW X6 F16 50i;vehicle + position;medium;VIN/engine gate
+34216776789 аналог;OEM + analog;high;Secondary
+MAXGEAR 82-1017 суппорт;brand + part;high;Secondary
+ELSTOCK 86-2133 суппорт;brand + part;high;Secondary
+BMW brake caliper left 34216776789;English OEM;high;International
+BMW rear left brake caliper X5 X6;English generic;medium;International
+ремонтный комплект суппорта BMW 34216769103;related component;medium;Do not merge with complete caliper

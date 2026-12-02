@@ -1,0 +1,149 @@
+{
+  "product_master_id": "PM-44250-60050-v0.1",
+  "status": "draft_unapproved",
+  "catalog_number": "44250-60050",
+  "brand": "Toyota",
+  "name": "Рулевой механизм с гидравлическим усилителем и реечным приводом",
+  "fitment_claim": "Отдельные ранние исполнения Land Cruiser 100 / UZJ100 и Lexus LX470; только после VIN/market/build/LHD-RHD confirmation",
+  "cross_references": [
+    {
+      "number": "44250-60050",
+      "status": "confirmed_with_scope",
+      "relationship": "Main OEM steering gear assembly",
+      "finding": "UZJ100 General/LHD; early 100 Series application with VIN/market/build constraints"
+    },
+    {
+      "number": "44250-60060",
+      "status": "separate_application",
+      "relationship": "Separate OEM steering gear assembly",
+      "finding": "EPC assigns to FZJ100/HDJ100 LHD; aftermarket catalogues sometimes group with 60050, not proven OEM interchange"
+    },
+    {
+      "number": "44250-60070",
+      "status": "separate_application",
+      "relationship": "Separate OEM steering gear assembly",
+      "finding": "EPC assigns UZJ100 GCC from 03/1999 to 08/2002"
+    },
+    {
+      "number": "44250-60030",
+      "status": "separate_application",
+      "relationship": "Separate OEM steering gear assembly",
+      "finding": "EPC assigns UZJ100 ARL variant 01/1998–08/2000"
+    },
+    {
+      "number": "44250-60040",
+      "status": "separate_application",
+      "relationship": "Separate OEM steering gear assembly",
+      "finding": "EPC assigns HDJ100 RHD 01/1998–08/2002"
+    },
+    {
+      "number": "44250-60090",
+      "status": "later_separate_application",
+      "relationship": "Later/market-specific OEM rack",
+      "finding": "HDJ100/UZJ100 RHD from 08/2002 to 09/2002"
+    },
+    {
+      "number": "44250-60100",
+      "status": "not_unconditional_replacement",
+      "relationship": "Later OEM rack",
+      "finding": "LHD variants from 08/2002; forum reports different mounting arrangement vs 60050"
+    },
+    {
+      "number": "44250-60110",
+      "status": "separate_later_application",
+      "relationship": "Later OEM rack",
+      "finding": "RHD variant from 08/2002; exact applicability depends on vehicle option"
+    },
+    {
+      "number": "44250-60120",
+      "status": "separate_later_application",
+      "relationship": "Later OEM rack",
+      "finding": "UZJ100 LHD with VGRS-related option in EPC listing"
+    },
+    {
+      "number": "44250-60050-84",
+      "status": "remanufactured_variant",
+      "relationship": "Remanufactured identifier reported by specialist seller",
+      "finding": "Seller describes remanufactured LHD rack; not same status as new genuine OEM"
+    }
+  ],
+  "seo_terms": [
+    {
+      "term": "44250-60050",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "4425060050",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "рулевая рейка Toyota Land Cruiser 100",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "рулевая рейка Toyota LC100",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "рулевая рейка Lexus LX470",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "рулевая рейка UZJ100",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "рулевая рейка 2UZ-FE",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "замена рулевой рейки Land Cruiser 100",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "ремонт рулевой рейки LX470",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "течь рулевой рейки LX470",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "стук рулевой рейки Land Cruiser 100",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "втулки рулевой рейки 100 серия",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "44250-60060 отличие от 44250-60050",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "44250-60100 вместо 44250-60050",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    }
+  ],
+  "publication_restrictions": [
+    "VIN-level fitment not performed",
+    "Exact steering rack geometry/ports/valve comparison across all OEM variants not completed",
+    "Wordstat/Google Trends volumes not measured",
+    "Forum sample is qualitative, not statistically representative",
+    "Prado 120 TXT quarantined; not evidence for this OEM"
+  ]
+}

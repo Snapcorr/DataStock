@@ -1,0 +1,15 @@
+﻿term,cluster,query_type,origin,measured_volume,status
+44250-60050,OEM exact,exact_number,analyst_seed,,seed_only_volume_not_measured
+4425060050,OEM no-hyphen,exact_number,analyst_seed,,seed_only_volume_not_measured
+рулевая рейка Toyota Land Cruiser 100,product/model,product_query,analyst_seed,,seed_only_volume_not_measured
+рулевая рейка Toyota LC100,product/model,abbreviation,analyst_seed,,seed_only_volume_not_measured
+рулевая рейка Lexus LX470,product/model,product_query,analyst_seed,,seed_only_volume_not_measured
+рулевая рейка UZJ100,model/frame,frame_query,analyst_seed,,seed_only_volume_not_measured
+рулевая рейка 2UZ-FE,engine,engine_query,analyst_seed,,seed_only_volume_not_measured
+замена рулевой рейки Land Cruiser 100,repair,repair_intent,analyst_seed,,seed_only_volume_not_measured
+ремонт рулевой рейки LX470,repair,repair_intent,analyst_seed,,seed_only_volume_not_measured
+течь рулевой рейки LX470,symptom,symptom_query,analyst_seed,,seed_only_volume_not_measured
+стук рулевой рейки Land Cruiser 100,symptom,symptom_query,analyst_seed,,seed_only_volume_not_measured
+втулки рулевой рейки 100 серия,component,component_query,analyst_seed,,seed_only_volume_not_measured
+44250-60060 отличие от 44250-60050,comparison,comparison_query,analyst_seed,,seed_only_volume_not_measured
+44250-60100 вместо 44250-60050,interchange,compatibility_query,analyst_seed,,seed_only_volume_not_measured

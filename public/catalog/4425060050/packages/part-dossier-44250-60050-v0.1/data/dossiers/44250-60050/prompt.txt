@@ -1,0 +1,8 @@
+HANDOFF — NEXT PROCESSOR
+Item: Toyota 44250-60050 steering gear assembly.
+Read: compendium.md, product-master.md, sources.json, research/*.csv, deviations.json.
+Critical: do not claim universal Land Cruiser 100 fitment. Check VIN, market, production date, LHD/RHD, frame and VGRS.
+Do not merge 44250-60050 with 60060/60070/60030/60040 or later 60090/60100/60110/60120 as unconditional equivalents.
+The supplied Prado 120 / 1KD-FTV applicability text is quarantined and must not be used as fitment proof.
+No prices or stock data are in scope.
+SEO search volumes were not measured; all seed terms remain unquantified.

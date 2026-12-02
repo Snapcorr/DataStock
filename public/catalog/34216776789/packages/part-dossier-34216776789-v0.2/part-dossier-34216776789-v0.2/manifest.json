@@ -1,0 +1,192 @@
+{
+  "dossier_id": "BMW-34216776789",
+  "build_id": "b72cd089-3687-46b1-b9d5-bd7a0b670653",
+  "version": "0.2",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 1726,
+      "sha256": "7f1e209753c4cd11cdc8e259d9c7f06dc95ca3aabf2a522be770d4e3a2674624"
+    },
+    {
+      "path": "assets/parts/PHOTO-SOURCES.md",
+      "size_bytes": 2213,
+      "sha256": "edb6d6519c14df06f43525b077ad521733da6ecc4f10418766aaa61a1379b5cf"
+    },
+    {
+      "path": "assets/parts/exist-replacement-list-crop.png",
+      "size_bytes": 2006590,
+      "sha256": "84c3d24a08918b5edea6a85fdaf580e8a96f3206a50f29c9a84d42f75744dfc0"
+    },
+    {
+      "path": "assets/parts/photo-gallery.html",
+      "size_bytes": 2829,
+      "sha256": "7e770d7f1e422431fffbbcc56d08a22218f4c5597f65971bc3deed9b3b30ef8a"
+    },
+    {
+      "path": "assets/parts/product-photo-reference.txt",
+      "size_bytes": 272,
+      "sha256": "2569a1561467d18074070ee20e539e63af03956df43f3f3143bbec73ebf94f96"
+    },
+    {
+      "path": "assets/source/exist-full-catalog-screenshot.png",
+      "size_bytes": 2979096,
+      "sha256": "a0200c80946c743772287e9bb0e393b791b98c47bf3dfca123d9ae75d3c72845"
+    },
+    {
+      "path": "assets/source/exist-offers-original.pdf",
+      "size_bytes": 2066997,
+      "sha256": "1a1a1979a8066db6e34df7d5fd2e4861dd91707f518a34ec55770f4f74ac2cd3"
+    },
+    {
+      "path": "assets/source/exist-page-01.png",
+      "size_bytes": 3465503,
+      "sha256": "8fd8e59412a1ca6275d0259de80a022fe37cc4926798c84eec6060f2556b1caa"
+    },
+    {
+      "path": "assets/source/zzap-export-original.txt",
+      "size_bytes": 46280,
+      "sha256": "070fe16b30b2dea90b07ce376ff4d9c70259f6adbb263ef0e662e27d3fef68fc"
+    },
+    {
+      "path": "assets/technical/realoem-exploded-diagram-reference.txt",
+      "size_bytes": 371,
+      "sha256": "db375f50bf63697052ec5e7364c8062e35fcbf6f794d0439366ca1f7eb52bd2f"
+    },
+    {
+      "path": "bundle.jsonl",
+      "size_bytes": 1088,
+      "sha256": "d0b143d5823c55a269cc570e20869c4cb386fe49c95641893157af14cedd2917"
+    },
+    {
+      "path": "checksums/sha256sums.txt",
+      "size_bytes": 3158,
+      "sha256": "cb5c489bed828b73ebe2eb7514cbe4f7b853c75277bc7854435a199ebab841b6"
+    },
+    {
+      "path": "checksums/validation-report.json",
+      "size_bytes": 1572,
+      "sha256": "a9d88504fdc451290fe6cef33e0673d796a122f8c0c383e66c01e712552690bf"
+    },
+    {
+      "path": "compendium.md",
+      "size_bytes": 4458,
+      "sha256": "eeb2fa224a9766fbe98bbb575ff4e650eac2865404189aa8942c529e130addac"
+    },
+    {
+      "path": "crosscheck.md",
+      "size_bytes": 941,
+      "sha256": "9dc8c54959ef5547b336d751da7b3427ef7d5c1388c4d93879b0a1c8808edd5b"
+    },
+    {
+      "path": "data.json",
+      "size_bytes": 12591,
+      "sha256": "fce9a747f7ba3fae522ebe0cc941d42d69218c5eb2e54b1943ef3433b2b92232"
+    },
+    {
+      "path": "deviations.json",
+      "size_bytes": 531,
+      "sha256": "2eb2ed105dd321be9eaff408f9b71496f02654ae2707963d30626b8b36aaa8a9"
+    },
+    {
+      "path": "docx/34216776789-product-master.docx",
+      "size_bytes": 37656,
+      "sha256": "873e59c2eae9a35d8bcf43847db03d800069d0a362c72e20f431106c356bb79d"
+    },
+    {
+      "path": "docx/34216776789-research-dossier.docx",
+      "size_bytes": 38278,
+      "sha256": "2fcc20c020027309da610afd0a93100da4cd72eefbb76e8b582e5d96e8d45d08"
+    },
+    {
+      "path": "meta.yaml",
+      "size_bytes": 276,
+      "sha256": "e88ae77c6066cf0fec5df2638120bce8285d4ce5eb7194ea77c958d1c237ea89"
+    },
+    {
+      "path": "pdf/34216776789-product-master.pdf",
+      "size_bytes": 51456,
+      "sha256": "78c54924b74e0c28b06645f20bbbb46f1b79029898a61e0f56e7dc6eb6c81cdb"
+    },
+    {
+      "path": "pdf/34216776789-research-dossier.pdf",
+      "size_bytes": 53591,
+      "sha256": "b17c0f05a5dd9f7e2a92a3a6517c724b77167dbdd93fd9c7e45785875860a79c"
+    },
+    {
+      "path": "product_master.json",
+      "size_bytes": 12591,
+      "sha256": "fce9a747f7ba3fae522ebe0cc941d42d69218c5eb2e54b1943ef3433b2b92232"
+    },
+    {
+      "path": "product_master.schema.json",
+      "size_bytes": 1485,
+      "sha256": "9391917e1a8f2e495d7c2e227d71b3d10a3f44e4336b5e0df27913829ff0ad78"
+    },
+    {
+      "path": "prompt.txt",
+      "size_bytes": 779,
+      "sha256": "7de4a54b268996da7614b05c7ee331931ffccaeee49b169228f6bc0d9258201a"
+    },
+    {
+      "path": "provenance.json",
+      "size_bytes": 1617,
+      "sha256": "3875ac754dd15e4fb3c1d78b4f2c0395579ed78bf54563c26b37c8f83a1e9834"
+    },
+    {
+      "path": "research/cross_reference_matrix.csv",
+      "size_bytes": 2049,
+      "sha256": "8969f21c9a23c96fd1ef6c7b1552f2992b450c60aa40e6acfdd2b0ad7dcf222c"
+    },
+    {
+      "path": "research/fitment_matrix.csv",
+      "size_bytes": 549,
+      "sha256": "1e5dfaf14e68d9f278f08aec7c7faecccf383e6c5d41362f3192df64172a1f7d"
+    },
+    {
+      "path": "research/forum_matrix.csv",
+      "size_bytes": 1196,
+      "sha256": "55dad0915a7f4a0d850044bb736f0bad011040724583b539a79676305cb083c9"
+    },
+    {
+      "path": "research/image_register.csv",
+      "size_bytes": 871,
+      "sha256": "742a37f5aeec86dd33a9389e92e77c16aa95e72f6ee0876a5d66f11072cf6e78"
+    },
+    {
+      "path": "research/photo_manifest.json",
+      "size_bytes": 2130,
+      "sha256": "83f1fb3c889f5478fe3b5e44e439aabe2842ff80bc5977c8c2489125c9528c3e"
+    },
+    {
+      "path": "research/related_components.csv",
+      "size_bytes": 868,
+      "sha256": "f55f3b2decb8823c3da6c6ad332dc9a7df865bdf4b600d65f96891007cca2e0d"
+    },
+    {
+      "path": "research/seo_keywords.csv",
+      "size_bytes": 1073,
+      "sha256": "7f8e3a8211563ae247935546e99c2c271eb3c3c034c46a057fe22a18a98b0729"
+    },
+    {
+      "path": "research/source_register.csv",
+      "size_bytes": 3531,
+      "sha256": "f253632edc47d3f3a9ad90eb6df73b512c5c8b515f7da4888f7fcca1e4b228bc"
+    },
+    {
+      "path": "schema.json",
+      "size_bytes": 1485,
+      "sha256": "9391917e1a8f2e495d7c2e227d71b3d10a3f44e4336b5e0df27913829ff0ad78"
+    },
+    {
+      "path": "sources.json",
+      "size_bytes": 5169,
+      "sha256": "11f5f32f0ee0071dfcc6f7a732a14b6508b938fa6c029ddf362fb9d6eda5a13f"
+    },
+    {
+      "path": "technical_discrepancies.md",
+      "size_bytes": 1235,
+      "sha256": "b1a8abc88e29609ea045ab6967c596a956e6c65c9cb71d883647dd5c6f2ced6a"
+    }
+  ]
+}

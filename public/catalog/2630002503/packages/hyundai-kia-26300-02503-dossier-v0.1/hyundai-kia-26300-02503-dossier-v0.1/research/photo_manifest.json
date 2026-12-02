@@ -1,0 +1,30 @@
+[
+  {
+    "id": "P01",
+    "view": "Фильтр и фирменная коробка, общий вид",
+    "url": "https://www.myparto.com/img/hyundai_oelfilter_2630002503_hy200d013e_202001221409_99.jpg",
+    "source": "myparto",
+    "exact_oem_visible": true
+  },
+  {
+    "id": "P02",
+    "view": "Фильтр с коробкой, маркировка OEM",
+    "url": "https://media.zid.store/a0347d27-8d78-4ba4-8b51-0eeb5567f946/a99b1ca7-ddc1-4925-8f53-aca64ef4ed5c.webp",
+    "source": "Quality Oil",
+    "exact_oem_visible": true
+  },
+  {
+    "id": "P03",
+    "view": "Фильтр отдельно, верхняя крышка и резьба",
+    "url": "https://images.2407.pl/media/images/products/2025/01/2025-30-01_23-00-26_17887325.jpg",
+    "source": "2407.pl",
+    "exact_oem_visible": true
+  },
+  {
+    "id": "P04",
+    "view": "Фильтр с оригинальной упаковкой, другой ракурс",
+    "url": "https://tavil.ru/netcat_files/438/1610/h_ed782427bc3396a953f25bba268c770c",
+    "source": "Tavil",
+    "exact_oem_visible": true
+  }
+]

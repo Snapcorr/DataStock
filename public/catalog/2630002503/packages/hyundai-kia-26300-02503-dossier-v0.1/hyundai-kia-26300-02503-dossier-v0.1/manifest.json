@@ -1,0 +1,80 @@
+{
+  "version": "0.1",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 1284,
+      "sha256": "0af52873c8bed6bdf6a320df5979f3a53f8bd085c0a230d2bd7ac9e42906d051"
+    },
+    {
+      "path": "assets/parts/PHOTO-SOURCES.md",
+      "size": 1274,
+      "sha256": "7f8121b745fa91a7a6242f3be94b445ef11a40c1141ea9ab1bf707f33eb0f27f"
+    },
+    {
+      "path": "assets/parts/photo-gallery.html",
+      "size": 2557,
+      "sha256": "01ad3d76daf91907ec136a7050428ddb23d18a5bd61087000bff92e3cb59a8e9"
+    },
+    {
+      "path": "assets/source/Hyundai-Kia-26300-02503-Фильтр-масляный-12-02-2026_05_48_AM.pdf",
+      "size": 14185067,
+      "sha256": "3741d9ba758af38aee02b162e46f4598b638e9fba0f8b52c4bc8f75d18d5ab26"
+    },
+    {
+      "path": "assets/source/Запчасти-для-иномарок-и-грузовых-авто-Поиск-запчастей-Купить-запчасти-Москва-и-область--12-02-2026_05_50_AM.pdf",
+      "size": 5294515,
+      "sha256": "8f5cecc6f2b3646fb284180587623a43cf58d613b85be0c84483d3251fc6ba2b"
+    },
+    {
+      "path": "checksums/validation.json",
+      "size": 387,
+      "sha256": "def1feb66cd1f75ed66bdced79444311d10f4552bbbb43a9337e094a618f90a7"
+    },
+    {
+      "path": "data/fitment.json",
+      "size": 24155,
+      "sha256": "166ba238a0bd6d53f702849e9538912573ddf784903397ca3f0ac2bc7a03e3fa"
+    },
+    {
+      "path": "data/product_master.json",
+      "size": 30803,
+      "sha256": "1fd58300ab0e38be4e9d0ce736b164c1ae719e3768b5631b9f9f4fef9ed85bac"
+    },
+    {
+      "path": "pdf/26300-02503-product-master.pdf",
+      "size": 48443,
+      "sha256": "c37277e64194c689328a50a9548a1c938e2261bcda482c5a0b48c8ce21c2b629"
+    },
+    {
+      "path": "pdf/26300-02503-research-dossier.pdf",
+      "size": 52259,
+      "sha256": "b9f4525aa6f2fb660945e15473f17ca2c4a7204e8ad5238275b806a57a9a1c08"
+    },
+    {
+      "path": "research/photo_manifest.json",
+      "size": 1085,
+      "sha256": "706bb1cc85390f78c072d875a12a6c6af5074713d20909aa273c45f42810c3c0"
+    },
+    {
+      "path": "research/sources.md",
+      "size": 1258,
+      "sha256": "00793df2047bb4cd0b72da08742bd2e116e94760a71272cde60a09f6b5b43139"
+    },
+    {
+      "path": "source/Hyundai-Kia-26300-02503-Фильтр-масляный-12-02-2026_05_48_AM.pdf",
+      "size": 14185067,
+      "sha256": "3741d9ba758af38aee02b162e46f4598b638e9fba0f8b52c4bc8f75d18d5ab26"
+    },
+    {
+      "path": "source/Запчасти-для-иномарок-и-грузовых-авто-Поиск-запчастей-Купить-запчасти-Москва-и-область--12-02-2026_05_50_AM.pdf",
+      "size": 5294515,
+      "sha256": "8f5cecc6f2b3646fb284180587623a43cf58d613b85be0c84483d3251fc6ba2b"
+    },
+    {
+      "path": "source/Новый текстовый документ(2).TXT",
+      "size": 14204,
+      "sha256": "d1789fce8619ed4e7b9b30cc9f49e88481b0d38bc7c180cf84f48222ac9755c5"
+    }
+  ]
+}

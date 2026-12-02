@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FULLSTOCKSP Part Dossier",
+  "type": "object",
+  "required": [
+    "dossier_id",
+    "catalog_number_original",
+    "research_status",
+    "operator_approval",
+    "numbers",
+    "applications",
+    "source_ids"
+  ],
+  "properties": {
+    "dossier_id": {
+      "type": "string"
+    },
+    "catalog_number_original": {
+      "type": "string"
+    },
+    "research_status": {
+      "enum": [
+        "complete",
+        "complete_with_gaps",
+        "incomplete",
+        "blocked"
+      ]
+    },
+    "operator_approval": {
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ]
+    },
+    "numbers": {
+      "type": "array"
+    },
+    "applications": {
+      "type": "array"
+    },
+    "source_ids": {
+      "type": "array"
+    },
+    "limitations": {
+      "type": "array"
+    }
+  }
+}

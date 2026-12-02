@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Automotive Part Dossier",
+  "type": "object",
+  "required": [
+    "dossier_id",
+    "dossier_version",
+    "status",
+    "identity",
+    "fitment",
+    "cross_references",
+    "source_masked_references",
+    "limitations"
+  ],
+  "properties": {
+    "dossier_id": {
+      "type": "string"
+    },
+    "build_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "dossier_version": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "complete_with_gaps",
+        "incomplete"
+      ]
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "make",
+        "oem",
+        "description_ru",
+        "position"
+      ]
+    },
+    "fitment": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 6,
+        "maxItems": 6
+      }
+    },
+    "cross_references": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 5,
+        "maxItems": 5
+      }
+    },
+    "source_masked_references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "brand",
+          "raw",
+          "status",
+          "reconstruction_allowed"
+        ]
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

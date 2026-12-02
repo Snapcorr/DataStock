@@ -1,0 +1,7 @@
+﻿asset_id,category,description,path,provenance,sha256
+ASSET-001,product_photo,Основная фотография рулевой рейки в сборе,assets/parts/asset-part-001.webp,operator_upload,f56d0c47bc7fa24bf26e96eca46cdb7ff48b93793f1fc0caffe43309f6c5f9ab
+ASSET-002,catalog_screenshot,Длинный скриншот ZZap по Toyota 44250-60050,assets/catalog/asset-catalog-001.webp,operator_upload,ce6b56937d62a36525ab2f2611a9415badbf8f0923b85a309ffa12b2340a9dc1
+ASSET-003,catalog_pdf,Исходный одностраничный PDF-скриншот ZZap,assets/source_inputs/source-zzap.pdf,operator_upload,65373df9922d4537b6db8b7d63f8c66ff43bbc2eb74bd3bd4e30df306eb344b6
+ASSET-004,catalog_pdf,Исходный одностраничный PDF-скриншот Autopiter,assets/source_inputs/source-autopiter.pdf,operator_upload,2fb8e47afa4216314e09a05870f6b7581a9b9b20c685fb38c6b86f8645c6eff1
+ASSET-005,fitment_text,Переданный перечень применяемости Land Cruiser 100 / Lexus LX series; исходный файл частично обрезан,assets/source_inputs/source-applicability-landcruiser-lx.txt,operator_upload,7a319746f2c4b3f9dabf3ba22af88c4193e8fd607631033cdef3afa1900a4e1f
+ASSET-006,quarantined_fitment_text,Переданный перечень Prado 120 / 1KD-FTV; не относится к подтверждённой области 44250-60050 и сохранён отдельно как возможная ошибка комплекта,assets/source_inputs/source-applicability-prado120-quarantined.txt,operator_upload,1656f3d9d1e36e7e2449d508f169aaf1ef5163c1122571a77b90c448c07d8d67

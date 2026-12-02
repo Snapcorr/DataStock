@@ -1,0 +1,6 @@
+﻿Make;Model;Chassis;Engine/trim;Position;Evidence/status
+BMW;X5;E70;4.8i / xDrive48i / xDrive50i;Rear left;"Catalog confirmed; verify VIN/options"
+BMW;X5;F15;xDrive50i;Rear left;"Catalog confirmed; verify VIN/options"
+BMW;X6;E71;ActiveHybrid / xDrive35i / xDrive50i;Rear left;"Catalog/vendor fitment; engine/year boundaries require VIN"
+BMW;X6;F16;xDrive50i;Rear left;"Catalog/vendor fitment; verify VIN/options"
+BMW;X5;E70;3.0sd / M57N2;Rear left;"Conditional: RealOEM/PartSouq show 34216776789 for S212A=No; otherwise 34216776787 appears"

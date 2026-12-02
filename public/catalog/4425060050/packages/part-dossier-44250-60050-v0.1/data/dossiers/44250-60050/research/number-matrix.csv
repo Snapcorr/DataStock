@@ -1,0 +1,11 @@
+﻿number,brand,relationship,finding,source_ids,status
+44250-60050,Toyota,Main OEM steering gear assembly,UZJ100 General/LHD; early 100 Series application with VIN/market/build constraints,SRC-001; SRC-002; SRC-003,confirmed_with_scope
+44250-60060,Toyota,Separate OEM steering gear assembly,"EPC assigns to FZJ100/HDJ100 LHD; aftermarket catalogues sometimes group with 60050, not proven OEM interchange",SRC-001; SRC-002; SRC-013; SRC-014,separate_application
+44250-60070,Toyota,Separate OEM steering gear assembly,EPC assigns UZJ100 GCC from 03/1999 to 08/2002,SRC-001; SRC-002,separate_application
+44250-60030,Toyota,Separate OEM steering gear assembly,EPC assigns UZJ100 ARL variant 01/1998–08/2000,SRC-001,separate_application
+44250-60040,Toyota,Separate OEM steering gear assembly,EPC assigns HDJ100 RHD 01/1998–08/2002,SRC-001,separate_application
+44250-60090,Toyota,Later/market-specific OEM rack,HDJ100/UZJ100 RHD from 08/2002 to 09/2002,SRC-001,later_separate_application
+44250-60100,Toyota,Later OEM rack,LHD variants from 08/2002; forum reports different mounting arrangement vs 60050,SRC-001; SRC-015; SRC-008,not_unconditional_replacement
+44250-60110,Toyota,Later OEM rack,RHD variant from 08/2002; exact applicability depends on vehicle option,SRC-015,separate_later_application
+44250-60120,Toyota,Later OEM rack,UZJ100 LHD with VGRS-related option in EPC listing,SRC-015,separate_later_application
+44250-60050-84,Toyota/Reman,Remanufactured identifier reported by specialist seller,Seller describes remanufactured LHD rack; not same status as new genuine OEM,SRC-005,remanufactured_variant

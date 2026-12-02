@@ -1,0 +1,6 @@
+﻿Image ID;Path/URL;Title;Storage;Purpose;Source
+IMG-001;assets/source/exist-page-01.png;Exist.ru screenshot page 1;Local;"Source screenshot; catalog offers and masked refs";User-provided PDF
+IMG-002;assets/parts/exist-replacement-list-crop.png;Exist replacement-list crop;Local;Readable crop of offers/partial replacement references;User-provided PDF
+IMG-003;assets/source/exist-full-catalog-screenshot.png;Exist full catalog screenshot;Local;Full page evidence;User-provided PDF
+IMG-004;https://www.realoem.com/bmw/images/diag_78pc.jpg;BMW rear brake exploded diagram;External URL;"Technical illustration; caliper callout 01";RealOEM
+IMG-005;https://www.europaparts.com/media/catalog/product/cache/abf26066ecd46d435ee2486b4a5aee03/3/4/34216776789.jpg;BMW 34216776789 product photo;External URL;"Product image reference; not downloaded into archive";Europa Parts

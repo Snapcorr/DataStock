@@ -1,0 +1,122 @@
+[
+  {
+    "source_id": "SRC-USER-EXIST",
+    "type": "User-provided",
+    "title": "Exist PDF screenshot",
+    "role": "Primary intake",
+    "evidence": "Original requested number, offer names, masked replacement numbers and related components",
+    "path_or_url": "assets/source/exist-offers-original.pdf"
+  },
+  {
+    "source_id": "SRC-USER-ZZAP",
+    "type": "User-provided",
+    "title": "ZZAP TXT export",
+    "role": "Primary intake",
+    "evidence": "Used listings, exact OEM search result, seller claims, count/availability statistics",
+    "path_or_url": "assets/source/zzap-export-original.txt"
+  },
+  {
+    "source_id": "SRC-REALOEM-E70",
+    "type": "Web",
+    "title": "RealOEM BMW X5 E70 4.8i rear brake diagram",
+    "role": "Catalog evidence",
+    "evidence": "34216776789 = Caliper housing left; 34216776790 right; carrier 34216776801; ancillary components",
+    "path_or_url": "https://www.realoem.com/bmw/enUS/showparts?diagId=34_1585&id=FE81-EUR---E70-BMW-X5+4.8i"
+  },
+  {
+    "source_id": "SRC-REALOEM-F15",
+    "type": "Web",
+    "title": "RealOEM BMW X5 F15 50iX rear brake diagram",
+    "role": "Catalog evidence",
+    "evidence": "34216776789 = Caliper housing left; 34216776790 right; carrier 34216776801",
+    "path_or_url": "https://www.realoem.com/bmw/enUS/showparts?diagId=34_1773&id=KR63-USA-08_2012_F15_BMW_X5_50iX"
+  },
+  {
+    "source_id": "SRC-PARTSOUQ",
+    "type": "Web",
+    "title": "PartSouq BMW X5 3.0sd E70 catalog",
+    "role": "Catalog evidence",
+    "evidence": "S212A=No condition for 34216776789; alternative 34216776787; rear carrier differences",
+    "path_or_url": "https://partsouq.com/en/catalog/genuine/unit?c=BMW&cid=236466&q=&ssd=%24%2AKwHl0cDdoqWhv7Czh5u7tL2piY6QqbWwp-vn86Wvkav1sbi3rLq-5OLz_PWltrrqoqb15-Hyqqikk_Wi6fXs8-PjieDmtrW-qqiks6GWqvH4oqasq6yuobO5uu3s-Zet872-svPztKC-4ubk5Ob0_fOs9P_19uvw9ZCX47-i4QAAAACLKTEL%24&uid=1934415231&vid=115379179"
+  },
+  {
+    "source_id": "SRC-BMWPARTSDEAL",
+    "type": "Web",
+    "title": "BMW Parts Deal product/fitment",
+    "role": "Secondary catalog/vendor",
+    "evidence": "X5 E70/F15 and X6 E72/E71/F16 listed; still requires vehicle/VIN validation",
+    "path_or_url": "https://www.bmwpartsdeal.com/parts/bmw-caliper_housing_left-34216776789.html"
+  },
+  {
+    "source_id": "SRC-ECS",
+    "type": "Web",
+    "title": "ECS Tuning genuine BMW part",
+    "role": "Secondary catalog/vendor",
+    "evidence": "Number format variants and fitment subset; fitment warning is vendor-supplied",
+    "path_or_url": "https://www.ecstuning.com/b-genuine-bmw-parts/caliper-housing/34216776789/"
+  },
+  {
+    "source_id": "SRC-AK24",
+    "type": "Web",
+    "title": "AK24 OE search 34216776789",
+    "role": "Aftermarket cross reference",
+    "evidence": "MAXGEAR 82-1017 and ELSTOCK 86-2133; 44 mm piston, ATE, rear left, 345x24 mm",
+    "path_or_url": "https://www.ak24parts.com/en/spareparts/oe/34216776789"
+  },
+  {
+    "source_id": "SRC-SPARETO",
+    "type": "Web",
+    "title": "Spareto MAXGEAR 82-1017",
+    "role": "Aftermarket cross reference",
+    "evidence": "Expanded manufacturer cross-reference matrix and vehicle count",
+    "path_or_url": "https://spareto.com/products/maxgear-brake-caliper/82-1017"
+  },
+  {
+    "source_id": "SRC-OSCARO",
+    "type": "Web",
+    "title": "Oscaro A.B.S. 431131",
+    "role": "Aftermarket cross reference",
+    "evidence": "OE link, technical dimensions and expanded cross references",
+    "path_or_url": "https://www.oscaro.com/etrier-de-frein-a-b-s-all-brake-systems-bv-431131-9699072-78-p"
+  },
+  {
+    "source_id": "SRC-FORUM-1",
+    "type": "Forum",
+    "title": "Bimmer Owners Club rear knocking",
+    "role": "Community/demand intelligence",
+    "evidence": "Rear brake area diagnosis, not caliper-specific",
+    "path_or_url": "https://www.bimmerownersclub.com/forums/topic/20526-rear-knocking/"
+  },
+  {
+    "source_id": "SRC-FORUM-2",
+    "type": "Forum",
+    "title": "Bimmerforums E70 strange brake problem",
+    "role": "Community/demand intelligence",
+    "evidence": "Brake drag diagnostic discussion",
+    "path_or_url": "https://www.bimmerforums.com/forum/archive/index.php/t-2444174.html"
+  },
+  {
+    "source_id": "SRC-FORUM-3",
+    "type": "Forum",
+    "title": "Xoutpost brake caliper",
+    "role": "Community/demand intelligence",
+    "evidence": "Seized caliper/piston corrosion anecdote, older chassis",
+    "path_or_url": "https://xoutpost.com/bmw-sav-forums/x5-e53-forum/64382-brake-caliper.html"
+  },
+  {
+    "source_id": "SRC-IMAGE-PHOTO",
+    "type": "Web image",
+    "title": "Europa Parts product image",
+    "role": "Visual reference only",
+    "evidence": "Product photo URL; not embedded locally because remote retrieval unavailable in runtime",
+    "path_or_url": "https://www.europaparts.com/media/catalog/product/cache/abf26066ecd46d435ee2486b4a5aee03/3/4/34216776789.jpg"
+  },
+  {
+    "source_id": "SRC-IMAGE-DIAGRAM",
+    "type": "Web image",
+    "title": "RealOEM exploded rear brake diagram",
+    "role": "Technical illustration",
+    "evidence": "Diagram link; source page identifies caliper housing at callout 01",
+    "path_or_url": "https://www.realoem.com/bmw/images/diag_78pc.jpg"
+  }
+]

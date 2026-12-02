@@ -1,0 +1,464 @@
+{
+  "dossier_id": "FS-BH-44250-60050-20261202",
+  "catalog_number_original": "44250-60050",
+  "catalog_number_slug": "44250-60050",
+  "brand": "Toyota",
+  "part_name": "GEAR ASSY, POWER STEERING (FOR RACK & PINION)",
+  "part_name_ru": "Рулевой механизм / рулевая рейка гидроусилителя в сборе",
+  "vehicle_family": [
+    "Land Cruiser 100 / UZJ100",
+    "Lexus LX470 / UZJ100"
+  ],
+  "research_status": "complete_with_gaps",
+  "operator_approval": "pending",
+  "package_status": "draft",
+  "fitment_rule": "VIN, market, production date, LHD/RHD, frame code and VGRS must be checked; no universal fitment claim",
+  "numbers": [
+    {
+      "number": "44250-60050",
+      "brand": "Toyota",
+      "relationship": "Main OEM steering gear assembly",
+      "finding": "UZJ100 General/LHD; early 100 Series application with VIN/market/build constraints",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002",
+        "SRC-003"
+      ],
+      "status": "confirmed_with_scope"
+    },
+    {
+      "number": "44250-60060",
+      "brand": "Toyota",
+      "relationship": "Separate OEM steering gear assembly",
+      "finding": "EPC assigns to FZJ100/HDJ100 LHD; aftermarket catalogues sometimes group with 60050, not proven OEM interchange",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002",
+        "SRC-013",
+        "SRC-014"
+      ],
+      "status": "separate_application"
+    },
+    {
+      "number": "44250-60070",
+      "brand": "Toyota",
+      "relationship": "Separate OEM steering gear assembly",
+      "finding": "EPC assigns UZJ100 GCC from 03/1999 to 08/2002",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "status": "separate_application"
+    },
+    {
+      "number": "44250-60030",
+      "brand": "Toyota",
+      "relationship": "Separate OEM steering gear assembly",
+      "finding": "EPC assigns UZJ100 ARL variant 01/1998–08/2000",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "status": "separate_application"
+    },
+    {
+      "number": "44250-60040",
+      "brand": "Toyota",
+      "relationship": "Separate OEM steering gear assembly",
+      "finding": "EPC assigns HDJ100 RHD 01/1998–08/2002",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "status": "separate_application"
+    },
+    {
+      "number": "44250-60090",
+      "brand": "Toyota",
+      "relationship": "Later/market-specific OEM rack",
+      "finding": "HDJ100/UZJ100 RHD from 08/2002 to 09/2002",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "status": "later_separate_application"
+    },
+    {
+      "number": "44250-60100",
+      "brand": "Toyota",
+      "relationship": "Later OEM rack",
+      "finding": "LHD variants from 08/2002; forum reports different mounting arrangement vs 60050",
+      "source_ids": [
+        "SRC-001",
+        "SRC-015",
+        "SRC-008"
+      ],
+      "status": "not_unconditional_replacement"
+    },
+    {
+      "number": "44250-60110",
+      "brand": "Toyota",
+      "relationship": "Later OEM rack",
+      "finding": "RHD variant from 08/2002; exact applicability depends on vehicle option",
+      "source_ids": [
+        "SRC-015"
+      ],
+      "status": "separate_later_application"
+    },
+    {
+      "number": "44250-60120",
+      "brand": "Toyota",
+      "relationship": "Later OEM rack",
+      "finding": "UZJ100 LHD with VGRS-related option in EPC listing",
+      "source_ids": [
+        "SRC-015"
+      ],
+      "status": "separate_later_application"
+    },
+    {
+      "number": "44250-60050-84",
+      "brand": "Toyota/Reman",
+      "relationship": "Remanufactured identifier reported by specialist seller",
+      "finding": "Seller describes remanufactured LHD rack; not same status as new genuine OEM",
+      "source_ids": [
+        "SRC-005"
+      ],
+      "status": "remanufactured_variant"
+    }
+  ],
+  "applications": [
+    {
+      "vehicle": "Toyota Land Cruiser 100",
+      "frame": "UZJ100",
+      "engine": "2UZ-FE",
+      "period": "01/1998–08/2002 in EPC family view",
+      "market_drive": "General / LHD",
+      "part_number": "44250-60050",
+      "finding": "ToyotaEPC lists 60050 for UZJ100 General and LHD; US catalogue confirms UZJ100",
+      "source_ids": [
+        "SRC-001",
+        "SRC-003"
+      ],
+      "status": "confirmed_with_market_and_build_constraints"
+    },
+    {
+      "vehicle": "Toyota Land Cruiser 100",
+      "frame": "UZJ100L-GCPEKV",
+      "engine": "2UZ-FE",
+      "period": "01/1998–03/1999 (specific code record)",
+      "market_drive": "General / LHD",
+      "part_number": "44250-60050",
+      "finding": "PartSouq record lists 60050 through 1999-03; later row in same model family changes to 60070 for GCC",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "status": "specific_catalog_record"
+    },
+    {
+      "vehicle": "Toyota Land Cruiser 100",
+      "frame": "FZJ100 / HDJ100",
+      "engine": "various",
+      "period": "01/1998–08/2002",
+      "market_drive": "LHD / RHD varies",
+      "part_number": "NOT 60050 by default",
+      "finding": "EPC assigns 60060 to FZJ100/HDJ100 LHD and 60040 to HDJ100 RHD; do not collapse into 60050",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "status": "separate_oem_numbers"
+    },
+    {
+      "vehicle": "Toyota Land Cruiser 100",
+      "frame": "UZJ100 GCC",
+      "engine": "2UZ-FE",
+      "period": "03/1999–08/2002",
+      "market_drive": "GCC",
+      "part_number": "44250-60070",
+      "finding": "Separate EPC number for GCC; not 60050",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "status": "separate_oem_number"
+    },
+    {
+      "vehicle": "Toyota Land Cruiser 100",
+      "frame": "UZJ100 RHD",
+      "engine": "2UZ-FE",
+      "period": "01/1998–08/2002",
+      "market_drive": "RHD",
+      "part_number": "44250-60030 / other variant-specific",
+      "finding": "EPC separates ARL and RHD variants; 60050 not assumed",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "status": "separate_oem_numbers"
+    },
+    {
+      "vehicle": "Toyota Land Cruiser 100",
+      "frame": "FZJ100 / HDJ100 / UZJ100",
+      "engine": "various",
+      "period": "from 08/2002",
+      "market_drive": "LHD / RHD / VGRS dependent",
+      "part_number": "44250-60090 / 60100 / 60110 / 60120",
+      "finding": "Later rack numbers split by steering side and VGRS; later racks not blanket replacements for 60050",
+      "source_ids": [
+        "SRC-001",
+        "SRC-015"
+      ],
+      "status": "later_design_separate"
+    },
+    {
+      "vehicle": "Lexus LX470",
+      "frame": "UZJ100",
+      "engine": "2UZ-FE",
+      "period": "1998–2003 broad dealer/cross-reference range; exact build per EPC",
+      "market_drive": "North America / General; LHD",
+      "part_number": "44250-60050",
+      "finding": "LexusPartsNow and ToyoDIY list LX470; Toyota EPC UZJ100 LHD/General; exact VIN and build date required",
+      "source_ids": [
+        "SRC-003",
+        "SRC-004",
+        "SRC-007"
+      ],
+      "status": "supported_with_vin_check"
+    },
+    {
+      "vehicle": "Toyota Land Cruiser Prado 120",
+      "frame": "KDJ120 / 1KD-FTV",
+      "engine": "1KD-FTV",
+      "period": "09/2002–03/2010 in supplied TXT",
+      "market_drive": "various",
+      "part_number": "NOT CONFIRMED / exclude",
+      "finding": "This file appears to be carried over from prior 88320-6A081 dossier; no supporting 44250-60050 EPC link found",
+      "source_ids": [],
+      "status": "quarantined_not_fitment"
+    }
+  ],
+  "forum_research": [
+    {
+      "platform": "Club Lexus Russia",
+      "thread": "Рулевая рейка на LX470 дорестайл от TLC100 2002 г.",
+      "date": "2015-09-17",
+      "summary": "Owner of 2000 US LX470 without VGRS states original rack 44250-60050; describes mount difference to later 44250-60100 and hydraulic line/valve connection concerns",
+      "source_id": "SRC-008",
+      "signal": "direct part-number mention; owner experience",
+      "limitations": "Single vehicle; not interchange proof"
+    },
+    {
+      "platform": "IH8MUD",
+      "thread": "Steering Rack Differences",
+      "date": "2018-01-03",
+      "summary": "FZJ100 rack 44250-60060 contrasted with North American UZJ100 rack 44250-60050; user suspects control valve is the key difference",
+      "source_id": "SRC-009",
+      "signal": "OEM variant distinction / technical question",
+      "limitations": "Speculation about valve; not verified"
+    },
+    {
+      "platform": "IH8MUD",
+      "thread": "100 Series steering rack 44250-60050 snaps in half (OEM and Aftermarket)",
+      "date": "2025-11-07; follow-up 2026",
+      "summary": "Field report of steering rack housing failure under severe off-road use; discussion of polyurethane vs rubber bushings and rack retrofit",
+      "source_id": "SRC-010",
+      "signal": "failure / durability / bushing discussion",
+      "limitations": "Severe modified off-road context; anecdotal"
+    },
+    {
+      "platform": "IH8MUD",
+      "thread": "Steering Rack Replacement Questions",
+      "date": "2025-06-30",
+      "summary": "Owner reports fitting 44250-60050 to 1998 Land Cruiser; describes access/removal challenge and corroded input spline",
+      "source_id": "SRC-011",
+      "signal": "installation experience",
+      "limitations": "One owner report"
+    },
+    {
+      "platform": "Timmy the Toolman",
+      "thread": "Steering Rack Replacement (LX470 & 100 Series Land Cruiser)",
+      "date": "2025-08-14",
+      "summary": "Video walkthrough covers rack removal/installation; lists 44250-60050 for early models and consumables/torque values",
+      "source_id": "SRC-012",
+      "signal": "repair content",
+      "limitations": "Secondary source; validate torque against workshop manual"
+    }
+  ],
+  "seo": {
+    "status": "seed_only_not_measured",
+    "terms": [
+      {
+        "term": "44250-60050",
+        "cluster": "OEM exact",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "4425060050",
+        "cluster": "OEM no-hyphen",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "рулевая рейка Toyota Land Cruiser 100",
+        "cluster": "product/model",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "рулевая рейка Toyota LC100",
+        "cluster": "product/model",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "рулевая рейка Lexus LX470",
+        "cluster": "product/model",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "рулевая рейка UZJ100",
+        "cluster": "model/frame",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "рулевая рейка 2UZ-FE",
+        "cluster": "engine",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "замена рулевой рейки Land Cruiser 100",
+        "cluster": "repair",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "ремонт рулевой рейки LX470",
+        "cluster": "repair",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "течь рулевой рейки LX470",
+        "cluster": "symptom",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "стук рулевой рейки Land Cruiser 100",
+        "cluster": "symptom",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "втулки рулевой рейки 100 серия",
+        "cluster": "component",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "44250-60060 отличие от 44250-60050",
+        "cluster": "comparison",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      },
+      {
+        "term": "44250-60100 вместо 44250-60050",
+        "cluster": "interchange",
+        "origin": "analyst_seed",
+        "measured_volume": null
+      }
+    ]
+  },
+  "assets": [
+    {
+      "asset_id": "ASSET-001",
+      "category": "product_photo",
+      "description": "Основная фотография рулевой рейки в сборе",
+      "original_filename": "SUVO4Q~1(1).webp",
+      "path": "assets/parts/asset-part-001.webp",
+      "provenance": "operator_upload",
+      "sha256": "f56d0c47bc7fa24bf26e96eca46cdb7ff48b93793f1fc0caffe43309f6c5f9ab",
+      "size_bytes": 27940,
+      "mime_type": "image/webp",
+      "width": 2048,
+      "height": 1542
+    },
+    {
+      "asset_id": "ASSET-002",
+      "category": "catalog_screenshot",
+      "description": "Длинный скриншот ZZap по Toyota 44250-60050",
+      "original_filename": "Toyota-44250-60050-Рейка-рулевая-12-02-2026_05_15_AM.webp",
+      "path": "assets/catalog/asset-catalog-001.webp",
+      "provenance": "operator_upload",
+      "sha256": "ce6b56937d62a36525ab2f2611a9415badbf8f0923b85a309ffa12b2340a9dc1",
+      "size_bytes": 41754,
+      "mime_type": "image/webp",
+      "width": 269,
+      "height": 2047
+    },
+    {
+      "asset_id": "ASSET-003",
+      "category": "catalog_pdf",
+      "description": "Исходный одностраничный PDF-скриншот ZZap",
+      "original_filename": "Запчасти-для-иномарок-и-грузовых-авто-Поиск-запчастей-Купить-запчасти-Москва-и-область--12-02-2026_05_16_AM.pdf",
+      "path": "assets/source_inputs/source-zzap.pdf",
+      "provenance": "operator_upload",
+      "sha256": "65373df9922d4537b6db8b7d63f8c66ff43bbc2eb74bd3bd4e30df306eb344b6",
+      "size_bytes": 4999151
+    },
+    {
+      "asset_id": "ASSET-004",
+      "category": "catalog_pdf",
+      "description": "Исходный одностраничный PDF-скриншот Autopiter",
+      "original_filename": "Купить-РУЛЕВОЙ-МЕХАНИЗМ-GEAR-ASSY-POWER-4425060050-Toyota-цена-в-интернет-магазине-Автопитер-12-02-2026_05_17_AM.pdf",
+      "path": "assets/source_inputs/source-autopiter.pdf",
+      "provenance": "operator_upload",
+      "sha256": "2fb8e47afa4216314e09a05870f6b7581a9b9b20c685fb38c6b86f8645c6eff1",
+      "size_bytes": 5431030
+    },
+    {
+      "asset_id": "ASSET-005",
+      "category": "fitment_text",
+      "description": "Переданный перечень применяемости Land Cruiser 100 / Lexus LX series; исходный файл частично обрезан",
+      "original_filename": "Новый текстовый документ.TXT",
+      "path": "assets/source_inputs/source-applicability-landcruiser-lx.txt",
+      "provenance": "operator_upload",
+      "sha256": "7a319746f2c4b3f9dabf3ba22af88c4193e8fd607631033cdef3afa1900a4e1f",
+      "size_bytes": 1717
+    },
+    {
+      "asset_id": "ASSET-006",
+      "category": "quarantined_fitment_text",
+      "description": "Переданный перечень Prado 120 / 1KD-FTV; не относится к подтверждённой области 44250-60050 и сохранён отдельно как возможная ошибка комплекта",
+      "original_filename": "Применимость(1).TXT",
+      "path": "assets/source_inputs/source-applicability-prado120-quarantined.txt",
+      "provenance": "operator_upload",
+      "sha256": "1656f3d9d1e36e7e2449d508f169aaf1ef5163c1122571a77b90c448c07d8d67",
+      "size_bytes": 1073
+    }
+  ],
+  "source_ids": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-005",
+    "SRC-006",
+    "SRC-007",
+    "SRC-008",
+    "SRC-009",
+    "SRC-010",
+    "SRC-011",
+    "SRC-012",
+    "SRC-013",
+    "SRC-014",
+    "SRC-015"
+  ],
+  "limitations": [
+    "VIN-level fitment not performed",
+    "Exact steering rack geometry/ports/valve comparison across all OEM variants not completed",
+    "Wordstat/Google Trends volumes not measured",
+    "Forum sample is qualitative, not statistically representative",
+    "Prado 120 TXT quarantined; not evidence for this OEM"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "user_inputs": [
+    {
+      "path": "assets/source/exist-offers-original.pdf",
+      "uploaded_name": "BMW-34-21-6-776-789-Суппорт-тормозной-левый-12-02-2026_06_13_AM.pdf"
+    },
+    {
+      "path": "assets/source/zzap-export-original.txt",
+      "uploaded_name": "Новый текстовый документ(1).TXT"
+    }
+  ],
+  "web_research_sources": [
+    "SRC-REALOEM-E70",
+    "SRC-REALOEM-F15",
+    "SRC-PARTSOUQ",
+    "SRC-BMWPARTSDEAL",
+    "SRC-ECS",
+    "SRC-AK24",
+    "SRC-SPARETO",
+    "SRC-OSCARO",
+    "SRC-FORUM-1",
+    "SRC-FORUM-2",
+    "SRC-FORUM-3",
+    "SRC-IMAGE-PHOTO",
+    "SRC-IMAGE-DIAGRAM"
+  ],
+  "image_provenance": [
+    {
+      "id": "IMG-001",
+      "path_or_url": "assets/source/exist-page-01.png",
+      "source": "User-provided PDF"
+    },
+    {
+      "id": "IMG-002",
+      "path_or_url": "assets/parts/exist-replacement-list-crop.png",
+      "source": "User-provided PDF"
+    },
+    {
+      "id": "IMG-003",
+      "path_or_url": "assets/source/exist-full-catalog-screenshot.png",
+      "source": "User-provided PDF"
+    },
+    {
+      "id": "IMG-004",
+      "path_or_url": "https://www.realoem.com/bmw/images/diag_78pc.jpg",
+      "source": "RealOEM"
+    },
+    {
+      "id": "IMG-005",
+      "path_or_url": "https://www.europaparts.com/media/catalog/product/cache/abf26066ecd46d435ee2486b4a5aee03/3/4/34216776789.jpg",
+      "source": "Europa Parts"
+    }
+  ],
+  "rules": [
+    "Raw catalog strings preserved",
+    "Masked strings not reconstructed",
+    "Forum claims not treated as fitment proof",
+    "No pricing carried into product master"
+  ]
+}

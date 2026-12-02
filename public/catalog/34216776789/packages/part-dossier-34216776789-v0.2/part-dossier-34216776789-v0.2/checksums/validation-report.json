@@ -1,0 +1,28 @@
+{
+  "status": "PASS_WITH_WARNINGS",
+  "pdf_validation": {
+    "34216776789-product-master.pdf": {
+      "pages": 2,
+      "has_cyrillic": true,
+      "bad_I_runs": 0,
+      "text_sample": "BMW 34216776789 · dossier v0.2\nСтр. 1\nBMW 34216776789 — Product Master\nBMW OEM 34216776789 | 34 21 6 776 789 | версия 0.2\nНазвание карточки\nСуппорт тормозной задний левый BMW 34216776789 — оригинал\nОписание\nОригинальный задний левый тормозн"
+    },
+    "34216776789-research-dossier.pdf": {
+      "pages": 2,
+      "has_cyrillic": true,
+      "bad_I_runs": 0,
+      "text_sample": "BMW 34216776789 · dossier v0.2\nСтр. 1\nBMW 34216776789 — исследовательское досье\nBMW OEM 34216776789 | 34 21 6 776 789 | версия 0.2\n1. Идентификация\nBMW OEM 34216776789 (34 21 6 776 789). Наименование каталога: Caliper housing left — корпус "
+    }
+  },
+  "font_embedded": "DejaVu Sans Unicode",
+  "photo_search": "PASS",
+  "photo_sources_found": 3,
+  "additional_gallery_source_found": 1,
+  "photo_binary_download": "FAILED_EXTERNAL_NETWORK_DNS",
+  "photo_binaries_local": 0,
+  "gallery_layout": "4:3 landscape cards, 2-column desktop grid",
+  "warnings": [
+    "Product photos are source-hosted URLs, not local binaries; fetch and check into assets/parts before a fully self-contained deployment.",
+    "One additional B-Parts listing exposes a 4-image gallery, but direct image URLs were not extracted."
+  ]
+}

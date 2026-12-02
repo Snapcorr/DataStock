@@ -1,0 +1,10 @@
+# Downstream SEO / listing assistant handoff
+
+Use this archive as the complete research snapshot for BMW OEM 34216776789.
+Do not repeat external research unless the user explicitly asks for an update.
+Preserve the exact OEM number and distinguish the caliper housing from the carrier and repair kits.
+Do not treat any source number containing asterisks or dots as a full number; preserve it as truncated.
+Use only confirmed fitment claims and retain the S212A option gate for E70 3.0sd.
+Never claim universal X5/X6 compatibility. Ask for VIN only if a later workflow specifically requires vehicle-level validation.
+Exclude volatile seller prices from evergreen product copy.
+Use the included SEO keywords and title/description proposals, but keep the VIN warning in the listing.

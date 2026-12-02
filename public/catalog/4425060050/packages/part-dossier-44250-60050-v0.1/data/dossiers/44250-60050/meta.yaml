@@ -1,0 +1,9 @@
+dossier_id: FS-BH-44250-60050-20261202
+catalog_number_original: "44250-60050"
+catalog_number_slug: "44250-60050"
+version: "0.1"
+generated_at: "2026-12-02T03:13:34Z"
+research_status: "complete_with_gaps"
+operator_approval: "pending"
+package_status: "draft"
+hash_algorithm: "SHA-256"

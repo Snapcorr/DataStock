@@ -1,0 +1,35 @@
+{
+  "status": "draft",
+  "items": [
+    {
+      "id": "DEV-001",
+      "type": "fitment",
+      "severity": "major",
+      "description": "Exact VIN fitment not checked; fitment depends on market/build/steering side/frame"
+    },
+    {
+      "id": "DEV-002",
+      "type": "interchange",
+      "severity": "major",
+      "description": "Aftermarket catalogues group several 44250-600xx numbers, while EPC separates them; do not assert universal interchange"
+    },
+    {
+      "id": "DEV-003",
+      "type": "input_mismatch",
+      "severity": "major",
+      "description": "Prado 120 / 1KD-FTV applicability TXT likely carried over from prior dossier; quarantined"
+    },
+    {
+      "id": "DEV-004",
+      "type": "seo",
+      "severity": "minor",
+      "description": "Search demand volume not measured; seed terms only"
+    },
+    {
+      "id": "DEV-005",
+      "type": "community",
+      "severity": "minor",
+      "description": "Forum evidence is qualitative and anecdotal"
+    }
+  ]
+}

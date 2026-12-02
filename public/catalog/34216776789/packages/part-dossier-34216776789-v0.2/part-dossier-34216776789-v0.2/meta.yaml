@@ -1,0 +1,9 @@
+dossier_id: BMW-34216776789
+build_id: b72cd089-3687-46b1-b9d5-bd7a0b670653
+dossier_version: 0.2
+status: complete_with_gaps
+generated_at: 2026-12-02T03:24:06.783853+00:00
+builder: part-dossier-packager
+builder_version: 1.0.0
+oem: "34216776789"
+oem_formatted: "34 21 6 776 789"

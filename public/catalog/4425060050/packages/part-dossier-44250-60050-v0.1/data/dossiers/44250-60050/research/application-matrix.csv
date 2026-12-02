@@ -1,0 +1,9 @@
+﻿vehicle,frame_or_model,engine,production_period,market_drive,part_number,finding,source_ids,status
+Toyota Land Cruiser 100,UZJ100,2UZ-FE,01/1998–08/2002 in EPC family view,General / LHD,44250-60050,ToyotaEPC lists 60050 for UZJ100 General and LHD; US catalogue confirms UZJ100,SRC-001; SRC-003,confirmed_with_market_and_build_constraints
+Toyota Land Cruiser 100,UZJ100L-GCPEKV,2UZ-FE,01/1998–03/1999 (specific code record),General / LHD,44250-60050,PartSouq record lists 60050 through 1999-03; later row in same model family changes to 60070 for GCC,SRC-002,specific_catalog_record
+Toyota Land Cruiser 100,FZJ100 / HDJ100,various,01/1998–08/2002,LHD / RHD varies,NOT 60050 by default,EPC assigns 60060 to FZJ100/HDJ100 LHD and 60040 to HDJ100 RHD; do not collapse into 60050,SRC-001; SRC-002,separate_oem_numbers
+Toyota Land Cruiser 100,UZJ100 GCC,2UZ-FE,03/1999–08/2002,GCC,44250-60070,Separate EPC number for GCC; not 60050,SRC-001; SRC-002,separate_oem_number
+Toyota Land Cruiser 100,UZJ100 RHD,2UZ-FE,01/1998–08/2002,RHD,44250-60030 / other variant-specific,EPC separates ARL and RHD variants; 60050 not assumed,SRC-001,separate_oem_numbers
+Toyota Land Cruiser 100,FZJ100 / HDJ100 / UZJ100,various,from 08/2002,LHD / RHD / VGRS dependent,44250-60090 / 60100 / 60110 / 60120,Later rack numbers split by steering side and VGRS; later racks not blanket replacements for 60050,SRC-001; SRC-015,later_design_separate
+Lexus LX470,UZJ100,2UZ-FE,1998–2003 broad dealer/cross-reference range; exact build per EPC,North America / General; LHD,44250-60050,LexusPartsNow and ToyoDIY list LX470; Toyota EPC UZJ100 LHD/General; exact VIN and build date required,SRC-003; SRC-004; SRC-007,supported_with_vin_check
+Toyota Land Cruiser Prado 120,KDJ120 / 1KD-FTV,1KD-FTV,09/2002–03/2010 in supplied TXT,various,NOT CONFIRMED / exclude,This file appears to be carried over from prior 88320-6A081 dossier; no supporting 44250-60050 EPC link found,operator_input,quarantined_not_fitment

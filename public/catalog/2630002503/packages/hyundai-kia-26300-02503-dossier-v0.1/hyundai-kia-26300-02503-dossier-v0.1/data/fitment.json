@@ -1,0 +1,730 @@
+[
+  {
+    "model": "ACCENT [H6]",
+    "engine": "",
+    "period": "01.03.2020 - 20.06.2023",
+    "configuration": "ACCENT/VERNA 20 (2020-2023) [IGENPH620] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [H6]",
+    "engine": "",
+    "period": "01.05.2020 - 21.06.2023",
+    "configuration": "ACCENT 20 (2020-2023) [IEURPH620] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [H6]",
+    "engine": "",
+    "period": "01.05.2020 - 22.06.2023",
+    "configuration": "ACCENT 20 (2020-2023) [IMESPH620] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [H6]",
+    "engine": "",
+    "period": "01.06.2018 - 30.06.2020",
+    "configuration": "ACCENT 18 (2018-2020) [IEURPH618] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [H6]",
+    "engine": "",
+    "period": "03.11.2017 - 23.07.2020",
+    "configuration": "ACCENT 18 (2017-2020) [IMESPH618] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [H6]",
+    "engine": "",
+    "period": "15.10.2017 - 28.10.2020",
+    "configuration": "ACCENT/VERNA 18 (2017-2020) [IGENPH618] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [J0]",
+    "engine": "",
+    "period": "02.10.2017 - 29.08.2022",
+    "configuration": "ACCENT 18 (2017-2022) [MGENPJ018] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [J0]",
+    "engine": "",
+    "period": "24.07.2017 - 02.09.2022",
+    "configuration": "ACCENT 18 (2017-2022) [MMEXPJ018] ;Регион: HMA;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [SB]",
+    "engine": "",
+    "period": "15.09.2014 - 02.08.2019",
+    "configuration": "ACCENT 15 (2014-2019) [KEURPSB15] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [SB]",
+    "engine": "",
+    "period": "15.09.2014 - 02.08.2019",
+    "configuration": "ACCENT 15 (2014-2019) [KGENPSB15] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [SB]",
+    "engine": "",
+    "period": "15.09.2014 - 10.01.2019",
+    "configuration": "ACCENT 15 (2014-2019) [KMESPSB15] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "ACCENT [SB]",
+    "engine": "",
+    "period": "15.09.2014 - 11.04.2019",
+    "configuration": "ACCENT 15 (2014-2019) [KAUSPSB15] ;Регион: AUS;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "CRETA [JB]",
+    "engine": "",
+    "period": "02.08.2024 - ...",
+    "configuration": "CRETA 25 (2024-) [BHMBPJB25] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "CRETA [JB]",
+    "engine": "",
+    "period": "03.02.2025 - ...",
+    "configuration": "CRETA 25 (2025-) [BGENPJB25] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "CRETA [JB]",
+    "engine": "",
+    "period": "08.07.2021 - 23.01.2025",
+    "configuration": "CRETA 21 (2021-2025) [BGENPJB21] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "CRETA [JB]",
+    "engine": "",
+    "period": "11.06.2021 - 15.10.2024",
+    "configuration": "CRETA 21 (2021-2024) [BHMBPJB21] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "HB [BR]",
+    "engine": "",
+    "period": "15.03.2022 - ...",
+    "configuration": "HB20 22 (2022-) [BGENPBR22] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "HB [BR]",
+    "engine": "",
+    "period": "15.03.2022 - ...",
+    "configuration": "HB20 22 (2022-) [BHMBPBR22] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "HB [BR]",
+    "engine": "",
+    "period": "15.09.2019 - 13.09.2022",
+    "configuration": "HB20 19 (2019-2022) [BGENPBR19] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "HB [BR]",
+    "engine": "",
+    "period": "15.09.2019 - 31.08.2022",
+    "configuration": "HB20 19 (2019-2022) [BHMBPBR19] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "HB [IJ]",
+    "engine": "",
+    "period": "01.10.2015 - 28.09.2019",
+    "configuration": "HB20 16 (2015-2019) [BHMBPIJ16] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I10 [B9]",
+    "engine": "",
+    "period": "01.10.2016 - 22.12.2019",
+    "configuration": "I10 17 (2016-2019) [TEURPB917] ;Регион: EUR;GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I10 [B9]",
+    "engine": "",
+    "period": "10.10.2016 - 28.08.2019",
+    "configuration": "I10 17 (2016-2019) [THMTPB917] ;Регион: EUR;GEN",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I10 [GQ]",
+    "engine": "",
+    "period": "14.04.2023 - ...",
+    "configuration": "I10 23 (2023-) [TEURPGQ23] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I10 [GQ]",
+    "engine": "",
+    "period": "15.11.2019 - 06.07.2023",
+    "configuration": "I10 20 (2019-2023) [TEURPGQ20] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I10 [GQ]",
+    "engine": "",
+    "period": "15.11.2019 - 27.02.2023",
+    "configuration": "I10 20 (2019-2023) [THMTPGQ20] ;Регион: EUR;GEN",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I10 [GQ]",
+    "engine": "",
+    "period": "16.06.2023 - ...",
+    "configuration": "I10 23 (2023-) [THMTPGQ23] ;Регион: EUR;GEN",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [C7]",
+    "engine": "",
+    "period": "01.05.2018 - 11.01.2020",
+    "configuration": "I20 18 (2018-2020) [IMESPC718] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [C7]",
+    "engine": "",
+    "period": "01.08.2014 - 02.03.2018",
+    "configuration": "I20 15 (2014-2018) [IHMIPC715] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [C7]",
+    "engine": "",
+    "period": "01.08.2014 - 04.01.2018",
+    "configuration": "I20 15 (2014-2018) [IGENPC715] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [C7]",
+    "engine": "",
+    "period": "07.02.2018 - 20.11.2020",
+    "configuration": "I20 18 (2018-2020) [IGENPC718] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [C7]",
+    "engine": "",
+    "period": "10.05.2017 - 01.12.2017",
+    "configuration": "I20 15 (2017-2017) [IMESPC715] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [C8]",
+    "engine": "",
+    "period": "01.05.2018 - 12.08.2020",
+    "configuration": "I20 18 (2018-2020) [THMTPC818] ;Регион: EUR;GEN",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [C8]",
+    "engine": "",
+    "period": "01.05.2018 - 29.09.2020",
+    "configuration": "I20 18 (2018-2020) [TEURPC818] ;Регион: EUR;GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [C8]",
+    "engine": "",
+    "period": "15.10.2014 - 24.05.2018",
+    "configuration": "I20 15 (2014-2018) [THMTPC815] ;Регион: EUR;GEN",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [C8]",
+    "engine": "",
+    "period": "15.10.2014 - 28.07.2018",
+    "configuration": "I20 15 (2014-2018) [TEURPC815] ;Регион: EUR;GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [SV]",
+    "engine": "",
+    "period": "13.01.2023 - 17.10.2023",
+    "configuration": "I20 20 (2023-2023) [IMESPSV20] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [SV]",
+    "engine": "",
+    "period": "28.08.2020 - 05.11.2023",
+    "configuration": "I20 20 (2020-2023) [IGENPSV20] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [SV]",
+    "engine": "",
+    "period": "30.01.2024 - 22.02.2024",
+    "configuration": "I20 24 (2024-2024) [IMESPSV24] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [SV]",
+    "engine": "",
+    "period": "30.06.2023 - ...",
+    "configuration": "I20 24 (2023-) [IGENPSV24] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [SW]",
+    "engine": "",
+    "period": "01.08.2023 - ...",
+    "configuration": "I20/BAYON 24 (2023-) [THMTPSW24] ;Регион: EUR;GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [SW]",
+    "engine": "",
+    "period": "20.07.2020 - 11.06.2024",
+    "configuration": "I20/BAYON 21 (2020-2024) [TEURPSW21] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [SW]",
+    "engine": "",
+    "period": "28.03.2023 - ...",
+    "configuration": "I20/BAYON 24 (2023-) [TEURPSW24] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I20 [SW]",
+    "engine": "",
+    "period": "28.09.2020 - 26.07.2024",
+    "configuration": "I20/BAYON 21 (2020-2024) [THMTPSW21] ;Регион: EUR;GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I30 [B4]",
+    "engine": "",
+    "period": "15.12.2016 - 16.06.2020",
+    "configuration": "I30 17 (2016-2020) [HEURPG417] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I30 [G4]",
+    "engine": "",
+    "period": "13.03.2025 - ...",
+    "configuration": "I30 26 (2025-) [HEURPG426] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I30 [G4]",
+    "engine": "",
+    "period": "15.04.2020 - 25.04.2024",
+    "configuration": "I30 20 (2020-2024) [HEURPG420] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "I30 [G4]",
+    "engine": "",
+    "period": "30.03.2023 - ...",
+    "configuration": "I30 24 (2023-) [HEURPG424] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "KAUAI [IE]",
+    "engine": "",
+    "period": "14.04.2023 - ...",
+    "configuration": "KAUAI 23 (2023-) [KEURP1E23] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "KAUAI [J9]",
+    "engine": "",
+    "period": "05.10.2020 - 02.05.2023",
+    "configuration": "KAUAI 21 (2020-2023) [KEURPJ921] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "KAUAI [J9]",
+    "engine": "",
+    "period": "15.08.2017 - 19.09.2020",
+    "configuration": "KAUAI 18 (2017-2020) [KEURPJ918] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "KONA [IE]",
+    "engine": "",
+    "period": "14.04.2023 - ...",
+    "configuration": "KONA 23 (2023-) [KEURP1E23] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "KONA [J9]",
+    "engine": "",
+    "period": "05.10.2020 - 02.05.2023",
+    "configuration": "KONA/KAUAI 21 (2020-2023) [KEURPJ921] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "KONA [J9]",
+    "engine": "",
+    "period": "15.04.2018 - 21.10.2020",
+    "configuration": "KONA 18 (2018-2020) [KGENPJ918] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "KONA [J9]",
+    "engine": "",
+    "period": "15.08.2017 - 19.09.2020",
+    "configuration": "KONA/KAUAI 18 (2017-2020) [KEURPJ918] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "KONA [J9]",
+    "engine": "",
+    "period": "30.11.2020 - 07.04.2023",
+    "configuration": "KONA 21 (2020-2023) [KGENPJ921] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "REINA [D0]",
+    "engine": "",
+    "period": "04.12.2018 - 30.12.2021",
+    "configuration": "REINA 18 (2018-2021) [CGENPD018] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "REINA [D0]",
+    "engine": "",
+    "period": "24.06.2019 - 03.12.2019",
+    "configuration": "REINA 18 (2019-2019) [CMESPD018] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "SOLARIS [H5]",
+    "engine": "",
+    "period": "15.02.2017 - 19.02.2020",
+    "configuration": "ACCENT/SOLARIS 17 (2017-2020) [REURPH517] ;Регион: EUR;GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "SOLARIS [H5]",
+    "engine": "",
+    "period": "15.02.2020 - ...",
+    "configuration": "ACCENT/SOLARIS 20 (2020-) [REURPH520] ;Регион: EUR;GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "VERNA [H6]",
+    "engine": "",
+    "period": "07.08.2017 - 07.02.2020",
+    "configuration": "VERNA 18 (2017-2020) [IHMIPH618] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "CEED [A2]",
+    "engine": "",
+    "period": "15.06.2015 - 19.07.2018",
+    "configuration": "CEED 16 (SLOVAKIA PLANT-EUR) (2015-2018) [SEURPA216] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "CEED [A2]",
+    "engine": "",
+    "period": "20.08.2015 - 30.05.2018",
+    "configuration": "CEED 16 (SLOVAKIA PLANT-GEN) (2015-2018) [SGENPA216] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "CEED [J7]",
+    "engine": "",
+    "period": "10.11.2020 - ...",
+    "configuration": "CEED 21 (2020-) [SEURPJ721] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "CEED [J7]",
+    "engine": "",
+    "period": "15.04.2018 - 18.12.2020",
+    "configuration": "CEED 18 (SLOVAKIA PLANT-EUR) (2018-2020) [SEURPJ718] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "K3 [1C]",
+    "engine": "",
+    "period": "09.10.2023 - ...",
+    "configuration": "K3 23 (2023-) [MGENP1C23] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "K3 [1C]",
+    "engine": "",
+    "period": "17.10.2023 - ...",
+    "configuration": "K3 23 (2023-) [MMESP1C23] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "01.11.2023 - ...",
+    "configuration": "PICANTO 22 (2023-) [KMESPG622] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "05.01.2017 - 23.06.2020",
+    "configuration": "MORNING, PICANTO 17 (2017-2020) [KGENPG617] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "10.01.2017 - 30.06.2020",
+    "configuration": "PICANTO 17 (2017-2020) [KEURPG617] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "16.10.2023 - ...",
+    "configuration": "PICANTO 22 (2023-) [KGENPG622] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "20.01.2017 - 29.04.2020",
+    "configuration": "PICANTO 17 (2017-2020) [KRUSPG617] ;Регион: CIS;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "20.03.2017 - 09.05.2020",
+    "configuration": "PICANTO 17 (2017-2020) [KAUSPG617] ;Регион: AUS;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "26.01.2017 - 21.05.2020",
+    "configuration": "PICANTO 17 (2017-2020) [KMESPG617] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "26.09.2023 - ...",
+    "configuration": "PICANTO 22 (2023-) [KAUSPG622] ;Регион: AUS;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "31.05.2020 - ...",
+    "configuration": "PICANTO 20 (2020-) [KEURPG620] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "31.05.2020 - 18.08.2023",
+    "configuration": "PICANTO 20 (2020-2023) [KRUSPG620] ;Регион: CIS;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "31.05.2020 - 18.09.2023",
+    "configuration": "PICANTO 20 (2020-2023) [KMESPG620] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "31.05.2020 - 25.09.2023",
+    "configuration": "PICANTO 20 (2020-2023) [KAUSPG620] ;Регион: AUS;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [G6]",
+    "engine": "",
+    "period": "31.05.2020 - 25.09.2023",
+    "configuration": "PICANTO 20 (2020-2023) [KGENPG620] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [TA]",
+    "engine": "",
+    "period": "01.01.2015 - 13.01.2017",
+    "configuration": "MORNING/PICANTO 15 (2015-2017) [KEURPTA15] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [TA]",
+    "engine": "",
+    "period": "08.01.2015 - 04.01.2017",
+    "configuration": "MORNING/PICANTO 15 (2015-2017) [KGENPTA15] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [TA]",
+    "engine": "",
+    "period": "08.01.2015 - 04.01.2017",
+    "configuration": "PICANTO 15 (2015-2017) [KMESPTA15] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "PICANTO / MORNING [TA]",
+    "engine": "",
+    "period": "20.03.2016 - 29.11.2016",
+    "configuration": "PICANTO 15 (2016-2016) [KAUSPTA15] ;Регион: AUS;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [AU]",
+    "engine": "",
+    "period": "16.09.2020 - ...",
+    "configuration": "STONIC 19 (2020-) [CGENPAU19] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H0]",
+    "engine": "",
+    "period": "01.07.2017 - 19.11.2020",
+    "configuration": "RIO 18 (RUSSIA PLANT-EUR) (2017-2020) [REURPH018] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H0]",
+    "engine": "",
+    "period": "22.07.2020 - 05.10.2022",
+    "configuration": "RIO 21 (2020-2022) [REURPH021] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H8]",
+    "engine": "",
+    "period": "01.11.2016 - 28.07.2020",
+    "configuration": "RIO/STONIC 17 (2016-2020) [KEURPH817] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H8]",
+    "engine": "",
+    "period": "10.12.2016 - 24.04.2020",
+    "configuration": "RIO 17 (2016-2020) [KAUSPH817] ;Регион: AUS;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H8]",
+    "engine": "",
+    "period": "18.05.2020 - ...",
+    "configuration": "RIO/STONIC 20 (2020-) [KAUSPH820] ;Регион: AUS;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H8]",
+    "engine": "",
+    "period": "18.05.2020 - ...",
+    "configuration": "RIO/STONIC 20 (2020-) [KEURPH820] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H8]",
+    "engine": "",
+    "period": "18.05.2020 - 05.05.2023",
+    "configuration": "RIO 20 (2020-2023) [KGENPH820] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H8]",
+    "engine": "",
+    "period": "22.12.2016 - 24.04.2020",
+    "configuration": "RIO 17 (2016-2020) [KGENPH817] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H9]",
+    "engine": "",
+    "period": "05.01.2021 - ...",
+    "configuration": "RIO 21 (2021-) [MMESPH921] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H9]",
+    "engine": "",
+    "period": "18.12.2020 - ...",
+    "configuration": "RIO 21 (2020-) [MGENPH921] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H9]",
+    "engine": "",
+    "period": "20.01.2017 - 25.11.2020",
+    "configuration": "RIO 17 (MEXICO PLANT - MES) (2017-2020) [MMESPH917] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H9]",
+    "engine": "",
+    "period": "20.01.2017 - 27.10.2020",
+    "configuration": "RIO 17 (MEXICO PLANT - EUR) (2017-2020) [MEURPH917] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H9]",
+    "engine": "",
+    "period": "20.02.2017 - 21.12.2020",
+    "configuration": "RIO 17 (MEXICO PLANT - GEN) (2017-2020) [MGENPH917] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [H9]",
+    "engine": "",
+    "period": "26.03.2021 - 21.09.2023",
+    "configuration": "RIO 21 (2021-2023) [MEURPH921] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [IH]",
+    "engine": "",
+    "period": "15.11.2014 - 03.04.2017",
+    "configuration": "RIO 15 (2014-2017) [KMESPIH15] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [IH]",
+    "engine": "",
+    "period": "15.11.2014 - 18.03.2017",
+    "configuration": "RIO 15 (2014-2017) [KEURPIH15] ;Регион: EUR;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "RIO / STONIC [IH]",
+    "engine": "",
+    "period": "15.11.2014 - 30.03.2017",
+    "configuration": "RIO 15 (2014-2017) [KGENPIH15] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "SOLUTO [H7]",
+    "engine": "",
+    "period": "15.11.2018 - ...",
+    "configuration": "SOLUTO 18 (CHINA PLANT-MES) (2018-) [CMESPH718] ;Регион: MES;",
+    "diagram": "Посмотреть на схеме ..."
+  },
+  {
+    "model": "SOLUTO [H7]",
+    "engine": "",
+    "period": "31.10.2018 - ...",
+    "configuration": "SOLUTO 18 (CHINA PLANT-GEN) (2018-) [CGENPH718] ;Регион: GEN;",
+    "diagram": "Посмотреть на схеме ..."
+  }
+]

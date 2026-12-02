@@ -1,0 +1,3 @@
+BMW RealOEM exploded rear brake diagram (caliper housing callout 01): https://www.realoem.com/bmw/images/diag_78pc.jpg
+Source catalog page (X5 E70 4.8i): https://www.realoem.com/bmw/enUS/showparts?diagId=34_1585&id=FE81-EUR---E70-BMW-X5+4.8i
+Source catalog page (X5 F15 50iX): https://www.realoem.com/bmw/enUS/showparts?diagId=34_1773&id=KR63-USA-08_2012_F15_BMW_X5_50iX
