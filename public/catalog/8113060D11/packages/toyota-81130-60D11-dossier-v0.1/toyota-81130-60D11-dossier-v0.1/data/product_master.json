@@ -1,0 +1,260 @@
+{
+  "version": "0.1",
+  "brand": "Toyota",
+  "article": "81130-60D11",
+  "article_compact": "8113060D11",
+  "name_ru": "Фара основная правая (Unit Assy, Headlamp, RH)",
+  "vehicle": "Toyota Land Cruiser 200",
+  "position": "правая",
+  "assembly": "основная фара в сборе",
+  "catalogue_fitment": {
+    "models": [
+      "UZJ200",
+      "VDJ200"
+    ],
+    "drive": "LHD — левый руль",
+    "grade": "VX",
+    "market": "GEN — General countries",
+    "leveling": "manual headlamp leveling device",
+    "period": "01.2008–01.2010",
+    "status": "superseded / ended 2010-01",
+    "note": "В EPC есть отличия формулировок по каталогам и рынкам; для заказа обязателен VIN/FRAME и сверка рынка/опций."
+  },
+  "supersession": {
+    "previous": "81130-60D10",
+    "successor": "81130-60D12",
+    "successor_effective": "2010-01",
+    "caution": "Каталожная замена по номеру не означает автоматическую совместимость без проверки комплектации и рынка."
+  },
+  "txt_application_rows": [
+    {
+      "model": "LAND CRUISER (GRJ200,URJ20#,UZJ200,VDJ200)",
+      "engine": "1VDFTV",
+      "period": "09.2007 - ...",
+      "model_code": "VDJ200L-GNTEZ",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER (GRJ200,URJ20#,UZJ200,VDJ200)",
+      "engine": "2UZFE",
+      "period": "09.2007 - ...",
+      "model_code": "UZJ200L-GNAEK",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "1VDFTV",
+      "period": "09.2007 - ...",
+      "model_code": "VDJ200L-GMTEZW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "1VDFTV",
+      "period": "09.2007 - ...",
+      "model_code": "VDJ200L-GNTEZW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "1VDFTV",
+      "period": "09.2007 - ...",
+      "model_code": "VDJ200R-GNTEZW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "2UZFE",
+      "period": "09.2007 - ...",
+      "model_code": "UZJ200L-GMAEKW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "2UZFE",
+      "period": "09.2007 - ...",
+      "model_code": "UZJ200L-GNAEKW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "2UZFE",
+      "period": "09.2007 - ...",
+      "model_code": "UZJ200R-GNAEKW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER(CHINA) (GRJ200,URJ202,UZJ200)",
+      "engine": "1GRFE",
+      "period": "12.2007 - 12.2016",
+      "model_code": "GRJ200L-GNANKC",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER(CHINA) (GRJ200,URJ202,UZJ200)",
+      "engine": "1GRFE",
+      "period": "12.2007 - 12.2016",
+      "model_code": "GRJ200L-GNMNKC",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER(CHINA) (GRJ200,URJ202,UZJ200)",
+      "engine": "2UZFE",
+      "period": "12.2007 - 12.2016",
+      "model_code": "UZJ200L-GNAEKC",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER(CHINA) (GRJ200,URJ202,UZJ200)",
+      "engine": "2UZFE",
+      "period": "12.2007 - 12.2016",
+      "model_code": "UZJ200L-GNANKC",
+      "market": "GENERAL"
+    }
+  ],
+  "market_snapshot": {
+    "exist": {
+      "requested_price_from_rub": 78481,
+      "manufacturer_replacement_from_rub": 59494,
+      "visible_alternatives": [
+        {
+          "brand": "Sat",
+          "number": "ST-212-11M1R",
+          "price_from_rub": 11357,
+          "description": "right headlamp, halogen, electric adjuster"
+        },
+        {
+          "brand": "O.E.M.",
+          "number": "OEM0455FR",
+          "price_from_rub": 11478,
+          "description": "right headlamp, xenon, 2007–2012"
+        },
+        {
+          "brand": "Sat",
+          "number": "ST-212-11M1RLDE",
+          "price_from_rub": 11579,
+          "description": "right headlamp, halogen, electric adjuster, Euro light"
+        },
+        {
+          "brand": "O.E.M.",
+          "number": "OEM0454FR",
+          "price_from_rub": 12597,
+          "description": "right headlamp, halogen, 2007–2012"
+        },
+        {
+          "brand": "ANYU",
+          "number": "AFK690827",
+          "price_from_rub": 15202,
+          "description": "right halogen headlamp with electric adjuster"
+        },
+        {
+          "brand": "Depo",
+          "number": "21__EM",
+          "price_from_rub": 36052,
+          "description": "right headlamp for left-hand drive"
+        }
+      ],
+      "offers_found": "8 (visible screenshot label)",
+      "source": "User-provided Exist PDF, page 1; captured 12.02.2026"
+    },
+    "autopiter": {
+      "requested_price_from_rub": 78430,
+      "fastest_offer_from_rub": 116308,
+      "used_listing_price_approx_rub": 77402,
+      "requested_number_offers": "2 supplier lines, 63 and 32 units shown",
+      "analogue_offers": "73",
+      "source": "User-provided Autopiter PDF, page 1; captured 12.02.2026"
+    },
+    "zzap": {
+      "requested_special_offers_visible": 13,
+      "summary_min_rub": 23388,
+      "summary_average_rub": 51244,
+      "summary_max_rub": 120250,
+      "replacement_count_summary": 408,
+      "visible_requested_number_prices_rub": [
+        40811,
+        41165,
+        41212,
+        46615,
+        46700,
+        52160,
+        53294,
+        60150,
+        99500,
+        120250
+      ],
+      "note": "Скриншот содержит несколько строк с дефектными б/у деталями и предложения под заказ; агрегаты относятся к экранной статистике ZZAP, не к гарантированному наличию.",
+      "source": "User-provided ZZAP PDF, page 1; captured 12.02.2026"
+    },
+    "price_note": "Исторический срез пользовательских выгрузок от 12.02.2026; не текущие котировки."
+  },
+  "cross_references": [
+    {
+      "number": "81130-60D10",
+      "relation": "previous part number / earlier production"
+    },
+    {
+      "number": "81130-60D12",
+      "relation": "successor from 2010-01"
+    }
+  ],
+  "photos": [
+    {
+      "file": "assets/product/01-sterling-right-headlamp-reference.jpg",
+      "source": "Sterling Parts",
+      "url": "https://www.sterlingparts.com.au/media/catalog/product/t/y/tyla-hel-90r.jpg?fit=bounds&height=700&optimize=medium&width=700",
+      "status": "external URL; not locally downloaded",
+      "fitment_claim": "LandCruiser 200 Series RHS 2007–2011; aftermarket listing, not OEM article-specific proof"
+    },
+    {
+      "file": "assets/reference/zzap-seller-thumbnail-1.png",
+      "source": "ZZAP screenshot page 1",
+      "status": "low-resolution seller preview"
+    },
+    {
+      "file": "assets/reference/zzap-seller-thumbnail-2.png",
+      "source": "ZZAP screenshot page 1",
+      "status": "low-resolution seller preview"
+    }
+  ],
+  "seo": {
+    "title": "Правая фара Toyota Land Cruiser 200 81130-60D11 — оригинал",
+    "h1": "Фара основная правая Toyota Land Cruiser 200 81130-60D11",
+    "description": "Правая основная фара Toyota 81130-60D11 для Land Cruiser 200. Каталожное исполнение: UZJ200/VDJ200, левый руль, VX, General, ручной корректор, 01.2008–01.2010. Перед покупкой обязательна проверка по VIN/FRAME, рынку и комплектации.",
+    "keywords": [
+      "81130-60D11",
+      "8113060D11",
+      "Toyota 81130 60D11",
+      "Land Cruiser 200 правая фара",
+      "LC200 фара правая оригинал",
+      "UZJ200 headlamp RH",
+      "VDJ200 headlamp right",
+      "Toyota VX manual headlamp leveling"
+    ]
+  },
+  "forum_research": {
+    "threads": [
+      {
+        "title": "New Headlights installed for 2008 LC",
+        "url": "https://forum.ih8mud.com/threads/new-headlights-installed-for-2008-lc.1325802/",
+        "finding": "Участник сообщил об установке новых OEM-фонарей на LC200 2008 года; снятие переднего бампера описано как выполнимое, оценка времени работ — 2–3 часа. В обсуждении приведена ссылка на Toyota right hand headlamp 81130-60D33, не на 60D11."
+      },
+      {
+        "title": "Headlight Level Adjustment",
+        "url": "https://forum.ih8mud.com/threads/headlight-level-adjustment.1342306/",
+        "finding": "Обсуждается отличие ручного регулирования и автоматического самовыравнивания на более поздних LC200; полезно как контекст по типу корректора, но не как подтверждение взаимозаменяемости."
+      },
+      {
+        "title": "Headlights not showing up",
+        "url": "https://forum.ih8mud.com/threads/headlights-not-showing-up.1365597/",
+        "finding": "Участники обсуждают работу автоматического корректора и датчика высоты задней подвески на поздних LC200; показывает важность различать поколения систем коррекции."
+      },
+      {
+        "title": "Headlight output differences 08-11, 12-15 and 2016+",
+        "url": "https://forum.ih8mud.com/threads/headlight-output-differences-08-11-12-15-and-2016.1344880/",
+        "finding": "Обсуждаются различия световых систем 2008–2011, 2012–2015 и 2016+; нельзя смешивать фары разных периодов и типов света."
+      }
+    ],
+    "conclusion": "Форумы подтверждают практическую значимость различий поколений, оптики и корректора. Прямую взаимозаменяемость 81130-60D11 с другими артикулами форумы не доказывают."
+  }
+}

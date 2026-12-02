@@ -1,0 +1,76 @@
+{
+  "exist": {
+    "requested_price_from_rub": 78481,
+    "manufacturer_replacement_from_rub": 59494,
+    "visible_alternatives": [
+      {
+        "brand": "Sat",
+        "number": "ST-212-11M1R",
+        "price_from_rub": 11357,
+        "description": "right headlamp, halogen, electric adjuster"
+      },
+      {
+        "brand": "O.E.M.",
+        "number": "OEM0455FR",
+        "price_from_rub": 11478,
+        "description": "right headlamp, xenon, 2007–2012"
+      },
+      {
+        "brand": "Sat",
+        "number": "ST-212-11M1RLDE",
+        "price_from_rub": 11579,
+        "description": "right headlamp, halogen, electric adjuster, Euro light"
+      },
+      {
+        "brand": "O.E.M.",
+        "number": "OEM0454FR",
+        "price_from_rub": 12597,
+        "description": "right headlamp, halogen, 2007–2012"
+      },
+      {
+        "brand": "ANYU",
+        "number": "AFK690827",
+        "price_from_rub": 15202,
+        "description": "right halogen headlamp with electric adjuster"
+      },
+      {
+        "brand": "Depo",
+        "number": "21__EM",
+        "price_from_rub": 36052,
+        "description": "right headlamp for left-hand drive"
+      }
+    ],
+    "offers_found": "8 (visible screenshot label)",
+    "source": "User-provided Exist PDF, page 1; captured 12.02.2026"
+  },
+  "autopiter": {
+    "requested_price_from_rub": 78430,
+    "fastest_offer_from_rub": 116308,
+    "used_listing_price_approx_rub": 77402,
+    "requested_number_offers": "2 supplier lines, 63 and 32 units shown",
+    "analogue_offers": "73",
+    "source": "User-provided Autopiter PDF, page 1; captured 12.02.2026"
+  },
+  "zzap": {
+    "requested_special_offers_visible": 13,
+    "summary_min_rub": 23388,
+    "summary_average_rub": 51244,
+    "summary_max_rub": 120250,
+    "replacement_count_summary": 408,
+    "visible_requested_number_prices_rub": [
+      40811,
+      41165,
+      41212,
+      46615,
+      46700,
+      52160,
+      53294,
+      60150,
+      99500,
+      120250
+    ],
+    "note": "Скриншот содержит несколько строк с дефектными б/у деталями и предложения под заказ; агрегаты относятся к экранной статистике ZZAP, не к гарантированному наличию.",
+    "source": "User-provided ZZAP PDF, page 1; captured 12.02.2026"
+  },
+  "price_note": "Исторический срез пользовательских выгрузок от 12.02.2026; не текущие котировки."
+}

@@ -1,0 +1,101 @@
+{
+  "catalogue_fitment": {
+    "models": [
+      "UZJ200",
+      "VDJ200"
+    ],
+    "drive": "LHD — левый руль",
+    "grade": "VX",
+    "market": "GEN — General countries",
+    "leveling": "manual headlamp leveling device",
+    "period": "01.2008–01.2010",
+    "status": "superseded / ended 2010-01",
+    "note": "В EPC есть отличия формулировок по каталогам и рынкам; для заказа обязателен VIN/FRAME и сверка рынка/опций."
+  },
+  "txt_application_rows": [
+    {
+      "model": "LAND CRUISER (GRJ200,URJ20#,UZJ200,VDJ200)",
+      "engine": "1VDFTV",
+      "period": "09.2007 - ...",
+      "model_code": "VDJ200L-GNTEZ",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER (GRJ200,URJ20#,UZJ200,VDJ200)",
+      "engine": "2UZFE",
+      "period": "09.2007 - ...",
+      "model_code": "UZJ200L-GNAEK",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "1VDFTV",
+      "period": "09.2007 - ...",
+      "model_code": "VDJ200L-GMTEZW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "1VDFTV",
+      "period": "09.2007 - ...",
+      "model_code": "VDJ200L-GNTEZW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "1VDFTV",
+      "period": "09.2007 - ...",
+      "model_code": "VDJ200R-GNTEZW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "2UZFE",
+      "period": "09.2007 - ...",
+      "model_code": "UZJ200L-GMAEKW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "2UZFE",
+      "period": "09.2007 - ...",
+      "model_code": "UZJ200L-GNAEKW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER (UZJ200,URJ202,VDJ200)",
+      "engine": "2UZFE",
+      "period": "09.2007 - ...",
+      "model_code": "UZJ200R-GNAEKW",
+      "market": "EUROPE"
+    },
+    {
+      "model": "LAND CRUISER(CHINA) (GRJ200,URJ202,UZJ200)",
+      "engine": "1GRFE",
+      "period": "12.2007 - 12.2016",
+      "model_code": "GRJ200L-GNANKC",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER(CHINA) (GRJ200,URJ202,UZJ200)",
+      "engine": "1GRFE",
+      "period": "12.2007 - 12.2016",
+      "model_code": "GRJ200L-GNMNKC",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER(CHINA) (GRJ200,URJ202,UZJ200)",
+      "engine": "2UZFE",
+      "period": "12.2007 - 12.2016",
+      "model_code": "UZJ200L-GNAEKC",
+      "market": "GENERAL"
+    },
+    {
+      "model": "LAND CRUISER(CHINA) (GRJ200,URJ202,UZJ200)",
+      "engine": "2UZFE",
+      "period": "12.2007 - 12.2016",
+      "model_code": "UZJ200L-GNANKC",
+      "market": "GENERAL"
+    }
+  ]
+}
