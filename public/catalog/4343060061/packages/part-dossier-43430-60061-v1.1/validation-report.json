@@ -1,0 +1,36 @@
+{
+  "dossier_id": "part-dossier-43430-60061-v1.1",
+  "date": "2026-12-02",
+  "overall": "PASS_WITH_OPEN_ITEMS",
+  "checks": [
+    {
+      "id": "data-json-required-keys",
+      "status": "PASS"
+    },
+    {
+      "id": "source-id-uniqueness",
+      "status": "PASS"
+    },
+    {
+      "id": "manifest-and-checksum-generation",
+      "status": "PASS"
+    },
+    {
+      "id": "photo-assets-preserved",
+      "status": "PASS"
+    },
+    {
+      "id": "base-pdf-and-research-pdf-present",
+      "status": "PASS"
+    },
+    {
+      "id": "Hilux-Surf-215-EPC-VIN",
+      "status": "OPEN"
+    },
+    {
+      "id": "60061-60062-hardware-change-service-evidence",
+      "status": "OPEN"
+    }
+  ],
+  "research_status": "Дополнительная сверка завершена частично; нерешённые вопросы сохранены в technical_discrepancies.json."
+}

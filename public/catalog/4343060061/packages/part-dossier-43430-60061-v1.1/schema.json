@@ -1,0 +1,616 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "part-dossier-43430-60061-v1.1/schema.json",
+  "title": "PART-DOSSIER data.json (EPIS v1.1: форумы, кросс-номера с альянсом и поставщиками, частота РФ, SEO, фото детали; ценового блока нет)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "dossier_id",
+    "version",
+    "date",
+    "input_number",
+    "aliases",
+    "brand",
+    "part",
+    "summary",
+    "device",
+    "technical_parameters",
+    "forum_names",
+    "cross_numbers",
+    "applicability_ru",
+    "seo_queries",
+    "limitations",
+    "images"
+  ],
+  "properties": {
+    "dossier_id": {
+      "type": "string",
+      "pattern": "^part-dossier-[0-9A-Z-]+-v[0-9]+\\.[0-9]+$"
+    },
+    "version": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "input_number": {
+      "type": "string",
+      "const": "43430-60061"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "brand": {
+      "type": "string"
+    },
+    "part": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "construction",
+        "manufacturer"
+      ],
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "type_short": {
+          "type": "string"
+        },
+        "construction": {
+          "type": "string"
+        },
+        "manufacturer": {
+          "type": "string"
+        }
+      }
+    },
+    "summary": {
+      "type": "string"
+    },
+    "device": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "technical_parameters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "name",
+          "value",
+          "unit",
+          "source_ids"
+        ],
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{2}$"
+            },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "forum_names": {
+      "description": "Как называют на форумах РФ — только найденные формулировки",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "phrase",
+          "context",
+          "source_id",
+          "source_url"
+        ],
+        "properties": {
+          "phrase": {
+            "type": "string",
+            "minLength": 2
+          },
+          "context": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^S[0-9]{2}$"
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https?://(www\\.)?(drive2\\.ru)/"
+          }
+        }
+      }
+    },
+    "cross_numbers": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary",
+        "oem_alternates",
+        "brand_markings",
+        "alliance_links",
+        "supplier_links",
+        "catalog_split",
+        "verified",
+        "forum_mentions"
+      ],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 400
+        },
+        "oem_alternates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "number",
+              "relation",
+              "source_ids"
+            ],
+            "properties": {
+              "number": {
+                "type": "string"
+              },
+              "relation": {
+                "type": "string"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^S[0-9]{2}$"
+                },
+                "minItems": 1
+              }
+            }
+          }
+        },
+        "brand_markings": {
+          "description": "Один номер — разные записи (марка, каталоги, изготовитель агрегата)",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "number",
+              "marking",
+              "brands",
+              "source_ids"
+            ],
+            "properties": {
+              "number": {
+                "type": "string"
+              },
+              "marking": {
+                "type": "string"
+              },
+              "brands": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^S[0-9]{2}$"
+                },
+                "minItems": 2
+              }
+            }
+          }
+        },
+        "alliance_links": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "brand",
+              "relation",
+              "source_ids"
+            ],
+            "properties": {
+              "brand": {
+                "type": "string"
+              },
+              "relation": {
+                "type": "string"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^S[0-9]{2}$"
+                },
+                "minItems": 2
+              }
+            }
+          }
+        },
+        "supplier_links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "supplier",
+              "relation",
+              "source_ids"
+            ],
+            "properties": {
+              "supplier": {
+                "type": "string"
+              },
+              "relation": {
+                "type": "string"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^S[0-9]{2}$"
+                },
+                "minItems": 2
+              }
+            }
+          }
+        },
+        "catalog_split": {
+          "description": "Где деталь отдельной позицией, а где в комплекте/под другим номером",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "catalog",
+              "note",
+              "source_ids"
+            ],
+            "properties": {
+              "catalog": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^S[0-9]{2}$"
+                },
+                "minItems": 2
+              }
+            }
+          }
+        },
+        "verified": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "brand",
+              "number",
+              "source_ids"
+            ],
+            "properties": {
+              "brand": {
+                "type": "string"
+              },
+              "number": {
+                "type": "string"
+              },
+              "source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^S[0-9]{2}$"
+                },
+                "minItems": 2
+              }
+            }
+          }
+        },
+        "forum_mentions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "text",
+              "source_id",
+              "source_url"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "fitted",
+                  "confused",
+                  "naming",
+                  "neighbour"
+                ]
+              },
+              "text": {
+                "type": "string"
+              },
+              "source_id": {
+                "type": "string",
+                "pattern": "^S[0-9]{2}$"
+              },
+              "source_url": {
+                "type": "string",
+                "pattern": "^https?://(www\\.)?(drive2\\.ru)/"
+              }
+            }
+          }
+        }
+      }
+    },
+    "applicability_ru": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "make",
+          "model",
+          "generation",
+          "body",
+          "years_from",
+          "years_to",
+          "engine_code",
+          "engine",
+          "market",
+          "fitment_sources",
+          "ru_relevance",
+          "ru_relevance_sources",
+          "ru_frequency",
+          "ru_frequency_sources",
+          "image_id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^A[0-9]+$"
+          },
+          "make": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "generation": {
+            "type": "string"
+          },
+          "body": {
+            "type": "string"
+          },
+          "years_from": {
+            "type": "integer",
+            "minimum": 1990
+          },
+          "years_to": {
+            "type": "integer"
+          },
+          "engine_code": {
+            "type": "string"
+          },
+          "engine": {
+            "type": "string"
+          },
+          "market": {
+            "type": "string",
+            "pattern": "^Россия"
+          },
+          "fitment_sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{2}$"
+            },
+            "minItems": 2
+          },
+          "ru_relevance": {
+            "type": "string"
+          },
+          "ru_relevance_sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{2}$"
+            },
+            "minItems": 1
+          },
+          "ru_frequency": {
+            "enum": [
+              "высокая",
+              "средняя",
+              "низкая"
+            ]
+          },
+          "ru_frequency_sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^S[0-9]{2}$"
+            },
+            "minItems": 1,
+            "description": "Доказательства частоты в РФ"
+          },
+          "image_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "seo_queries": {
+      "description": "SEO-запросы только из языка форумов РФ",
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "query",
+          "forum_basis",
+          "source_id",
+          "source_url",
+          "applicability_id"
+        ],
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "forum_basis": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^S[0-9]{2}$"
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https?://(www\\.)?(drive2\\.ru)/"
+          },
+          "applicability_id": {
+            "type": "string",
+            "pattern": "^A[0-9]+$"
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "file",
+          "preview",
+          "caption",
+          "source_url",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "part",
+              "vehicle",
+              "engine"
+            ]
+          },
+          "file": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "preview": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "width": {
+            "type": "integer"
+          },
+          "height": {
+            "type": "integer"
+          },
+          "caption": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string"
+          },
+          "author": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "applicability_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "downloaded",
+              "link_only"
+            ]
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

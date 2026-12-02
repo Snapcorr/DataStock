@@ -1,0 +1,37 @@
+{
+  "dossier_id": "part-dossier-43430-60061-v1.1",
+  "update_date": "2026-12-02",
+  "update_type": "supplemental_research",
+  "source_ids_added": [
+    "S45",
+    "S46",
+    "S47",
+    "S48",
+    "S49",
+    "S50",
+    "S51",
+    "S52",
+    "S53",
+    "S54"
+  ],
+  "operator_evidence_asset": "assets/exist_43430-60061_excerpt.jpg",
+  "findings": [
+    {
+      "topic": "OEM chain",
+      "finding": "43430-60060 → 43430-60061 → 43430-60062; 43430-60071 is a separate product."
+    },
+    {
+      "topic": "Fitment",
+      "finding": "Additional confirmation for 4Runner IV, FJ Cruiser, GX470 and selected Prado 120 configurations; Hilux Surf 215 remains VIN/EPC-required."
+    },
+    {
+      "topic": "Aftermarket",
+      "finding": "GSP 259015/259015OL and MAXGEAR 49-2504 are complete-shaft candidates; CV joints, boots and kits remain separate components."
+    },
+    {
+      "topic": "Open issues",
+      "finding": "VIN/EPC for Hilux Surf 215 and factory service evidence for any 60061/60062 hardware change remain outstanding."
+    }
+  ],
+  "separation_rule": "43430-60061 and 43430-60071 are separate product records; no cross-substitution asserted."
+}

@@ -1,0 +1,154 @@
+{
+  "dossier_id": "part-dossier-43430-60061-v1.1",
+  "number": "43430-60061",
+  "version": "v1.1",
+  "date": "2026-12-02",
+  "standard": "PART-DOSSIER EPIS v1.0 + research update v1.1",
+  "status": "published_with_open_items",
+  "files": [
+    {
+      "path": "assets/exist_43430-60061_excerpt.jpg",
+      "bytes": 361130,
+      "sha256": "0c27d55260d6d4c0ab411ef8ed3058fff701ba61a9ff8b71d9a90893bc5671f3",
+      "role": "выдержка Exist, операторский источник"
+    },
+    {
+      "path": "assets/part-toyota-43430-60061-genuine-side-preview.jpg",
+      "bytes": 7348,
+      "sha256": "64b00485b45e9d60d1db392ac746b697dcaa5487ef1059d0d364e27d28a55a69",
+      "role": "превью"
+    },
+    {
+      "path": "assets/part-toyota-43430-60061-genuine-side.jpg",
+      "bytes": 34392,
+      "sha256": "ed0a6e9ad3a14dcc0344dc9f0060e6f0a9c8306bd926cf619649cc268e4f79db",
+      "role": "фото детали"
+    },
+    {
+      "path": "assets/part-toyota-43430-60062-genuine-with-seal-preview.jpg",
+      "bytes": 7170,
+      "sha256": "50f7391bf8111b63747422e122e47c10b2476d98572c7649b7f7f00598709610",
+      "role": "превью фото номера-замены"
+    },
+    {
+      "path": "assets/part-toyota-43430-60062-genuine-with-seal.jpg",
+      "bytes": 31880,
+      "sha256": "a468b102041e0b8b4752cd051f9b4908c00b08fb3ed12352eb7d9ed86ff6c766",
+      "role": "фото номера-замены"
+    },
+    {
+      "path": "assets/vehicle-lexus-gx470-j120-preview.jpg",
+      "bytes": 23309,
+      "sha256": "cdf4fadffefe18afd486d41386a44f1fff7c8b6317f2b2ad4e42ece207eb63bd",
+      "role": "превью автомобиля"
+    },
+    {
+      "path": "assets/vehicle-lexus-gx470-j120.jpg",
+      "bytes": 180018,
+      "sha256": "ae64e30e0b9d878bee139c81f64eecd84c3b1539bdbda92ff4d7874394215978",
+      "role": "фото автомобиля"
+    },
+    {
+      "path": "assets/vehicle-toyota-hilux-surf-215-preview.jpg",
+      "bytes": 24174,
+      "sha256": "d69ae4fe94f91920848faa8da97bc6589030154c8e599d875e9d16e94347273f",
+      "role": "превью автомобиля"
+    },
+    {
+      "path": "assets/vehicle-toyota-hilux-surf-215.jpg",
+      "bytes": 200463,
+      "sha256": "c39ad8628874f99aff30aaf66e78cd35ff12816107b602c68765a666209ca5c4",
+      "role": "фото автомобиля"
+    },
+    {
+      "path": "assets/vehicle-toyota-land-cruiser-prado-120-preview.jpg",
+      "bytes": 25867,
+      "sha256": "22d723404b1ce03a1aea38d1dd435c42010b5a2d6ab1c12ba86f36ecf8c7752e",
+      "role": "превью автомобиля"
+    },
+    {
+      "path": "assets/vehicle-toyota-land-cruiser-prado-120.jpg",
+      "bytes": 190349,
+      "sha256": "d0a81b69092e3072e8f316e88eb16cdf761ff39dfbfcf4fa9f09ce75a69e779f",
+      "role": "фото автомобиля"
+    },
+    {
+      "path": "compendium.md",
+      "bytes": 22744,
+      "sha256": "ff3043f0a9532d6bad5dad9b3831200acd2b8c658f2f8b88827626ba862556f3",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "data.json",
+      "bytes": 34793,
+      "sha256": "78b11d548a30f2a2283baa36e2e8a500ec5dcbbf822df8fb92d4d1d4e1e848ea",
+      "role": "структурированные данные"
+    },
+    {
+      "path": "history/part-dossier-43430-60061-v1.0.pdf",
+      "bytes": 877772,
+      "sha256": "c7d55d8a00ce249c6143bb385219e3cf58ceb0c6af6ef9ddbabb528a2834613f",
+      "role": "полный базовый PDF v1.0"
+    },
+    {
+      "path": "meta.yaml",
+      "bytes": 281,
+      "sha256": "3fdfd1766472d046e28613f9ce2fc5fd5fcfdeed665a4edf3431659a228e2891",
+      "role": "метаданные"
+    },
+    {
+      "path": "pdf/FULLSTOCKSP_TEST001_43430-60061_ResearchDossier_v0.1.pdf",
+      "bytes": 522157,
+      "sha256": "83df28115d15a3b087988b4bacbb3412c30e8c4128db194a67a7b4cb7a0a1dd9",
+      "role": "исследовательский PDF TEST-001 v0.1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1373,
+      "sha256": "4569d9e47f6249b5670c7956fc9fc303e9950542336a8972ce562619da204876",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "research_update.json",
+      "bytes": 1163,
+      "sha256": "bc1ce69d4608bd165d432d32be4b48a05cedf4b71f7f6da10d1438939324cf05",
+      "role": "структурированные данные"
+    },
+    {
+      "path": "research_update.md",
+      "bytes": 3762,
+      "sha256": "39f9c307f221e34b3b2697b934208b3ad6ad97e880dfda5ce59ff8920dc1b7a4",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "schema.json",
+      "bytes": 14728,
+      "sha256": "c378ee2d5b120ad4c6fd66fea1c9dd4a9813d32c313e843ef294957a29c43c9e",
+      "role": "структурированные данные"
+    },
+    {
+      "path": "sources.json",
+      "bytes": 28609,
+      "sha256": "1bf96a407707a369bb5aa19786388f741f589e1dbfcfba27dc4aa7142159418d",
+      "role": "структурированные данные"
+    },
+    {
+      "path": "technical_discrepancies.json",
+      "bytes": 11981,
+      "sha256": "89c3bb01375190e0e873b3dd1c4257755543efeed9478d43ffd4f2a66ab8945b",
+      "role": "структурированные данные"
+    },
+    {
+      "path": "technical_discrepancies.md",
+      "bytes": 8738,
+      "sha256": "79a875d0ae79e3a2b937e2d7cdfb5b82189ee3427fd3e0d8fa24e8398740f86d",
+      "role": "текстовое досье"
+    },
+    {
+      "path": "validation-report.json",
+      "bytes": 882,
+      "sha256": "b11a876793614593029b7f40cda7132eb363d5120290036d76e77c7d485b9f9e",
+      "role": "структурированные данные"
+    }
+  ]
+}
