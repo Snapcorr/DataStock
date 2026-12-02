@@ -1,0 +1,668 @@
+{
+  "dossier_id": "part-dossier-43430-60071-v1.1",
+  "version": "1.1",
+  "date": "2026-12-02",
+  "input_number": "43430-60071",
+  "aliases": [
+    "4343060071"
+  ],
+  "brand": "Toyota / Lexus",
+  "part": {
+    "type": "Привод передний в сборе с ШРУСами (Toyota / Lexus: SHAFT ASSY, FRONT DRIVE, RH/LH)",
+    "type_short": "привод передний в сборе",
+    "construction": "Вал с наружным и внутренним ШРУСами; один номер на левую и правую сторону; Land Cruiser 200 / Lexus LX570 / LX450d",
+    "manufacturer": "Toyota / Lexus"
+  },
+  "summary": "Номер 43430-60071 (пишут и слитно — 4343060071) — оригинальный передний привод Toyota / Lexus в сборе: вал с наружным и внутренним ШРУСами, в каталоге «SHAFT ASSY, FRONT DRIVE, RH/LH» (S01, S04, S05). Левый и правый привод одинаковые: в каталоге Toyota / Lexus обе позиции — RH и LH — закрыты одним номером 43430-60071 (S01, S04, S05, S08, S11). Ставится на Toyota Land Cruiser 200 и Lexus LX570 / LX450d; номер заменил прежний 43430-60070 (S02, S03, S06, S07). Дополнительная сверка 02.12.2026: подтверждена отдельная OEM-цепочка 43430-60070 → 43430-60071 и семейство Land Cruiser J200 / Lexus LX J200. Не считать 43430-60061 заменой или парным приводом.",
+  "device": [
+    "Привод в сборе: шлицевой хвостовик в передний редуктор, внутренний ШРУС, вал, наружный ШРУС со шлицами ступицы; на схеме каталога отдельными позициями идут внутренний ШРУС 43403-60030, вал с наружным ШРУСом (43460-69175 / 43460-69236), комплекты пыльников 04427-60090 и 04437-60050, сальники полуоси и пыльники ступицы (S04, S05).",
+    "Сальники привода в редукторе разные по сторонам: правый 90311-47013, левый 90311-47012 — при одинаковом приводе (S04, S27).",
+    "Типичные жалобы — хруст и треск при повороте, «брякает» привод, течь сальника привода; привод снимают через нижнюю шаровую опору, выбивают из ступицы и из редуктора, после установки доливают масло в редуктор (S23, S24, S25, S27).",
+    "Лифт подвески и большие колёса увеличивают углы работы приводов; оригинальный привод рассчитан на машины без лифта (S07, S23)."
+  ],
+  "technical_parameters": [
+    {
+      "key": "alias",
+      "name": "Запись номера без дефиса",
+      "value": "4343060071",
+      "unit": null,
+      "source_ids": [
+        "S12",
+        "S26",
+        "S38"
+      ]
+    },
+    {
+      "key": "toyota_name",
+      "name": "Наименование в каталоге",
+      "value": "SHAFT ASSY, FRONT DRIVE, RH/LH",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "key": "side",
+      "name": "Сторона установки",
+      "value": "левая и правая — один номер (RH = LH)",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05",
+        "S08",
+        "S11"
+      ]
+    },
+    {
+      "key": "position",
+      "name": "Ось",
+      "value": "передняя",
+      "unit": null,
+      "source_ids": [
+        "S01",
+        "S06",
+        "S08"
+      ]
+    },
+    {
+      "key": "weight",
+      "name": "Масса",
+      "value": "13,1",
+      "unit": "кг",
+      "source_ids": [
+        "S01",
+        "S08"
+      ]
+    },
+    {
+      "key": "package",
+      "name": "Габариты упаковки",
+      "value": "75 × 15 × 15",
+      "unit": "см",
+      "source_ids": [
+        "S01",
+        "S08"
+      ]
+    },
+    {
+      "key": "previous",
+      "name": "Прежний номер",
+      "value": "43430-60070",
+      "unit": null,
+      "source_ids": [
+        "S02",
+        "S03",
+        "S06",
+        "S07"
+      ]
+    }
+  ],
+  "forum_names": [
+    {
+      "phrase": "привод переднего левого колеса",
+      "context": "Land Cruiser 200 дизель 4,5, 2011",
+      "source_id": "S23",
+      "source_url": "https://www.drive2.ru/l/578664724435044126/"
+    },
+    {
+      "phrase": "контрактный тойотовский привод",
+      "context": "Land Cruiser 200 дизель 4,5, 2011",
+      "source_id": "S23",
+      "source_url": "https://www.drive2.ru/l/578664724435044126/"
+    },
+    {
+      "phrase": "опять стал брякать",
+      "context": "Land Cruiser 200 дизель 4,5, 2011",
+      "source_id": "S23",
+      "source_url": "https://www.drive2.ru/l/578664724435044126/"
+    },
+    {
+      "phrase": "разобрать гранату",
+      "context": "Land Cruiser 200 дизель 4,5, 2011",
+      "source_id": "S23",
+      "source_url": "https://www.drive2.ru/l/578664724435044126/"
+    },
+    {
+      "phrase": "Замена ШРУС (левый внешний)",
+      "context": "Land Cruiser 200 4,7, 2008",
+      "source_id": "S24",
+      "source_url": "https://www.drive2.ru/l/633769773318021915/"
+    },
+    {
+      "phrase": "затрекотал",
+      "context": "Land Cruiser 200 4,7, 2008",
+      "source_id": "S24",
+      "source_url": "https://www.drive2.ru/l/633769773318021915/"
+    },
+    {
+      "phrase": "Крузака",
+      "context": "Land Cruiser 200 4,7, 2008",
+      "source_id": "S24",
+      "source_url": "https://www.drive2.ru/l/633769773318021915/"
+    },
+    {
+      "phrase": "граната на 200-ке",
+      "context": "Land Cruiser 200",
+      "source_id": "S25",
+      "source_url": "https://www.land-cruiser.ru/index.php?/topic/234373-hrust-pri-povorote-nalevo/"
+    },
+    {
+      "phrase": "Хруст при повороте налево",
+      "context": "Land Cruiser 200",
+      "source_id": "S25",
+      "source_url": "https://www.land-cruiser.ru/index.php?/topic/234373-hrust-pri-povorote-nalevo/"
+    },
+    {
+      "phrase": "замена привода и ступ. подшипника",
+      "context": "Lexus LX570 2008",
+      "source_id": "S26",
+      "source_url": "https://www.drive2.ru/l/9087269/"
+    },
+    {
+      "phrase": "потекший сальник правого привода",
+      "context": "Lexus LX570 2008",
+      "source_id": "S27",
+      "source_url": "https://www.drive2.ru/l/660337547657874569/"
+    },
+    {
+      "phrase": "Сальник привода совсем устал",
+      "context": "Land Cruiser 200 4,6, 2014",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/719131183174124571/"
+    }
+  ],
+  "cross_numbers": {
+    "summary": "Toyota / Lexus 43430-60071 (слитно — 4343060071) — оригинальный передний привод в сборе «SHAFT ASSY, FRONT DRIVE, RH/LH» для Land Cruiser 200 и Lexus LX570 / LX450d (S01, S04, S05). Это один номер на обе стороны: в каталоге позиции RH и LH закрыты 43430-60071, магазины пишут «left or right» и «LEFT=RIGHT», российский автосервис — «правый и левый одинаковые» (S04, S05, S08, S09, S11). Замена номера: 43430-60071 заменил 43430-60070 — так пишут каталоги Toyota и Lexus и магазины (S02, S03, S06, S07); аналоги вторичного рынка выпускают под оба номера (S09, S14, S16). Отдельно по каталогу продаются узлы: внутренний ШРУС 43403-60030, вал с наружным ШРУСом 43460-69175 или 43460-69236, пыльники 04427-60090 и 04437-60050 (S04, S05, S17). Восстановленного варианта с суффиксом номера в открытых каталогах не найдено. Номер общий для Toyota и Lexus (S02, S03). Аналоги вторичного рынка с двумя и более источниками: Febest 0114-200, Masuma DS1013, NTY NPW-TY-147 (S09, S12, S13, S14, S15, S16). В списках «кроссов» привода встречаются и отдельные ШРУСы — комплект GSP 859336, ШРУС LOEBRO 306108, наружный ШРУС Masuma TO-106: это не привод в сборе (S23, S37, S38). Номер 43430-60061 — другой привод: 4Runner 2003–2009, FJ Cruiser 2007–2009, Lexus GX470; он тоже один на обе стороны и сам заменён на 43430-60062, а раньше шёл как 43430-60060; с 43430-60071 его не связывают ни сторона, ни замена номера (S19, S20, S21, S22). Для Land Cruiser 100 — свой привод 43430-60040 (S11, S18). На форумах РФ владельцы Land Cruiser 200 и LX570 ставят новый оригинал 4343060071, контрактные приводы с разборки или меняют отдельные ШРУСы Masuma и SAT; путают хруст гранаты с другими стуками и сальники разных сторон (S23, S24, S25, S26, S27).",
+    "oem_alternates": [
+      {
+        "number": "43430-60070",
+        "relation": "Прежний номер того же привода; заменён на 43430-60071 (Previous Version / Supersedes)",
+        "source_ids": [
+          "S02",
+          "S03",
+          "S06",
+          "S07"
+        ]
+      },
+      {
+        "number": "43403-60030",
+        "relation": "Внутренний ШРУС в сборе (JOINT SET, FRONT AXLE INBOARD) — отдельная позиция на схеме привода",
+        "source_ids": [
+          "S04",
+          "S05"
+        ]
+      },
+      {
+        "number": "43460-69175",
+        "relation": "Вал с наружным ШРУСом (SHAFT ASSY, FRONT DRIVE OUTBOARD JOINT) у Lexus LX 2015",
+        "source_ids": [
+          "S04",
+          "S17"
+        ]
+      },
+      {
+        "number": "04427-60090",
+        "relation": "Комплект пыльников привода (BOOT KIT, IN & OUTBOARD)",
+        "source_ids": [
+          "S04",
+          "S05"
+        ]
+      },
+      {
+        "number": "04437-60050",
+        "relation": "Комплект пыльника внутреннего ШРУСа (BOOT KIT, INBOARD JOINT)",
+        "source_ids": [
+          "S04",
+          "S05"
+        ]
+      }
+    ],
+    "brand_markings": [
+      {
+        "number": "43430-60071",
+        "marking": "4343060071",
+        "brands": [
+          "Toyota",
+          "Lexus"
+        ],
+        "source_ids": [
+          "S12",
+          "S26",
+          "S38"
+        ]
+      }
+    ],
+    "alliance_links": [
+      {
+        "brand": "Toyota / Lexus",
+        "relation": "Один номер для Toyota Land Cruiser 200 и Lexus LX570 / LX450d; продаётся как Toyota Genuine и как Lexus Genuine",
+        "source_ids": [
+          "S02",
+          "S03",
+          "S04",
+          "S05"
+        ]
+      }
+    ],
+    "supplier_links": [],
+    "catalog_split": [
+      {
+        "catalog": "Toyota / Lexus (каталог, стороны)",
+        "note": "Позиции 43410 (RH) и 43420 (LH) закрыты одним номером 43430-60071; по сторонам различаются только сальники полуоси (RH 90311-47013, LH 90311-47012) и в каталоге 2021 г. — комплекты пыльников правой стороны (04427-60092, 04437-60052)",
+        "source_ids": [
+          "S01",
+          "S04",
+          "S05",
+          "S27"
+        ]
+      },
+      {
+        "catalog": "Toyota / Lexus (каталог, узлы)",
+        "note": "Привод продаётся в сборе, а также по узлам: внутренний ШРУС 43403-60030, вал с наружным ШРУСом 43460-69175 (LX 2015) или 43460-69236 (LC 2021), пыльники 04427-60090 / 04437-60050",
+        "source_ids": [
+          "S04",
+          "S05",
+          "S17"
+        ]
+      },
+      {
+        "catalog": "Вторичный рынок",
+        "note": "Аналоги идут как один привод «левый = правый» под 43430-60070 / 43430-60071",
+        "source_ids": [
+          "S09",
+          "S12",
+          "S14",
+          "S15",
+          "S16"
+        ]
+      }
+    ],
+    "verified": [
+      {
+        "brand": "Febest",
+        "number": "0114-200",
+        "source_ids": [
+          "S12",
+          "S15"
+        ]
+      },
+      {
+        "brand": "Masuma",
+        "number": "DS1013",
+        "source_ids": [
+          "S12",
+          "S13",
+          "S14"
+        ]
+      },
+      {
+        "brand": "NTY",
+        "number": "NPW-TY-147",
+        "source_ids": [
+          "S09",
+          "S12",
+          "S16"
+        ]
+      }
+    ],
+    "forum_mentions": [
+      {
+        "kind": "fitted",
+        "text": "Lexus LX570 2008: при постукивании на повороте поставлен новый оригинальный привод 4343060071 вместе со ступичным подшипником",
+        "source_id": "S26",
+        "source_url": "https://www.drive2.ru/l/9087269/"
+      },
+      {
+        "kind": "fitted",
+        "text": "Land Cruiser 200 дизель 2011: на левую сторону сначала поставлен контрактный оригинальный привод с разборки, затем — отдельные ШРУСы Masuma TO-106 (наружный) и TO-588 (со стороны редуктора)",
+        "source_id": "S23",
+        "source_url": "https://www.drive2.ru/l/578664724435044126/"
+      },
+      {
+        "kind": "fitted",
+        "text": "Land Cruiser 200 4,7 2008: вместо оригинального наружного ШРУСа слева поставлен SAT TO-204 с пыльником SAT C-1543; через 80 тыс. км — без нареканий",
+        "source_id": "S24",
+        "source_url": "https://www.drive2.ru/l/633769773318021915/"
+      },
+      {
+        "kind": "confused",
+        "text": "Land Cruiser 200: хруст только при повороте налево — граната или что-то другое; в ответ пишут, что хрустящей гранате всё равно, в какую сторону поворот",
+        "source_id": "S25",
+        "source_url": "https://www.land-cruiser.ru/index.php?/topic/234373-hrust-pri-povorote-nalevo/"
+      },
+      {
+        "kind": "confused",
+        "text": "Lexus LX570 2008: сальник левого привода «другой», чем правый, — сальники различаются по сторонам, а сам привод один",
+        "source_id": "S27",
+        "source_url": "https://www.drive2.ru/l/660337547657874569/"
+      },
+      {
+        "kind": "naming",
+        "text": "«граната» — так на форумах называют ШРУС; «Крузак», «200-ка» — Land Cruiser 200",
+        "source_id": "S25",
+        "source_url": "https://www.land-cruiser.ru/index.php?/topic/234373-hrust-pri-povorote-nalevo/"
+      },
+      {
+        "kind": "naming",
+        "text": "«контрактный тойотовский привод» — б/у оригинальный привод с разборки",
+        "source_id": "S23",
+        "source_url": "https://www.drive2.ru/l/578664724435044126/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Lexus LX570 2008: течь сальника правого привода в редукторе (90311-47013), повреждённая защитная шайба 41336-35020",
+        "source_id": "S27",
+        "source_url": "https://www.drive2.ru/l/660337547657874569/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Land Cruiser 200 4,6 2014: при замене передних подшипников ступицы меняют сальники, «Сальник привода совсем устал»",
+        "source_id": "S28",
+        "source_url": "https://www.drive2.ru/l/719131183174124571/"
+      },
+      {
+        "kind": "neighbour",
+        "text": "Land Cruiser 200 дизель 2011: лифт 2\" и колёса 35\" увеличивают углы приводов и нагрузку на ШРУСы",
+        "source_id": "S23",
+        "source_url": "https://www.drive2.ru/l/578664724435044126/"
+      }
+    ]
+  },
+  "applicability_ru": [
+    {
+      "id": "A1",
+      "make": "Toyota",
+      "model": "Land Cruiser 200",
+      "generation": "J200, кузов VDJ200, выпуск 2007–2021 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2007,
+      "years_to": 2021,
+      "engine_code": "1VD-FTV",
+      "engine": "дизель V8 4,5 л",
+      "market": "Россия: официальные продажи с 12.2007, дизель V8 4,5 л в гамме с начала продаж",
+      "fitment_sources": [
+        "S01",
+        "S05",
+        "S07",
+        "S08"
+      ],
+      "ru_relevance": "Самая массовая версия в РФ: 2 267 объявлений дизельных Land Cruiser 2008–2020 на Drom.ru; владельцы на DRIVE2 пишут о замене этого привода",
+      "ru_relevance_sources": [
+        "S30",
+        "S32",
+        "S23"
+      ],
+      "ru_frequency": "высокая",
+      "ru_frequency_sources": [
+        "S23",
+        "S32"
+      ],
+      "image_id": "IMG-03"
+    },
+    {
+      "id": "A2",
+      "make": "Lexus",
+      "model": "LX570",
+      "generation": "J200, кузов URJ201, выпуск 2007–2021 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2007,
+      "years_to": 2021,
+      "engine_code": "3UR-FE",
+      "engine": "бензин V8 5,7 л",
+      "market": "Россия: у официальных дилеров с начала 2008 года",
+      "fitment_sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S07"
+      ],
+      "ru_relevance": "1 600 объявлений LX570 на Drom.ru; владелец LX570 2008 на DRIVE2 поставил новый 4343060071",
+      "ru_relevance_sources": [
+        "S31",
+        "S35",
+        "S26"
+      ],
+      "ru_frequency": "высокая",
+      "ru_frequency_sources": [
+        "S26",
+        "S27",
+        "S35"
+      ],
+      "image_id": "IMG-04"
+    },
+    {
+      "id": "A3",
+      "make": "Toyota",
+      "model": "Land Cruiser 200",
+      "generation": "J200, кузов URJ202, выпуск 2012–2021 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2012,
+      "years_to": 2021,
+      "engine_code": "1UR-FE",
+      "engine": "бензин V8 4,6 л",
+      "market": "Россия: бензиновая версия после обновления 2012 г. (по каталогу Европы URJ202 с 2012/01)",
+      "fitment_sources": [
+        "S01",
+        "S07",
+        "S09"
+      ],
+      "ru_relevance": "796 объявлений бензиновых Land Cruiser 2012–2020 на Drom.ru; владельцы 4,6 л ведут бортжурналы по передней подвеске и сальникам привода",
+      "ru_relevance_sources": [
+        "S34",
+        "S28"
+      ],
+      "ru_frequency": "средняя",
+      "ru_frequency_sources": [
+        "S28",
+        "S34"
+      ],
+      "image_id": "IMG-03"
+    },
+    {
+      "id": "A4",
+      "make": "Toyota",
+      "model": "Land Cruiser 200",
+      "generation": "J200, кузов UZJ200, выпуск 2007–2012 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2007,
+      "years_to": 2012,
+      "engine_code": "2UZ-FE",
+      "engine": "бензин V8 4,7 л",
+      "market": "Россия: основной двигатель на старте официальных продаж 12.2007",
+      "fitment_sources": [
+        "S01",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "ru_relevance": "597 объявлений бензиновых Land Cruiser 2008–2011 на Drom.ru; замена ШРУСов на 4,7 л описана на DRIVE2 и Land-Cruiser.RU",
+      "ru_relevance_sources": [
+        "S30",
+        "S33",
+        "S24"
+      ],
+      "ru_frequency": "средняя",
+      "ru_frequency_sources": [
+        "S24",
+        "S25",
+        "S33"
+      ],
+      "image_id": "IMG-03"
+    },
+    {
+      "id": "A5",
+      "make": "Lexus",
+      "model": "LX450d",
+      "generation": "J200 после обновления, кузов VDJ201, выпуск 2015–2021 (по VIN)",
+      "body": "внедорожник",
+      "years_from": 2015,
+      "years_to": 2021,
+      "engine_code": "1VD-FTV",
+      "engine": "дизель V8 4,5 л",
+      "market": "Россия: дизельная версия LX после обновления 2015 г.",
+      "fitment_sources": [
+        "S01",
+        "S04",
+        "S07"
+      ],
+      "ru_relevance": "225 объявлений LX450d на Drom.ru; владельцы в РФ ведут бортжурналы по трансмиссии на DRIVE2",
+      "ru_relevance_sources": [
+        "S36",
+        "S29"
+      ],
+      "ru_frequency": "низкая",
+      "ru_frequency_sources": [
+        "S29",
+        "S36"
+      ],
+      "image_id": "IMG-04"
+    }
+  ],
+  "seo_queries": [
+    {
+      "query": "привод переднего левого колеса Land Cruiser 200 дизель 4.5 43430-60071",
+      "forum_basis": "привод переднего левого колеса",
+      "source_id": "S23",
+      "source_url": "https://www.drive2.ru/l/578664724435044126/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "хрустит граната Land Cruiser 200 привод в сборе 4343060071",
+      "forum_basis": "граната",
+      "source_id": "S25",
+      "source_url": "https://www.land-cruiser.ru/index.php?/topic/234373-hrust-pri-povorote-nalevo/",
+      "applicability_id": "A1"
+    },
+    {
+      "query": "замена привода LX570 передний 43430-60071",
+      "forum_basis": "замена привода",
+      "source_id": "S26",
+      "source_url": "https://www.drive2.ru/l/9087269/",
+      "applicability_id": "A2"
+    },
+    {
+      "query": "сальник привода и привод передний Land Cruiser 200 4.6 1UR-FE",
+      "forum_basis": "сальник привода",
+      "source_id": "S28",
+      "source_url": "https://www.drive2.ru/l/719131183174124571/",
+      "applicability_id": "A3"
+    },
+    {
+      "query": "хруст при повороте налево Land Cruiser 200 4.7 привод передний",
+      "forum_basis": "хруст при повороте налево",
+      "source_id": "S25",
+      "source_url": "https://www.land-cruiser.ru/index.php?/topic/234373-hrust-pri-povorote-nalevo/",
+      "applicability_id": "A4"
+    },
+    {
+      "query": "левый внешний ШРУС или привод в сборе Land Cruiser 200 2UZ-FE",
+      "forum_basis": "левый внешний",
+      "source_id": "S24",
+      "source_url": "https://www.drive2.ru/l/633769773318021915/",
+      "applicability_id": "A4"
+    },
+    {
+      "query": "сальник правого привода и привод передний LX450d 4343060071",
+      "forum_basis": "сальник правого привода",
+      "source_id": "S27",
+      "source_url": "https://www.drive2.ru/l/660337547657874569/",
+      "applicability_id": "A5"
+    }
+  ],
+  "limitations": [
+    "Левый и правый привод — один номер 43430-60071; по сторонам различаются сальники полуоси (правый 90311-47013, левый 90311-47012), их подбирают отдельно.",
+    "Прежний номер 43430-60070 заменён на 43430-60071; подбор к конкретной машине — по VIN.",
+    "Оригинальный привод рассчитан на машины без лифта подвески и больших колёс; на лифтованных машинах ресурс ШРУСов ниже.",
+    "Аналоги (Febest 0114-200, Masuma DS1013, NTY NPW-TY-147) указаны как аналоги, без гарантии полной идентичности оригиналу.",
+    "Изготовитель привода для Toyota в открытых источниках не назван.",
+    "Файл «Применимость.TXT» содержит 138 глобальных конфигурационных строк; пять кодов двигателей сверены на representative EPC samples, но не все 138 строк проверены индивидуально по VIN. Источник TXT не содержит URL и даты выгрузки.",
+    "RH/LH: торговые каталоги описывают 43430-60071 как LH, тогда как EPC-примеры показывают номер в позициях RH (PNC 43410) и LH (PNC 43420). Окончательная сторона определяется по VIN/PNC."
+  ],
+  "images": [
+    {
+      "id": "IMG-01",
+      "kind": "part",
+      "file": "assets/part-toyota-43430-60071-genuine-side.jpg",
+      "preview": "assets/part-toyota-43430-60071-genuine-side-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Привод Toyota 43430-60071 (новый, оригинальный): общий вид, внутренний ШРУС слева, наружный справа; на корпусе — складская метка маркером",
+      "source_url": "https://www.allfourx4.com.au/Front-CV-Drive-Shaft-suitable-for-Lexus-Landcruiser-200-URJ-UZJ-VDJ-Genuine-43430-60071/",
+      "author": "All Four x 4 Spares (фото карточки товара)",
+      "license": "Фото магазина; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-02",
+      "kind": "part",
+      "file": "assets/part-toyota-43430-60071-genuine-box-label.jpg",
+      "preview": "assets/part-toyota-43430-60071-genuine-box-label-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Привод Toyota 43430-60071 на коробке Toyota / Lexus Genuine Parts с этикеткой «SHAFT ASSY, FR DRIVE 43430-60071»",
+      "source_url": "https://www.trail-setter.com/en/products/complete-front-driveshaft-toyota-land-cruiser-200-43430-60071",
+      "author": "Trail-Setter (фото карточки товара)",
+      "license": "Фото магазина; свободная лицензия не указана, права у правообладателя; без водяных знаков и наложений; используется как иллюстрация со ссылкой на источник; кадр не обрезан, поля дополнены белым фоном до 4:3",
+      "applicability_id": null,
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-03",
+      "kind": "vehicle",
+      "file": "assets/vehicle-toyota-land-cruiser-200-2007-2015.jpg",
+      "preview": "assets/vehicle-toyota-land-cruiser-200-2007-2015-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Toyota Land Cruiser 200 (J200), до обновления 2015 г.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TOYOTA_LAND_CRUISER_200_China_(2).jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "applicability_id": "A1",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-04",
+      "kind": "vehicle",
+      "file": "assets/vehicle-lexus-lx570-2015-2021.jpg",
+      "preview": "assets/vehicle-lexus-lx570-2015-2021-preview.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": "Lexus LX570 (URJ201), после обновления 2015 г.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lexus_LX_570_(URJ201W)_IMG_4913.jpg",
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "applicability_id": "A2",
+      "status": "downloaded"
+    },
+    {
+      "id": "IMG-L01",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "All Four x 4 Spares: привод 43430-60071, крупные планы ШРУСов — водяной знак магазина поверх фото",
+      "source_url": "https://www.allfourx4.com.au/Front-CV-Drive-Shaft-suitable-for-Lexus-Landcruiser-200-URJ-UZJ-VDJ-Genuine-43430-60071/",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Фото с водяным знаком или наложенной надписью — только ссылка, в досье не включено."
+    },
+    {
+      "id": "IMG-L02",
+      "kind": "part",
+      "file": null,
+      "preview": null,
+      "caption": "Тачка.Ру: привод Toyota 4343060071 — то же фото с водяным знаком abcp.ru",
+      "source_url": "https://tachka.ru/poluos-privod/toyota/land-cruiser/200",
+      "author": null,
+      "license": null,
+      "applicability_id": null,
+      "status": "link_only",
+      "note": "Фото с водяным знаком или наложенной надписью — только ссылка, в досье не включено."
+    }
+  ]
+}
