@@ -1,0 +1,215 @@
+{
+  "manifest_version": "1.0",
+  "dossier": {
+    "dossier_id": "FS-BH-88320-6A081-20261202",
+    "catalog_number_original": "88320-6A081",
+    "catalog_number_slug": "88320-6a081",
+    "dossier_version": "0.1",
+    "research_status": "incomplete",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  },
+  "profile": "EPIS v1.0 base + Product Master completeness amendment v0.1 applied as draft; amendment not represented as approved",
+  "hashing": {
+    "algorithm": "SHA-256",
+    "checksum_file": "checksums/sha256sums.txt",
+    "zip_hash_location": "external_delivery_receipt"
+  },
+  "content_fingerprint": "7cb3a30beb6027a8d9ce873f830a86e60b3a46e487e6667897215d49269f814e",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 529,
+      "sha256": "5c12ac03432976c5ddef5b0b0988f121f21a02a9ee4bb0eaaa54fe93f7fdbb0c",
+      "required": true
+    },
+    {
+      "path": "assets/parts/asset-part-001.webp",
+      "size_bytes": 67660,
+      "sha256": "1c442fad7f478573cad8668b79dc35abef5be4ffd0bec7b7becac3c092939dc8",
+      "required": true
+    },
+    {
+      "path": "assets/research/asset-research-001.webp",
+      "size_bytes": 120662,
+      "sha256": "30dc01953131c922ee32d868cf694e652fd9c3323f5401da31b2b29fbcce464a",
+      "required": true
+    },
+    {
+      "path": "assets/research/asset-research-002.webp",
+      "size_bytes": 92840,
+      "sha256": "54bf4845214b4479a777ca18f7cef60e4078aae43b892dfc4316b3f00f88e754",
+      "required": true
+    },
+    {
+      "path": "assets/research/asset-research-003.webp",
+      "size_bytes": 27940,
+      "sha256": "f56d0c47bc7fa24bf26e96eca46cdb7ff48b93793f1fc0caffe43309f6c5f9ab",
+      "required": true
+    },
+    {
+      "path": "bundle.jsonl",
+      "size_bytes": 9973,
+      "sha256": "8ddf5931cd347661284e4cb13d1aadb990be1328060eae5c2d3b02de3fdc4c24",
+      "required": true
+    },
+    {
+      "path": "checksums/validation-report.json",
+      "size_bytes": 1023,
+      "sha256": "c1b1b141b414035e785564385bccee83ff727a9d4a0ca35455de55868aa680dd",
+      "required": true
+    },
+    {
+      "path": "compendium.md",
+      "size_bytes": 10699,
+      "sha256": "4bfbe31bff6bb6fa5a55fbebc9fcf41431076c18aabbdf1b44dd9b8d43fef5ab",
+      "required": true
+    },
+    {
+      "path": "crosscheck.md",
+      "size_bytes": 1777,
+      "sha256": "e9b5afbbe847afc28f541f46d6cc0e09e377197f99cfd369c66be32ae99648ea",
+      "required": true
+    },
+    {
+      "path": "data.json",
+      "size_bytes": 11615,
+      "sha256": "318343dd9eb7aa695f56016aaf877ed2e10f7fb77f1fdaf4f5bf009626456ab3",
+      "required": true
+    },
+    {
+      "path": "deviations.json",
+      "size_bytes": 1042,
+      "sha256": "fd18e1919588e61cf127bcc9782fcc0b9da171073fa390e7741ed08ac1313a1c",
+      "required": true
+    },
+    {
+      "path": "docx/88320-6a081-product-master.docx",
+      "size_bytes": 37341,
+      "sha256": "5ac37505dae10610b7ebd2c7add99185007bbdea2a5b07256da4a69147e63f19",
+      "required": true
+    },
+    {
+      "path": "docx/88320-6a081-research-dossier.docx",
+      "size_bytes": 2743083,
+      "sha256": "fcc83cc0ca589101d0150b4f7fd0ce2e6554fff5e59c74282a24c02ca6386e5e",
+      "required": true
+    },
+    {
+      "path": "meta.yaml",
+      "size_bytes": 362,
+      "sha256": "958709e9f6773d81f7fbd2fa8c0c961be973c02fd8ac7b910eff3c559e9979d8",
+      "required": true
+    },
+    {
+      "path": "pdf/88320-6a081-product-master.pdf",
+      "size_bytes": 49575,
+      "sha256": "35254c28f3190d4501e2cc2e87620325df7f81cf602f6b85d4a608bbbb58860c",
+      "required": true
+    },
+    {
+      "path": "pdf/88320-6a081.pdf",
+      "size_bytes": 3417021,
+      "sha256": "37d168bc4415eb7feea0c52000287e003b6e5c7f49578429bdb805ee55c02e58",
+      "required": true
+    },
+    {
+      "path": "product-master.md",
+      "size_bytes": 5034,
+      "sha256": "4348b4810b8c240045235e87a6a302579185dea5a207e2a4fc167249031674af",
+      "required": true
+    },
+    {
+      "path": "product_master.json",
+      "size_bytes": 2621,
+      "sha256": "91d67019b26d70aa9556ac8a245fe4b9c75a9cf9c2c455b33b2ad0f3199181ee",
+      "required": true
+    },
+    {
+      "path": "product_master.schema.json",
+      "size_bytes": 634,
+      "sha256": "05746c08c47b7de8109851e8ac9b987b014021147d3793571681c0990e03008f",
+      "required": true
+    },
+    {
+      "path": "prompt.txt",
+      "size_bytes": 606,
+      "sha256": "8cb5d5b657c6d364dad428d42dbe6a7118295006b8bab50bdf938ebbb50138d4",
+      "required": true
+    },
+    {
+      "path": "provenance.json",
+      "size_bytes": 995,
+      "sha256": "852fa289686b91d5b1f6401856085be9aa6f6eab6313744c3a5a46285bab0e5b",
+      "required": true
+    },
+    {
+      "path": "research/application-matrix.csv",
+      "size_bytes": 1532,
+      "sha256": "a3c7787304454f3ebe49a7a1ceb02ff79ac397e96215eabceec0e75ccd4df378",
+      "required": true
+    },
+    {
+      "path": "research/community-frequency.csv",
+      "size_bytes": 278,
+      "sha256": "4ffec5b5696b2a5ea161a7a6e06850b790bfc7e686632074d1bd74bc204f8f55",
+      "required": true
+    },
+    {
+      "path": "research/image-register.csv",
+      "size_bytes": 1143,
+      "sha256": "15dedd3b7e9e80897073df412b23db4b69391506831a5094187771673812d33a",
+      "required": true
+    },
+    {
+      "path": "research/number-matrix.csv",
+      "size_bytes": 1658,
+      "sha256": "470e90a779865f43c38d03765d592b61c22b705c79aa42e6e244d979cd0baae7",
+      "required": true
+    },
+    {
+      "path": "research/search-log.csv",
+      "size_bytes": 1610,
+      "sha256": "da8c9d7bd9dd2bf80ba840f9b70e01c7781eb47697b026bacdd43902ca5f3b62",
+      "required": true
+    },
+    {
+      "path": "research/seo-terms.csv",
+      "size_bytes": 892,
+      "sha256": "dff7ca81b88d5318539947ec4af81a9787ad6458364ffa41140395b47400698f",
+      "required": true
+    },
+    {
+      "path": "research/user-language.csv",
+      "size_bytes": 495,
+      "sha256": "b170ae6479c5ea63e1c045bb961f739be7238ab7b121876de04650013df473bd",
+      "required": true
+    },
+    {
+      "path": "schema.json",
+      "size_bytes": 1420,
+      "sha256": "5bdb7361ac52fc2882523bbcabfe810e1254a52e0833bbde3c16750838b44909",
+      "required": true
+    },
+    {
+      "path": "sources.json",
+      "size_bytes": 4875,
+      "sha256": "d7500a076f565a0202f2bd9a96e3b2655429835d8298cb5285bf87d67319f7a2",
+      "required": true
+    },
+    {
+      "path": "manifest.json",
+      "size_bytes": null,
+      "sha256": null,
+      "required": true,
+      "integrity_note": "self-reference; hash recorded in sha256sums.txt"
+    },
+    {
+      "path": "checksums/sha256sums.txt",
+      "size_bytes": null,
+      "sha256": null,
+      "required": true,
+      "integrity_note": "excluded from own checksum list"
+    }
+  ]
+}

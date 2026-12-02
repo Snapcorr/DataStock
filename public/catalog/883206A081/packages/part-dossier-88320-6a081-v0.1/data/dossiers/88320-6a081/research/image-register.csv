@@ -1,0 +1,5 @@
+﻿asset_id,category,description,path,source,accuracy,sha256
+ASSET-001,part_photo,"Фотография компрессора в сборе, предоставлена оператором",assets/parts/asset-part-001.webp,operator_upload,original_user_supplied_material,1c442fad7f478573cad8668b79dc35abef5be4ffd0bec7b7becac3c092939dc8
+ASSET-002,catalog_screenshot,Скриншот EXIST с предложениями по Toyota 88320-6A081,assets/research/asset-research-001.webp,operator_upload,original_user_supplied_material,30dc01953131c922ee32d868cf694e652fd9c3323f5401da31b2b29fbcce464a
+ASSET-003,catalog_screenshot,Скриншот ZZap с предложениями и строками применяемости,assets/research/asset-research-002.webp,operator_upload,original_user_supplied_material,54bf4845214b4479a777ca18f7cef60e4078aae43b892dfc4316b3f00f88e754
+ASSET-004,catalog_screenshot,Скриншот Autopiter с карточкой и предложениями,assets/research/asset-research-003.webp,operator_upload,original_user_supplied_material,f56d0c47bc7fa24bf26e96eca46cdb7ff48b93793f1fc0caffe43309f6c5f9ab

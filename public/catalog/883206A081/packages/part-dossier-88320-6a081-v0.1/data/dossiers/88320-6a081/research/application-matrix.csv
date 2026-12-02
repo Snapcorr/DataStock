@@ -1,0 +1,9 @@
+﻿model_code,market,engine,date_range_user_supplied,ac_system,candidate_oem,finding,source_ids,status
+KDJ120L-GKAEYW,Europe,1KD-FTV,09.2002–08.2009 (user supplied),Dual Auto,88320-6A081,Catalog record supports 2006/2005-04+ scope; VIN check required,SRC-002,partially_confirmed
+KDJ120L-GKFEYW,Europe,1KD-FTV,09.2002–08.2009 (user supplied),Dual Auto,88320-6A081,No distinct exact model-code EPC evidence captured in this build,NOT_ESTABLISHED,not_individually_verified
+KDJ120R-GKAEYW,Europe,1KD-FTV,09.2002–08.2009 (user supplied),Dual Auto,88320-6A081,Exact code not individually confirmed; related KDJ120R catalog record exists,SRC-007,partially_confirmed
+KDJ120R-GKFEYW,Europe,1KD-FTV,09.2002–08.2009 (user supplied),Dual Auto,88320-6A081,No distinct exact model-code EPC evidence captured in this build,NOT_ESTABLISHED,not_individually_verified
+KDJ121W-GKPGY,Japan,1KD-FTV,09.2002–08.2009 (user supplied),Unknown,88320-6A081,Japanese-market model code not individually verified,NOT_ESTABLISHED,not_verified
+KDJ120R-GKAEYQ,General,1KD-FTV,09.2002–03.2010 (user supplied),Unknown,88320-6A081,No exact model-code EPC record captured,NOT_ESTABLISHED,not_individually_verified
+KDJ120R-GKAGYQ,General,1KD-FTV,09.2002–03.2010 (user supplied),Unknown,88320-6A081,No exact model-code EPC record captured,NOT_ESTABLISHED,not_individually_verified
+KDJ120R-GKFEYQ,General,1KD-FTV,09.2002–03.2010 (user supplied),Unknown,88320-6A081,No exact model-code EPC record captured,NOT_ESTABLISHED,not_individually_verified

@@ -1,0 +1,335 @@
+{
+  "dossier_id": "FS-BH-88320-6A081-20261202",
+  "catalog_number_original": "88320-6A081",
+  "catalog_number_slug": "88320-6a081",
+  "brand": "Toyota",
+  "part_name": "COMPRESSOR ASSY, COOLER",
+  "part_name_ru": "Компрессор кондиционера в сборе",
+  "vehicle_family": "Land Cruiser Prado J120",
+  "engine": "1KD-FTV",
+  "research_status": "incomplete",
+  "operator_approval": "pending",
+  "package_status": "draft",
+  "identity": {
+    "oem": "88320-6A081",
+    "category": "air_conditioning_compressor",
+    "fitment_scope": "KDJ120 Dual Auto / front and rear A/C; verify VIN"
+  },
+  "numbers": [
+    {
+      "number": "88320-6A081",
+      "brand": "Toyota",
+      "relationship": "Исходный OEM компрессора",
+      "finding": "Подтверждён в EPC для KDJ120 Dual Auto с 04.2005",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "status": "confirmed_with_scope"
+    },
+    {
+      "number": "88320-6A080",
+      "brand": "Toyota",
+      "relationship": "Предыдущий OEM компрессора",
+      "finding": "Заменён 88320-6A081 с 04.2005; связан с DCP50085 в DENSO 2021",
+      "source_ids": [
+        "SRC-001",
+        "SRC-003"
+      ],
+      "status": "confirmed_with_scope"
+    },
+    {
+      "number": "DCP50076",
+      "brand": "DENSO",
+      "relationship": "Компрессор-аналог/кросс",
+      "finding": "DENSO 2021 связывает с 88320-6A081; 1KD-FTV, front/rear A/C",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "status": "confirmed_catalog_link"
+    },
+    {
+      "number": "DCP50085",
+      "brand": "DENSO",
+      "relationship": "Компрессор-аналог/кросс",
+      "finding": "DENSO 2021 связывает с 88320-6A080; не приравнивать автоматически к 6A081",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "status": "confirmed_catalog_link"
+    },
+    {
+      "number": "88410-35400",
+      "brand": "Toyota",
+      "relationship": "Муфта магнитная, отдельный компонент",
+      "finding": "В DENSO application table встречается рядом с обоими компрессорами; это не компрессор",
+      "source_ids": [
+        "SRC-002",
+        "SRC-003",
+        "SRC-006"
+      ],
+      "status": "component_not_compressor"
+    },
+    {
+      "number": "88320-35730",
+      "brand": "Toyota",
+      "relationship": "Другой компрессорный вариант",
+      "finding": "DENSO связывает с 1KD-FTV без front/rear A/C; не считать заменой 6A081",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "status": "separate_application"
+    },
+    {
+      "number": "88310-6A140",
+      "brand": "Toyota",
+      "relationship": "Непроверенный кандидат",
+      "finding": "Надёжная связь с 88320-6A081 в доступном наборе не установлена",
+      "source_ids": [],
+      "status": "unverified"
+    },
+    {
+      "number": "88310-6A141",
+      "brand": "Toyota",
+      "relationship": "Непроверенный кандидат",
+      "finding": "Надёжная связь с 88320-6A081 в доступном наборе не установлена",
+      "source_ids": [],
+      "status": "unverified"
+    }
+  ],
+  "applications": [
+    {
+      "model_code": "KDJ120L-GKAEYW",
+      "market": "Europe",
+      "engine": "1KD-FTV",
+      "date_range_user_supplied": "09.2002–08.2009 (user supplied)",
+      "ac_system": "Dual Auto",
+      "candidate_oem": "88320-6A081",
+      "finding": "Catalog record supports 2006/2005-04+ scope; VIN check required",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "status": "partially_confirmed"
+    },
+    {
+      "model_code": "KDJ120L-GKFEYW",
+      "market": "Europe",
+      "engine": "1KD-FTV",
+      "date_range_user_supplied": "09.2002–08.2009 (user supplied)",
+      "ac_system": "Dual Auto",
+      "candidate_oem": "88320-6A081",
+      "finding": "No distinct exact model-code EPC evidence captured in this build",
+      "source_ids": [],
+      "status": "not_individually_verified"
+    },
+    {
+      "model_code": "KDJ120R-GKAEYW",
+      "market": "Europe",
+      "engine": "1KD-FTV",
+      "date_range_user_supplied": "09.2002–08.2009 (user supplied)",
+      "ac_system": "Dual Auto",
+      "candidate_oem": "88320-6A081",
+      "finding": "Exact code not individually confirmed; related KDJ120R catalog record exists",
+      "source_ids": [
+        "SRC-007"
+      ],
+      "status": "partially_confirmed"
+    },
+    {
+      "model_code": "KDJ120R-GKFEYW",
+      "market": "Europe",
+      "engine": "1KD-FTV",
+      "date_range_user_supplied": "09.2002–08.2009 (user supplied)",
+      "ac_system": "Dual Auto",
+      "candidate_oem": "88320-6A081",
+      "finding": "No distinct exact model-code EPC evidence captured in this build",
+      "source_ids": [],
+      "status": "not_individually_verified"
+    },
+    {
+      "model_code": "KDJ121W-GKPGY",
+      "market": "Japan",
+      "engine": "1KD-FTV",
+      "date_range_user_supplied": "09.2002–08.2009 (user supplied)",
+      "ac_system": "Unknown",
+      "candidate_oem": "88320-6A081",
+      "finding": "Japanese-market model code not individually verified",
+      "source_ids": [],
+      "status": "not_verified"
+    },
+    {
+      "model_code": "KDJ120R-GKAEYQ",
+      "market": "General",
+      "engine": "1KD-FTV",
+      "date_range_user_supplied": "09.2002–03.2010 (user supplied)",
+      "ac_system": "Unknown",
+      "candidate_oem": "88320-6A081",
+      "finding": "No exact model-code EPC record captured",
+      "source_ids": [],
+      "status": "not_individually_verified"
+    },
+    {
+      "model_code": "KDJ120R-GKAGYQ",
+      "market": "General",
+      "engine": "1KD-FTV",
+      "date_range_user_supplied": "09.2002–03.2010 (user supplied)",
+      "ac_system": "Unknown",
+      "candidate_oem": "88320-6A081",
+      "finding": "No exact model-code EPC record captured",
+      "source_ids": [],
+      "status": "not_individually_verified"
+    },
+    {
+      "model_code": "KDJ120R-GKFEYQ",
+      "market": "General",
+      "engine": "1KD-FTV",
+      "date_range_user_supplied": "09.2002–03.2010 (user supplied)",
+      "ac_system": "Unknown",
+      "candidate_oem": "88320-6A081",
+      "finding": "No exact model-code EPC record captured",
+      "source_ids": [],
+      "status": "not_individually_verified"
+    }
+  ],
+  "technical": {
+    "compressor_family": "10S17C",
+    "refrigerant": "R134a",
+    "denso_oem_link": "DCP50076 ↔ 88320-6A081",
+    "limitations": [
+      "DENSO 2021 table distinguishes DCP50076/88320-6A081 from DCP50085/88320-6A080",
+      "vehicle-specific connector/pulley/mounting comparison not completed"
+    ]
+  },
+  "seo": {
+    "status": "seed_only_not_measured",
+    "terms": [
+      {
+        "term": "88320-6A081",
+        "origin": "analyst_seed",
+        "volume": null
+      },
+      {
+        "term": "883206A081",
+        "origin": "analyst_seed",
+        "volume": null
+      },
+      {
+        "term": "компрессор кондиционера Toyota Prado 120",
+        "origin": "analyst_seed",
+        "volume": null
+      },
+      {
+        "term": "компрессор кондиционера Land Cruiser Prado",
+        "origin": "analyst_seed",
+        "volume": null
+      },
+      {
+        "term": "компрессор кондиционера 1KD-FTV",
+        "origin": "analyst_seed",
+        "volume": null
+      },
+      {
+        "term": "компрессор кондиционера KDJ120",
+        "origin": "analyst_seed",
+        "volume": null
+      },
+      {
+        "term": "компрессор двухконтурного кондиционера Prado 120",
+        "origin": "analyst_seed",
+        "volume": null
+      },
+      {
+        "term": "DENSO DCP50076",
+        "origin": "analyst_seed",
+        "volume": null
+      },
+      {
+        "term": "DCP50076 88320-6A081",
+        "origin": "analyst_seed",
+        "volume": null
+      },
+      {
+        "term": "замена компрессора кондиционера Prado 120",
+        "origin": "analyst_seed",
+        "volume": null
+      }
+    ]
+  },
+  "community": {
+    "status": "incomplete_evidence_not_captured",
+    "verified_unique_topics": null,
+    "verified_installations": null,
+    "note": "Prior leads exist, but post-level URLs and exact evidence were not preserved in this build."
+  },
+  "assets": [
+    {
+      "asset_id": "ASSET-001",
+      "category": "part_photo",
+      "description": "Фотография компрессора в сборе, предоставлена оператором",
+      "original_filename": "Toyota-88320-6A081-Компрессор-кондиционера-12-02-2026_05_05_AM.webp",
+      "path": "assets/parts/asset-part-001.webp",
+      "mime_type": "image/webp",
+      "width": 830,
+      "height": 2048,
+      "provenance": "operator_upload",
+      "accuracy": "original_user_supplied_material",
+      "sha256": "1c442fad7f478573cad8668b79dc35abef5be4ffd0bec7b7becac3c092939dc8"
+    },
+    {
+      "asset_id": "ASSET-002",
+      "category": "catalog_screenshot",
+      "description": "Скриншот EXIST с предложениями по Toyota 88320-6A081",
+      "original_filename": "Запчасти-для-иномарок-и-грузовых-авто-Поиск-запчастей-Купить-запчасти-Москва-и-область--12-02-2026_05_06_AM.webp",
+      "path": "assets/research/asset-research-001.webp",
+      "mime_type": "image/webp",
+      "width": 726,
+      "height": 2048,
+      "provenance": "operator_upload",
+      "accuracy": "original_user_supplied_material",
+      "sha256": "30dc01953131c922ee32d868cf694e652fd9c3323f5401da31b2b29fbcce464a"
+    },
+    {
+      "asset_id": "ASSET-003",
+      "category": "catalog_screenshot",
+      "description": "Скриншот ZZap с предложениями и строками применяемости",
+      "original_filename": "Купить-КОМПРЕССОР-COMPRESSOR-ASSY-883206A081-Toyota-цена-в-интернет-магазине-Автопитер-12-02-2026_05_07_AM.webp",
+      "path": "assets/research/asset-research-002.webp",
+      "mime_type": "image/webp",
+      "width": 517,
+      "height": 2048,
+      "provenance": "operator_upload",
+      "accuracy": "original_user_supplied_material",
+      "sha256": "54bf4845214b4479a777ca18f7cef60e4078aae43b892dfc4316b3f00f88e754"
+    },
+    {
+      "asset_id": "ASSET-004",
+      "category": "catalog_screenshot",
+      "description": "Скриншот Autopiter с карточкой и предложениями",
+      "original_filename": "SUVO4Q~1.webp",
+      "path": "assets/research/asset-research-003.webp",
+      "mime_type": "image/webp",
+      "width": 2048,
+      "height": 1542,
+      "provenance": "operator_upload",
+      "accuracy": "original_user_supplied_material",
+      "sha256": "f56d0c47bc7fa24bf26e96eca46cdb7ff48b93793f1fc0caffe43309f6c5f9ab"
+    }
+  ],
+  "source_ids": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-005",
+    "SRC-006",
+    "SRC-007",
+    "SRC-008"
+  ],
+  "limitations": [
+    "Eight model codes not individually verified",
+    "VIN-level reverse fitment not completed",
+    "RU forum sample incomplete",
+    "Wordstat/Google Trends volumes not obtained",
+    "Physical comparison of pulley/connector/mounting not completed"
+  ]
+}

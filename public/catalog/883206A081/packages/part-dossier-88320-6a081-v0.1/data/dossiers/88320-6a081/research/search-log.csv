@@ -1,0 +1,8 @@
+﻿date_utc,input_number,search_branch,query,platform,source_id_or_status,result,next_branch,access_status
+2026-12-02T02:43:32Z,88320-6A081,exact OEM,Toyota EPC 88320-6A081 KDJ120 Dual Auto,Web search,SRC-001,EPC row: from 04/2005 replaces 6A080; KDJ120 Dual Auto,KDJ120 variants; VIN validation,accessed
+2026-12-02T02:43:32Z,88320-6A081,exact OEM,88320-6A081 KDJ120L-GKAEYW,PartSouq,SRC-002,Catalog result for 2006 KDJ120L-GKAEYW,Check other model codes,accessed
+2026-12-02T02:43:32Z,88320-6A081,cross reference,DENSO 88320-6A081 DCP50076 88320-6A080 DCP50085,DENSO PDF,SRC-003,Application table separates the two OEM references,Review historical cross-reference discrepancy,accessed
+2026-12-02T02:43:32Z,88320-6A081,repair procedure,RM990E 1KD-FTV compressor assembly,Toyota repair manual,SRC-004,Compressor removal and installation procedure,Extract full technical tolerances/specifications only if needed,accessed
+2026-12-02T02:43:32Z,88320-6A081,diagnostics,RM990E compressor lock 1KD-FTV,Toyota repair manual,SRC-005,Compressor-lock diagnostic indicator described,No fitment inference,accessed
+2026-12-02T02:43:32Z,88320-6A081,community/forum,Prado 120 1KD compressor replacement Russian forums,Search,NOT_CAPTURED,No verifiable forum URL and post-level evidence retained in current build,Repeat forum search in later research pass,not_sufficiently_captured
+2026-12-02T02:43:32Z,88320-6A081,search demand,Wordstat/Google Trends exact OEM and semantic variants,Search demand tools,NOT_ACCESSIBLE,No measured query volume captured,Do not infer volume from forum views or SERP counts,not_accessible

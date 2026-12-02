@@ -1,0 +1,37 @@
+{
+  "structural_validation": [
+    {
+      "check": "JSON parse",
+      "status": "PASS"
+    },
+    {
+      "check": "JSONL parse",
+      "status": "PASS"
+    },
+    {
+      "check": "Image source files",
+      "status": "PASS",
+      "detail": "Four original WebP uploads retained byte-for-byte"
+    },
+    {
+      "check": "PDF exports",
+      "status": "PASS",
+      "detail": "Research Dossier PDF and Product Master PDF exist"
+    },
+    {
+      "check": "DOCX exports",
+      "status": "PASS",
+      "detail": "Research Dossier DOCX and Product Master DOCX exist"
+    },
+    {
+      "check": "Research completeness",
+      "status": "NOT_PASS",
+      "detail": "Forum evidence, measured search demand, full model-code verification and VIN reverse fitment remain incomplete"
+    }
+  ],
+  "research_status": "incomplete",
+  "operator_approval": "pending",
+  "package_status": "draft",
+  "release_disposition": "draft_only",
+  "note": "Structural integrity does not certify research completeness or technical fitment."
+}

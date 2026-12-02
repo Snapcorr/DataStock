@@ -1,0 +1,39 @@
+{
+  "dossier_id": "FS-BH-88320-6A081-20261202",
+  "method": "Web search + catalog/manual sources + operator-supplied screenshots",
+  "generated_at": "2026-12-02T02:43:32Z",
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim": "88320-6A081 is listed for KDJ120 Dual Auto from 04/2005, replacing 88320-6A080",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ]
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim": "DENSO 2021 maps DCP50076 to 88320-6A081 and DCP50085 to 88320-6A080",
+      "source_ids": [
+        "SRC-003"
+      ]
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim": "RM990E includes compressor removal/installation steps for 1KD-FTV",
+      "source_ids": [
+        "SRC-004"
+      ]
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim": "Operator-provided screenshots and product photo are preserved byte-for-byte",
+      "asset_ids": [
+        "ASSET-001",
+        "ASSET-002",
+        "ASSET-003",
+        "ASSET-004"
+      ]
+    }
+  ]
+}

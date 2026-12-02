@@ -1,0 +1,33 @@
+{
+  "status": "draft",
+  "items": [
+    {
+      "id": "DEV-001",
+      "type": "research_completeness",
+      "description": "RU Community/forum evidence not captured with full post URLs and quotations",
+      "severity": "major",
+      "disposition": "Keep research_status=incomplete"
+    },
+    {
+      "id": "DEV-002",
+      "type": "search_demand",
+      "description": "No measured Wordstat/Google Trends volume",
+      "severity": "major",
+      "disposition": "SEO terms remain analyst_seed"
+    },
+    {
+      "id": "DEV-003",
+      "type": "fitment",
+      "description": "Eight supplied model codes not individually confirmed by VIN/EPC",
+      "severity": "major",
+      "disposition": "No universal fitment claim"
+    },
+    {
+      "id": "DEV-004",
+      "type": "technical_conflict",
+      "description": "Historical DENSO cross-reference grouping differs across catalog editions",
+      "severity": "major",
+      "disposition": "Use 2021 Application Tables as dated evidence; retain historical conflict for review"
+    }
+  ]
+}

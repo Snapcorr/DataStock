@@ -1,0 +1,91 @@
+{
+  "product_master_id": "PM-88320-6A081-v0.1",
+  "status": "draft_unapproved",
+  "catalog_number": "88320-6A081",
+  "brand": "Toyota",
+  "name": "Компрессор кондиционера в сборе",
+  "fitment_claim": "Отдельные комплектации Land Cruiser Prado J120 / KDJ120 1KD-FTV с Dual Auto / front and rear A/C; проверка VIN обязательна",
+  "cross_references": [
+    {
+      "number": "DCP50076",
+      "brand": "DENSO",
+      "relationship": "catalog_cross_reference",
+      "source_ids": [
+        "SRC-003"
+      ]
+    }
+  ],
+  "not_unconditional_replacements": [
+    {
+      "number": "DCP50085",
+      "reason": "DENSO 2021 links it to Toyota 88320-6A080, not 6A081"
+    },
+    {
+      "number": "88410-35400",
+      "reason": "Magnetic clutch component, not complete compressor"
+    },
+    {
+      "number": "88320-35730",
+      "reason": "Separate A/C configuration"
+    }
+  ],
+  "seo_terms": [
+    {
+      "term": "88320-6A081",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "883206A081",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "компрессор кондиционера Toyota Prado 120",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "компрессор кондиционера Land Cruiser Prado",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "компрессор кондиционера 1KD-FTV",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "компрессор кондиционера KDJ120",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "компрессор двухконтурного кондиционера Prado 120",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "DENSO DCP50076",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "DCP50076 88320-6A081",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    },
+    {
+      "term": "замена компрессора кондиционера Prado 120",
+      "origin": "analyst_seed",
+      "measured_volume": null
+    }
+  ],
+  "publication_restrictions": [
+    "Eight model codes not individually verified",
+    "VIN-level reverse fitment not completed",
+    "RU forum sample incomplete",
+    "Wordstat/Google Trends volumes not obtained",
+    "Physical comparison of pulley/connector/mounting not completed"
+  ]
+}

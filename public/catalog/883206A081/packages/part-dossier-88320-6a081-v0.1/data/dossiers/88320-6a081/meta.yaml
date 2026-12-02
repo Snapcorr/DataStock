@@ -1,0 +1,10 @@
+dossier_id: FS-BH-88320-6A081-20261202
+catalog_number_original: "88320-6A081"
+catalog_number_slug: "88320-6a081"
+version: "0.1"
+generated_at: "2026-12-02T02:43:32Z"
+research_status: "incomplete"
+operator_approval: "pending"
+package_status: "draft"
+profile: "EPIS v1.0 base + Product Master completeness amendment v0.1 applied as draft"
+hash_algorithm: "SHA-256"

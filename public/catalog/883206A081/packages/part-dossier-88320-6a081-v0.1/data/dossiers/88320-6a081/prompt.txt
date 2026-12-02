@@ -1,0 +1,9 @@
+NEXT-ASSISTANT HANDOFF
+Project: FULLSTOCKSP / Toyota 88320-6A081
+Read first: compendium.md, crosscheck.md, research/*.csv, sources.json, product_master.md.
+Do not treat draft Product Master as approved for publication.
+Do not generalize fitment beyond individually supported model/VIN/configuration.
+Do not call DCP50085 an unconditional cross for 88320-6A081.
+Do not confuse 88410-35400 magnetic clutch with the complete compressor.
+Complete remaining forum evidence, measured search-demand research, eight-code EPC verification, and VIN-level reverse fitment.
+No prices or stock quantities are in scope.

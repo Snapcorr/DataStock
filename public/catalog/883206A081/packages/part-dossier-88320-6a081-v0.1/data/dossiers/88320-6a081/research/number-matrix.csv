@@ -1,0 +1,9 @@
+﻿number,brand,relationship_type,finding,source_ids,status
+88320-6A081,Toyota,Исходный OEM компрессора,Подтверждён в EPC для KDJ120 Dual Auto с 04.2005,SRC-001; SRC-002,confirmed_with_scope
+88320-6A080,Toyota,Предыдущий OEM компрессора,Заменён 88320-6A081 с 04.2005; связан с DCP50085 в DENSO 2021,SRC-001; SRC-003,confirmed_with_scope
+DCP50076,DENSO,Компрессор-аналог/кросс,"DENSO 2021 связывает с 88320-6A081; 1KD-FTV, front/rear A/C",SRC-003,confirmed_catalog_link
+DCP50085,DENSO,Компрессор-аналог/кросс,DENSO 2021 связывает с 88320-6A080; не приравнивать автоматически к 6A081,SRC-003,confirmed_catalog_link
+88410-35400,Toyota,"Муфта магнитная, отдельный компонент",В DENSO application table встречается рядом с обоими компрессорами; это не компрессор,SRC-002; SRC-003; SRC-006,component_not_compressor
+88320-35730,Toyota,Другой компрессорный вариант,DENSO связывает с 1KD-FTV без front/rear A/C; не считать заменой 6A081,SRC-003,separate_application
+88310-6A140,Toyota,Непроверенный кандидат,Надёжная связь с 88320-6A081 в доступном наборе не установлена,NOT_ESTABLISHED,unverified
+88310-6A141,Toyota,Непроверенный кандидат,Надёжная связь с 88320-6A081 в доступном наборе не установлена,NOT_ESTABLISHED,unverified
