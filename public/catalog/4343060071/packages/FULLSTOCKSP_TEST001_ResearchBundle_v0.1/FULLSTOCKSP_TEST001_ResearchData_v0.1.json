@@ -1,0 +1,262 @@
+{
+  "project": "FULLSTOCKSP",
+  "test_id": "TEST-001",
+  "version": "0.1",
+  "date": "2026-12-02",
+  "status": "PASS_WITH_OPEN_ITEMS",
+  "items": [
+    {
+      "part_number": "43430-60061",
+      "normalized_number": "4343060061",
+      "brand": "Toyota/Lexus",
+      "description": "SHAFT ASSY, FRONT DRIVE / front CV axle assembly",
+      "part_type": "complete_front_drive_shaft",
+      "oem_chain": [
+        {
+          "number": "43430-60060",
+          "relation": "superseded_by",
+          "target": "43430-60061",
+          "status": "confirmed_catalog"
+        },
+        {
+          "number": "43430-60061",
+          "relation": "superseded_by",
+          "target": "43430-60062",
+          "status": "confirmed_toyota_previous_version"
+        }
+      ],
+      "fitment_summary": [
+        {
+          "vehicle": "Toyota 4Runner IV",
+          "years": "2003-2009",
+          "engines": [
+            "1GR-FE",
+            "2UZ-FE"
+          ],
+          "position": "front, left/right per catalog",
+          "status": "confirmed_supplier_catalog"
+        },
+        {
+          "vehicle": "Toyota FJ Cruiser",
+          "years": "2007-2009",
+          "engine": "1GR-FE",
+          "position": "front, RH and LH catalog callouts",
+          "status": "confirmed_epc"
+        },
+        {
+          "vehicle": "Lexus GX470",
+          "years": "2003-2009",
+          "engine": "2UZ-FE",
+          "position": "front",
+          "status": "confirmed_supplier_catalog"
+        },
+        {
+          "vehicle": "Toyota Land Cruiser Prado 120",
+          "years": "from 2002-09 in EPC variant family",
+          "body_codes": [
+            "GRJ12#",
+            "KDJ120",
+            "KZJ120",
+            "LJ120",
+            "RZJ120",
+            "TRJ120"
+          ],
+          "position": "front, RH/LH separate catalog groups",
+          "status": "catalog_family_confirmed_vin_required"
+        }
+      ],
+      "aftermarket": [
+        {
+          "number": "GSP 259015",
+          "type": "complete_drive_shaft",
+          "status": "cross_reference_listed"
+        },
+        {
+          "number": "GSP 259015OL",
+          "type": "complete_drive_shaft",
+          "specification": {
+            "length_mm": 648,
+            "spline_diff": 30,
+            "spline_wheel": 30
+          },
+          "status": "manufacturer_catalog_cross_reference"
+        },
+        {
+          "number": "MAXGEAR 49-2504",
+          "type": "complete_drive_shaft",
+          "status": "catalog_cross_reference"
+        },
+        {
+          "number": "FEBEST 0110-067",
+          "type": "outer_cv_joint",
+          "status": "component_not_full_shaft"
+        },
+        {
+          "number": "FEBEST 0117P-067",
+          "type": "cv_boot",
+          "status": "component_not_full_shaft"
+        },
+        {
+          "number": "GSP 859107",
+          "type": "cv_joint_kit",
+          "status": "component_not_full_shaft"
+        },
+        {
+          "number": "NTY NPZ-TY-020",
+          "type": "cv_joint_kit",
+          "status": "component_not_full_shaft"
+        },
+        {
+          "number": "HERTH+BUSS J2822049",
+          "type": "cv_joint_kit",
+          "status": "component_not_full_shaft"
+        }
+      ],
+      "forum_sample": {
+        "unique_relevant_threads": 5,
+        "language": "English",
+        "search_volume_measured": false
+      },
+      "open_issues": [
+        "Hilux Surf 215 and later platform fitment not accepted without VIN/EPC confirmation",
+        "Exist screenshot truncates many aftermarket SKUs",
+        "60061/60062 hardware change is forum-reported and requires service-document verification"
+      ]
+    },
+    {
+      "part_number": "43430-60071",
+      "normalized_number": "4343060071",
+      "brand": "Toyota/Lexus",
+      "description": "SHAFT ASSY, FRONT DRIVE / front CV axle assembly",
+      "part_type": "complete_front_drive_shaft",
+      "oem_chain": [
+        {
+          "number": "43430-60070",
+          "relation": "superseded_by",
+          "target": "43430-60071",
+          "status": "confirmed_toyota_previous_version"
+        }
+      ],
+      "fitment_summary": [
+        {
+          "vehicle_family": "Toyota Land Cruiser J200",
+          "body_codes": [
+            "GRJ200",
+            "UZJ200",
+            "URJ200",
+            "URJ202",
+            "VDJ200"
+          ],
+          "engines": [
+            "1GR-FE",
+            "1UR-FE",
+            "1VD-FTV",
+            "2UZ-FE",
+            "3UR-FE"
+          ],
+          "years": "source matrix starts 09.2007; EPC uses market/configuration-specific production intervals through 2021",
+          "status": "138-row user source; representative EPC cross-check across all five engine codes"
+        },
+        {
+          "vehicle_family": "Lexus LX J200",
+          "variants": [
+            "LX450d",
+            "LX460",
+            "LX570"
+          ],
+          "engines": [
+            "1VD-FTV",
+            "1UR-FE",
+            "3UR-FE"
+          ],
+          "years": "source matrix 11.2007 onward; VDJ201 variants include 2015.09 onward",
+          "status": "user source plus representative Lexus EPC cross-check"
+        }
+      ],
+      "operator_fitment_source": {
+        "filename": "Применимость.TXT",
+        "records": 138,
+        "land_cruiser_records": 123,
+        "lexus_records": 15,
+        "engine_counts": {
+          "1VDFTV": 57,
+          "1GRFE": 34,
+          "1URFE": 20,
+          "3URFE": 16,
+          "2UZFE": 11
+        },
+        "source_url": null,
+        "source_date": null
+      },
+      "aftermarket": [
+        {
+          "number": "FEBEST 0114200",
+          "type": "complete_drive_shaft",
+          "specification": {
+            "length_mm": 526,
+            "spline_diff": 30,
+            "spline_wheel": 36,
+            "weight_kg": 7.445
+          },
+          "status": "cross_reference_listed"
+        },
+        {
+          "number": "MASUMA DS-1013",
+          "type": "complete_drive_shaft",
+          "status": "manufacturer_confirms_oem_60070_60071"
+        },
+        {
+          "number": "KRAUF DSA1470ZQ / DSA9470EM",
+          "type": "complete_drive_shaft",
+          "status": "supplier_catalog_fitment_candidate"
+        },
+        {
+          "number": "FEBEST 0110-200",
+          "type": "outer_cv_joint",
+          "status": "component_not_full_shaft"
+        },
+        {
+          "number": "FEBEST 0117P200",
+          "type": "outer_cv_boot_kit",
+          "status": "component_not_full_shaft"
+        },
+        {
+          "number": "FEBEST 0111200",
+          "type": "inner_cv_joint",
+          "status": "component_not_full_shaft"
+        },
+        {
+          "number": "LYNXauto CO-3709",
+          "type": "outer_cv_joint",
+          "status": "component_not_full_shaft"
+        },
+        {
+          "number": "PATRON PCV1319",
+          "type": "cv_joint_kit",
+          "status": "component_not_full_shaft"
+        },
+        {
+          "number": "SPIDAN 25914",
+          "type": "cv_joint_kit",
+          "status": "component_not_full_shaft"
+        }
+      ],
+      "side_status": "UNRESOLVED_BY_VIN: ToyotaPartsDeal/LexusPartsNow describe LH; PartSouq lists same P/N in RH and LH callouts for multiple configurations",
+      "forum_sample": {
+        "unique_relevant_threads": 2,
+        "language": "English",
+        "search_volume_measured": false
+      },
+      "open_issues": [
+        "138 rows preserved; individual VIN/frame validation not performed for every row",
+        "Exist screenshot truncates several supplier SKUs",
+        "RH/LH description conflict must be handled with VIN and PNC 43410/43420"
+      ]
+    }
+  ],
+  "attachments": {
+    "fitment_csv": "FULLSTOCKSP_TEST001_43430-60071_Fitment_138rows.csv",
+    "pdf_60061": "FULLSTOCKSP_TEST001_43430-60061_ResearchDossier_v0.1.pdf",
+    "pdf_60071": "FULLSTOCKSP_TEST001_43430-60071_ResearchDossier_v0.1.pdf"
+  }
+}
