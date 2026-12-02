@@ -1,0 +1,84 @@
+{
+  "exist": {
+    "requested_article_price_from_rub": 18595,
+    "other_codification_price_from_rub": 12856,
+    "oe_vag_price_from_rub": [
+      18597,
+      24205
+    ],
+    "visible_offers": "3 из 152",
+    "source": "User PDF screenshot, page 1",
+    "date_context": "saved source file dated 12-02-2026"
+  },
+  "autopiter": {
+    "requested_article_price_rub": 9448,
+    "stock_units": 1,
+    "delivery_days": 57,
+    "replacement_oe": "8V3945094",
+    "replacement_price_rub": 21826,
+    "replacement_stock_units": 18,
+    "replacement_delivery_days": 64,
+    "source": "User PDF screenshot, page 1",
+    "date_context": "saved source file dated 12-02-2026"
+  },
+  "zzap": {
+    "requested_article_stats": {
+      "available_offers": 1,
+      "available_min_rub": 10570,
+      "available_average_rub": 10570,
+      "available_max_rub": 10570,
+      "on_order_offers": 7,
+      "on_order_min_rub": 6550,
+      "on_order_average_rub": 8190,
+      "on_order_max_rub": 14716
+    },
+    "visible_sellers": [
+      {
+        "seller": "AM-Shop",
+        "price_rub": 6550,
+        "availability": "под заказ",
+        "delivery": "7–16 дней"
+      },
+      {
+        "seller": "AM-Shop",
+        "price_rub": 8188,
+        "availability": "под заказ",
+        "delivery": "7–16 дней"
+      },
+      {
+        "seller": "ООО «ДЕСФОСТ»",
+        "price_rub": 8190,
+        "availability": "под заказ",
+        "delivery": "7–9 дней"
+      },
+      {
+        "seller": "Autozaparab",
+        "price_rub": 9990,
+        "availability": "1 шт.",
+        "delivery": "20–30 дней"
+      },
+      {
+        "seller": "VIT-AVTO.RU",
+        "price_rub": 10570,
+        "availability": "2 шт.",
+        "delivery": "резерв после заказа на ZZAP.RU"
+      },
+      {
+        "seller": "DetaliMag",
+        "price_rub": 11337,
+        "availability": "под заказ",
+        "delivery": "10–20 дней"
+      },
+      {
+        "seller": "OPT-PARTS.RU Одинцово",
+        "price_rub": 14716,
+        "availability": "под заказ",
+        "delivery": "10–14 дней"
+      }
+    ],
+    "replacement_offers": 50,
+    "replacement_min_rub": 6332,
+    "source": "User PDF screenshot, page 1"
+  },
+  "note": "Все цены и остатки — исторические данные сохранённых скриншотов от 12.02.2026, не текущие котировки."
+}

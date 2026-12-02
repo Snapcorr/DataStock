@@ -1,0 +1,216 @@
+{
+  "version": "0.1",
+  "brand": "Magneti Marelli",
+  "article": "7140 81050 801",
+  "article_compact": "714081050801",
+  "ean": "8001063637594",
+  "product_name_ru": "Задний фонарь, правая внутренняя секция",
+  "product_type": "комбинированный задний фонарь",
+  "vehicle_make": "Audi",
+  "vehicle_family": "A3 (8V)",
+  "body_style": "Hatchback 3-door",
+  "installation_side": "Right / правая",
+  "section": "Inner / внутренняя",
+  "lamp_type": "H6W",
+  "bulb_holder_included": true,
+  "light_functions": {
+    "license_plate_light": false,
+    "reverse_light": true,
+    "rear_fog_light": true
+  },
+  "quality": "O.E. (Original)",
+  "paired_article": "714081050701",
+  "paired_position": "левая внутренняя секция",
+  "oe_numbers": [
+    "8V3945094"
+  ],
+  "cross_references": [
+    {
+      "brand": "VAN WEZEL",
+      "number": "0335924",
+      "type": "aftermarket cross-reference"
+    },
+    {
+      "brand": "ACI",
+      "number": "0335924",
+      "type": "aftermarket cross-reference"
+    },
+    {
+      "brand": "ACI",
+      "number": "0335924B",
+      "type": "aftermarket cross-reference"
+    },
+    {
+      "brand": "VAG",
+      "number": "8V3 945 094",
+      "type": "OE reference"
+    }
+  ],
+  "application": {
+    "source_txt": [
+      "Audi A3/S3/Sportb./Lim./qu., 2013–2016, рынок: основной",
+      "Audi A3/S3/Sportb./Lim./qu., 2015–2016, рынок: США",
+      "Audi A3/Sportback, 2013–2016, рынок: FAW VW"
+    ],
+    "verified_catalogue": "Audi A3 (8V), Hatchback 3D, 04/2012–06/2016",
+    "verified_note": "Каталожные данные TecDoc/Intercars и Magneti Marelli связывают именно этот артикул с A3 8V 3-дверным кузовом. Не расширять автоматически на Sportback, Sedan/Limousine, Cabrio или иные кузова без VIN/PR-code проверки."
+  },
+  "market_snapshot": {
+    "exist": {
+      "requested_article_price_from_rub": 18595,
+      "other_codification_price_from_rub": 12856,
+      "oe_vag_price_from_rub": [
+        18597,
+        24205
+      ],
+      "visible_offers": "3 из 152",
+      "source": "User PDF screenshot, page 1",
+      "date_context": "saved source file dated 12-02-2026"
+    },
+    "autopiter": {
+      "requested_article_price_rub": 9448,
+      "stock_units": 1,
+      "delivery_days": 57,
+      "replacement_oe": "8V3945094",
+      "replacement_price_rub": 21826,
+      "replacement_stock_units": 18,
+      "replacement_delivery_days": 64,
+      "source": "User PDF screenshot, page 1",
+      "date_context": "saved source file dated 12-02-2026"
+    },
+    "zzap": {
+      "requested_article_stats": {
+        "available_offers": 1,
+        "available_min_rub": 10570,
+        "available_average_rub": 10570,
+        "available_max_rub": 10570,
+        "on_order_offers": 7,
+        "on_order_min_rub": 6550,
+        "on_order_average_rub": 8190,
+        "on_order_max_rub": 14716
+      },
+      "visible_sellers": [
+        {
+          "seller": "AM-Shop",
+          "price_rub": 6550,
+          "availability": "под заказ",
+          "delivery": "7–16 дней"
+        },
+        {
+          "seller": "AM-Shop",
+          "price_rub": 8188,
+          "availability": "под заказ",
+          "delivery": "7–16 дней"
+        },
+        {
+          "seller": "ООО «ДЕСФОСТ»",
+          "price_rub": 8190,
+          "availability": "под заказ",
+          "delivery": "7–9 дней"
+        },
+        {
+          "seller": "Autozaparab",
+          "price_rub": 9990,
+          "availability": "1 шт.",
+          "delivery": "20–30 дней"
+        },
+        {
+          "seller": "VIT-AVTO.RU",
+          "price_rub": 10570,
+          "availability": "2 шт.",
+          "delivery": "резерв после заказа на ZZAP.RU"
+        },
+        {
+          "seller": "DetaliMag",
+          "price_rub": 11337,
+          "availability": "под заказ",
+          "delivery": "10–20 дней"
+        },
+        {
+          "seller": "OPT-PARTS.RU Одинцово",
+          "price_rub": 14716,
+          "availability": "под заказ",
+          "delivery": "10–14 дней"
+        }
+      ],
+      "replacement_offers": 50,
+      "replacement_min_rub": 6332,
+      "source": "User PDF screenshot, page 1"
+    },
+    "note": "Все цены и остатки — исторические данные сохранённых скриншотов от 12.02.2026, не текущие котировки."
+  },
+  "dimensions": {
+    "weight_g": 1100,
+    "package_length_mm": 395,
+    "package_width_mm": 240,
+    "package_thickness_mm": 200,
+    "note": "Габариты относятся к упаковке, не к корпусу фонаря."
+  },
+  "images": [
+    {
+      "id": "IMG-01",
+      "role": "product_photo",
+      "source": "Norauto",
+      "url": "https://s1.medias-norauto.fr/images_produits/bda_0047515927/900x900/feu-ard-714081050801--2258366.jpg",
+      "status": "external_link_only"
+    },
+    {
+      "id": "IMG-02",
+      "role": "product_photo",
+      "source": "Endado",
+      "url": "https://www.endado.com/img/p/2/6/2/5/5/4/7/2625547-large_default.jpg",
+      "status": "external_link_only"
+    },
+    {
+      "id": "IMG-03",
+      "role": "catalogue_reference",
+      "source": "Magneti Marelli lighting catalogue",
+      "url": "https://www.magnetimarelli-parts-and-services.com/content/dam/mmamps/italy/products/ricambi/bodyparts/Parts_Lighting_EN.pdf#page=119",
+      "status": "external_document"
+    },
+    {
+      "id": "IMG-04",
+      "role": "source_thumbnail",
+      "source": "ZZAP user screenshot, page 1",
+      "file": "assets/reference/zzap-item-thumbnail-source.png",
+      "status": "local_low_resolution_reference_only"
+    }
+  ],
+  "seo": {
+    "title": "Задний правый внутренний фонарь Magneti Marelli 714081050801 для Audi A3 8V",
+    "h1": "Фонарь задний правый внутренний Magneti Marelli 714081050801",
+    "description": "Задний правый фонарь внутренней секции Magneti Marelli 714081050801 для Audi A3 8V Hatchback 3 двери. OE Audi 8V3945094. Лампа H6W, с держателем лампы, с задним противотуманным огнём и светом заднего хода. Проверяйте применяемость по VIN и комплектации.",
+    "keywords": [
+      "714081050801",
+      "7140 81050 801",
+      "Magneti Marelli 714081050801",
+      "8V3945094",
+      "8V3 945 094",
+      "Audi A3 8V задний фонарь правый",
+      "фонарь внутренний правый Audi A3",
+      "VAN WEZEL 0335924",
+      "H6W задний фонарь"
+    ]
+  },
+  "forum_research": {
+    "found": true,
+    "threads": [
+      {
+        "title": "A3 8v facelift conversion guide",
+        "url": "https://www.audi-sport.net/xf/threads/373803/",
+        "relevance": "Обсуждаются номера правого/левого внутренних задних фонарей в рамках модернизации A3 8V и отличия дорестайлинга/рестайлинга; не является прямым тестом AC/714081050801."
+      },
+      {
+        "title": "Rear Inner LED not working on Audi A3 8v (2013)",
+        "url": "https://www.audi-sport.net/xf/threads/436031/",
+        "relevance": "Обсуждение электрической связи внутренней и наружной секций фонаря и отказа LED; относится к LED-системе, не подтверждает взаимозаменяемость рассматриваемого H6W фонаря."
+      },
+      {
+        "title": "A3 8v rear lights Coding",
+        "url": "https://www.audi-sport.net/xf/threads/379275/",
+        "relevance": "Обсуждение кодирования при замене галогенных задних фонарей на LED; использовать как предупреждение о несовпадении конфигураций, не как инструкцию для установки данной детали."
+      }
+    ],
+    "conclusion": "Форумные материалы полезны для разграничения дорестайлинговых/рестайлинговых и H6W/LED конфигураций. Они не подтверждают, что разные артикулы являются прямыми заменами."
+  }
+}

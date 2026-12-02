@@ -1,0 +1,38 @@
+{
+  "input_files": {
+    "exist": {
+      "exists": true,
+      "bytes": 680891
+    },
+    "autopiter": {
+      "exists": true,
+      "bytes": 1462850
+    },
+    "zzap": {
+      "exists": true,
+      "bytes": 4473010
+    },
+    "txt": {
+      "exists": true,
+      "bytes": 1504
+    }
+  },
+  "txt_lines": 22,
+  "pdfs": {
+    "714081050801-product-master.pdf": {
+      "pages": 1,
+      "extractable": true,
+      "cyrillic": true
+    },
+    "714081050801-research-dossier.pdf": {
+      "pages": 1,
+      "extractable": true,
+      "cyrillic": true
+    }
+  },
+  "market_source_pages": 3,
+  "product_photo_binary_count": 0,
+  "exact_photo_links": 2,
+  "forum_threads": 3,
+  "crc": null
+}
