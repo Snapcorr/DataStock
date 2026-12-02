@@ -1,0 +1,65 @@
+{
+  "version": "0.1",
+  "files": [
+    {
+      "path": "README.md",
+      "size": 1461,
+      "sha256": "919ae1b8a20997b14f06154591aecb68b5e53681df3c4e25bdc460aa8904aa09"
+    },
+    {
+      "path": "assets/parts/PHOTO-SOURCES.md",
+      "size": 1269,
+      "sha256": "1e116b6e46ec0f1841eb1f8b5abca2e2f09aafa829f7f819ba4589946eec6b6b"
+    },
+    {
+      "path": "assets/parts/photo-gallery.html",
+      "size": 2654,
+      "sha256": "4f727d317d9732806805788cecdea5ed2b55912d018e32505eaf883e593bdb1c"
+    },
+    {
+      "path": "checksums/validation.json",
+      "size": 764,
+      "sha256": "ee0856f646e72b9346b82ab027d7bffd77cbd07107c958fe88df08ebf13337ff"
+    },
+    {
+      "path": "data/exist_visible_offers.json",
+      "size": 30390,
+      "sha256": "cd17d26d202548e4afbaa7885e2fc5725874080ef8ebd068b828406f0f2ea11d"
+    },
+    {
+      "path": "data/product_master.json",
+      "size": 102686,
+      "sha256": "8726ce6a907aa5adc57c13e652531195570acc78a6839c1f911a3496126a0eb7"
+    },
+    {
+      "path": "data/zzap_visible_sellers.json",
+      "size": 59818,
+      "sha256": "ded07cbd97d06ad52f74bdde1355d1daee45d4634a12671656a6c86ff0208567"
+    },
+    {
+      "path": "pdf/MZ690115-product-master.pdf",
+      "size": 48709,
+      "sha256": "b6adbc095405191bceda73f774daf79bb4136fb7c0a577940830806164552bdc"
+    },
+    {
+      "path": "pdf/MZ690115-research-dossier.pdf",
+      "size": 53343,
+      "sha256": "428b2227747272d1ffe16707e897990f85b8a55ef8cff9c8e305db16ce3c7f09"
+    },
+    {
+      "path": "research/photo_manifest.json",
+      "size": 1043,
+      "sha256": "0ca7883e0825684e9e6e5ab704af59856f92251a121612bba665459cd4055db1"
+    },
+    {
+      "path": "research/sources.md",
+      "size": 1603,
+      "sha256": "fc35e5c69446344d61be247eceb1bbef492c8d8d7e02500a412636d71e50767a"
+    },
+    {
+      "path": "source/Новый текстовый документ(3).TXT",
+      "size": 77213,
+      "sha256": "898d98e87ae6a216d17c8f699cda57d67679ab9ff707ff1dadf8c8fd7ccdece8"
+    }
+  ]
+}

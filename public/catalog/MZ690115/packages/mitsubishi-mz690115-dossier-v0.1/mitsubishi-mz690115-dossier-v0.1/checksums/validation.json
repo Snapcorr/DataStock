@@ -1,0 +1,32 @@
+{
+  "source_lines": 3020,
+  "exist_visible_offers_parsed": 182,
+  "zzap_visible_seller_cards": 47,
+  "exist_total_offers_as_stated": 183,
+  "zzap_stats": {
+    "in_stock_offers": 73,
+    "in_stock_min_rub": 240,
+    "in_stock_avg_rub": 420,
+    "in_stock_max_rub": 10000,
+    "on_order_offers": 362,
+    "on_order_min_rub": 220,
+    "on_order_avg_rub": 928,
+    "on_order_max_rub": 10000,
+    "replacements_in_stock": 343,
+    "replacements_on_order": 721
+  },
+  "photo_sources": 4,
+  "photo_binaries_local": 0,
+  "pdfs": {
+    "MZ690115-product-master.pdf": {
+      "pages": 1,
+      "cyrillic": true,
+      "text_extractable": true
+    },
+    "MZ690115-research-dossier.pdf": {
+      "pages": 2,
+      "cyrillic": true,
+      "text_extractable": true
+    }
+  }
+}
