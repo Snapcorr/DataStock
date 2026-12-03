@@ -78,7 +78,9 @@ export function CatalogDesk({
   }
 
   return (
-    <div className="min-h-screen bg-bg text-fg lg:flex lg:h-screen lg:flex-col lg:overflow-hidden">
+    <div className="desk-ground min-h-screen text-fg lg:flex lg:h-screen lg:flex-col lg:overflow-hidden">
+      <span className="pointer-events-none fixed top-2 right-2 z-30 size-4 border-t-2 border-r-2 border-ok" aria-hidden="true" />
+      <span className="pointer-events-none fixed bottom-2 left-2 z-30 size-4 border-b-2 border-l-2 border-terra" aria-hidden="true" />
       <header className="min-w-0 shrink-0 border-b border-line bg-surface">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-5">
           <div className="flex flex-wrap items-end justify-between gap-3">
@@ -108,7 +110,7 @@ export function CatalogDesk({
                 value={search.q}
                 onChange={(event) => go({ q: event.target.value })}
                 placeholder="Введите номер или описание, или название"
-                className="min-h-12 w-full rounded-card border border-line bg-bg py-3 pr-4 pl-10 font-mono text-sm text-fg outline-none placeholder:text-muted focus:border-terra"
+                className="term-field min-h-12 w-full border border-line bg-bg py-3 pr-4 pl-10 font-mono text-sm text-fg outline-none placeholder:text-muted"
               />
             </label>
             <div className="flex flex-wrap gap-2">
@@ -123,7 +125,7 @@ export function CatalogDesk({
               <button
                 type="button"
                 onClick={exportOpis}
-                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-4 text-sm text-fg"
+                className="term-btn"
               >
                 <Download className="size-4 text-ok" aria-hidden="true" />
                 Выгрузить опись
@@ -194,11 +196,7 @@ export function CatalogDesk({
                           <Link
                             to="/"
                             search={{ ...search, id: part.id }}
-                            className={
-                              active
-                                ? "flex min-h-14 flex-col gap-1 bg-raised px-4 py-3"
-                                : "flex min-h-14 flex-col gap-1 px-4 py-3 hover:bg-raised"
-                            }
+                            className={active ? "lot-row is-on flex min-h-14 flex-col gap-1 px-4 py-3" : "lot-row flex min-h-14 flex-col gap-1 px-4 py-3"}
                           >
                             <span className="flex items-center justify-between gap-3">
                               <span className="flex min-w-0 items-center gap-2">
@@ -233,7 +231,7 @@ export function CatalogDesk({
 
 function Fact({ label, value, hint }: { label: string; value: string; hint?: string }) {
   return (
-    <div className="rounded-card border border-line bg-bg px-3 py-2">
+    <div className="corner-plate border border-line bg-bg px-3 py-2">
       <dt className="text-xs text-muted">{label}</dt>
       <dd className="mt-1 font-mono text-sm text-fg">{value}</dd>
       {hint ? <p className="mt-1 text-xs text-muted">{hint}</p> : null}
@@ -255,11 +253,7 @@ function FilterChip({
     <Link
       to="/"
       search={{ ...search, f: value, id: search.id }}
-      className={
-        on
-          ? "inline-flex min-h-11 items-center rounded-full bg-terra px-4 text-sm font-medium text-ink"
-          : "inline-flex min-h-11 items-center rounded-full border border-line px-4 text-sm text-fg"
-      }
+      className={on ? "term-btn is-on" : "term-btn"}
     >
       {label}
     </Link>
@@ -280,11 +274,7 @@ function SortChip({
     <Link
       to="/"
       search={{ ...search, s: value }}
-      className={
-        on
-          ? "inline-flex min-h-11 items-center rounded-full bg-terra px-4 text-sm font-medium text-ink"
-          : "inline-flex min-h-11 items-center rounded-full border border-line px-4 text-sm text-fg"
-      }
+      className={on ? "term-btn is-on" : "term-btn"}
     >
       {label}
     </Link>
@@ -308,9 +298,7 @@ function ShelfButton({
       onClick={onClick}
       aria-pressed={active}
       className={
-        active
-          ? "inline-flex min-h-11 shrink-0 items-center gap-1 rounded-card bg-terra px-3 font-mono text-sm font-medium text-ink"
-          : "inline-flex min-h-11 shrink-0 items-center gap-1 rounded-card border border-line px-3 font-mono text-sm text-fg"
+        active ? "term-btn is-on shrink-0 font-mono text-sm" : "term-btn shrink-0 font-mono text-sm"
       }
     >
       {label}
@@ -322,7 +310,7 @@ function ShelfButton({
 function StatusDot({ status, titled }: { status: PartRecord["status"]; titled: boolean }) {
   const tone = status === "dossier" ? "bg-ok" : titled ? "bg-terra" : "bg-line";
   const label = status === "dossier" ? "досье" : titled ? "есть название" : "пустой слот";
-  return <span className={`size-2 shrink-0 rounded-full ${tone}`} title={label} aria-hidden="true" />;
+  return <span className={`size-2 shrink-0 ${tone}`} title={label} aria-hidden="true" />;
 }
 
 function downloadJson(payload: unknown, filename: string) {

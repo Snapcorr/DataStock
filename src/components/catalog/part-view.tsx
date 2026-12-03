@@ -68,8 +68,8 @@ export function PartView({
           <span
             className={
               part.status === "dossier"
-                ? "rounded-full bg-ok/15 px-3 py-1 text-xs font-medium text-ok"
-                : "rounded-full bg-raised px-3 py-1 text-xs font-medium text-muted"
+                ? "term-mark text-xs font-medium text-ok"
+                : "term-mark text-xs font-medium text-muted"
             }
           >
             {part.status === "dossier" ? "Досье загружено" : "Каркас, ждёт ZIP"}
@@ -84,7 +84,7 @@ export function PartView({
             <button
               type="button"
               onClick={copyNumber}
-              className="inline-flex min-h-11 items-center gap-2 rounded-card border border-line bg-raised px-3 text-sm text-fg"
+              className="term-btn"
             >
               {copied ? <Check className="size-4 text-ok" /> : <Copy className="size-4 text-terra" />}
               {copied ? "Скопирован" : "Номер"}
@@ -92,7 +92,7 @@ export function PartView({
             <button
               type="button"
               onClick={onExported}
-              className="inline-flex min-h-11 items-center gap-2 rounded-card border border-line bg-raised px-3 text-sm text-fg"
+              className="term-btn"
             >
               <Download className="size-4 text-terra" aria-hidden="true" />
               Карточка
@@ -137,7 +137,7 @@ export function PartView({
             ))}
           </div>
         ) : (
-          <p className="rounded-card border border-dashed border-line px-4 py-6 text-sm text-muted">
+          <p className="border border-dashed border-line px-4 py-6 text-sm text-muted">
             Фото ещё не приложены.
           </p>
         )}
@@ -153,7 +153,7 @@ export function PartView({
                   href={link.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex min-h-11 items-center gap-2 text-sm text-terra underline-offset-4 hover:underline"
+                  className="term-link text-sm text-terra"
                 >
                   <ExternalLink className="size-4 shrink-0" aria-hidden="true" />
                   {link.label}
@@ -176,7 +176,7 @@ export function PartView({
                   href={file.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex min-h-11 items-center gap-2 font-mono text-sm text-terra underline-offset-4 hover:underline"
+                  className="term-link font-mono text-sm text-terra"
                 >
                   <ExternalLink className="size-4 shrink-0" aria-hidden="true" />
                   {file.path}
