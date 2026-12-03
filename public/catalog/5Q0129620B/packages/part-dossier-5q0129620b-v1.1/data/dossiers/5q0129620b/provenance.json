@@ -1,0 +1,126 @@
+{
+  "dossier_id": "FULLSTOCKSP-PD-5Q0129620B-20261203-001",
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "claim": "5Q0 129 620 B is an engine air filter element; official MANN cross is C30 005",
+      "source_ids": [
+        "S24",
+        "S03"
+      ]
+    },
+    {
+      "claim_id": "CL-02",
+      "claim": "Official MANN dimensions 292×177×70 mm and GTIN 4011558028725",
+      "source_ids": [
+        "S24"
+      ]
+    },
+    {
+      "claim_id": "CL-03",
+      "claim": "MANN official OE references for C30 005: 5Q0 129 620 B/D and 5QM 129 620",
+      "source_ids": [
+        "S24"
+      ]
+    },
+    {
+      "claim_id": "CL-04",
+      "claim": "MANN identifies C30 004 as variant for cold climates; pad/no-pad description withdrawn",
+      "source_ids": [
+        "S24"
+      ]
+    },
+    {
+      "claim_id": "CL-05",
+      "claim": "Bosch F026400287 potential OE and competitor references",
+      "source_ids": [
+        "S02"
+      ]
+    },
+    {
+      "claim_id": "CL-06",
+      "claim": "Engine-code fitment table for Audi/SEAT/Skoda/VW",
+      "source_ids": [
+        "S24"
+      ]
+    },
+    {
+      "claim_id": "CL-07",
+      "claim": "Exist/ZZAP source metrics and model index",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    {
+      "claim_id": "CL-08",
+      "claim": "2019 VW service sheet distinguishes 5QM and 5Q0 part-number rows",
+      "source_ids": [
+        "S08"
+      ]
+    },
+    {
+      "claim_id": "CL-09",
+      "claim": "Drive2 community counters and analogue signals",
+      "source_ids": [
+        "S09"
+      ]
+    },
+    {
+      "claim_id": "CL-10",
+      "claim": "Briskoda owner report and Kodiaq replacement video",
+      "source_ids": [
+        "S10",
+        "S11"
+      ]
+    }
+  ],
+  "source_file": {
+    "latest_name": "Новый текстовый документ(10).TXT",
+    "previous_name": "Новый текстовый документ(9).TXT",
+    "preserved_latest_path": "source/user-source-exist-zzap-latest.txt",
+    "sha256": "aff27b9b55bd3de2828e8a66294ee8d266a9e269f4d494d36bbf84958533e767",
+    "byte_identical_to_previous": true
+  },
+  "derivatives": [
+    {
+      "path": "compendium.md",
+      "derived_from": [
+        "data.json",
+        "sources.json",
+        "research/fitment-matrix.csv",
+        "research/cross-reference-matrix.csv"
+      ]
+    },
+    {
+      "path": "pdf/5q0129620b-research-dossier.pdf",
+      "derived_from": [
+        "compendium.md",
+        "data.json",
+        "sources.json"
+      ]
+    },
+    {
+      "path": "pdf/5q0129620b-product-master.pdf",
+      "derived_from": [
+        "data.json",
+        "research/fitment-matrix.csv",
+        "research/cross-reference-matrix.csv"
+      ]
+    },
+    {
+      "path": "assets/product/gallery.html",
+      "derived_from": [
+        "data.json",
+        "research/image-register.csv"
+      ]
+    },
+    {
+      "path": "assets/vehicles/previews.html",
+      "derived_from": [
+        "data.json",
+        "research/image-register.csv"
+      ]
+    }
+  ],
+  "version": "1.1"
+}

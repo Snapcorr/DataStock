@@ -1,0 +1,8 @@
+ZZAP source counters (price columns intentionally omitted):
+- In stock: 172 offers; replacement offers in stock: 127.
+- On order: 571 offers; replacement offers on order: 627.
+- All replacement numbers: 113.
+- Related-purchase widget: 5,200.
+- Special offers for the requested number: 331.
+- Total search result rows reported by the page: 1,500 across 30 pages.
+- The supplied text contains only the first visible page of seller rows.

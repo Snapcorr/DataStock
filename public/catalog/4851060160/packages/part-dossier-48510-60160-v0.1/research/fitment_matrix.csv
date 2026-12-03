@@ -1,0 +1,6 @@
+﻿vehicle,generation,years,engine,frame_or_variant,position,catalogue_part,mark,system,source_ids,confidence,vin_gate
+Lexus LX570,J200 / URJ201,2008–2021,3UR-FE 5.7L V8,URJ201L-GNTGKA; URJ201L-GNZGKA,Front RH/LH,48510-69355,48510-60160,AHC,S03;S04;S05,High for listed catalogue scope,VIN/FRAME and options required
+Toyota Land Cruiser 200,"J200 / UZJ200, VDJ200",09.2007–01.2012,UZJ200 / VDJ200 family,UZJ200; VDJ200,Front RH/LH,48510-69355,48510-60160,AHC,S05;S06;S15,High for listed AHC variants,"Confirm frame, market, AHC"
+Toyota Land Cruiser 200,J200 / VDJ200,01.2012 catalogue example,1VD-FTV 4.5L V8 diesel,VDJ200L-GMTEZW; Belgium spec; LHD,Front RH/LH,48510-69355,48510-60160,AHC,S06,High for this catalogue variant,VIN/FRAME and market
+Toyota Land Cruiser 200,J200 / VDJ200,08.2015 catalogue example,1VD-FTV 4.5L V8 diesel,VDJ200L-GNTEZV; VX GCC; LHD,Front RH/LH,48510-69355,48510-60160,AHC,S07,High for this catalogue variant,VIN/FRAME and market
+Toyota Land Cruiser 200,J200 / URJ200,08.2015–08.2018,3UR-FE 5.7L V8,URJ200..VXR,Front RH/LH,48510-69355,48510-60160,AVS + AHC,S08,High for this catalogue variant,VIN/FRAME and options

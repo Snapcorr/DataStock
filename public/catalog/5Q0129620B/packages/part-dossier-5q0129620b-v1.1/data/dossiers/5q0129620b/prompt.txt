@@ -1,0 +1,49 @@
+FULLSTOCKSP — HANDOFF INSTRUCTION
+Dossier: VAG 5Q0 129 620 B
+Dossier ID: FULLSTOCKSP-PD-5Q0129620B-20261203-001
+Version: 1.1
+Status: complete_with_gaps
+
+READ ORDER
+1. readme.md
+2. compendium.md
+3. data.json
+4. schema.json
+5. sources.json
+6. research/fitment-matrix.csv
+7. research/cross-reference-matrix.csv
+8. research/community-frequency.csv
+9. research/seo-keywords.csv
+10. research/image-register.csv
+11. research/search-log.csv
+12. source/source-intake.md
+13. source/source-duplicate-check.md
+14. assets/technical/filter-specs.md
+15. pdf/5q0129620b-research-dossier.pdf
+16. pdf/5q0129620b-product-master.pdf
+17. crosscheck.md
+18. deviations.json
+19. provenance.json
+
+HARD RULES
+- Preserve the original OE exactly: 5Q0 129 620 B.
+- This is an engine intake air filter, not a cabin/pollen filter.
+- Primary aftermarket cross: MANN C 30 005.
+- Official MANN dimensions: 292 × 177 × 70 mm.
+- Official MANN OE list for C30 005: 5Q0 129 620 B, 5Q0 129 620 D, 5QM 129 620.
+- MANN labels C 30 004 as a variant for cold climates. Do not repeat the old pad/no-pad claim.
+- Bosch F026400287 is a manufacturer cross-reference; its chart labels OE and competitor references as potential matches.
+- 5QM 129 620 / 5QM 129 620 B are kept distinct from 5Q0 129 620 B.
+- Do not claim every engine in a listed model is compatible. Use VIN + engine code + market + production date.
+- Jetta is in the Exist model index but is not confirmed by the MANN C30 005 application table; VW service sheet for 2019 Jetta 1.4 DGXA lists 5QM 129 620 B.
+- The latest source file (10).TXT is byte-identical to (9).TXT.
+- ZZAP counters are platform indicators, not audited sales.
+- No Autopiter source was found.
+- No local binary photos are included. External image URLs are registered; commercial rights are unverified.
+- No price analysis is part of this dossier.
+
+NEXT ACTIONS IF NEW MATERIAL ARRIVES
+- Add Autopiter PDF/screenshots if supplied.
+- Add complete ZZAP pages if the remaining 29 pages are supplied.
+- If an actual stock-unit label/photo is supplied, compare OE marking and physical construction, then store local photos and update provenance.
+- For a specific customer car, resolve exact fitment by VIN and engine code before marking it as confirmed.

@@ -1,0 +1,1049 @@
+{
+  "schema_version": "1.0",
+  "dossier_id": "FULLSTOCKSP-PD-5Q0129620B-20261203-001",
+  "version": "1.1",
+  "generated_at": "2026-12-03",
+  "status": "complete_with_gaps",
+  "identity": {
+    "brand": "VAG",
+    "catalog_number_original": "5Q0 129 620 B",
+    "catalog_number_normalized": "5Q0129620B",
+    "catalog_number_slug": "5q0129620b",
+    "part_name": "Engine Air Filter Element",
+    "part_name_ru": "Фильтр воздушный двигателя",
+    "part_type": "engine_intake_air_filter",
+    "category": "engine_air_supply",
+    "warehouse_quantity": null
+  },
+  "technical": {
+    "filter_type": "Rectangular panel engine-intake air-filter element",
+    "dimensions_mm": {
+      "length": 292,
+      "width": 177,
+      "height": 70
+    },
+    "media": "Pleated filter media with perimeter sealing frame; MANN-FILTER official catalogue identifies C 30 005 as an engine air filter.",
+    "seal_variant": "MANN-FILTER identifies C 30 004 as the variant for cold climates. The earlier 'with pad / without pad' description is withdrawn: it is not supported by the official MANN page.",
+    "important_distinction": "Engine intake air filter, not cabin/pollen filter. Cabin filter references such as 5Q0 819 644 / 5Q0 819 669 are separate components.",
+    "service_notes": [
+      "Confirm the exact part by VIN, engine code, market and production date.",
+      "MANN-FILTER C 30 005 official catalogue dimensions: 292 × 177 × 70 mm.",
+      "MANN-FILTER lists OE references 5Q0 129 620 B, 5Q0 129 620 D and 5QM 129 620 for C 30 005.",
+      "MANN lists C 30 004 as a variant for cold climates; do not describe it as a pad/no-pad difference without additional manufacturer evidence.",
+      "Clean the airbox and sealing channel before installation; seat the element evenly and ensure the housing closes without pinching the seal.",
+      "Do not infer fitment for every engine in a listed model. Use the MANN engine-code rows and confirm the vehicle by VIN."
+    ],
+    "source_ids": [
+      "S24",
+      "S03",
+      "S02",
+      "S08"
+    ]
+  },
+  "numbers": {
+    "oem_numbers": [
+      {
+        "number": "5Q0 129 620 B",
+        "relation": "requested original OE identifier",
+        "confidence": "high",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S07",
+          "S08",
+          "S13"
+        ]
+      },
+      {
+        "number": "5Q0 129 620 D",
+        "relation": "MANN C 30 005 official OE list; cross-reference, not proof of a universal OEM supersession chain.",
+        "confidence": "high_as_cross_reference",
+        "source_ids": [
+          "S24",
+          "S03",
+          "S02"
+        ]
+      },
+      {
+        "number": "5QM 129 620",
+        "relation": "Listed by MANN as an OE reference for C 30 005; VW service sheets show engine-specific use. Keep distinct from 5Q0 129 620 B.",
+        "confidence": "conditional",
+        "source_ids": [
+          "S24",
+          "S08"
+        ]
+      },
+      {
+        "number": "5QM 129 620 B",
+        "relation": "Separate VAG number used in selected North American engine applications (e.g. 2019 Golf/Jetta 1.4 DGXA); not a synonym for 5Q0 129 620 B.",
+        "confidence": "conditional",
+        "source_ids": [
+          "S08"
+        ]
+      },
+      {
+        "number": "5Q0 129 620 C",
+        "relation": "MANN cross-reference list maps this OE number to C 30 004; MANN describes C 30 004 as the cold-climate variant. Not asserted as a universal substitute for B.",
+        "confidence": "high",
+        "source_ids": [
+          "S03",
+          "S02",
+          "S24"
+        ]
+      },
+      {
+        "number": "5QD 129 620 A/B; L5QD129620B",
+        "relation": "regional FAW/SVW cross references in aftermarket catalogues; verify market and VIN",
+        "confidence": "conditional",
+        "source_ids": [
+          "S04",
+          "S05"
+        ]
+      }
+    ],
+    "cross_references": [
+      {
+        "number": "MANN C 30 005",
+        "brand": "MANN-FILTER",
+        "relation": "Primary aftermarket equivalent; official MANN product page lists OE 5Q0 129 620 B / 5Q0 129 620 D / 5QM 129 620.",
+        "confidence": "high",
+        "source_ids": [
+          "S03",
+          "S04",
+          "S12",
+          "S24"
+        ]
+      },
+      {
+        "number": "Bosch F 026 400 287",
+        "brand": "Bosch",
+        "relation": "Bosch manufacturer cross-reference chart lists OE 5Q0129620B/C/D and a broad equivalent set; verify the exact OE/engine application.",
+        "confidence": "high",
+        "source_ids": [
+          "S02"
+        ]
+      },
+      {
+        "number": "MAHLE LX 3502",
+        "brand": "MAHLE / Knecht",
+        "relation": "high-confidence aftermarket cross",
+        "confidence": "high",
+        "source_ids": [
+          "S02",
+          "S04",
+          "S09"
+        ]
+      },
+      {
+        "number": "FILTRON AP 139/5",
+        "brand": "Filtron",
+        "relation": "high-confidence aftermarket cross",
+        "confidence": "high",
+        "source_ids": [
+          "S02",
+          "S04",
+          "S09"
+        ]
+      },
+      {
+        "number": "HENGST E1090L",
+        "brand": "Hengst",
+        "relation": "high-confidence aftermarket cross",
+        "confidence": "high",
+        "source_ids": [
+          "S02",
+          "S04",
+          "S05"
+        ]
+      },
+      {
+        "number": "Blue Print ADV182216",
+        "brand": "Blue Print",
+        "relation": "catalogue cross",
+        "confidence": "high",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "UFI 30.532.00",
+        "brand": "UFI / Sofima",
+        "relation": "catalogue cross",
+        "confidence": "high",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "PURFLUX A1565",
+        "brand": "Purflux",
+        "relation": "catalogue cross",
+        "confidence": "high",
+        "source_ids": [
+          "S02",
+          "S04",
+          "S06"
+        ]
+      },
+      {
+        "number": "ALCO MD-8656",
+        "brand": "Alco",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "FRAM CA11499 / CA11876",
+        "brand": "FRAM",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "Champion CAF101064P",
+        "brand": "Champion",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "CLEAN FILTERS MA3184",
+        "brand": "Clean Filters",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "COMLINE EAF818",
+        "brand": "Comline",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "FEBI 100468 / 223425",
+        "brand": "Febi Bilstein",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S04"
+        ]
+      },
+      {
+        "number": "MEYLE 1123210030",
+        "brand": "Meyle",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "MFILTER K7019",
+        "brand": "MFilter",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "GUD AG1573",
+        "brand": "GUD",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "WIX WA9759",
+        "brand": "WIX",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "Kolbenschmidt 4529-AP / 50014529",
+        "brand": "Kolbenschmidt",
+        "relation": "catalogue cross",
+        "confidence": "medium",
+        "source_ids": [
+          "S02",
+          "S04"
+        ]
+      },
+      {
+        "number": "Magneti Marelli 71761711",
+        "brand": "Magneti Marelli",
+        "relation": "visible in user source; cross-listed in catalogue data",
+        "confidence": "medium_low",
+        "source_ids": [
+          "S01",
+          "S04"
+        ]
+      },
+      {
+        "number": "JS Asakashi A0569",
+        "brand": "JS Asakashi",
+        "relation": "visible supplier offer in user source",
+        "confidence": "medium_low",
+        "source_ids": [
+          "S01"
+        ]
+      },
+      {
+        "number": "Kortex KA0219",
+        "brand": "Kortex",
+        "relation": "visible community-listed alternative",
+        "confidence": "medium_low",
+        "source_ids": [
+          "S01",
+          "S09"
+        ]
+      },
+      {
+        "number": "Eurorepar ER01410351",
+        "brand": "Eurorepar",
+        "relation": "visible offer in user source",
+        "confidence": "low",
+        "source_ids": [
+          "S01"
+        ]
+      },
+      {
+        "number": "Nordfil AN1117",
+        "brand": "Nordfil",
+        "relation": "video-demonstrated aftermarket filter; OE references include 5Q0129620B/D and 5QM129620",
+        "confidence": "medium",
+        "source_ids": [
+          "S11"
+        ]
+      },
+      {
+        "number": "AMD FA812; Dragon Power DPA8011; Schatz F20037",
+        "brand": "Various",
+        "relation": "visible ZZAP seller offers; not independently manufacturer-verified",
+        "confidence": "low",
+        "source_ids": [
+          "S01"
+        ]
+      }
+    ]
+  },
+  "applications": [
+    {
+      "id": "APP-01",
+      "make": "Audi",
+      "model": "A1",
+      "body": "GB",
+      "years": "2018–",
+      "engine_families": "40 TFSI 2.0",
+      "engine_codes": "CZPC, DKZC, DNND",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected 2.0 TFSI versions only; not all A1 engines."
+    },
+    {
+      "id": "APP-02",
+      "make": "Audi",
+      "model": "A3 + Cabriolet",
+      "body": "8VA / 8VS / 8V7",
+      "years": "2012–2020 (catalogue rows)",
+      "engine_families": "1.6 TDI; 1.8 TFSI; selected 2.0 TDI/TFSI; S3",
+      "engine_codes": "CLHA; CRKB, CXXB, DBKA; DDYA, DGTA; CJSA, CJSB, CNSB; CRFC; CRFA, DEJB; CUPA, CUNA; CRBD, CRLC; CRBC, CRLB, DBGA, DEJA, DFGA, DJGA; CNTC, CHHB; CJXC, CJXB, CJXD, DJHB, CYFB, CJXF, CJXG, DJHA; CZPB, CZRA, DKZA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected engine codes from the official application table; market and production date still matter."
+    },
+    {
+      "id": "APP-03",
+      "make": "Audi",
+      "model": "A3",
+      "body": "8YA / 8YS",
+      "years": "2019–",
+      "engine_families": "30/35/40 TDI; 40 TFSI; S3",
+      "engine_codes": "DSUD, DTRB, DTRD; DSRB, DTSA; DXPA; DTUA; DNNA, DNNE; DNFB; DNFF, DSFD",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Newer A3 body series; do not mix with 8V applications."
+    },
+    {
+      "id": "APP-04",
+      "make": "Audi",
+      "model": "Q2",
+      "body": "GA / GAB",
+      "years": "2016–",
+      "engine_families": "1.6 TDI; selected 2.0 TDI/TFSI; SQ2",
+      "engine_codes": "DDYA; CRFC, DFHA; DCYA, DFGA, DTTC; DTRB, DTRD; CZPB, DKZA; DNNA; DNUE",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Only listed engine versions; verify exact code."
+    },
+    {
+      "id": "APP-05",
+      "make": "Audi",
+      "model": "Q3",
+      "body": "F3",
+      "years": "2018–",
+      "engine_families": "35/40 TDI 2.0; 40/45 TFSI 2.0",
+      "engine_codes": "DFGA, DTSA, DTSB; DXNB; DFHA; DTUA; DKTC, DNNA; DNPA; DKTA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected F3 versions; Q3 Sportback / regional derivatives require exact catalogue check."
+    },
+    {
+      "id": "APP-06",
+      "make": "Audi",
+      "model": "TT / TTS / TTRS III",
+      "body": "FV / FVR",
+      "years": "2014–2024 (catalogue rows)",
+      "engine_families": "1.8 TFSI; 2.0 TDI; selected 2.0 TFSI/TTS",
+      "engine_codes": "CJSA; CUNA; CHHC; CYFB, DLRA; CNTC; DNUF; DKZB; DKTB; DHHA; CJXG; CJXF; DNFD",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Exact TT/TTS/TTRS engine and production year required."
+    },
+    {
+      "id": "APP-07",
+      "make": "SEAT",
+      "model": "Ateca",
+      "body": "KH / KH7 / KHP",
+      "years": "2016–",
+      "engine_families": "1.6 TDI; 2.0 TDI; 2.0 TSI / Cupra",
+      "engine_codes": "DDYA, DGTE; CRVA, CRVC, DFHA; DFFA, DTTA, DTTC; DTRD; CZPB, DKZA; DNFC, DNUE",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected engine versions only."
+    },
+    {
+      "id": "APP-08",
+      "make": "SEAT",
+      "model": "Leon III",
+      "body": "5F1 / 5F5 / 5F8",
+      "years": "2012–2020",
+      "engine_families": "1.6 TDI; 1.8 TSI; 2.0 TDI",
+      "engine_codes": "CLHA; DDYA, DGTE; CLHB; CRKB, CXXB; CJSA; CRVC; CKFC, CRMB, CRLB; CRVA, CRLD; CUPA, CUNA; CRGA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected catalogue rows; the source Exist index lists Leon 2013–2020."
+    },
+    {
+      "id": "APP-09",
+      "make": "SEAT",
+      "model": "Tarraco",
+      "body": "KN2",
+      "years": "2018–2024",
+      "engine_families": "2.0 TDI; 2.0 TFSI/TSI",
+      "engine_codes": "DFHA; DTUA; DFGA, DTSA, DTSB; DNPA; DKZA, DNNA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected 2.0 engine variants."
+    },
+    {
+      "id": "APP-10",
+      "make": "Skoda",
+      "model": "Karoq",
+      "body": "NU / NU7 / ND7",
+      "years": "2017–",
+      "engine_families": "1.6 TDI; 2.0 TDI; 2.0 TSI",
+      "engine_codes": "DDYA, DGTE; DFHA; DTRB, DTRD; DFFA, DTTA, DTTC; CRVC; DKZA, DNNA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected engine codes from the MANN table."
+    },
+    {
+      "id": "APP-11",
+      "make": "Skoda",
+      "model": "Kodiaq",
+      "body": "NS / NV / NS6 / NS7",
+      "years": "2016–",
+      "engine_families": "2.0 TDI; 2.0 TSI; RS",
+      "engine_codes": "CRFC; CRGB; DBGA, DFGA, DTSB; DFHA; DFGC; DTUA; CZPA; DKZA, DNNA; DNPA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected 2.0 engine variants; the Exist index contains multiple production windows."
+    },
+    {
+      "id": "APP-12",
+      "make": "Skoda",
+      "model": "Octavia III",
+      "body": "5E / 5E3 / 5E5 / 5E6",
+      "years": "2013–2020",
+      "engine_families": "1.6 TDI; 1.8 TSI; 2.0 TDI / RS; 2.0 TSI",
+      "engine_codes": "CLHA; CLHB, CXXA, DDYB, DGTB; CRKB, CXXB, DBKA; DDYA, DGTA; CJSA, CJSB; CHHB, CHHA, DHGA, DLBA; DKZA; CKFB, CRVC; CKFC, CYKA, CRMB, DCYA, DFFA; CRVA; CUPA, CUNA, DJGA; CZPB",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected 5E catalogue rows; exact engine code is decisive."
+    },
+    {
+      "id": "APP-13",
+      "make": "Skoda",
+      "model": "Octavia IV",
+      "body": "NX3 / NX5",
+      "years": "2019–",
+      "engine_families": "2.0 TDI",
+      "engine_codes": "CRVC; DTUA; DSTA, DTTA, DTTC; DSTB",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Only the 2.0 TDI rows are listed here; check newer market-specific versions."
+    },
+    {
+      "id": "APP-14",
+      "make": "Skoda",
+      "model": "Superb III",
+      "body": "3V / 3V3 / 3V5",
+      "years": "2015–2024",
+      "engine_families": "1.6 TDI; 1.8 TSI; 2.0 TDI; 2.0 TSI",
+      "engine_codes": "DCXA; CJSA, CJSC; CRLB, DFEA, DFGA, DSRA, DSRB, DTSB; DSUB, DTRA; CRGA; DTUA; DDAA, DFCA; CJXA; DNUA; CHHB; DKZA, DNNA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected 3V catalogue rows."
+    },
+    {
+      "id": "APP-15",
+      "make": "Skoda",
+      "model": "Superb IV",
+      "body": "NZ5 / NZ3",
+      "years": "2023–",
+      "engine_families": "1.5 TSI iV; 2.0 TDI; 2.0 TSI",
+      "engine_codes": "DUCA, EANB; DXPA; DXNB; DNNE; DLBC; DNPB",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Current catalogue rows; exact market and production month required."
+    },
+    {
+      "id": "APP-16",
+      "make": "Volkswagen",
+      "model": "Arteon",
+      "body": "3H",
+      "years": "2017–2025",
+      "engine_families": "2.0 TDI; 2.0 TSI / R",
+      "engine_codes": "DSRA, DSRB, DTSA, DTSB; DBGA, DFGA; DFHA; CRGA; DTUA; DXNB; CZPB, DKZA, DNNA, DUNA; DLRB, DNUA; DJHC; DNFG",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected 3H engine variants."
+    },
+    {
+      "id": "APP-17",
+      "make": "Volkswagen",
+      "model": "Golf Sportsvan",
+      "body": "AM1",
+      "years": "2014–2020",
+      "engine_families": "1.6 TDI; 2.0 TDI",
+      "engine_codes": "CRKA; CRKB; DDYA; CRLD, CRVA, DCYP; CRLB",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Exact engine code and production date required."
+    },
+    {
+      "id": "APP-18",
+      "make": "Volkswagen",
+      "model": "Golf VII",
+      "body": "5G1 / BA5",
+      "years": "2012–2020",
+      "engine_families": "1.6 TDI; 1.8 TSI; 2.0 GTD/GTI/R/TDI/TSI",
+      "engine_codes": "CLHA; CLHB, CRKA, CXXA; CRKB, CXXB; DDYA, DGTE; CJSB; CUNA; CJXE; CHHA; CHHB, CNTC; DLBA; CJYG; DNU; CJXC, DNUE; CYFB, DJJA; CJXB, CJXD; CRBB; CRVA, CYKB, DEJB; CKFC, CRBC, CRLB, DFEA, DEJA; CNTA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "MANN catalogue includes multiple engine and performance variants; not every Golf VII."
+    },
+    {
+      "id": "APP-19",
+      "make": "Volkswagen",
+      "model": "Golf VIII",
+      "body": "CD1 / CG5",
+      "years": "2020–",
+      "engine_families": "2.0 GTI/GTI Clubsport/R; 2.0 TDI/TDI 4Motion",
+      "engine_codes": "DNPA; DNPD; DNFH; DNFC; DNNA; DNNE; DNFG; DNFF; DSUD, DTRB, DTRD; DSRB, DTSB; DTTC; DTUA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected Golf VIII 2.0 rows."
+    },
+    {
+      "id": "APP-20",
+      "make": "Volkswagen",
+      "model": "Passat B8",
+      "body": "3G2 / 3G5 / CB2 / CB5",
+      "years": "2014–2024",
+      "engine_families": "1.6 TDI; 1.8 TSI; 2.0 TDI; 2.0 TSI",
+      "engine_codes": "DCXA; CJSA, CJSC; CUPA; DTUA; CRLB, DFEA, DBGA, DFGA, DSRA, DSRB, DTSB; DDAA, DFCA, DFHA; DFGB; DTRA; CHHB; CJXA; DNUA; CZPB, DKZA; DNNA, DUNA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected 3G2/3G5 engine variants."
+    },
+    {
+      "id": "APP-21",
+      "make": "Volkswagen",
+      "model": "Tiguan II",
+      "body": "AD1 / AX1",
+      "years": "2016–2024",
+      "engine_families": "1.6 TDI; 2.0 TDI; 2.0 TSI / R",
+      "engine_codes": "DGDB; DFGC; CYKC; DTUA; DFHA; CRFD; DTRC; DFGA, DBGC, DTSA, DTSB; CRGB; CHHB, CXDA, DNJA; DNPA; DKTA; DKZA, DNNA; CZPA; DNFG, DFSE",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected AD1/AX1 rows."
+    },
+    {
+      "id": "APP-22",
+      "make": "Volkswagen",
+      "model": "Tiguan Allspace",
+      "body": "BW2 / BJ2",
+      "years": "2017–2025",
+      "engine_families": "2.0 TDI; 2.0 TSI",
+      "engine_codes": "DFHA; DBGC, DFGA, DTSA, DTSB; DTUA; DXNB; DNPA; CXDA, DNJA; DGVA; DKTA; DNLA, DNNA; DGUA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected BW2/BJ2 engine rows."
+    },
+    {
+      "id": "APP-23",
+      "make": "Volkswagen",
+      "model": "Touran",
+      "body": "5T",
+      "years": "2015–",
+      "engine_families": "1.6 TDI; 1.8 TSI; 2.0 TDI",
+      "engine_codes": "DGDA; CRKB; CJSA; DFGC; DFEA, DFGA, DTSB, DXPA; CRVA, CYKB; DFHA; DTRC",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected 5T engine rows."
+    },
+    {
+      "id": "APP-24",
+      "make": "Volkswagen",
+      "model": "T-Roc / T-Roc Cabrio",
+      "body": "A1",
+      "years": "2017–",
+      "engine_families": "1.6 TDI; 2.0 TDI; 2.0 TSI R",
+      "engine_codes": "DGTE; DNUE; DFFA, DTTA, DTTC; DFHA; DTRD; CZPB, DKZA, DNNA",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "Selected A1 engine rows."
+    },
+    {
+      "id": "APP-25",
+      "make": "Volkswagen",
+      "model": "Caravelle / Multivan / California T7",
+      "body": "ST / TV / TX / T7",
+      "years": "2022–",
+      "engine_families": "2.0 TDI; 2.0 TSI",
+      "engine_codes": "DSSA, DZLA; DRNB",
+      "evidence": "Official MANN C 30 005 catalogue",
+      "source_ids": [
+        "S24"
+      ],
+      "confidence": "high",
+      "fitment_status": "catalogue_confirmed",
+      "notes": "MANN page labels the series Caravelle (Multivan/Californ.) T7; Exist source labels Transporter/Campm./Multivan."
+    },
+    {
+      "id": "APP-26",
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "body": "BU / A7",
+      "years": "2018–2027 (Exist index)",
+      "engine_families": "Not confirmed for 5Q0 129 620 B by the current MANN C 30 005 application table",
+      "engine_codes": "",
+      "evidence": "Exist model index only; MANN page not found for Jetta",
+      "source_ids": [
+        "S01",
+        "S08"
+      ],
+      "confidence": "low",
+      "fitment_status": "index_only_not_confirmed",
+      "notes": "Do not advertise as confirmed. VW service material for 2019 Jetta 1.4 DGXA lists 5QM 129 620 B, not 5Q0 129 620 B."
+    }
+  ],
+  "source_snapshot": {
+    "user_file": "Новый текстовый документ(10).TXT",
+    "sha256": "aff27b9b55bd3de2828e8a66294ee8d266a9e269f4d494d36bbf84958533e767",
+    "line_count": 2658,
+    "exist": {
+      "reported_offers": 131,
+      "application_model_families": [
+        "Audi A1",
+        "Audi A3 Cabriolet",
+        "Audi A3/S3/Sportback/Limousine",
+        "Audi Q2",
+        "Audi Q3",
+        "Audi TT/TTS",
+        "SEAT Ateca",
+        "SEAT Leon",
+        "SEAT Tarraco",
+        "Skoda Karoq",
+        "Skoda Kodiaq",
+        "Skoda Octavia",
+        "Skoda Superb",
+        "VW Arteon",
+        "VW Golf",
+        "VW Golf Sportsvan",
+        "VW Jetta",
+        "VW Passat",
+        "VW Tiguan",
+        "VW Tiguan Allspace",
+        "VW Touran",
+        "VW Transporter/Multivan",
+        "VW T-Roc"
+      ],
+      "engine_column_in_exist_index": "blank; not sufficient for engine-level fitment"
+    },
+    "zzap": {
+      "reported_availability_offers": 172,
+      "reported_order_offers": 571,
+      "reported_replacement_numbers": 113,
+      "related_purchase_counter": 5200,
+      "requested_number_special_offers": 331,
+      "reported_result_rows": 1500,
+      "reported_pages": 30,
+      "visible_supplier_rows_in_export": "first page only",
+      "reported_replacement_offers_in_stock": 127,
+      "reported_replacement_offers_on_order": 627
+    },
+    "autopiter": {
+      "status": "not_found_in_available_sources"
+    },
+    "user_file_previous": "Новый текстовый документ(9).TXT",
+    "user_file_sha256": "aff27b9b55bd3de2828e8a66294ee8d266a9e269f4d494d36bbf84958533e767",
+    "same_as_previous_upload": true,
+    "same_as_previous_upload_note": "The uploaded (10).TXT is byte-identical to (9).TXT; no additional supplier rows or counters were introduced.",
+    "mann_official_catalogue": {
+      "product": "MANN-FILTER C 30 005",
+      "oe_numbers": [
+        "5Q0 129 620 B",
+        "5Q0 129 620 D",
+        "5QM 129 620"
+      ],
+      "dimensions_mm": {
+        "length": 292,
+        "width": 177,
+        "height": 70
+      },
+      "variant_note": "MANN lists C 30 004 as a variant for cold climates."
+    },
+    "mann_confirmed_model_families": [
+      "Audi A1",
+      "Audi A3 + Cabriolet",
+      "Audi A3",
+      "Audi Q2",
+      "Audi Q3",
+      "Audi TT / TTS / TTRS III",
+      "SEAT Ateca",
+      "SEAT Leon III",
+      "SEAT Tarraco",
+      "Skoda Karoq",
+      "Skoda Kodiaq",
+      "Skoda Octavia III",
+      "Skoda Octavia IV",
+      "Skoda Superb III",
+      "Skoda Superb IV",
+      "Volkswagen Arteon",
+      "Volkswagen Golf Sportsvan",
+      "Volkswagen Golf VII",
+      "Volkswagen Golf VIII",
+      "Volkswagen Passat B8",
+      "Volkswagen Tiguan II",
+      "Volkswagen Tiguan Allspace",
+      "Volkswagen Touran",
+      "Volkswagen T-Roc / T-Roc Cabrio",
+      "Volkswagen Caravelle / Multivan / California T7"
+    ],
+    "index_only_or_not_confirmed": [
+      "Volkswagen Jetta"
+    ]
+  },
+  "community": {
+    "drive2": {
+      "crosses": 78,
+      "photos": 50,
+      "blog_mentions": 1062,
+      "top_analogue_feedback_counts": {
+        "MANN C30005": 1594,
+        "FILTRON AP1395": 253,
+        "MAHLE LX3502": 199,
+        "HENGST E1090L": 127,
+        "BOSCH F026400287": 123
+      },
+      "common_owner_models": [
+        "Skoda Octavia A7 Mk3",
+        "Volkswagen Tiguan 2G",
+        "Skoda Kodiaq 1G",
+        "SEAT Leon FR Mk3",
+        "Skoda Superb Mk3",
+        "Volkswagen Passat B8"
+      ],
+      "caveat": "Platform counters include general maintenance posts and are not verified search volume or sales."
+    },
+    "forum_case": {
+      "source_id": "S10",
+      "finding": "Superb Mk3 280PS owner reports that the removed filter carried VW part number and MANN C30 005 marking; MANN C30 005 identified as direct replacement."
+    },
+    "video": {
+      "source_id": "S11",
+      "views": 1045,
+      "likes": 5,
+      "date": "2024-11-05",
+      "finding": "Skoda Kodiaq 2.0 engine air-filter replacement; description lists 5Q0129620B/5Q0129620D/5QM129620."
+    }
+  },
+  "seo": {
+    "title": "Фильтр воздушный VAG 5Q0 129 620 B — MANN C 30 005 / Bosch F 026 400 287",
+    "h1": "Воздушный фильтр двигателя VAG 5Q0 129 620 B",
+    "description": "Панельный воздушный фильтр двигателя VAG 5Q0 129 620 B. Размеры 292×177×70 мм по каталогу MANN C 30 005. Основные кроссы: MANN C 30 005, Bosch F 026 400 287, MAHLE LX 3502, Filtron AP 139/5, Hengst E1090L. Применяется на отдельных версиях Audi, SEAT, Skoda и Volkswagen; подбор по VIN и коду двигателя обязателен.",
+    "keywords": {
+      "oem": [
+        "5Q0 129 620 B",
+        "5Q0129620B",
+        "5Q0 129 620 D",
+        "5Q0129620D"
+      ],
+      "aftermarket": [
+        "MANN C 30 005",
+        "Bosch F 026 400 287",
+        "MAHLE LX 3502",
+        "Filtron AP 139/5",
+        "Hengst E1090L",
+        "Blue Print ADV182216",
+        "UFI 30.532.00",
+        "Purflux A1565"
+      ],
+      "vehicles": [
+        "Audi A3 8V",
+        "Audi Q2",
+        "Audi Q3",
+        "Audi TT 8S",
+        "SEAT Leon 5F",
+        "SEAT Ateca",
+        "Skoda Octavia 5E",
+        "Skoda Karoq",
+        "Skoda Kodiaq",
+        "Skoda Superb 3V",
+        "VW Golf 7",
+        "VW Passat B8",
+        "VW Tiguan 2"
+      ],
+      "actual_russian_phrases": [
+        "Фильтр воздушный",
+        "Воздушный фильтр",
+        "Фильтр воздушный Audi A3 12-, VW Golf 13-, Jetta 18-, Passat 15-, Tiguan 16-, Skoda Octavia 13-, Karoq 17-, Superb 15-",
+        "замена воздушного фильтра",
+        "фильтр 5Q0129620B"
+      ],
+      "search_volume_status": "No Wordstat/Keyword Planner volume data was obtained; Drive2/ZZAP counters are not search volume."
+    }
+  },
+  "assets": {
+    "product_images": [
+      {
+        "id": "P01",
+        "url": "https://s7g10.scene7.com/is/image/mannhummel/C_30_005-erp1125819S52?dpr=off&qlt=82&ts=1784126271206",
+        "caption": "MANN-FILTER C 30 005 — official product image",
+        "source_id": "S25",
+        "status": "external_url_only"
+      },
+      {
+        "id": "P02",
+        "url": "https://gomagcdn.ro/domains/99vehicles.ro/files/product/original/10679568.jpg-989-4016.jpg",
+        "caption": "VAG 5Q0 129 620 B — genuine-part packaging and filter image",
+        "source_id": "S26",
+        "status": "external_url_only"
+      },
+      {
+        "id": "P03",
+        "url": "https://www.europaparts.com/media/catalog/product/cache/abf26066ecd46d435ee2486b4a5aee03/5/q/5q0129620b.jpg",
+        "caption": "MANN C 30 005 — product element close-up",
+        "source_id": "S14",
+        "status": "external_url_only"
+      },
+      {
+        "id": "P04",
+        "url": "https://images.tcdn.com.br/img/img_prod/667390/filtro_ar_motor_audi_vw_a3_s3_q3_tt_golf_tiguan_jetta_1_8_2_0_16v_tfsi_tsi_2012_a_2022_5q0129620b_sk_2450_1_829f92118f61ecb7e495ec88f25af232.jpg",
+        "caption": "MANN C 30 005 — product with packaging",
+        "source_id": "S27",
+        "status": "external_url_only"
+      }
+    ],
+    "vehicle_previews": [
+      {
+        "id": "V01",
+        "model": "Volkswagen Golf VII",
+        "url": "https://www.auto-blog.com.mx/fotos/galeria/volkswagen-golf-vii-2013/golf-vii.jpg",
+        "source_id": "S16"
+      },
+      {
+        "id": "V02",
+        "model": "Volkswagen Passat B8",
+        "url": "https://www.autossegredos.com.br/wp-content/uploads/2014/07/2015-VW-Passat-B8-2.jpg",
+        "source_id": "S17"
+      },
+      {
+        "id": "V03",
+        "model": "Audi Q3 F3",
+        "url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/gallery_slide/public/images/car-reviews/first-drives/legacy/audi-q3-web-734.jpg?itok=m0J9uioR",
+        "source_id": "S18"
+      },
+      {
+        "id": "V04",
+        "model": "Skoda Octavia III",
+        "url": "https://images.cdn.autocar.co.uk/sites/autocar.co.uk/files/skoda-octavia-2013-1-sdfsdfg.jpg",
+        "source_id": "S19"
+      },
+      {
+        "id": "V05",
+        "model": "Skoda Kodiaq I",
+        "url": "https://imgd-ct.aeplcdn.com/1056x660/n/t0krqsa_1477573.jpg?q=80",
+        "source_id": "S20"
+      },
+      {
+        "id": "V06",
+        "model": "SEAT Leon III",
+        "url": "https://parkers-images.bauersecure.com/gallery-image/wp-images/2735/static-exterior/1752x1168/dsc47_6175.jpg",
+        "source_id": "S21"
+      },
+      {
+        "id": "V07",
+        "model": "Audi A3 8V",
+        "url": "https://www.conceptcarz.com/images/Audi/2013-Audi-A3-Hatchback-Coupe-07.jpg",
+        "source_id": "S22"
+      },
+      {
+        "id": "V08",
+        "model": "Volkswagen Tiguan II",
+        "url": "https://i.blogs.es/600898/vw-tiguan-2016-contacto-motorpasion-1/1200_900.jpg",
+        "source_id": "S23"
+      }
+    ],
+    "local_binary_count": 0,
+    "image_rights_verified": false
+  },
+  "source_status": {
+    "user_exist_zzap_text": "present",
+    "user_autopiter_pdf_or_screenshot": "not_found",
+    "dedicated_exist_pdf_or_screenshot": "not_found; text export only",
+    "product_image_binaries": "not_downloaded; external URLs registered",
+    "vehicle_preview_binaries": "not_downloaded; external URLs registered",
+    "search_volume": "not_obtained",
+    "local_binary_count": 0,
+    "source_file_duplicate": true
+  },
+  "price_analysis": "excluded"
+}

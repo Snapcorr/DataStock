@@ -1,0 +1,16 @@
+﻿cluster,keyword,role,status
+OEM,48510-60160,Exact mark / source number,Core
+OEM,4851060160,Exact mark without separators,Core
+OEM,48510-69355,Orderable Toyota/Lexus service number,Core
+OEM,4851069355,Orderable number without separators,Core
+Vehicle,Lexus LX570,Model,"Core, VIN-gated"
+Vehicle,Toyota Land Cruiser 200,Model,"Core, AHC variant only"
+Vehicle,LC200 J200 URJ201,Frame/model family,Supporting
+Vehicle,VDJ200 UZJ200 URJ200,Frame/model family,"Supporting, variant-gated"
+System,AHC Active Height Control,Suspension system,Core
+System,AVS Adaptive Variable Suspension,Selected variant system,Supporting
+Part type,передний амортизатор,Generic product phrase,Core
+Part type,передняя стойка AHC,Technical product phrase,Core
+Part type,Absorber Assy Shock Front RH LH,Catalogue phrase,Supporting
+Repair intent,замена передних амортизаторов AHC,Repair intent,Supporting
+Repair intent,прокачка AHC Lexus LX570,Repair intent,Supporting

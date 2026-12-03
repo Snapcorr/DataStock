@@ -1,0 +1,171 @@
+{
+  "dossier_id": "FULLSTOCKSP-PD-5Q0129620B-20261203-001",
+  "version": "1.1",
+  "generated_at": "2026-12-03",
+  "status": "complete_with_gaps",
+  "path_root": "data/dossiers/5q0129620b/",
+  "self_reference_policy": "manifest.json and checksums/sha256sums.txt are excluded from the manifest's own hashed file list to avoid recursive self-hashing; manifest.json is included in sha256sums.txt.",
+  "content_fingerprint": "6ce6d26004ca8e54bbecccd094169e0a6c00cc2e55d0f7e980dcfdd17282afe1",
+  "files": [
+    {
+      "path": "assets/product/gallery.html",
+      "size_bytes": 3007,
+      "sha256": "44c636a1cb6191f2f97e1e3324e41c23795a4bef21013e8e678ef0dc1182293a"
+    },
+    {
+      "path": "assets/product/readme.md",
+      "size_bytes": 208,
+      "sha256": "db29ab32c2d9b13975ea51184aa2b5496544869a71662c87662455c3799cd89d"
+    },
+    {
+      "path": "assets/technical/filter-specs.md",
+      "size_bytes": 1180,
+      "sha256": "900f4ffeb095e8974b1b85e6eac250ff07047029c9e09a6e2270bd7395937ca5"
+    },
+    {
+      "path": "assets/vehicles/previews.html",
+      "size_bytes": 2949,
+      "sha256": "a0a204a136276f5872d133d79b4ea2f0a555550587adbd761554919fc8cf48a5"
+    },
+    {
+      "path": "assets/vehicles/readme.md",
+      "size_bytes": 163,
+      "sha256": "228389d78df0916a58bcaddc6d0fb1521a676d3d0e41bf8d3e3cc03958061fe9"
+    },
+    {
+      "path": "bundle.jsonl",
+      "size_bytes": 26665,
+      "sha256": "642e5e55c11253053e6c05ee1d2a63ba7dbfcc015cbf0141bad707b086cb76c8"
+    },
+    {
+      "path": "checksums/validation-report.json",
+      "size_bytes": 1642,
+      "sha256": "da98edbaebe035221fed1408aa84365e5f4f94d8311aed37e646a6e196aebbbd"
+    },
+    {
+      "path": "compendium.md",
+      "size_bytes": 10686,
+      "sha256": "1a5090169cdaa2666552e29f328698eb08e7c97ebfaf8a1ab50fa74809ce9661"
+    },
+    {
+      "path": "crosscheck.md",
+      "size_bytes": 1662,
+      "sha256": "4f75f0e54a1479fab3520f171d0ec598724b5c5c29211be7e769bc076751f557"
+    },
+    {
+      "path": "data.json",
+      "size_bytes": 34181,
+      "sha256": "66ad963cb7c7fbfd1875f6c17dce7f6de346b54c0ed238a1b787cee04a81e659"
+    },
+    {
+      "path": "deviations.json",
+      "size_bytes": 1922,
+      "sha256": "87ab6e2976142d3c0cc136829fd8b4a0cff7cfbf2acd0b5642f03b771721ea56"
+    },
+    {
+      "path": "meta.yaml",
+      "size_bytes": 760,
+      "sha256": "ab4472d63a0b75b8c98a97256be623dbd267de3457426dbfd974e25a26ba8ce8"
+    },
+    {
+      "path": "pdf/5q0129620b-product-master.pdf",
+      "size_bytes": 51339,
+      "sha256": "99df1ae974426100fecd5585ea1ee42774dd8880b191394d2991f8f6475083be"
+    },
+    {
+      "path": "pdf/5q0129620b-research-dossier.pdf",
+      "size_bytes": 71620,
+      "sha256": "41de9681797cddea5eb9d0265d4168ab25656b59703234e6e44b72ee54ede97f"
+    },
+    {
+      "path": "prompt.txt",
+      "size_bytes": 2241,
+      "sha256": "ac24cd4e843ce359d7b65563ea9322aeb00a3c08f93a9c4a6919f85419295fe1"
+    },
+    {
+      "path": "provenance.json",
+      "size_bytes": 3031,
+      "sha256": "b1f733239bc1a74db0972d797d32e82d9542d1bae2c58ca0e1e8de6d8883cbe7"
+    },
+    {
+      "path": "readme.md",
+      "size_bytes": 1598,
+      "sha256": "4d6d8ec54f3788c32dd19dee55313acd60382af55789901e794425b0c1a65e53"
+    },
+    {
+      "path": "research/community-frequency.csv",
+      "size_bytes": 2566,
+      "sha256": "a581416e5a78569a4d2aa0d16c568546a72620b242e0aaf29ab5b6ee3ece6df7"
+    },
+    {
+      "path": "research/cross-reference-matrix.csv",
+      "size_bytes": 2024,
+      "sha256": "f285f9244f9b00e8f7f515d57b84377504ba6cb53e7ec1bc85cb4a2976412abc"
+    },
+    {
+      "path": "research/fitment-matrix.csv",
+      "size_bytes": 7478,
+      "sha256": "9392fc915cb3577a71ef958750d75a31f5eddf8df36c6072a17ad09f04beb8d5"
+    },
+    {
+      "path": "research/image-register.csv",
+      "size_bytes": 2945,
+      "sha256": "1998ee3c3298a6d010bcb12b95e514cc53828f6fb7dc6e0d72531935a031e66e"
+    },
+    {
+      "path": "research/search-log.csv",
+      "size_bytes": 1487,
+      "sha256": "4a4286248c485bc899a6d988672d33a98d20bf1c9983ddd0f8eb8be680c18353"
+    },
+    {
+      "path": "research/seo-keywords.csv",
+      "size_bytes": 2481,
+      "sha256": "05ceab66d12076aadae60449c4e807666cb52a962bbf1494e35c3ab64f453cb2"
+    },
+    {
+      "path": "schema.json",
+      "size_bytes": 1618,
+      "sha256": "7973e25f998fdbdb3a6a9aec262647a41bcc29f29c403a822fda6321f8504507"
+    },
+    {
+      "path": "source/readme.md",
+      "size_bytes": 453,
+      "sha256": "618b2c9bc7b82001cb95dc15a7dd0e1d6c57da9cae069b64a80a0e4c82c64c35"
+    },
+    {
+      "path": "source/source-duplicate-check.md",
+      "size_bytes": 405,
+      "sha256": "abc1b1b28bb2c909741c5ae56f5a73b6e7d780f63d533c4eff9d655e8b3bacf6"
+    },
+    {
+      "path": "source/source-intake.md",
+      "size_bytes": 1368,
+      "sha256": "b4f6f262b95121bff23ae2b31274f8d93f4750e40ec14687f59963292832f7b7"
+    },
+    {
+      "path": "source/source-model-index.txt",
+      "size_bytes": 5567,
+      "sha256": "ddee15a5d9ae324228361b9fea6a2bd625abf1b8365063ff7e4195eaa2399260"
+    },
+    {
+      "path": "source/source-zzap-summary.txt",
+      "size_bytes": 435,
+      "sha256": "c441624a5d182847ed1de6d3b234a51e18f139b4fbba03cd019e369fb30fe95b"
+    },
+    {
+      "path": "source/user-source-exist-zzap-latest.txt",
+      "size_bytes": 74717,
+      "sha256": "aff27b9b55bd3de2828e8a66294ee8d266a9e269f4d494d36bbf84958533e767"
+    },
+    {
+      "path": "source/user-source-exist-zzap.txt",
+      "size_bytes": 74717,
+      "sha256": "aff27b9b55bd3de2828e8a66294ee8d266a9e269f4d494d36bbf84958533e767"
+    },
+    {
+      "path": "sources.json",
+      "size_bytes": 14932,
+      "sha256": "eaf7ccb342a10608d99f8bced8ed709bf8701f59d7b38f2c2380417497be9806"
+    }
+  ]
+}

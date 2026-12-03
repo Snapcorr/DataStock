@@ -1,0 +1,26 @@
+﻿number,brand,relation,confidence,source_ids
+MANN C 30 005,MANN-FILTER,Primary aftermarket equivalent; official MANN product page lists OE 5Q0 129 620 B / 5Q0 129 620 D / 5QM 129 620.,high,S03;S04;S12;S24
+Bosch F 026 400 287,Bosch,Bosch manufacturer cross-reference chart lists OE 5Q0129620B/C/D and a broad equivalent set; verify the exact OE/engine application.,high,S02
+MAHLE LX 3502,MAHLE / Knecht,high-confidence aftermarket cross,high,S02;S04;S09
+FILTRON AP 139/5,Filtron,high-confidence aftermarket cross,high,S02;S04;S09
+HENGST E1090L,Hengst,high-confidence aftermarket cross,high,S02;S04;S05
+Blue Print ADV182216,Blue Print,catalogue cross,high,S02;S04
+UFI 30.532.00,UFI / Sofima,catalogue cross,high,S02;S04
+PURFLUX A1565,Purflux,catalogue cross,high,S02;S04;S06
+ALCO MD-8656,Alco,catalogue cross,medium,S02;S04
+FRAM CA11499 / CA11876,FRAM,catalogue cross,medium,S02;S04
+Champion CAF101064P,Champion,catalogue cross,medium,S02;S04
+CLEAN FILTERS MA3184,Clean Filters,catalogue cross,medium,S02;S04
+COMLINE EAF818,Comline,catalogue cross,medium,S02;S04
+FEBI 100468 / 223425,Febi Bilstein,catalogue cross,medium,S04
+MEYLE 1123210030,Meyle,catalogue cross,medium,S02;S04
+MFILTER K7019,MFilter,catalogue cross,medium,S02;S04
+GUD AG1573,GUD,catalogue cross,medium,S02;S04
+WIX WA9759,WIX,catalogue cross,medium,S02;S04
+Kolbenschmidt 4529-AP / 50014529,Kolbenschmidt,catalogue cross,medium,S02;S04
+Magneti Marelli 71761711,Magneti Marelli,visible in user source; cross-listed in catalogue data,medium_low,S01;S04
+JS Asakashi A0569,JS Asakashi,visible supplier offer in user source,medium_low,S01
+Kortex KA0219,Kortex,visible community-listed alternative,medium_low,S01;S09
+Eurorepar ER01410351,Eurorepar,visible offer in user source,low,S01
+Nordfil AN1117,Nordfil,video-demonstrated aftermarket filter; OE references include 5Q0129620B/D and 5QM129620,medium,S11
+AMD FA812; Dragon Power DPA8011; Schatz F20037,Various,visible ZZAP seller offers; not independently manufacturer-verified,low,S01

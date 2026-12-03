@@ -1,0 +1,39 @@
+{
+  "status": "external_links_only",
+  "local_binary_photo_count": 0,
+  "aspect_ratio": "4:3",
+  "images": [
+    {
+      "id": "IMG-01",
+      "url": "https://th-motors-jp.com/cdn/shop/files/10_e18cb800-1681-41de-8758-65680719ffd3.jpg?v=1773874661",
+      "source": "TH Motors Japan",
+      "caption": "Toyota genuine front shock absorber 48510-69355",
+      "status": "external_url_only",
+      "rights": "Supplier image; publication rights not verified"
+    },
+    {
+      "id": "IMG-02",
+      "url": "https://i.ebayimg.com/images/g/QC0AAOSwk8pmOsUX/s-l1200.jpg",
+      "source": "eBay supplier listing",
+      "caption": "Toyota OEM front shock absorber 48510-69355",
+      "status": "external_url_only",
+      "rights": "Seller image; publication rights not verified"
+    },
+    {
+      "id": "IMG-03",
+      "url": "https://i.ebayimg.com/images/g/KZoAAOSw8~FoAj4U/s-l1200.jpg",
+      "source": "eBay supplier listing",
+      "caption": "Close-up of Toyota OEM front shock absorber 48510-69355",
+      "status": "external_url_only",
+      "rights": "Seller image; publication rights not verified"
+    },
+    {
+      "id": "IMG-04",
+      "url": "https://i.ebayimg.com/images/g/St8AAOSwWtJmamm9/s-l1600.jpg",
+      "source": "eBay supplier listing",
+      "caption": "Pair of OEM front shock absorbers; listing references 48510-69355 / MARK 48510-60160",
+      "status": "external_url_only",
+      "rights": "Seller image; publication rights not verified"
+    }
+  ]
+}

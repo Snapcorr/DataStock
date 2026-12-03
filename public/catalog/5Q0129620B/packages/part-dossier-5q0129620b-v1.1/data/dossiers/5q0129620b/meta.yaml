@@ -1,0 +1,25 @@
+dossier_id: "FULLSTOCKSP-PD-5Q0129620B-20261203-001"
+version: "1.1"
+generated_at: "2026-12-03"
+status: "complete_with_gaps"
+brand: "VAG"
+catalog_number_original: "5Q0 129 620 B"
+catalog_number_slug: "5q0129620b"
+part_name: "Engine Air Filter Element"
+part_name_ru: "Фильтр воздушный двигателя"
+primary_aftermarket_cross: "MANN C 30 005"
+dimensions_mm:
+  length: 292
+  width: 177
+  height: 70
+gtin: "4011558028725"
+source_count: 27
+application_records: 26
+mann_confirmed_application_records: 25
+cross_reference_records: 25
+latest_user_source: "Новый текстовый документ(10).TXT"
+latest_source_duplicate: true
+local_image_binaries: 0
+external_product_images: 4
+external_vehicle_previews: 8
+price_analysis: "excluded"

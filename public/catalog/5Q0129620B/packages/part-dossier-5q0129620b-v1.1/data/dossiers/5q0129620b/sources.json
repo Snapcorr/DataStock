@@ -1,0 +1,330 @@
+{
+  "dossier_id": "FULLSTOCKSP-PD-5Q0129620B-20261203-001",
+  "accessed_date": "2026-12-03",
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "User source export — Exist + ZZAP for VAG 5Q0 129 620 B",
+      "publisher": "User-provided text export",
+      "source_type": "USER_SOURCE",
+      "url": null,
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Exist 131 offers; application model list; ZZAP summary 172 availability, 571 order, 113 replacement numbers, 5,200 related purchases, 331 exact-number special offers; first-page seller rows"
+      ],
+      "limitations": "Text extraction only; ZZAP says 1,500 rows / 30 pages but only first visible page is present; no original screenshots/PDFs; no Autopiter file."
+    },
+    {
+      "source_id": "S02",
+      "title": "Bosch Filters Cross Reference Chart — F026400287",
+      "publisher": "Bosch Aftermarket",
+      "source_type": "MANUFACTURER_CATALOG",
+      "url": "https://www.boschaftermarket.com/xrm/media/images/country_specific/in/services_and_support_1/downloads_10/pdf_5/pc_filter_catalogue.pdf#page=80",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Bosch F026400287 cross references VAG 5Q0129620B/C/D and a broad list of aftermarket filters including MANN C30005/C30004, Mahle LX3502/LX3503, Filtron AP1395/AP1396, Hengst E1090L, UFI 3053200"
+      ],
+      "limitations": "Bosch interchange chart; not a VIN-specific VAG EPC."
+    },
+    {
+      "source_id": "S03",
+      "title": "MANN-FILTER Cross Reference List 2024–2026",
+      "publisher": "MANN-FILTER / MANN+HUMMEL",
+      "source_type": "MANUFACTURER_CATALOG",
+      "url": "https://www.mann-filter.com/content/dam/mann-filter/communication-media/brochures-catalogs/mann-filter-cross-reference-list-2024-26-interactive.pdf#page=905",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "5Q0 129 620 B maps to MANN C 30 005; 5Q0 129 620 C maps to C 30 004; 5Q0 129 620 D maps to C 30 005"
+      ],
+      "limitations": "Cross-reference list; no VIN-specific application guarantee."
+    },
+    {
+      "source_id": "S04",
+      "title": "MANN-FILTER C 30 005 product and vehicle fitment data",
+      "publisher": "MANN-FILTER product data mirrored by Plenty Parts",
+      "source_type": "MANUFACTURER_CATALOG_MIRROR",
+      "url": "https://plenty.parts/parts/mann-filter/engine/mann-filter-c30005-air-filter-t6160500",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "292×177×70 mm; filter insert; OE references 5Q0129620B, 5Q0129620D, 5QM129620; model and engine-code applications across Audi, SEAT, Skoda and VW"
+      ],
+      "limitations": "Third-party catalogue mirror; MANN part cross and VIN-specific fitment should be checked."
+    },
+    {
+      "source_id": "S05",
+      "title": "HENGST E1090L — cross references and vehicle applications",
+      "publisher": "Hengst data via FinditParts",
+      "source_type": "AFTERMARKET_CATALOG_MIRROR",
+      "url": "https://www.finditparts.com/products/8391462/hengst-e1090l",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Hengst E1090L cross references MANN C30005 and VAG 5Q0129620B/D, 5QM129620; applications include Audi A3/Q3/TT/S3, VW Golf/GTI/Tiguan/Arteon/Jetta"
+      ],
+      "limitations": "Distributor mirror of manufacturer catalogue data."
+    },
+    {
+      "source_id": "S06",
+      "title": "FERRAFILTER SEAT catalogue — FP 2917",
+      "publisher": "FERRAFILTER",
+      "source_type": "AFTERMARKET_CATALOG",
+      "url": "https://www.ferrafilter.com/pCatalog/AUTO/SEAT/SEAT.pdf#page=26",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "VAG 5Q0 129 620 B/D, 5QM129620; Bosch F026400287; Hengst E1090L; MANN C30005; Purflux A1565; Seat models/engine families; dimensions 292×177×70"
+      ],
+      "limitations": "Aftermarket filter catalogue, not OEM EPC."
+    },
+    {
+      "source_id": "S07",
+      "title": "NIPARTS — VAG 5Q0129620B Air Filter",
+      "publisher": "NIPARTS",
+      "source_type": "AFTERMARKET_CATALOG",
+      "url": "https://www.niparts.com/OEM/47E270/VAG/5Q0129620B.html",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "VAG 5Q0129620B; dimensions height 70 mm, length 292 mm; Audi A3, SEAT Leon, Skoda Octavia, VW Golf VII model index"
+      ],
+      "limitations": "The page's engine fields are blank; do not use it for engine-specific confirmation."
+    },
+    {
+      "source_id": "S08",
+      "title": "2019 Golf, GTI, SportWagen & Alltrack — service reminder parts sheet",
+      "publisher": "Volkswagen Group of America via NHTSA",
+      "source_type": "MANUFACTURER_SERVICE_BULLETIN",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10150847-9999.pdf#page=1",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Volkswagen service sheet lists 5QM129620B for 1.4T DGXA, 5QM129620 for selected 1.8T/2.0T engines and 5Q0 129 620 B for 2.0T DKFA"
+      ],
+      "limitations": "US 2019 Golf/GTI service reminder sheet; demonstrates engine-specific distinctions, not universal application."
+    },
+    {
+      "source_id": "S09",
+      "title": "Drive2 — VAG 5Q0129620B part page and community statistics",
+      "publisher": "DRIVE2",
+      "source_type": "RUSSIAN_OWNER_COMMUNITY",
+      "url": "https://www.drive2.ru/parts/vag/5q0129620b/B9bjwEAABb4",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "78 cross references, 50 photos, 1,062 blog mentions; top analog feedback counts: MANN C30005 1,594, Filtron AP1395 253, Mahle LX3502 199, Hengst E1090L 127, Bosch F026400287 123; common owner-model mentions"
+      ],
+      "limitations": "Community/catalogue page counters are not sales or search-volume data; blog mentions may concern general maintenance."
+    },
+    {
+      "source_id": "S10",
+      "title": "The 280PS Thread — MANN C 30 005 identified as direct replacement",
+      "publisher": "BRISKODA community",
+      "source_type": "OWNER_FORUM",
+      "url": "https://www.briskoda.net/forums/topic/363781-the-280ps-thread/page/108/",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Owner of Superb Mk3 280PS reports the removed filter carried VW part number and MANN C 30 005 marking; direct replacement identified"
+      ],
+      "limitations": "Single owner report; not a full fitment catalogue."
+    },
+    {
+      "source_id": "S11",
+      "title": "How to replace the air filter on Skoda Kodiaq 2.0 — OEM 5Q0129620B",
+      "publisher": "NORDFIL / YouTube",
+      "source_type": "REPAIR_VIDEO",
+      "url": "https://www.youtube.com/watch?v=XRGESvQQRDA",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Direct engine air-filter replacement demonstration on Skoda Kodiaq 2.0; video description lists OE 5Q0129620B, 5Q0129620D, 5QM129620; 1,045 views and 5 likes at capture"
+      ],
+      "limitations": "Aftermarket brand demonstration; not an OEM installation bulletin."
+    },
+    {
+      "source_id": "S12",
+      "title": "MANN-FILTER C 30 005 official product image",
+      "publisher": "MANN-FILTER",
+      "source_type": "IMAGE_SOURCE",
+      "url": "https://www.mann-filter.com/content/dam/mann-filter/pim-assets/product-image-with-box/C_30_005-filter-with-box.jpg.transform/w.1680/image.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "MANN C 30 005 filter and packaging image"
+      ],
+      "limitations": "Image of aftermarket MANN product, not VAG-branded genuine filter."
+    },
+    {
+      "source_id": "S13",
+      "title": "VAG 5Q0129620B genuine air-filter image",
+      "publisher": "LKQ Slovakia",
+      "source_type": "IMAGE_SOURCE",
+      "url": "https://content.lkq.cz/File/AKVA/195BD40A-E650-7F97-AD7B-655606362DFA_L.JPG",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Image of VAG filter body with 5Q0 129 620 B marking and MANN Germany marking"
+      ],
+      "limitations": "External image URL; local binary not downloaded; rights not verified."
+    },
+    {
+      "source_id": "S14",
+      "title": "MANN C 30 005 filter image — Europa Parts",
+      "publisher": "Europa Parts",
+      "source_type": "IMAGE_SOURCE",
+      "url": "https://www.europaparts.com/media/catalog/product/cache/abf26066ecd46d435ee2486b4a5aee03/5/q/5q0129620b.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Product image of MANN C 30 005 element"
+      ],
+      "limitations": "External image URL; rights not verified."
+    },
+    {
+      "source_id": "S15",
+      "title": "MANN C 30 005 filter image — Russian supplier",
+      "publisher": "AMAG SPB",
+      "source_type": "IMAGE_SOURCE",
+      "url": "https://amagspb.ru/files/products/425420.1024x768.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Product image of MANN C 30 005 with box"
+      ],
+      "limitations": "External image URL; rights not verified."
+    },
+    {
+      "source_id": "S16",
+      "title": "Vehicle preview — Volkswagen Golf VII",
+      "publisher": "Auto-Blog Mexico",
+      "source_type": "VEHICLE_IMAGE_SOURCE",
+      "url": "https://www.auto-blog.com.mx/fotos/galeria/volkswagen-golf-vii-2013/golf-vii.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Golf VII visual preview"
+      ],
+      "limitations": "Vehicle image only; not fitment proof."
+    },
+    {
+      "source_id": "S17",
+      "title": "Vehicle preview — Volkswagen Passat B8",
+      "publisher": "Autos Segredos",
+      "source_type": "VEHICLE_IMAGE_SOURCE",
+      "url": "https://www.autossegredos.com.br/wp-content/uploads/2014/07/2015-VW-Passat-B8-2.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Passat B8 visual preview"
+      ],
+      "limitations": "Vehicle image only; not fitment proof."
+    },
+    {
+      "source_id": "S18",
+      "title": "Vehicle preview — Audi Q3 F3",
+      "publisher": "Autocar",
+      "source_type": "VEHICLE_IMAGE_SOURCE",
+      "url": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/gallery_slide/public/images/car-reviews/first-drives/legacy/audi-q3-web-734.jpg?itok=m0J9uioR",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Audi Q3 visual preview"
+      ],
+      "limitations": "Vehicle image only; not fitment proof."
+    },
+    {
+      "source_id": "S19",
+      "title": "Vehicle preview — Skoda Octavia III",
+      "publisher": "Autocar",
+      "source_type": "VEHICLE_IMAGE_SOURCE",
+      "url": "https://images.cdn.autocar.co.uk/sites/autocar.co.uk/files/skoda-octavia-2013-1-sdfsdfg.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Octavia III visual preview"
+      ],
+      "limitations": "Vehicle image only; not fitment proof."
+    },
+    {
+      "source_id": "S20",
+      "title": "Vehicle preview — Skoda Kodiaq I",
+      "publisher": "CarTrade",
+      "source_type": "VEHICLE_IMAGE_SOURCE",
+      "url": "https://imgd-ct.aeplcdn.com/1056x660/n/t0krqsa_1477573.jpg?q=80",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Kodiaq visual preview"
+      ],
+      "limitations": "Vehicle image only; not fitment proof."
+    },
+    {
+      "source_id": "S21",
+      "title": "Vehicle preview — SEAT Leon III",
+      "publisher": "Parkers",
+      "source_type": "VEHICLE_IMAGE_SOURCE",
+      "url": "https://parkers-images.bauersecure.com/gallery-image/wp-images/2735/static-exterior/1752x1168/dsc47_6175.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "SEAT Leon III visual preview"
+      ],
+      "limitations": "Vehicle image only; not fitment proof."
+    },
+    {
+      "source_id": "S22",
+      "title": "Vehicle preview — Audi A3 8V",
+      "publisher": "ConceptCarz",
+      "source_type": "VEHICLE_IMAGE_SOURCE",
+      "url": "https://www.conceptcarz.com/images/Audi/2013-Audi-A3-Hatchback-Coupe-07.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Audi A3 8V visual preview"
+      ],
+      "limitations": "Vehicle image only; not fitment proof."
+    },
+    {
+      "source_id": "S23",
+      "title": "Vehicle preview — Volkswagen Tiguan II",
+      "publisher": "Motorpasión",
+      "source_type": "VEHICLE_IMAGE_SOURCE",
+      "url": "https://i.blogs.es/600898/vw-tiguan-2016-contacto-motorpasion-1/1200_900.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Tiguan II visual preview"
+      ],
+      "limitations": "Vehicle image only; not fitment proof."
+    },
+    {
+      "source_id": "S24",
+      "title": "MANN-FILTER C 30 005 — official product and application catalogue",
+      "publisher": "MANN+HUMMEL / MANN-FILTER",
+      "source_type": "OFFICIAL_MANUFACTURER_CATALOGUE",
+      "url": "https://www.mann-filter.com/ru-ru/catalog/search-results/product.html/c30005_mann-filter.html",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Official product name Air Filter C 30 005; dimensions 292×177×70 mm; OE references 5Q0 129 620 B, 5Q0 129 620 D and 5QM 129 620; detailed vehicle and engine-code application table across Audi, SEAT, Skoda and VW; C 30 004 identified as variant for cold climates"
+      ],
+      "limitations": "Aftermarket manufacturer catalogue, not a VIN-specific VAG EPC; market and production date still need checking."
+    },
+    {
+      "source_id": "S25",
+      "title": "MANN-FILTER C 30 005 official product image",
+      "publisher": "MANN+HUMMEL / MANN-FILTER",
+      "source_type": "OFFICIAL_PRODUCT_IMAGE",
+      "url": "https://s7g10.scene7.com/is/image/mannhummel/C_30_005-erp1125819S52?dpr=off&qlt=82&ts=1784126271206",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Official image of MANN C 30 005 filter element"
+      ],
+      "limitations": "External URL; image binary not included in ZIP; rights for commercial republication not independently verified."
+    },
+    {
+      "source_id": "S26",
+      "title": "VAG 5Q0 129 620 B genuine air-filter product image",
+      "publisher": "99vehicles",
+      "source_type": "RETAILER_PRODUCT_IMAGE",
+      "url": "https://gomagcdn.ro/domains/99vehicles.ro/files/product/original/10679568.jpg-989-4016.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "Photo of filter element and VAG genuine-parts packaging with OE 5Q0129620B"
+      ],
+      "limitations": "Retailer image; external URL; commercial image rights not verified."
+    },
+    {
+      "source_id": "S27",
+      "title": "MANN C 30 005 air-filter product image",
+      "publisher": "Britmar",
+      "source_type": "RETAILER_PRODUCT_IMAGE",
+      "url": "https://images.tcdn.com.br/img/img_prod/667390/filtro_ar_motor_audivw_a3_s3_q3_tt_golf_tiguan_jetta_1_8_2_0_16v_tfsi_tsi_2012_a_2022_5q0129620b_sk_2450_1_829f92118f61ecb7e495ec88f25af232.jpg",
+      "accessed_at": "2026-12-03",
+      "supports": [
+        "MANN C 30 005 filter and packaging image; listing identifies OE 5Q0129620B"
+      ],
+      "limitations": "Retailer image; external URL; commercial image rights not verified."
+    }
+  ]
+}

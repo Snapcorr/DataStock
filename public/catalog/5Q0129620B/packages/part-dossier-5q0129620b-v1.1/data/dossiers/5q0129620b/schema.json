@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fullstocksp.local/schema/part-dossier-1.0.json",
+  "title": "FULLSTOCKSP PART-DOSSIER 1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dossier_id",
+    "version",
+    "generated_at",
+    "status",
+    "identity",
+    "technical",
+    "numbers",
+    "applications",
+    "seo",
+    "assets",
+    "source_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "dossier_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "complete_with_gaps",
+        "incomplete"
+      ]
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "brand",
+        "catalog_number_original",
+        "catalog_number_normalized",
+        "catalog_number_slug",
+        "part_name",
+        "part_type"
+      ]
+    },
+    "technical": {
+      "type": "object"
+    },
+    "numbers": {
+      "type": "object",
+      "required": [
+        "oem_numbers",
+        "cross_references"
+      ]
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "make",
+          "model",
+          "body",
+          "years",
+          "source_ids"
+        ]
+      }
+    },
+    "seo": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "object"
+    },
+    "source_status": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

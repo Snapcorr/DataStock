@@ -1,0 +1,31 @@
+﻿cluster,phrase,origin,source_ids,status
+OEM,5Q0 129 620 B,OE/catalogue,S01;S02;S03;S24,Core
+OEM,5Q0129620B,OE/catalogue,S01;S02;S03;S24,Core
+OEM,5Q0 129 620 D,OE/catalogue,S01;S02;S03;S24,Core
+OEM,5Q0129620D,OE/catalogue,S01;S02;S03;S24,Core
+Aftermarket,MANN C 30 005,Manufacturer cross-reference,S02;S03;S24,Core
+Aftermarket,Bosch F 026 400 287,Manufacturer cross-reference,S02;S03;S24,Core
+Aftermarket,MAHLE LX 3502,Manufacturer cross-reference,S02;S03;S24,Core
+Aftermarket,Filtron AP 139/5,Manufacturer cross-reference,S02;S03;S24,Core
+Aftermarket,Hengst E1090L,Manufacturer cross-reference,S02;S03;S24,Core
+Aftermarket,Blue Print ADV182216,Manufacturer cross-reference,S02;S03;S24,Core
+Aftermarket,UFI 30.532.00,Manufacturer cross-reference,S02;S03;S24,Core
+Aftermarket,Purflux A1565,Manufacturer cross-reference,S02;S03;S24,Core
+Vehicle,Audi A3 8V,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,Audi Q2,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,Audi Q3,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,Audi TT 8S,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,SEAT Leon 5F,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,SEAT Ateca,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,Skoda Octavia 5E,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,Skoda Karoq,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,Skoda Kodiaq,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,Skoda Superb 3V,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,VW Golf 7,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,VW Passat B8,MANN/Exist application index,S01;S24,Supporting; VIN required
+Vehicle,VW Tiguan 2,MANN/Exist application index,S01;S24,Supporting; VIN required
+User phrase,Фильтр воздушный,Source text/community,S01;S09;S11,Observed
+User phrase,Воздушный фильтр,Source text/community,S01;S09;S11,Observed
+User phrase,"Фильтр воздушный Audi A3 12-, VW Golf 13-, Jetta 18-, Passat 15-, Tiguan 16-, Skoda Octavia 13-, Karoq 17-, Superb 15-",Source text/community,S01;S09;S11,Observed
+User phrase,замена воздушного фильтра,Source text/community,S01;S09;S11,Observed
+User phrase,фильтр 5Q0129620B,Source text/community,S01;S09;S11,Observed

@@ -1,0 +1,19 @@
+﻿source_id,platform,signal,count,content_scope,interpretation,limitation
+S01,Exist,Offers reported,131,Search result for exact OE 5Q0 129 620 B,Supplier offer count in user export,Not a live count; no price analysis.
+S01,ZZAP,Exact-number special offers,331,Requested OE number,Platform's exact-number special-offer counter,"Not unique verified stock units; page says 1,500 rows / 30 pages, only first page exported."
+S01,ZZAP,In-stock offers,172,Requested number search summary,Supply availability snapshot,Not audited sales.
+S01,ZZAP,Order offers,571,Requested number search summary,Supply availability snapshot,Not audited sales.
+S01,ZZAP,Replacement numbers,113,All replacements counter,Breadth of cross-reference catalogue,Not 113 manufacturer-verified direct replacements.
+S01,ZZAP,Related purchases counter,5200,'Ещё покупали' platform widget,Related-purchase signal,Not a verified sales volume or demand forecast.
+S09,Drive2,Blog mentions,1062,Part page community count,Strong owner-community footprint,Posts may be general maintenance and not exact filter-specific.
+S09,Drive2,Cross references,78,Part page catalogue count,Large analogue/cross-reference ecosystem,Includes mixed confidence entries.
+S09,Drive2,Photos,50,Part page photo count,Visual evidence available in community listing,Not all photos are exact OEM part.
+S09,Drive2,MANN C30005 feedback count,1594,Analogue table,Most prominent aftermarket equivalent in page snapshot,Not a sales count.
+S09,Drive2,Filtron AP1395 feedback count,253,Analogue table,Alternative aftermarket cross,Not a sales count.
+S09,Drive2,MAHLE LX3502 feedback count,199,Analogue table,Alternative aftermarket cross,Not a sales count.
+S09,Drive2,Hengst E1090L feedback count,127,Analogue table,Alternative aftermarket cross,Not a sales count.
+S09,Drive2,Bosch F026400287 feedback count,123,Analogue table,Alternative aftermarket cross,Not a sales count.
+S11,YouTube,Views / likes,1045 / 5,Skoda Kodiaq 2.0 air-filter replacement,Direct repair video names OEM 5Q0129620B / D / 5QM129620,Snapshot captured 2026-12-03; not search volume.
+S10,Briskoda,Owner discussion,1 thread,Superb Mk3 280PS / MANN C30 005,Owner confirms physical MANN marking and replacement,Single anecdote; not an application guarantee.
+S01,ZZAP,Replacement offers in stock,127,Requested number search summary,Platform replacement-offer counter,Not unique verified stock units.
+S01,ZZAP,Replacement offers on order,627,Requested number search summary,Platform replacement-offer counter,Not unique verified stock units.

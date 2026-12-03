@@ -1,0 +1,8 @@
+﻿number,brand,classification,relationship,confidence,source_ids,notes
+48510-60160,Toyota,MARK / requested identifier,Marking associated with service part 48510-69355,High,S03;S04;S05;S06;S07;S08;S15,Do not label as a universal standalone orderable part number.
+48510-69355,Toyota/Lexus,OEM catalogue service part,"ABSORBER ASSY, SHOCK, FRONT RH/LH for listed AHC variants",High,S03;S04;S05;S06;S07;S08;S15,Same orderable number appears for RH and LH in the cited catalogue variants.
+7SAB160RA,CGA,Trade replacement,ZZAP and Autopiter cross-reference 4851060160 / 4851069355,Medium-low,S01,No CGA manufacturer catalogue confirmation found.
+F5398R79,FATHER,Trade replacement,ZZAP listing says adjustable AHC front LH/RH,Low,S01,One visible supplier listing only.
+TYS1300911,Schnieder,PartSouq substitution,Land Cruiser 07–15 front L+R shock absorber,Medium-low,S09,AHC-specific compatibility not explicit in snippet.
+ORT340062,Orient Spare Parts,PartSouq substitution,Generic shock absorber substitute,Low,S09,No AHC-specific fitment detail.
+TABSA200F,FEBEST,Separate component — excluded,Front shock absorber arm bushing,High,S09,Not a complete shock absorber / strut.

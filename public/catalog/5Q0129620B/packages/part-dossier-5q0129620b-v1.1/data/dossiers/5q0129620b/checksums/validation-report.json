@@ -1,0 +1,54 @@
+{
+  "dossier_id": "FULLSTOCKSP-PD-5Q0129620B-20261203-001",
+  "version": "1.1",
+  "generated_at": "2026-12-03",
+  "status": "complete_with_gaps",
+  "checks": {
+    "latest_source_present": "PASS",
+    "latest_source_identical_to_previous": "PASS",
+    "data_json_parse": "PASS",
+    "sources_json_parse": "PASS",
+    "bundle_jsonl_parse": "PASS",
+    "application_matrix_count": 26,
+    "mann_confirmed_application_count": 25,
+    "pdf_text_cyrillic_no_replacement_chars": "PASS",
+    "lowercase_ascii_filenames": "PASS",
+    "derived_price_analysis_absent": "PASS"
+  },
+  "source_sha256": "aff27b9b55bd3de2828e8a66294ee8d266a9e269f4d494d36bbf84958533e767",
+  "source_count": 27,
+  "cross_reference_count": 25,
+  "assets": {
+    "product_external_urls": 4,
+    "vehicle_external_urls": 8,
+    "local_binary_images": 0,
+    "commercial_image_rights_verified": false
+  },
+  "source_gaps": {
+    "autopiter": "not_found",
+    "zzap_full_30_page_export": "not_provided",
+    "exist_original_pdf_screenshots": "not_provided"
+  },
+  "pdfs": {
+    "5q0129620b-product-master.pdf": {
+      "pages": 1,
+      "bytes": 51339,
+      "extractable_text": true,
+      "cyrillic": true,
+      "replacement_chars": 0
+    },
+    "5q0129620b-research-dossier.pdf": {
+      "pages": 4,
+      "bytes": 71620,
+      "extractable_text": true,
+      "cyrillic": true,
+      "replacement_chars": 0
+    }
+  },
+  "zip_integrity": "PASS",
+  "sha256_inventory": "PASS",
+  "archive_extraction_and_hash_comparison": "PASS",
+  "archive_file_count": 34,
+  "archive_size_bytes": 185072,
+  "archive_sha256": "8b4e42e49390b6df90d6d6f6d2bb7717b0e71db8f2b0dbaf4e40c50457c45fab"
+}

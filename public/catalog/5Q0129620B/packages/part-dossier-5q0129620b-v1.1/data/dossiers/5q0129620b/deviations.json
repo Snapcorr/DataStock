@@ -1,0 +1,56 @@
+{
+  "dossier_id": "FULLSTOCKSP-PD-5Q0129620B-20261203-001",
+  "version": "1.1",
+  "deviations": [
+    {
+      "id": "DEV-01",
+      "status": "documented",
+      "description": "Latest user upload (10).TXT is byte-identical to prior (9).TXT; no new seller rows or counters."
+    },
+    {
+      "id": "DEV-02",
+      "status": "open",
+      "description": "No dedicated Autopiter PDF/screenshot/source export for this OE number was found."
+    },
+    {
+      "id": "DEV-03",
+      "status": "documented",
+      "description": "ZZAP says 1,500 rows / 30 pages; only first visible page is included in supplied text."
+    },
+    {
+      "id": "DEV-04",
+      "status": "documented",
+      "description": "Exist model index has blank engine column; it is not treated as engine-specific fitment proof."
+    },
+    {
+      "id": "DEV-05",
+      "status": "corrected",
+      "description": "Prior C30 004 pad/no-pad claim withdrawn. Official MANN calls C30 004 a variant for cold climates."
+    },
+    {
+      "id": "DEV-06",
+      "status": "documented",
+      "description": "MANN/Bosch cross references are not treated as universal OEM supersession or guaranteed interchange for all engines."
+    },
+    {
+      "id": "DEV-07",
+      "status": "documented",
+      "description": "5QM 129 620 / 5QM 129 620 B kept distinct from 5Q0 129 620 B."
+    },
+    {
+      "id": "DEV-08",
+      "status": "open",
+      "description": "Product and vehicle images are external URLs; no local binary images included; commercial rights unverified."
+    },
+    {
+      "id": "DEV-09",
+      "status": "documented",
+      "description": "Jetta is in the Exist model index but is not confirmed by the current MANN C30 005 application table."
+    },
+    {
+      "id": "DEV-10",
+      "status": "documented",
+      "description": "No Wordstat/Keyword Planner search volume obtained; platform counters are not treated as search volume."
+    }
+  ]
+}

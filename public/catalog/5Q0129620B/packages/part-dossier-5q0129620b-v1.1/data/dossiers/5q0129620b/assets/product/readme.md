@@ -1,0 +1,1 @@
+Four external product-image URLs are registered in gallery.html. No local binary images are included. Commercial republication rights are not verified; use own lot photos or obtain permission before listing.

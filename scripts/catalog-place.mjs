@@ -46,7 +46,7 @@ if (unzip.status !== 0) {
 }
 
 try {
-  const incoming = walk(extractedDir);
+  const incoming = stripDuplicateRoot(walk(extractedDir), path.basename(zipPath, path.extname(zipPath)));
   const slotDir = path.join(repo, "public/catalog", slotId);
   const disk = readSlotFiles(slotDir);
   const occupied = new Map([...disk.entries()].map(([rel, file]) => [rel, file.sha256]));
@@ -91,6 +91,15 @@ try {
 } finally {
   rmSync(extractedDir, { recursive: true, force: true });
 }
+}
+
+function stripDuplicateRoot(files, stem) {
+  const tops = new Set(files.map((file) => file.rel.split("/")[0]));
+  if (tops.size !== 1 || !tops.has(stem)) return files;
+  return files
+    .filter((file) => file.rel.startsWith(`${stem}/`))
+    .map((file) => ({ ...file, rel: file.rel.slice(stem.length + 1) }))
+    .filter((file) => file.rel);
 }
 
 function walk(dir, prefix = "") {

@@ -1,0 +1,42 @@
+{
+  "case_id": "TOYOTA-48510-60160",
+  "status": "complete_with_gaps",
+  "source_file": {
+    "name": "Новый текстовый документ(8).TXT",
+    "sha256": "cf58b9dbd048fd641ce08fcc86784752d4b3ee551e9c5e1bea665877e82cfc35",
+    "bytes": 44722
+  },
+  "duplicate_export": {
+    "name": "Новый текстовый документ(7).TXT",
+    "sha256": "cf58b9dbd048fd641ce08fcc86784752d4b3ee551e9c5e1bea665877e82cfc35",
+    "identical": true
+  },
+  "pdfs": {
+    "48510-60160-product-master.pdf": {
+      "pages": 1,
+      "extractable_text": true,
+      "cyrillic_present": true,
+      "replacement_character_count": 0
+    },
+    "48510-60160-research-dossier.pdf": {
+      "pages": 2,
+      "extractable_text": true,
+      "cyrillic_present": true,
+      "replacement_character_count": 0
+    }
+  },
+  "photo_assets": {
+    "local_binary_count": 0,
+    "external_url_count": 4,
+    "gallery_aspect_ratio": "4:3"
+  },
+  "checks": {
+    "price_analysis_included": false,
+    "exist_source_present": false,
+    "ahc_mark_to_orderable_part_mapping_recorded": true,
+    "vin_gate_recorded": true
+  },
+  "zip_crc": "PASS (verified after final packaging)",
+  "archive_file_count": 27,
+  "archive_size_bytes": 147975
+}

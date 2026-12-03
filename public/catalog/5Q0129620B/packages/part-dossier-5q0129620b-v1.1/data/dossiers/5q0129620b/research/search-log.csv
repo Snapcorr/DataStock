@@ -1,0 +1,9 @@
+﻿date,query,branch,result,source_ids
+2026-12-03,5Q0 129 620 B,Exact OE / user source,"Exist 131 offers; ZZAP summary 172 in stock, 571 on order, 113 replacement numbers, 5,200 related-purchase widget and 331 exact-number special offers",S01
+2026-12-03,Новый текстовый документ(10).TXT vs Новый текстовый документ(9).TXT,Source duplicate check,Byte-identical SHA-256; latest upload introduces no new rows or counters,S01
+2026-12-03,MANN C 30 005 official product page,Manufacturer confirmation,"Official MANN page confirms 292×177×70 mm, OE 5Q0 129 620 B/D and 5QM 129 620, and exact engine-code applications",S24
+2026-12-03,5Q0 129 620 B Bosch F026400287 cross reference,Cross references,Bosch chart lists the OE number family and equivalent brands/part numbers,S02
+2026-12-03,5Q0 129 620 B MANN C30 004 variant,Variant reconciliation,MANN labels C 30 004 as variant for cold climates; prior pad/no-pad claim withdrawn,S24;S03
+2026-12-03,2019 Golf/Jetta 5QM 129 620 B / 5Q0 129 620 B,Engine/market gate,VW service material distinguishes part numbers across engine rows; Jetta 1.4 DGXA is listed with 5QM 129 620 B,S08
+2026-12-03,VAG 5Q0129620B product images,Image research,Official MANN image and genuine VAG-marked retail image registered; binaries unavailable,S25;S26;S14;S27
+2026-12-03,Autopiter 5Q0 129 620 B,Retailer source check,No reliable dedicated Autopiter source file/page established in available materials,deviation

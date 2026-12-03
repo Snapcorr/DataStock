@@ -1,0 +1,17 @@
+﻿source_id,source,level,supports,limitations
+S01,User TXT: ZZAP + Autopiter,Trade catalogue / user input,"Requested number, seller descriptions, visible cross references, Autopiter CGA lines",Text export only; first page of ZZAP 3-page / 135-row results; no original screenshots/PDF
+S02,Warehouse compendium excerpt,Internal inventory record,Quantity 4; package note,Not fitment proof
+S03,LexusPartsNow,OEM catalogue mirror,48510-69355; MARK 48510-60160; LX570 2008–2021 3UR-FE,VIN required; not manufacturer-hosted
+S04,PartSouq 2008 LX570,EPC mirror,Same 48510-69355 for front RH and LH; MARK 48510-60160,Specific URJ201 production window
+S05,PartSouq 2010 LX570,EPC mirror,URJ201 / MARK 48510-60160,Specific catalogue variant
+S06,ToyoDIY 2007/2012 LC200,Catalogue mirror,UZJ200/VDJ200 AHC and 48510-69355 / MARK 48510-60160,Catalogue mirror; frame/market constraints
+S07,ToyoDIY 2015 VDJ200,Catalogue mirror,"VDJ200L-GNTEZV VX GCC LHD 1VD-FTV, AHC",Specific catalogue variant
+S08,PartSouq 2015 URJ200 VXR,EPC mirror,"AVS + AHC, 48510-69355 / MARK 48510-60160",Specific VXR variant and date
+S09,PartSouq substitutions,Trade catalogue,"TYS1300911, ORT340062; distinguishes bushing TABSA200F",Not all substitutions are AHC verified
+S10,Pro Tehnic YouTube repair video,Field evidence,LX570 front AHC replacement; 48510-69355; service/bleed notes,Video not factory service manual
+S11,IH8MUD forum,Owner forum,AHC hydraulic strut handling and pressure release context,Not exact PN proof; older model context
+S12,IH8MUD forum,Owner forum,User AHC bushing/cushion service experience,Not exact PN proof
+S13,ClubLexus forum,Owner forum,2016 LX570 replacement and AHC bleed/alignment note,Exact PN not stated
+S14,Drom listing,Seller claim,Used LX570 2008 / URJ201 / 3UR-FE front AHC listing,Weak source; seller fitment only
+S15,Autodata catalogue PDF,Catalogue reference,48510-69355 / MARK 48510-60160 and other variant marks,Secondary catalogue reference
+S16,Lexus pressroom,Manufacturer technical background,LX570 four-wheel AHC + AVS system background,Not a part-number source
