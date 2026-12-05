@@ -86,7 +86,8 @@ export function CatalogDesk({
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <p className="text-xs tracking-widest text-ok uppercase">PairParts</p>
-              <h1 className="text-2xl font-semibold text-balance">DataStock</h1>
+              <h1 className="text-3xl font-semibold text-balance text-fg">DataStock</h1>
+              <p className="mt-1 max-w-xl text-sm text-muted">Опись карточек. Номер — это лот. Название и файлы лежат в той же карточке.</p>
             </div>
             <p className="font-mono text-sm text-ok">редакция {catalogEdition.version}</p>
           </div>
@@ -102,34 +103,39 @@ export function CatalogDesk({
             <Fact label="Покрытие" value={`${facts.dossiers} из ${facts.total}`} hint={`${facts.titled} с названием`} />
           </dl>
 
-          <form className="flex flex-col gap-3" onSubmit={(event) => event.preventDefault()}>
-            <label className="relative block">
-              <span className="sr-only">Поиск по номеру, названию или описанию</span>
-              <Search className="pointer-events-none absolute top-3.5 left-3 size-4 text-muted" aria-hidden="true" />
-              <input
-                value={search.q}
-                onChange={(event) => go({ q: event.target.value })}
-                placeholder="Введите номер или описание, или название"
-                className="term-field min-h-12 w-full border border-line bg-bg py-3 pr-4 pl-10 font-mono text-sm text-fg outline-none placeholder:text-muted"
-              />
+          <form className="flex flex-col gap-4" onSubmit={(event) => event.preventDefault()}>
+            <label className="block">
+              <span className="mb-2 block text-sm text-fg">Найти лот</span>
+              <span className="relative block">
+                <span className="sr-only">Поиск по номеру, названию или описанию</span>
+                <Search className="pointer-events-none absolute top-3.5 left-3 size-4 text-terra" aria-hidden="true" />
+                <input
+                  value={search.q}
+                  onChange={(event) => go({ q: event.target.value })}
+                  placeholder="Номер, название или слова из карточки"
+                  className="term-field min-h-12 w-full border border-line bg-bg py-3 pr-4 pl-10 font-mono text-sm text-fg outline-none placeholder:text-muted"
+                />
+              </span>
             </label>
-            <div className="flex flex-wrap gap-2">
-              <FilterChip search={search} value="all" label="Все" />
-              <FilterChip search={search} value="dossier" label="С досье" />
-              <FilterChip search={search} value="skeleton" label="Только каркас" />
+            <div className="flex flex-col gap-2">
+              <p className="text-sm text-fg">Что показать</p>
+              <div className="flex flex-wrap gap-2">
+                <FilterChip search={search} value="all" label="Все" />
+                <FilterChip search={search} value="dossier" label="С досье" />
+                <FilterChip search={search} value="skeleton" label="Только каркас" />
+              </div>
             </div>
-            <div className="flex flex-wrap items-center gap-2">
-              <SortChip search={search} value="number" label="По номеру" />
-              <SortChip search={search} value="title" label="По названию" />
-              <SortChip search={search} value="fresh" label="Сначала досье" />
-              <button
-                type="button"
-                onClick={exportOpis}
-                className="term-btn"
-              >
-                <Download className="size-4 text-ok" aria-hidden="true" />
-                Выгрузить опись
-              </button>
+            <div className="flex flex-col gap-2">
+              <p className="text-sm text-fg">Как разложить</p>
+              <div className="flex flex-wrap items-center gap-2">
+                <SortChip search={search} value="number" label="По номеру" />
+                <SortChip search={search} value="title" label="По названию" />
+                <SortChip search={search} value="fresh" label="Сначала досье" />
+                <button type="button" onClick={exportOpis} className="term-btn">
+                  <Download className="size-4 text-ok" aria-hidden="true" />
+                  Выгрузить опись
+                </button>
+              </div>
             </div>
           </form>
         </div>
@@ -219,10 +225,16 @@ export function CatalogDesk({
           )}
         </div>
 
-        <section className={selected ? "px-4 py-6 lg:overflow-y-auto lg:px-8" : "hidden"}>
+        <section className={selected ? "px-4 py-6 lg:overflow-y-auto lg:px-8" : "hidden px-4 py-6 lg:block lg:overflow-y-auto lg:px-8"}>
           {selected ? (
             <PartView part={selected} onCopied={() => onCopied(selected)} onExported={() => onExportedCard(selected)} />
-          ) : null}
+          ) : (
+            <div className="sheet corner-plate px-6 py-8">
+              <p className="sheet-title">Карточка</p>
+              <p className="mt-4 max-w-md text-base leading-7 text-fg">Выберите номер слева. Откроется лот: название, количество, фото и файлы.</p>
+              <p className="mt-3 text-sm text-muted">Зелёная метка — досье уже лежит. Терракотовый номер — сам лот.</p>
+            </div>
+          )}
         </section>
       </div>
     </div>

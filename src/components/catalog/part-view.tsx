@@ -62,9 +62,9 @@ export function PartView({
   }
 
   return (
-    <article className="flex flex-col gap-6">
-      <header className="flex flex-col gap-3">
-        <div className="flex flex-wrap items-center gap-2">
+    <article className="sheet corner-plate flex flex-col gap-8 px-5 py-6 sm:px-7">
+      <header className="flex flex-col gap-4">
+        <div className="flex flex-wrap items-center gap-3">
           <span
             className={
               part.status === "dossier"
@@ -74,57 +74,52 @@ export function PartView({
           >
             {part.status === "dossier" ? "Досье загружено" : "Каркас, ждёт ZIP"}
           </span>
-          <span className="font-mono text-xs text-muted">{part.updatedAt}</span>
+          <span className="font-mono text-xs text-muted">правка {part.updatedAt}</span>
         </div>
-        <div className="flex flex-wrap items-start justify-between gap-3">
-          <h1 className="font-mono text-2xl font-medium tracking-tight text-balance text-terra">
-            {part.catalogNumber}
-          </h1>
+        <div className="flex flex-wrap items-start justify-between gap-4">
+          <div className="min-w-0">
+            <p className="text-xs tracking-widest text-ok uppercase">Лот</p>
+            <h1 className="font-mono text-3xl font-medium tracking-tight text-balance text-terra">
+              {part.catalogNumber}
+            </h1>
+          </div>
           <div className="flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={copyNumber}
-              className="term-btn"
-            >
+            <button type="button" onClick={copyNumber} className="term-btn">
               {copied ? <Check className="size-4 text-ok" /> : <Copy className="size-4 text-terra" />}
-              {copied ? "Скопирован" : "Номер"}
+              {copied ? "Скопирован" : "Копировать номер"}
             </button>
-            <button
-              type="button"
-              onClick={onExported}
-              className="term-btn"
-            >
+            <button type="button" onClick={onExported} className="term-btn">
               <Download className="size-4 text-terra" aria-hidden="true" />
-              Карточка
+              Скачать карточку
             </button>
           </div>
         </div>
-        <p className="text-lg font-medium text-balance">
+        <p className="text-xl font-medium text-balance text-fg">
           {part.title || "Название появится из досье"}
         </p>
-        <p className="text-sm text-muted">
-          Количество: <span className="text-fg">{part.quantityNote}</span>
+        <p className="border border-line bg-raised px-3 py-2 text-sm text-fg">
+          Количество: <span className="font-mono text-ok">{part.quantityNote}</span>
           {part.quantity != null ? ` · ${part.quantity}` : ""}
         </p>
       </header>
 
-      <section className="flex flex-col gap-2">
-        <h2 className="text-xs font-medium tracking-wide text-muted uppercase">Описание</h2>
+      <section className="flex flex-col gap-3">
+        <h2 className="sheet-title">Описание</h2>
         {part.body ? (
-          <div className="flex flex-col gap-3 text-pretty text-sm leading-6">
+          <div className="flex flex-col gap-3 text-pretty text-base leading-7 text-fg">
             {part.body.split("\n").map((paragraph) => (
               <p key={paragraph.slice(0, 40)}>{paragraph}</p>
             ))}
           </div>
         ) : (
-          <p className="text-pretty text-sm leading-6 text-muted">
+          <p className="text-pretty text-base leading-7 text-muted">
             Текстового описания ещё нет. Содержимое приедет архивом в этот же слот.
           </p>
         )}
       </section>
 
       <section className="flex flex-col gap-3">
-        <h2 className="text-xs font-medium tracking-wide text-muted uppercase">Фото</h2>
+        <h2 className="sheet-title">Фото</h2>
         {part.photos.length > 0 ? (
           <div className="grid gap-3 sm:grid-cols-2">
             {part.photos.map((photo) => (
@@ -144,7 +139,7 @@ export function PartView({
       </section>
 
       <section className="flex flex-col gap-2">
-        <h2 className="text-xs font-medium tracking-wide text-muted uppercase">Ссылки</h2>
+        <h2 className="sheet-title">Ссылки</h2>
         {part.links.length > 0 ? (
           <ul className="flex flex-col gap-2">
             {part.links.map((link) => (
@@ -168,7 +163,7 @@ export function PartView({
 
       {files.length > 0 ? (
         <section className="flex flex-col gap-2">
-          <h2 className="text-xs font-medium tracking-wide text-muted uppercase">Файлы архива</h2>
+          <h2 className="sheet-title">Файлы архива</h2>
           <ul className="flex flex-col gap-2">
             {files.map((file) => (
               <li key={file.href}>

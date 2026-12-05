@@ -12,7 +12,7 @@ export const Route = createRootRoute({
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: APP_NAME },
       { name: "description", content: "Открытый каталог карточек запчастей DataStock" },
-      { name: "theme-color", content: "#1b1e21" },
+      { name: "theme-color", content: "#1c1f22" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
