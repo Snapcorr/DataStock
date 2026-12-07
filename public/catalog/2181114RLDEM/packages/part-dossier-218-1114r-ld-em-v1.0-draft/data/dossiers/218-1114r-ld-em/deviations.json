@@ -1,0 +1,64 @@
+{
+  "dossier_id": "38ec7b0d-07ea-45fa-a54d-230059daff32",
+  "deviations": [
+    {
+      "id": "D01",
+      "issue": "DEPO catalog code vs exact aftermarket SKU",
+      "resolution": "Older DEPO catalogue row 218-1114-RD-E/EM maps to OE 35120-65D30; exact SKU 218-1114R-LD-EM maps to 35120-65D21 in exact-SKU cross-references and Suzuki EPC. Do not mix these variants.",
+      "source_ids": [
+        "S02",
+        "S04",
+        "S05",
+        "S15"
+      ]
+    },
+    {
+      "id": "D02",
+      "issue": "Brand attribution DEPO / ABAKUS / LORO",
+      "resolution": "User source and some product listings label the part DEPO; AUTODOC lists exact SKU as ABAKUS and Trodo's manufacturer contact section identifies ABAKUS. Retain source brand as DEPO but flag physical packaging/marking check before publication.",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05",
+        "S11"
+      ]
+    },
+    {
+      "id": "D03",
+      "issue": "XL-7 years and facelift",
+      "resolution": "XL-7 is conditional only for early design, with guide indicating 2002–2003; 2004–2006 XL-7 uses a different headlamp. Do not publish 2001–2006 as one range.",
+      "source_ids": [
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "id": "D04",
+      "issue": "Chevrolet Tracker fitment",
+      "resolution": "Supplier export mentions Tracker, and a general guide reports interchange; no direct Tracker EPC/OE match to 35120-65D21 for this ECE/LHD SKU was established. Exclude from public application until VIN/OE confirmation.",
+      "source_ids": [
+        "S01",
+        "S14"
+      ]
+    },
+    {
+      "id": "D05",
+      "issue": "OE service parts vs DEPO carton contents",
+      "resolution": "Suzuki EPC diagram group includes bulbs, cover, socket/cord, screw and grommet. Exact DEPO SKU listing says without bulb and without levelling motor. Do not infer remaining parts are included; package BOM is unknown.",
+      "source_ids": [
+        "S02",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "id": "D06",
+      "issue": "DIEDERICHS cross-reference specification",
+      "resolution": "Aggregator maps 6432880 to OE 35120-65D21, but catalogue descriptions conflict. Keep as unverified cross-reference, not confirmed equivalent.",
+      "source_ids": [
+        "S05",
+        "S07"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Исходный TXT: Exist, Автопитер, ЕвроАвто",
+      "url": null,
+      "supports": "SZ20012A; 58300-65812; SQ420W-3, SQ420WD-3, SQ625W-3; диапазон 1998–2005",
+      "limitations": "Не является проверкой всех кузовов; ложные аналоги; исходный файл содержит коммерческие и посторонние данные. В пакет не копируется.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S02",
+      "title": "PartSouq: каталог кузовных деталей SQ420W-3",
+      "url": "https://partsouq.com/es/catalog/genuine/parts?c=Suzuki&gid=807&q=JSAFTL52V00223205&ssd=%24BQEBcgJKQ1tddHw4JD9mfwEHZAMEBFlWSwIGSmpydUJPEyo3H2UEZ38S%24&vid=17",
+      "supports": "58300-65812; J20A",
+      "limitations": "Конкретная конфигурация, не все VIN.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S03",
+      "title": "PartSouq: Grand Vitara SQ625",
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=Suzuki&gid=807&q=JSAFTD62V00204876&ssd=%24%2AKwEiFgcWXWF0JF5cI1Umc3puTklXbn9ybAl2JWZ4eFdaQldSHQNtIkcmJyIhIix-cQAAAAC0Mx0h%24&vid=17",
+      "supports": "58300-65812; H25A; группа 204, поз. 1; отдельная фурнитура",
+      "limitations": "Конкретная конфигурация.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S04",
+      "title": "MegaZip: SQ420WD-3, FRONT HOOD PANEL",
+      "url": "https://www.megazip.ru/zapchasti-dlya-avtomobilej/suzuki/escudo-1874/sq420wd-18377/sq420wd-3-sq420wd-329408/front-hood-panel-3824000",
+      "supports": "58300-65812-000 относится к SQ420W/SQ625W; 58300-65D11-000 к SQ420WD",
+      "limitations": "Рыночная конфигурация Asia; не переносить без VIN.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S05",
+      "title": "MegaZip: SQ625W-3, FRONT HOOD PANEL",
+      "url": "https://www.megazip.ru/zapchasti-dlya-avtomobilej/suzuki/grand-vitara-8578/sq625w-18372/sq625w-3-g-vitara-sq625w-329391/front-hood-panel-3824000",
+      "supports": "58300-65812-000; SQ420W/SQ625W",
+      "limitations": "Регион Africa; проверять рынок.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S06",
+      "title": "PartSouq: Substitutions 5830065810",
+      "url": "https://partsouq.com/shop/product/5830065810-suzuki-panel-assy-fr-hood/13673399",
+      "supports": "5830065812, 5830065811, 5830065D00 в разделе замен",
+      "limitations": "Каталожный список, не официальный бюллетень с хронологией замен.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S07",
+      "title": "King Auto Parts: SZ252-01A",
+      "url": "https://www.king-autoparts.com/products-show.asp?seq=16452",
+      "supports": "Капот без воздухозаборника 1999–2005; 58300-65D00, 58300-65811, 58300-65810; SZ20012A, SK5301B, SZ8200150-1000, WL-423AN, 1792102-9",
+      "limitations": "Каталог стороннего производителя; геометрия конкретного экземпляра не проверена.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S08",
+      "title": "Архивная копия каталога кузовных деталей, CNO 375-1",
+      "url": "https://www.scribd.com/document/1028034360/SZ",
+      "supports": "SZ20012A без отверстия turbo; SZ20012B с отверстием; 58300-65810, 58300-65D00, SZ1230106; 1999–2005",
+      "limitations": "Копия каталога на сторонней площадке; первичный сайт TYG не подтвержден.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S09",
+      "title": "JEP Importaciones: точный SZ20012A",
+      "url": "https://jepimportaciones.com.ec/todas/401-capot-suzuki-grand-vitara-99-.html",
+      "supports": "Точный номер; код OEM VT5830065810; фото каталога",
+      "limitations": "В атрибутах указан Chevrolet, заголовок Suzuki; не расширять совместимость по этому полю.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S10",
+      "title": "Go-Parts: SZ1230106",
+      "url": "https://www.go-parts.com/0106-suzuki-xl-7-hood-p-900169863.html",
+      "supports": "58300-65812; без воздухозаборника; Grand Vitara 1999–2005, XL-7 2002–2006",
+      "limitations": "Фото аналога, не TYG; совместимость коммерческого каталога.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S11",
+      "title": "MegaZip: Escudo TA52W, FRONT HOOD",
+      "url": "https://www.megazip.net/zapchasti-dlya-avtomobilej/suzuki/escudo-1874/ta52w-3483/yhmr-d-70251/front-hood-496819",
+      "supports": "Индексированный EPC: 58300-65810-000 и 58300-65812-000, G16A/J20A/H25A",
+      "limitations": "Страница при открытии перенаправляет на общий каталог; сведения из поискового индекса, ниже уверенность.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S12",
+      "title": "PartSouq: XL-7 JA627W-2",
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=Suzuki&gid=807&q=&ssd=%24%2AKwGMuKmvivjt6Mr58Y3QhtTA4Of5iIeKi5menIz_iYGGhokAAAAAv2iz2g%24&vid=0",
+      "supports": "58300-65812 для JA627W-2 MY2004",
+      "limitations": "Поисковый индекс каталога; не все версии XL-7.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S13",
+      "title": "FarPost: Grand Escudo TX92W H27A, 2003",
+      "url": "https://www.farpost.ru/barnaul/zapchasti/kapot-suzuki-grand-escudo-2003-5830065812-tx92w-h27a-g17731640247.html",
+      "supports": "Б/у капот 5830065812 на TX92W",
+      "limitations": "Торговое объявление, не EPC.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S14",
+      "title": "FarPost: Escudo TL52W J20A, 2004",
+      "url": "https://www.farpost.ru/vladivostok/zapchasti/kapot-suzuki-escudo-2004-5830065812-tl52w-j20a-344-g18572198292.html",
+      "supports": "Б/у OE 5830065812; заявлен SZ20012A",
+      "limitations": "Торговое объявление, не EPC.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S15",
+      "title": "SATparts: ST-SZ82-015-A0",
+      "url": "https://satparts.ru/kapot/suzuki/grand-vitara",
+      "supports": "Капот Grand Vitara I 1997–2005",
+      "limitations": "Не проверены все кузова и фактическая геометрия.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S16",
+      "title": "Plenty.parts: SAT STSZ82015A0",
+      "url": "https://plenty.parts/parts/sat/body/sat-stsz82015a0-hood-suzuki-grand-vitara-escudo-p4775286",
+      "supports": "OE 58300-65810/65D00; BLIC, API, Body Parts, Diederichs, Equal Quality",
+      "limitations": "Агрегатор; кандидаты на аналоги требуют независимой проверки.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S17",
+      "title": "Sigma Auto Parts: Suzuki кузовные детали",
+      "url": "https://www.sigma-autoparts.com/product_jp.php?cid=113",
+      "supports": "SZ8200150-1000 без отверстия; OE 58300-65811; 1999–2005 Grand Vitara, 2001–2006 XL-7",
+      "limitations": "Каталог альтернативного производителя.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S18",
+      "title": "ZukiWorld: обсуждение решетки/фар Tracker и Grand Vitara",
+      "url": "https://www.zukiworld.com/forum/suzuki-grand-vitara-vitara-chevy-tracker-%28gen-2-platform%29-1999-2005/is-it-possible-to-swap-grillheadlights-from-gv-to-tracker/",
+      "supports": "Участники обсуждают различия передней кромки капота/решетки; мнения расходятся",
+      "limitations": "Не подтверждает прямую установку SZ20012A на Tracker.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S19",
+      "title": "Edmunds: Grand Vitara до 2005, стр. 9",
+      "url": "https://forums.edmunds.com/discussion/comment/290196/",
+      "supports": "Владелец Escudo 2000 отмечает парковочное зеркало на капоте",
+      "limitations": "Отдельное наблюдение; не все комплектации.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S20",
+      "title": "Wikimedia Commons: Grand Vitara 2001–2003",
+      "url": "https://commons.wikimedia.org/wiki/File:01-03_Suzuki_Grand_Vitara.jpg",
+      "supports": "Фото автомобиля, MercurySable99, CC BY-SA 4.0",
+      "limitations": "Иллюстрация поколения, не доказательство совместимости.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S21",
+      "title": "Suzuki Automotive Parts: Vitara 1999 2.0",
+      "url": "https://www.suzukiautomotiveparts.com/v-1999-suzuki-vitara--js-plus--2-0l-l4-gas/body--hood",
+      "supports": "58300-65812 для конкретной Vitara 1999",
+      "limitations": "Отдельная североамериканская конфигурация.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S22",
+      "title": "Go-Parts: сравнение поколений",
+      "url": "https://www.go-parts.com/garage/hood-suzuki-grand-vitara-suzuki-vitara-1999-2013",
+      "supports": "Разделяет капоты 1999–2005 и 2006–2013; Vitara 1999–2004; XL-7 2002–2006",
+      "limitations": "Коммерческое руководство; не универсальный EPC.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S23",
+      "title": "PartSouq: XL-7 JA420WD-4",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Suzuki&cid=2501&q=JSAHTX92V00205523&ssd=%24%2AKwGNuaily5OB8vb8-M_TrdXB4eb4wdfU2oGNndv-j46Oho3FiIyM_4_HztbQ-fG1qbzr5oCK6Y6JidbdwY2NAAAAACJEkXw%3D%24&uid=28912&vid=11",
+      "supports": "Открытая страница: 58300-65D11 и отдельные воздухозаборник/канал",
+      "limitations": "Поисковая выдача ранее давала JA627, открытая страница показывает JA420WD-4; применена открытая страница.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S24",
+      "title": "PartsGeek: Replacement AP SZ1105",
+      "url": "https://www.partsgeek.com/h45kf44-suzuki-grand-vitara-hood.html",
+      "supports": "SZ1105; OE 5830065812; PartsLink SZ1230106",
+      "limitations": "Каталог аналога, не спецификация TYG.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S25",
+      "title": "Mileks: перечень продукции Suzuki",
+      "url": "https://www.milesoto.com/urun/suzuki-urunleri",
+      "supports": "TYG SZ20012A связан с 58300-65D00",
+      "limitations": "Каталог поставщика; широкий диапазон не переносится.",
+      "accessed_date": "2026-12-07"
+    },
+    {
+      "source_id": "S26",
+      "title": "Go-Parts: Tracker/Vitara hood guide",
+      "url": "https://www.go-parts.com/garage/hood-chevrolet-tracker-1999-2004",
+      "supports": "Tracker 1999–2004; семейство OE 58300-65810/12, GM 91174839",
+      "limitations": "Коммерческое руководство; возможны различия формы передней части по форуму S18. Не публиковать без проверки.",
+      "accessed_date": "2026-12-07"
+    }
+  ],
+  "input_sha256": "be0090e430adca6fbf1bcfc7315fa71c9afbf14789f4cdb4e30c5bd2e039b780"
+}

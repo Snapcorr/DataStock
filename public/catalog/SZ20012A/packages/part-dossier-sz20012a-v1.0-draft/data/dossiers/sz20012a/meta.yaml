@@ -1,0 +1,12 @@
+dossier_id: 320e751c-003d-4ef3-b975-abb890e8f7ec
+build_id: e75b09d7-5fed-46af-8cae-8d7e28163133
+catalog_number_original: SZ20012A
+catalog_number_slug: sz20012a
+dossier_version: '1.0'
+generated_date: '2026-12-07'
+research_status: complete_with_gaps
+operator_approval: pending
+package_status: draft
+hash_algorithm: SHA-256
+assets_status: external_reference_only
+archive_path: data/dossiers/sz20012a/

@@ -1,0 +1,280 @@
+{
+  "sources": [
+    {
+      "source_id": "src-001",
+      "title": "Uploaded Exist / Автопитер / ZZap source text",
+      "publisher": "User-provided file",
+      "type": "uploaded_user_material",
+      "url": null,
+      "supports": [
+        "Exact DEPO number; supplier fitment claims; Russian catalog terminology"
+      ],
+      "limits": [
+        "Repeated Exist screens deduplicated; price, stock, offer count and delivery data excluded."
+      ]
+    },
+    {
+      "source_id": "src-002",
+      "title": "Mazda Europe EPC — Mazda 5 CR, AECV04, Rear Combination Lamps",
+      "publisher": "PartSouq / Mazda catalog data",
+      "type": "oem_epc",
+      "url": "https://partsouq.com/en/catalog/genuine/diagram?c=MAZDA2020&number=999400503",
+      "supports": [
+        "C235-51-160E listed as LAMP(L), RR COMB. in European Mazda 5 CR catalog."
+      ],
+      "limits": [
+        "Catalog configuration is not a VIN check for every vehicle."
+      ]
+    },
+    {
+      "source_id": "src-003",
+      "title": "Depo 2161970luevcr — Mazda 5 CR 2005-2008",
+      "publisher": "Автопитер",
+      "type": "supplier_catalog",
+      "url": "https://autopiter.kz/goods/2161970luevcr/depo/id31771669",
+      "supports": [
+        "DEPO; left rear lamp in fender; Mazda 5 CR 2005-2008; bulb types and red/clear description."
+      ],
+      "limits": [
+        "Supplier listing; its own notice requires fitment verification."
+      ]
+    },
+    {
+      "source_id": "src-004",
+      "title": "Mazda 5 DEPO parts listing",
+      "publisher": "Твой-кузов",
+      "type": "supplier_catalog",
+      "url": "https://tvoi-kuzov.ru/catalog/avtozapchasti/kuzovnye_zapchasti/mazda/mazda_5/",
+      "supports": [
+        "216-1970L-UEVCR identified as left rear lamp in fender for Mazda 5 CR 2005-2008; right side listed separately."
+      ],
+      "limits": [
+        "Supplier catalog, not VIN-specific EPC."
+      ]
+    },
+    {
+      "source_id": "src-005",
+      "title": "ABAKUS 216-1970L-UEVCR technical specification",
+      "publisher": "AUTODOC",
+      "type": "aftermarket_catalog",
+      "url": "https://www.autodoc.co.uk/abakus/8351400",
+      "supports": [
+        "OE C235-51-160E; left; red; halogen; ECE; W21/5W, WY21W, W16W; without bulb holder and bulbs; model year to 2008; right paired number."
+      ],
+      "limits": [
+        "Brand shown as ABAKUS, conflicting with DEPO source; broad model summary to 2010 conflicts with part-specific limit to 2008."
+      ]
+    },
+    {
+      "source_id": "src-006",
+      "title": "ABAKUS 216-1970L-UEVCR cross-reference",
+      "publisher": "iParts.pl",
+      "type": "aftermarket_catalog",
+      "url": "https://www.iparts.pl/czesc/lampa-tylna-zespolona-abakus-2161970luevcr,0-4657-2161970luevcr-1258833.html",
+      "supports": [
+        "Left, red, ECE, bulb types, no holder/no bulbs, model year to 2008, aftermarket cross references."
+      ],
+      "limits": [
+        "Catalog cross references are not official Mazda supersessions; brand attribution differs."
+      ]
+    },
+    {
+      "source_id": "src-007",
+      "title": "ALKAR 2221650 left combination rear light",
+      "publisher": "Trodo",
+      "type": "aftermarket_catalog",
+      "url": "https://www.trodo.com/combination-rearlight-alkar-2221650",
+      "supports": [
+        "ALKAR 2221650 is left; cross references include DEPO 216-1970L-UEVCR and Mazda C23551160E."
+      ],
+      "limits": [
+        "Aftermarket interchange, not official Mazda replacement chain."
+      ]
+    },
+    {
+      "source_id": "src-008",
+      "title": "Tail Light Rear Lamp Red LEFT Fits Mazda 5",
+      "publisher": "eBay seller listing",
+      "type": "marketplace_listing",
+      "url": "https://www.ebay.com/itm/322601153195",
+      "supports": [
+        "MPN 216-1970L-UEVCR; seller identifies DEPO and left position; interchange list; reference photo."
+      ],
+      "limits": [
+        "Seller listing, not manufacturer catalog; photo is not the user's stock photo."
+      ]
+    },
+    {
+      "source_id": "src-009",
+      "title": "2161970LUEVCR Depo/Loro/Abakus OEM family and candidate analogue",
+      "publisher": "Avto.pro",
+      "type": "cross_reference_aggregator",
+      "url": "https://avto.pro/part-2161970LUEVCR-DEPO-131/",
+      "supports": [
+        "Lists Mazda family C23551160 / C / D / E and POLCAR 455088E candidate."
+      ],
+      "limits": [
+        "Family list does not prove suffix interchange; POLCAR is single-source candidate; unrelated popular-model list excluded."
+      ]
+    },
+    {
+      "source_id": "src-010",
+      "title": "Mazda 5 Canada 2008 — Rear Combination Lamps",
+      "publisher": "PartSouq / Mazda catalog data",
+      "type": "oem_epc",
+      "url": "https://partsouq.com/ru/catalog/genuine/unit?c=Mazda&cid=894+&q=&ssd=%24HAxLcgENA0xAUVUFCjkHBA0Fc3JKVQQBHHJqAEtbX1JaK1RBBQUHS1RBdEMVOjkEYANqVl4BQilcLBM%24&uid=4694&vid=1406873385",
+      "supports": [
+        "Canada 2008 catalog lists CE50/CE51 families for left rear combination lamp."
+      ],
+      "limits": [
+        "Market-specific catalog; not a cross to this DEPO SKU."
+      ]
+    },
+    {
+      "source_id": "src-011",
+      "title": "Mazda 5 America 2007 — Rear Combination Lamps",
+      "publisher": "PartSouq / Mazda catalog data",
+      "type": "oem_epc",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Mazda&cid=623&q=&uid=5088",
+      "supports": [
+        "North American 2007 catalog lists CC43-51-160C and CD01-51-160 as left lamp entries."
+      ],
+      "limits": [
+        "No direct cross to DEPO 216-1970L-UEVCR established."
+      ]
+    },
+    {
+      "source_id": "src-012",
+      "title": "2008 Mazda5 refreshed model press release",
+      "publisher": "Mazda Canada",
+      "type": "manufacturer_press_release",
+      "url": "https://filecache.mediaroom.com/mr5mr_mazdaca/183193/download/2008_MIAS_release_Eng.pdf#page=1",
+      "supports": [
+        "2008 refresh; revised rear styling and LED tail lamps on GT trim."
+      ],
+      "limits": [
+        "Does not identify the DEPO part number."
+      ]
+    },
+    {
+      "source_id": "src-013",
+      "title": "Mazda 5 CR used-part records",
+      "publisher": "Motorland.by",
+      "type": "used_parts_catalog",
+      "url": "https://motorlandby.ru/auto-parts/category/optika-3469/mazda/5/cr-2005-2010/",
+      "supports": [
+        "2007 left lamp examples with C23551160E; later 2008/2009 examples show other families."
+      ],
+      "limits": [
+        "Used-part records are not official interchange decisions."
+      ]
+    },
+    {
+      "source_id": "src-014",
+      "title": "Mazda 5 CR used rear lamp records",
+      "publisher": "Finnautoparts",
+      "type": "used_parts_catalog",
+      "url": "https://finnautoparts.ru/catalogue/mazda/5/fonar-zadniy/",
+      "supports": [
+        "2007 Mazda 5 CR examples identify left lamp OE C23551160E; later examples show other numbers."
+      ],
+      "limits": [
+        "Used-part records are not VIN-specific EPC."
+      ]
+    },
+    {
+      "source_id": "src-015",
+      "title": "EuroAuto aftermarket catalogue, Mazda 5 CR19",
+      "publisher": "EuroAuto PDF catalogue",
+      "type": "aftermarket_catalog_pdf",
+      "url": "https://file.euroauto.ru/file/catalogs/firms/3998.pdf#page=201",
+      "supports": [
+        "Mazda 5 CR19 and ALKAR 2221650 / Mazda C23551160E mapping."
+      ],
+      "limits": [
+        "Aftermarket catalog, not an OEM supersession statement."
+      ]
+    },
+    {
+      "source_id": "src-016",
+      "title": "Mazda 5 rear 20071102.jpg",
+      "publisher": "Wikimedia Commons; Rudolf Stricker (Randy43)",
+      "type": "vehicle_reference_image",
+      "url": "https://commons.wikimedia.org/wiki/File:Mazda_5_rear_20071102.jpg",
+      "direct_asset_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mazda_5_rear_20071102.jpg",
+      "license": "CC BY-SA 3.0",
+      "supports": [
+        "Mazda 5 CR rear exterior reference image, 2007-11-02."
+      ],
+      "limits": [
+        "Vehicle illustration only, not proof of part fitment."
+      ]
+    },
+    {
+      "source_id": "src-017",
+      "title": "Drom listing: Mazda 5 left rear lamp C23551160",
+      "publisher": "Drom classifieds",
+      "type": "classified_listing",
+      "url": "https://baza.drom.ru/g17918398229.html",
+      "supports": [
+        "Russian market terminology and used-part reference."
+      ],
+      "limits": [
+        "Classified listing, not a forum repair case or technical fitment proof."
+      ]
+    },
+    {
+      "source_id": "src-018",
+      "title": "QWERTY supplier listing — DEPO 216-1970L-UEVCR and Mazda original replacement list",
+      "publisher": "QWERTY; user-uploaded source extract",
+      "type": "supplier_catalog_user_extract",
+      "url": null,
+      "supports": [
+        "QWERTY product header identifies DEPO 216-1970L-UEVCR as left rear lamp.",
+        "The supplier section 'Оригинальные замены' contains Mazda numbers C235-51-160E, C235-51-150E, C235-51-180E, C235-51-155B and bulb references."
+      ],
+      "limits": [
+        "Source is a supplier listing, not Mazda EPC.",
+        "QWERTY labels for C235-51-180E are ambiguous/inconsistent; use Mazda EPC to classify it.",
+        "Price, stock, delivery, offer count and supplier commercial terms are excluded from dossier facts."
+      ],
+      "file_reference": "turn13file0",
+      "source_excerpt_path": "source-extracts/qwerty-oem-list-lines-1147-1455.txt",
+      "rendered_line_range": "1147-1455"
+    },
+    {
+      "source_id": "src-019",
+      "title": "Mazda Europe EPC — Mazda 5 CR, AECV04, Rear Combination Lamps",
+      "publisher": "PartSouq / Mazda catalog data",
+      "type": "oem_epc",
+      "url": "https://partsouq.com/en/catalog/genuine/diagram?c=MAZDA2020&number=999400503",
+      "supports": [
+        "C235-51-160E is LAMP(L), RR COMB. — complete left rear combination lamp.",
+        "C235-51-150E is LAMP(R), RR COMB. — complete right rear combination lamp.",
+        "C235-51-170E and C235-51-180E are LENS & BODY(R/L), RR COMB. — lens/body subassemblies.",
+        "The same diagram group lists socket, bulbs, fasteners, grommets, cap and tapping screw."
+      ],
+      "limits": [
+        "The opened example is a 2005 European AECV04 configuration with W/O SIDE SPOILER.",
+        "EPC diagram-group quantities are not a verified per-lamp bill of materials.",
+        "EPC inclusion in the same diagram group does not prove that a part is included with the aftermarket DEPO product."
+      ],
+      "web_reference": "turn109240view0"
+    },
+    {
+      "source_id": "src-020",
+      "title": "DEPO autolamp catalogue — Mazda 5, code 216-1970-UEVCR",
+      "publisher": "DEPO autolamp catalogue (PDF)",
+      "type": "manufacturer_catalog",
+      "url": "https://www.autosluzby.cz/asl_katalog/asl_katalog/pdfdwnload/DEPO_autolamps201205.pdf#page=100",
+      "supports": [
+        "DEPO maps the 216-1970-UEVCR family to L:C235-51-160E and R:C235-51-150E."
+      ],
+      "limits": [
+        "Manufacturer catalogue crosswalk; not VIN-specific vehicle fitment.",
+        "The family code is shared for left/right variants; side suffix on the individual SKU remains decisive."
+      ],
+      "web_reference": "turn109240view2"
+    }
+  ]
+}

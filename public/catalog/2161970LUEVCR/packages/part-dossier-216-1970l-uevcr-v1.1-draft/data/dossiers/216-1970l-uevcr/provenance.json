@@ -1,0 +1,142 @@
+{
+  "dossier_id": "da284948-a7c8-42b9-8e8d-46202be2d130",
+  "claims": [
+    {
+      "claim_id": "claim-001",
+      "field": "identity.catalog_number_original",
+      "source_ids": [
+        "src-001",
+        "src-003",
+        "src-004",
+        "src-008"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "claim-002",
+      "field": "identity.position",
+      "source_ids": [
+        "src-001",
+        "src-003",
+        "src-004",
+        "src-005"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "claim-003",
+      "field": "numbers.oe_reference",
+      "source_ids": [
+        "src-002",
+        "src-005",
+        "src-006",
+        "src-007"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "claim-004",
+      "field": "identity.bulb_types / bulb_holder / bulbs",
+      "source_ids": [
+        "src-003",
+        "src-005",
+        "src-006"
+      ],
+      "confidence": "high_as_catalog_spec"
+    },
+    {
+      "claim_id": "claim-005",
+      "field": "applications[0].years_catalog_claim",
+      "source_ids": [
+        "src-003",
+        "src-004",
+        "src-005",
+        "src-006",
+        "src-010",
+        "src-012"
+      ],
+      "confidence": "medium_high_with_market_limitations"
+    },
+    {
+      "claim_id": "claim-006",
+      "field": "engine_claims",
+      "source_ids": [
+        "src-001"
+      ],
+      "confidence": "supplier_claim_only"
+    },
+    {
+      "claim_id": "claim-007",
+      "field": "numbers.aftermarket_cross_references",
+      "source_ids": [
+        "src-006",
+        "src-007",
+        "src-008"
+      ],
+      "confidence": "catalog_cross_reference"
+    },
+    {
+      "claim_id": "claim-008",
+      "field": "demand_intelligence.forum_result",
+      "source_ids": [],
+      "confidence": "bounded_search_result"
+    },
+    {
+      "claim_id": "claim-009",
+      "field": "numbers.oem_assembly_structure.primary_assembly",
+      "source_ids": [
+        "src-018",
+        "src-019",
+        "src-020"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "claim-010",
+      "field": "numbers.oem_assembly_structure.lens_body_subassembly",
+      "source_ids": [
+        "src-019",
+        "src-018"
+      ],
+      "confidence": "high_epc_classification_supplier_label_conflict_resolved"
+    },
+    {
+      "claim_id": "claim-011",
+      "field": "numbers.oem_assembly_structure.shared_and_service_parts",
+      "source_ids": [
+        "src-019",
+        "src-018"
+      ],
+      "confidence": "high_as_epc_diagram_group; quantity_scope_limited"
+    },
+    {
+      "claim_id": "claim-012",
+      "field": "numbers.oem_assembly_structure.supplier_label_resolution",
+      "source_ids": [
+        "src-018",
+        "src-019"
+      ],
+      "confidence": "high_epc_overrides_ambiguous_supplier_description"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset-part-001",
+      "source_id": "src-008",
+      "url": "https://i.ebayimg.com/thumbs/images/g/JR4AAOSwz4VoD9HS/s-l500.jpg",
+      "status": "external_reference_only"
+    },
+    {
+      "asset_id": "asset-vehicle-001",
+      "source_id": "src-016",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mazda_5_rear_20071102.jpg",
+      "status": "external_reference_only"
+    },
+    {
+      "asset_id": "asset-technical-001",
+      "source_id": "src-002",
+      "url": "https://partsouq.com/assets/tesseract/assets/global/MAZDA2020/source/meb/201802/1c7/1c74161.gif",
+      "status": "external_reference_only"
+    }
+  ]
+}

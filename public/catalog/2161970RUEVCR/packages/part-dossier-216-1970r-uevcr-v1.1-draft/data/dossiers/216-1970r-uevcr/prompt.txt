@@ -1,0 +1,19 @@
+NEXT-ASSISTANT HANDOFF — 216-1970R-UEVCR — v1.1
+
+Read README.md, compendium.md, data.json, schema.json, sources.json, provenance.json, crosscheck.md, deviations.json and source-extracts/qwerty-oem-list-lines-1147-1455.txt before doing any work.
+Do not rely on the original chat.
+
+Preserve exact aftermarket SKU `216-1970R-UEVCR`. Do not mix left and right positions.
+Confirmed complete Mazda OE assembly for this SKU: `C235-51-150E`.
+Paired opposite-side complete assembly: `C235-51-160E`; not interchangeable by side.
+Keep complete assembly distinct from `LENS & BODY` subassemblies, socket, bulbs, fasteners, grommets and caps.
+`C235-51-180E` is `LENS & BODY(L), RR COMB.` in Mazda EPC; do not call it the complete left lamp.
+QWERTY extract is direct for left SKU only. In the right dossier, use it only as paired-family evidence, not as a right-side supplier offer.
+Mazda EPC diagram-group quantities are not a per-lamp bill of materials. Do not infer package contents from EPC listing.
+Product specifications say without bulb holder and without bulbs.
+Aftermarket cross references must remain labeled aftermarket, not official Mazda supersessions.
+Keep existing fitment restrictions: 2008 requires VIN/date/market/trim confirmation; do not publish 2009–2010 or Mazda 5 CW without new direct evidence.
+Keep brand conflict DEPO vs ABAKUS/LORO visible until physical label is inspected.
+Do not add price, stock, inventory, delivery-time or offer-count data.
+External photos are references only; no physical-stock photos were supplied.
+Before final release, obtain operator approval. For new evidence, keep dossier_id, increment dossier_version and create a new build_id.

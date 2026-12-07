@@ -1,0 +1,18 @@
+NEXT-ASSISTANT HANDOFF — 218-1114R-LD-EM — v1.0
+
+Read README.md, compendium.md, listing.md, data.json, schema.json, sources.json, provenance.json, crosscheck.md, deviations.json and source-extracts/user-source-extract.txt.
+Do not rely on the original chat.
+
+Exact SKU: 218-1114R-LD-EM; right headlamp, for LHD vehicles / right-hand traffic, ECE.
+Primary complete Suzuki OE: 35120-65D21 (UNIT, HEADLAMP RH).
+Paired left OE: 35320-65D21; do not mix sides.
+Specs: H4/P43t, halogen, clear indicator, without bulb, without headlamp-levelling motor.
+The exact SKU has a DEPO/ABAKUS/LORO brand attribution conflict; inspect the actual package and product label.
+Do not use 35120-65D30 from the older adjacent DEPO code 218-1114-RD-E/EM as an OE for this exact SKU.
+Core fitment: Grand Vitara I FT/HT/GT 1998–2005, subject to VIN/market/body check.
+XL-7 is conditional for early design only; do not include 2004–2006 XL-7.
+Do not publish Chevrolet Tracker or Vitara as universal fitment without exact OE/VIN confirmation.
+EPC bulbs, sockets, covers, grommets and screws are separate service references; no EPC entry proves DEPO carton contents.
+No supplier prices, stock, delivery, or offer-count data in product facts.
+External images are reference only; no physical-stock photo and no commercial image rights clearance.
+Before final release, inspect actual MPN, brand, E-mark, plugs, mounting tabs and package contents; obtain operator approval.

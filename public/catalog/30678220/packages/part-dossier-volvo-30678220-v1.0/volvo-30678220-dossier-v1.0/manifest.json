@@ -1,0 +1,28 @@
+{
+  "product_id": "VOLVO-30678220",
+  "version": "1.0",
+  "build_date": "06.12.2026",
+  "file_count_before_manifest": 17,
+  "status": "catalog_identity_confirmed_physical_stock_details_pending",
+  "photo_assets": {
+    "binary_photos_included": false,
+    "reason": "download unavailable; no stock photos supplied; external image rights unverified"
+  },
+  "files": [
+    "README.md",
+    "assets/PHOTO_SOURCES.md",
+    "assets/photo_gallery.html",
+    "avito_listing.md",
+    "compendium.md",
+    "crosscheck.md",
+    "data/crossrefs.csv",
+    "data/fitment.csv",
+    "data/market_snapshot.csv",
+    "data/product.json",
+    "forum_check.md",
+    "pdf/volvo-30678220-research-dossier.pdf",
+    "pricing.md",
+    "seo.md",
+    "sources.md"
+  ]
+}

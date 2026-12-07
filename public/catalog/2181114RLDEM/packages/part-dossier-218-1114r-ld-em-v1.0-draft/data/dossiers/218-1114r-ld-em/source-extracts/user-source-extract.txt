@@ -1,0 +1,11 @@
+USER-SUPPLIED SOURCE EXTRACT — commercial fields excluded
+File: Новый текстовый документ(20261207-230805).TXT
+SHA-256: 6f99c4745e213af8fffeb5f13d3a0d3b4bb87dc22973bd85556ea805d848cc73
+Relevant original lines: 2, 3, 12, 150, 2052 only.
+All supplier prices, stock, delivery, supplier codes, offer counts and commercial terms are omitted.
+
+2: О компании "Depo"Depo 218-1114R-LD-EM
+3: Фара основная правая, для а/м с рулем слева
+12: Для ТСРасположение руляСлеваОбщиеЦвет указателей поворотаПрозрачныйФункция осветительного прибораС мигающим огнемТип цоколяP43tТип осветительного прибораГалогенТип лампH4Сторона установкиСправаКомплектностьбез мотора регулировки дальности светаВид эксплуатацииэлектрическийГабаритыВес, г2635Ширина упаковки, мм176Толщина упаковки, мм175Длина упаковки, мм196Артикул218-1114R-LD-EMБрендDepoНаименованиеФара основная правая, для а/м с рулем слева
+150: запрошенный номер	Фара основная правая SUZUKI GRAND VITARA (98-) CHEVROLET TRACKER (99-) XL7 (01-06)	
+2052: SUZUKI 35120-65D21 — деталь (supplier offer; all commercial fields removed)

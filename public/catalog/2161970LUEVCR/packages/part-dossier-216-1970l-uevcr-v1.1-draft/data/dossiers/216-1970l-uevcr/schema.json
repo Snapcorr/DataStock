@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FullStockSP Part Dossier Data",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dossier",
+    "identity",
+    "numbers",
+    "applications",
+    "technical_constraints",
+    "demand_intelligence",
+    "seo",
+    "assets",
+    "source_ids"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "dossier": {
+      "type": "object",
+      "required": [
+        "dossier_id",
+        "build_id",
+        "catalog_number_original",
+        "catalog_number_slug",
+        "dossier_version",
+        "generated_at",
+        "research_status",
+        "operator_approval",
+        "package_status"
+      ],
+      "properties": {
+        "dossier_id": {
+          "type": "string"
+        },
+        "build_id": {
+          "type": "string"
+        },
+        "catalog_number_original": {
+          "type": "string"
+        },
+        "catalog_number_slug": {
+          "type": "string"
+        },
+        "dossier_version": {
+          "type": "string"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "research_status": {
+          "enum": [
+            "complete",
+            "complete_with_gaps",
+            "incomplete",
+            "blocked"
+          ]
+        },
+        "operator_approval": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "package_status": {
+          "enum": [
+            "validated",
+            "validated_with_warnings",
+            "failed",
+            "draft"
+          ]
+        }
+      },
+      "additionalProperties": true
+    },
+    "identity": {
+      "type": "object"
+    },
+    "numbers": {
+      "type": "object"
+    },
+    "applications": {
+      "type": "array"
+    },
+    "technical_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "demand_intelligence": {
+      "type": "object"
+    },
+    "seo": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "array"
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}

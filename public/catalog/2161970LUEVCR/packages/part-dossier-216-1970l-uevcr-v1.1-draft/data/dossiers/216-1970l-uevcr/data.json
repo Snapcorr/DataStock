@@ -1,0 +1,752 @@
+{
+  "schema_version": "1.0",
+  "dossier": {
+    "dossier_id": "da284948-a7c8-42b9-8e8d-46202be2d130",
+    "build_id": "7841985c-37c2-471b-b5e9-99f670ca211c",
+    "catalog_number_original": "216-1970L-UEVCR",
+    "catalog_number_slug": "216-1970l-uevcr",
+    "dossier_version": "1.1",
+    "generated_at": "2026-12-07T22:56:08Z",
+    "research_status": "complete_with_gaps",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  },
+  "identity": {
+    "brand_primary": "DEPO",
+    "brand_conflict": "Some catalogs show ABAKUS/LORO for the same number; input and Autopiter show DEPO. Physical label/packaging must decide final attribution.",
+    "catalog_number_original": "216-1970L-UEVCR",
+    "normalized_search_form": "2161970LUEVCR",
+    "name_ru": "Фонарь задний левый наружный, в крыло",
+    "name_en": "Rear combination lamp, left outer/fender-mounted",
+    "make": "Mazda",
+    "model": "5",
+    "generation": "I",
+    "body_code": "CR / CR19",
+    "body_style": "5-door MPV",
+    "position": "left",
+    "mounting": "rear outer lamp in fender",
+    "construction": "halogen",
+    "colour": "red; clear/white indicator section noted by supplier",
+    "ece_approved": true,
+    "left_hand_drive_vehicles": true,
+    "bulb_types": [
+      "W21/5W",
+      "WY21W",
+      "W16W"
+    ],
+    "bulb_holder_included": false,
+    "bulbs_included": false,
+    "paired_right_part": "216-1970R-UEVCR",
+    "brand_country_as_supplier_listed": "Taiwan",
+    "unknowns": [
+      "Exact dimensions not established",
+      "Connector pin count not established",
+      "Mounting measurements not established",
+      "Physical packaging/contents not inspected"
+    ]
+  },
+  "numbers": {
+    "oe_reference": {
+      "number": "C235-51-160E",
+      "brand": "MAZDA",
+      "status": "confirmed_in_Mazda_EPC_Europe_2005",
+      "source_ids": [
+        "src-002",
+        "src-005",
+        "src-006",
+        "src-007",
+        "src-018",
+        "src-019",
+        "src-020"
+      ]
+    },
+    "oe_format_variant": "C23551160E",
+    "aftermarket_cross_references": [
+      {
+        "number": "2221650",
+        "brand": "ALKAR",
+        "status": "aftermarket_catalog_cross_reference",
+        "source_ids": [
+          "src-006",
+          "src-007",
+          "src-015"
+        ]
+      },
+      {
+        "number": "5681091",
+        "brand": "DIEDERICHS",
+        "status": "aftermarket_catalog_cross_reference",
+        "source_ids": [
+          "src-006",
+          "src-008"
+        ]
+      },
+      {
+        "number": "458287-1",
+        "brand": "JOHNS",
+        "status": "aftermarket_catalog_cross_reference",
+        "source_ids": [
+          "src-006",
+          "src-007",
+          "src-008"
+        ]
+      },
+      {
+        "number": "34080701",
+        "brand": "KLOKKERHOLM",
+        "status": "aftermarket_catalog_cross_reference",
+        "source_ids": [
+          "src-006",
+          "src-008"
+        ]
+      },
+      {
+        "number": "MZ4264154",
+        "brand": "PRASCO",
+        "status": "aftermarket_catalog_cross_reference",
+        "source_ids": [
+          "src-006",
+          "src-007",
+          "src-008"
+        ]
+      },
+      {
+        "number": "50919617",
+        "brand": "SCHLIECKMANN",
+        "status": "aftermarket_catalog_cross_reference",
+        "source_ids": [
+          "src-006",
+          "src-007",
+          "src-008"
+        ]
+      },
+      {
+        "number": "2762931",
+        "brand": "VAN WEZEL",
+        "status": "aftermarket_catalog_cross_reference",
+        "source_ids": [
+          "src-006",
+          "src-007",
+          "src-008"
+        ]
+      }
+    ],
+    "unverified_candidates": [
+      {
+        "number": "C23551160 / C23551160C / C23551160D",
+        "brand": "MAZDA",
+        "reason": "Aggregator family list only; suffix interchange not proven."
+      },
+      {
+        "number": "C247-51-160E",
+        "brand": "MAZDA",
+        "reason": "Separate EPC entry; no direct cross to this DEPO SKU established."
+      },
+      {
+        "number": "455088E",
+        "brand": "POLCAR",
+        "reason": "Single-source analogue candidate only."
+      },
+      {
+        "number": "MZ0224153 / MZ0224154",
+        "brand": "PRASCO",
+        "reason": "Side/variant not independently resolved."
+      },
+      {
+        "number": "326903657",
+        "brand": "MCS",
+        "reason": "Single-source candidate."
+      },
+      {
+        "number": "2241652",
+        "brand": "ALKAR",
+        "reason": "Side/variant not independently resolved."
+      }
+    ],
+    "paired_right_not_interchangeable": "216-1970R-UEVCR",
+    "excluded_oem_families": [
+      "CC43-51-160C / CD01-51-160",
+      "CE50-51-160* / CE51-51-160*",
+      "C291-51-160* / C317-51-160F"
+    ],
+    "oem_assembly_structure": {
+      "catalog_scope": "Mazda 5 CR / CR19, Europe, catalog AECV04; representative EPC configuration shown as W/O SIDE SPOILER",
+      "primary_assembly": {
+        "number": "C235-51-160E",
+        "description": "LAMP(L), RR COMB.",
+        "role": "complete_left_rear_combination_lamp_assembly",
+        "relationship": "confirmed_OE_assembly_reference_for_DEPO_216-1970L-UEVCR",
+        "quantity_in_epc_diagram": 1,
+        "confidence": "high",
+        "source_ids": [
+          "src-018",
+          "src-019",
+          "src-020"
+        ]
+      },
+      "paired_opposite_side_assembly": {
+        "number": "C235-51-150E",
+        "description": "LAMP(R), RR COMB.",
+        "role": "complete_right_rear_combination_lamp_assembly",
+        "relationship": "paired_opposite_side_assembly_not_interchangeable",
+        "quantity_in_epc_diagram": 1,
+        "confidence": "high",
+        "source_ids": [
+          "src-018",
+          "src-019",
+          "src-020"
+        ]
+      },
+      "primary_side_lens_body_subassembly": {
+        "number": "C235-51-180E",
+        "description": "LENS & BODY(L), RR COMB.",
+        "role": "left_lens_and_body_subassembly_not_complete_lamp",
+        "quantity_in_epc_diagram": 1,
+        "source_ids": [
+          "src-018",
+          "src-019"
+        ],
+        "supplier_label_conflict": {
+          "qwerty_labels": [
+            "RUECKLEUCHTENEINSATZ",
+            "Фонарь задний лев"
+          ],
+          "epc_classification": "LENS & BODY(L), RR COMB.",
+          "resolution": "Использовать классификацию EPC; это линза/корпус, не полный фонарь в сборе."
+        }
+      },
+      "paired_side_lens_body_subassembly": {
+        "number": "C235-51-170E",
+        "description": "LENS & BODY(R), RR COMB.",
+        "role": "right_lens_and_body_subassembly_not_complete_lamp",
+        "quantity_in_epc_diagram": 1,
+        "source_ids": [
+          "src-019"
+        ]
+      },
+      "shared_and_service_parts": [
+        {
+          "number": "C235-51-155B",
+          "description": "SOCKET, RR.COMB.",
+          "classification": "rear_combination_lamp_socket",
+          "quantity_in_epc_diagram_group": 2,
+          "quantity_scope_note": "Количество в общей EPC-группе; не подтверждает комплектность одного aftermarket-фонаря.",
+          "included_with_depo_sku": false
+        },
+        {
+          "number": "99700-8215",
+          "description": "BULB — 12V 21/5W",
+          "classification": "bulb",
+          "quantity_in_epc_diagram_group": 2,
+          "quantity_scope_note": "Количество в общей EPC-группе.",
+          "included_with_depo_sku": false
+        },
+        {
+          "number": "99700-7180",
+          "description": "BULB — 12V W16W",
+          "classification": "bulb",
+          "quantity_in_epc_diagram_group": 2,
+          "quantity_scope_note": "Количество в общей EPC-группе.",
+          "included_with_depo_sku": false
+        },
+        {
+          "number": "99700-6210Y",
+          "description": "BULB — 12V 21W amber",
+          "classification": "amber_bulb",
+          "quantity_in_epc_diagram_group": 2,
+          "quantity_scope_note": "Количество в общей EPC-группе.",
+          "included_with_depo_sku": false
+        },
+        {
+          "number": "C235-51-081",
+          "description": "FASTENER",
+          "classification": "fastener",
+          "quantity_in_epc_diagram_group": 4,
+          "quantity_scope_note": "Количество в общей EPC-группе.",
+          "included_with_depo_sku": null
+        },
+        {
+          "number": "B01W-51-142B",
+          "description": "GROMMET, SCREW-R.COMB. (Illustration No. 2)",
+          "classification": "grommet",
+          "quantity_in_epc_diagram_group": 4,
+          "quantity_scope_note": "Количество в общей EPC-группе.",
+          "included_with_depo_sku": null
+        },
+        {
+          "number": "GJ6A-51-14Y",
+          "description": "GROMMET, SCREW-R.COMB. (Illustration No. 1)",
+          "classification": "grommet",
+          "quantity_in_epc_diagram_group": 2,
+          "quantity_scope_note": "Количество в общей EPC-группе.",
+          "included_with_depo_sku": null
+        },
+        {
+          "number": "C235-51-0X8",
+          "description": "CAP",
+          "classification": "cap",
+          "quantity_in_epc_diagram_group": 4,
+          "quantity_scope_note": "Количество в общей EPC-группе; применимость по опции W/O SIDE SPOILER.",
+          "included_with_depo_sku": null
+        },
+        {
+          "number": "99878-0516",
+          "description": "SCREW, TAPPING",
+          "classification": "screw",
+          "quantity_in_epc_diagram_group": null,
+          "quantity_scope_note": "Количество в доступном каталожном представлении не указано.",
+          "included_with_depo_sku": null
+        }
+      ],
+      "adjacent_nodes_not_part_of_main_rear_combination_lamp": [
+        {
+          "number": "C235-51-580C",
+          "description": "LAMP, STOP-HI.MOUNT.",
+          "classification": "separate_high_mount_stop_lamp",
+          "note": "Отдельный верхний стоп-сигнал; не часть наружного заднего комбинированного фонаря."
+        },
+        {
+          "number": "CC29-51-650B",
+          "description": "LAMP(R), RR FOG",
+          "classification": "separate_rear_fog_lamp",
+          "note": "Отдельный правый задний противотуманный фонарь."
+        },
+        {
+          "number": "CC29-51-644B",
+          "description": "SOCKET, REAR FOG LAMP",
+          "classification": "separate_rear_fog_lamp_socket",
+          "note": "Патрон противотуманного фонаря; не патрон основного комбинированного фонаря."
+        },
+        {
+          "number": "CC29-51-65YA",
+          "description": "LENS & HOUSING(R), RR FOG",
+          "classification": "separate_rear_fog_lamp_lens_housing",
+          "note": "Корпус/рассеиватель противотуманного фонаря."
+        },
+        {
+          "number": "CC29-51-699A",
+          "description": "COVER, FOG LAMP",
+          "classification": "separate_rear_fog_lamp_cover",
+          "note": "Крышка противотуманного фонаря."
+        }
+      ],
+      "supplier_label_resolution": "QWERTY lists Mazda original replacement references for the left-side DEPO SKU. Its descriptions for C235-51-180E are inconsistent/ambiguous; Mazda EPC classifies that number as LENS & BODY(L), RR COMB. The complete left assembly is C235-51-160E. DEPO's own catalogue maps the 216-1970-UEVCR family to L:C235-51-160E and R:C235-51-150E.",
+      "quantity_caution": "Quantities shown are EPC illustration-group quantities for the representative catalog configuration; they are not a verified per-lamp bill of materials and do not prove that any part is included with the DEPO SKU.",
+      "aftermarket_package_caution": "DEPO/ABAKUS product specifications state without bulb holder and without bulbs. The OE parts shown here are separate Mazda service parts unless physical package contents prove otherwise.",
+      "source_ids": [
+        "src-018",
+        "src-019",
+        "src-020"
+      ]
+    },
+    "oem_related_parts": [
+      {
+        "number": "C235-51-155B",
+        "description": "SOCKET, RR.COMB.",
+        "classification": "rear_combination_lamp_socket",
+        "quantity_in_epc_diagram_group": 2,
+        "quantity_scope_note": "Количество в общей EPC-группе; не подтверждает комплектность одного aftermarket-фонаря.",
+        "included_with_depo_sku": false
+      },
+      {
+        "number": "99700-8215",
+        "description": "BULB — 12V 21/5W",
+        "classification": "bulb",
+        "quantity_in_epc_diagram_group": 2,
+        "quantity_scope_note": "Количество в общей EPC-группе.",
+        "included_with_depo_sku": false
+      },
+      {
+        "number": "99700-7180",
+        "description": "BULB — 12V W16W",
+        "classification": "bulb",
+        "quantity_in_epc_diagram_group": 2,
+        "quantity_scope_note": "Количество в общей EPC-группе.",
+        "included_with_depo_sku": false
+      },
+      {
+        "number": "99700-6210Y",
+        "description": "BULB — 12V 21W amber",
+        "classification": "amber_bulb",
+        "quantity_in_epc_diagram_group": 2,
+        "quantity_scope_note": "Количество в общей EPC-группе.",
+        "included_with_depo_sku": false
+      },
+      {
+        "number": "C235-51-081",
+        "description": "FASTENER",
+        "classification": "fastener",
+        "quantity_in_epc_diagram_group": 4,
+        "quantity_scope_note": "Количество в общей EPC-группе.",
+        "included_with_depo_sku": null
+      },
+      {
+        "number": "B01W-51-142B",
+        "description": "GROMMET, SCREW-R.COMB. (Illustration No. 2)",
+        "classification": "grommet",
+        "quantity_in_epc_diagram_group": 4,
+        "quantity_scope_note": "Количество в общей EPC-группе.",
+        "included_with_depo_sku": null
+      },
+      {
+        "number": "GJ6A-51-14Y",
+        "description": "GROMMET, SCREW-R.COMB. (Illustration No. 1)",
+        "classification": "grommet",
+        "quantity_in_epc_diagram_group": 2,
+        "quantity_scope_note": "Количество в общей EPC-группе.",
+        "included_with_depo_sku": null
+      },
+      {
+        "number": "C235-51-0X8",
+        "description": "CAP",
+        "classification": "cap",
+        "quantity_in_epc_diagram_group": 4,
+        "quantity_scope_note": "Количество в общей EPC-группе; применимость по опции W/O SIDE SPOILER.",
+        "included_with_depo_sku": null
+      },
+      {
+        "number": "99878-0516",
+        "description": "SCREW, TAPPING",
+        "classification": "screw",
+        "quantity_in_epc_diagram_group": null,
+        "quantity_scope_note": "Количество в доступном каталожном представлении не указано.",
+        "included_with_depo_sku": null
+      }
+    ],
+    "oem_adjacent_nodes_not_part_of_main_lamp": [
+      {
+        "number": "C235-51-580C",
+        "description": "LAMP, STOP-HI.MOUNT.",
+        "classification": "separate_high_mount_stop_lamp",
+        "note": "Отдельный верхний стоп-сигнал; не часть наружного заднего комбинированного фонаря."
+      },
+      {
+        "number": "CC29-51-650B",
+        "description": "LAMP(R), RR FOG",
+        "classification": "separate_rear_fog_lamp",
+        "note": "Отдельный правый задний противотуманный фонарь."
+      },
+      {
+        "number": "CC29-51-644B",
+        "description": "SOCKET, REAR FOG LAMP",
+        "classification": "separate_rear_fog_lamp_socket",
+        "note": "Патрон противотуманного фонаря; не патрон основного комбинированного фонаря."
+      },
+      {
+        "number": "CC29-51-65YA",
+        "description": "LENS & HOUSING(R), RR FOG",
+        "classification": "separate_rear_fog_lamp_lens_housing",
+        "note": "Корпус/рассеиватель противотуманного фонаря."
+      },
+      {
+        "number": "CC29-51-699A",
+        "description": "COVER, FOG LAMP",
+        "classification": "separate_rear_fog_lamp_cover",
+        "note": "Крышка противотуманного фонаря."
+      }
+    ],
+    "supplier_label_conflicts": [
+      {
+        "number": "C235-51-180E",
+        "supplier": "QWERTY",
+        "supplier_descriptions": [
+          "RUECKLEUCHTENEINSATZ",
+          "Фонарь задний лев"
+        ],
+        "Mazda_EPC_description": "LENS & BODY(L), RR COMB.",
+        "resolution": "Classify as left lens/body subassembly, not complete left rear lamp assembly.",
+        "source_ids": [
+          "src-018",
+          "src-019"
+        ]
+      }
+    ]
+  },
+  "applications": [
+    {
+      "application_id": "app-001",
+      "make": "Mazda",
+      "model": "5",
+      "generation": "I",
+      "body_code": "CR / CR19",
+      "body_style": "5-door MPV",
+      "market": "European catalog configuration; LHD",
+      "years_catalog_claim": "2005-2008",
+      "status": "catalog-supported-with-VIN-check",
+      "year_2008_note": "2008 is market/production/trim sensitive; verify VIN, date, market and old lamp OE.",
+      "source_ids": [
+        "src-001",
+        "src-002",
+        "src-003",
+        "src-004",
+        "src-005",
+        "src-006"
+      ]
+    }
+  ],
+  "engine_claims": [
+    {
+      "engine": "1.8 petrol",
+      "code": "L823",
+      "power_hp": 116,
+      "years_in_Exist": "2005-2010",
+      "status": "supplier_claim_only; do not advertise 2009-2010 without VIN"
+    },
+    {
+      "engine": "2.0 CD diesel",
+      "code": "RF7J",
+      "power_hp": 110,
+      "years_in_Exist": "2005-2010",
+      "status": "supplier_claim_only; do not advertise 2009-2010 without VIN"
+    },
+    {
+      "engine": "2.0 CD diesel",
+      "code": "RF7J",
+      "power_hp": 143,
+      "years_in_Exist": "2005-2010",
+      "status": "supplier_claim_only; do not advertise 2009-2010 without VIN"
+    },
+    {
+      "engine": "2.0 petrol",
+      "code": "LF-DE / LFF7",
+      "power_hp": 146,
+      "years_in_Exist": "2005-2010",
+      "status": "supplier_claim_only; do not advertise 2009-2010 without VIN"
+    }
+  ],
+  "technical_constraints": [
+    "Left outer rear lamp mounted in the fender; not right side and not inner/tailgate lamp.",
+    "Halogen construction; red; ECE approved according to product catalog.",
+    "For left-hand-drive vehicles according to product catalog.",
+    "Bulb holder and bulbs are not included according to product catalog.",
+    "Bulb types listed: W21/5W, WY21W, W16W.",
+    "Right counterpart 216-1970R-UEVCR is a separate part.",
+    "2008 requires VIN/production date/market/trim confirmation; 2009-2010 are not included in public fitment.",
+    "No verified dimensions, connector pin count or mounting measurements.",
+    "OEM hierarchy: Mazda EPC identifies the complete assembly as C235-51-160E (LAMP(L), RR COMB.); C235-51-180E is a LENS & BODY subassembly, not the complete lamp. Do not confuse assembly number with lens/body, socket, bulbs or mounting parts.",
+    "Mazda EPC quantities refer to the whole illustration group and are not confirmed per-lamp quantities.",
+    "Bulbs and bulb holder are not included with the DEPO aftermarket SKU according to product specifications; OEM service parts in EPC are separate references."
+  ],
+  "demand_intelligence": {
+    "supplier_presence": [
+      "Exist",
+      "Автопитер",
+      "ZZap",
+      "QWERTY"
+    ],
+    "interpretation": "Presence in supplier catalogs only; no inference about sales, demand or search frequency.",
+    "forum_result": "No direct exact-number forum repair thread surfaced in checked searches; not evidence of zero demand.",
+    "search_volume": "Not measured; no Wordstat or Keyword Planner data.",
+    "search_scope": [
+      "Russian and English searches by exact SKU and OE",
+      "Drive2 / Drom / Mazda5 forum query branches"
+    ],
+    "supplier_note": "QWERTY listing is direct for DEPO 216-1970L-UEVCR; its 'Original replacements' section provides Mazda OE assembly and related-part references. Supplier presence is not sales or demand evidence."
+  },
+  "seo": {
+    "primary_title": "Фонарь задний левый DEPO 216-1970L-UEVCR для Mazda 5 CR (2005–2008), в крыло",
+    "secondary_title": "Задний левый фонарь Mazda 5 CR DEPO 2161970LUEVCR, OE C235-51-160E",
+    "keywords": [
+      "216-1970L-UEVCR",
+      "2161970LUEVCR",
+      "C235-51-160E",
+      "C23551160E",
+      "Mazda 5 CR",
+      "Mazda 5 CR19",
+      "фонарь задний левый Mazda 5",
+      "фонарь левый задний в крыло Mazda 5",
+      "Mazda 5 1.8 L823",
+      "Mazda 5 2.0 LF-DE/LFF7",
+      "Mazda 5 2.0 CD RF7J"
+    ],
+    "source_wording": [
+      "ФОНАРЬ ЛЕВЫЙ ЗАДНИЙ в крыло Mazda 5 CR",
+      "Фонарь задний 04-07 левый DEPO",
+      "Задний фонарь Лев (W16W/W21/5W/WY21W, цвет поворотника белый, цвет стекла красн)",
+      "Фонарь задний левый Mazda 5 2004-2008 C23551160",
+      "Левый стоп"
+    ],
+    "excluded_keywords": [
+      "Mazda 5 CW 2010-2015",
+      "правый фонарь",
+      "внутренний фонарь крышки багажника",
+      "2009-2010 without VIN/OE confirmation"
+    ],
+    "volume_note": "Search volume not measured."
+  },
+  "assets": [
+    {
+      "asset_id": "asset-part-001",
+      "type": "product_reference_photo",
+      "description": "Seller reference photo for MPN 216-1970L-UEVCR; not physical-stock photo.",
+      "source_id": "src-008",
+      "page_url": "https://www.ebay.com/itm/322601153195",
+      "direct_url": "https://i.ebayimg.com/thumbs/images/g/JR4AAOSwz4VoD9HS/s-l500.jpg",
+      "local_path": null,
+      "status": "external_reference_only"
+    },
+    {
+      "asset_id": "asset-vehicle-001",
+      "type": "vehicle_preview",
+      "description": "Mazda 5 CR rear exterior, 2007-11-02; generation illustration only.",
+      "source_id": "src-016",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mazda_5_rear_20071102.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mazda_5_rear_20071102.jpg",
+      "license": "CC BY-SA 3.0; Rudolf Stricker (Randy43)",
+      "local_path": null,
+      "status": "external_reference_only"
+    },
+    {
+      "asset_id": "asset-technical-001",
+      "type": "oem_catalog_diagram",
+      "description": "Mazda EPC rear combination lamps diagram; local retrieval unavailable.",
+      "source_id": "src-002",
+      "page_url": "https://partsouq.com/en/catalog/genuine/diagram?c=MAZDA2020&number=999400503",
+      "direct_url": "https://partsouq.com/assets/tesseract/assets/global/MAZDA2020/source/meb/201802/1c7/1c74161.gif",
+      "local_path": null,
+      "status": "external_reference_only"
+    }
+  ],
+  "source_ids": [
+    "src-001",
+    "src-002",
+    "src-003",
+    "src-004",
+    "src-005",
+    "src-006",
+    "src-007",
+    "src-008",
+    "src-009",
+    "src-010",
+    "src-011",
+    "src-012",
+    "src-013",
+    "src-014",
+    "src-015",
+    "src-016",
+    "src-017",
+    "src-018",
+    "src-019",
+    "src-020"
+  ],
+  "search_log": [
+    {
+      "branch": "exact_number",
+      "queries": [
+        "216-1970L-UEVCR Mazda 5 DEPO",
+        "2161970LUEVCR",
+        "216-1970L-UEVCR ABAKUS"
+      ],
+      "result": "Exact product listings and brand attribution variation found."
+    },
+    {
+      "branch": "oem_epc",
+      "queries": [
+        "C235-51-160E Mazda 5 CR",
+        "Mazda 5 Europe 2005 rear combination lamps EPC"
+      ],
+      "result": "C235-51-160E found as LAMP(L), RR COMB."
+    },
+    {
+      "branch": "cross_references",
+      "queries": [
+        "216-1970L-UEVCR interchange",
+        "2221650 Mazda 5 left",
+        "458287-1 Mazda 5"
+      ],
+      "result": "Aftermarket catalog cross references identified; official Mazda supersession not established."
+    },
+    {
+      "branch": "fitment",
+      "queries": [
+        "Mazda 5 CR 2005-2008 rear left lamp",
+        "Mazda 5 2008 Canada EPC",
+        "Mazda 5 2007 America EPC"
+      ],
+      "result": "2005-2008 supplier fitment; market-specific OEM families differ; 2008 requires VIN check."
+    },
+    {
+      "branch": "forums",
+      "queries": [
+        "site:drive2.ru Mazda 5 CR rear lamp C235-51-160E",
+        "site:drom.ru Mazda 5 CR rear lamp forum",
+        "site:mazda5forums.com Mazda5 CR tail light replacement"
+      ],
+      "result": "No direct exact-number forum repair thread surfaced in checked results."
+    },
+    {
+      "branch": "oem_assembly_hierarchy",
+      "queries": [
+        "QWERTY 2161970LUEVCR Mazda original replacements C235 51 160E C235 51 180E",
+        "Mazda 5 CR AECV04 rear combination lamps C235-51-150E C235-51-160E C235-51-170E C235-51-180E",
+        "DEPO 216-1970-UEVCR Mazda L:C235-51-160E R:C235-51-150E"
+      ],
+      "result": "Confirmed complete left/right assemblies, lens/body subassemblies and shared service parts. QWERTY's C235-51-180E wording is resolved against EPC as LENS & BODY(L), not complete lamp."
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "conf-001",
+      "topic": "year range",
+      "resolution": "Public fitment limited to 2005-2008; 2008 requires VIN; 2009-2010 excluded.",
+      "source_ids": [
+        "src-001",
+        "src-003",
+        "src-004",
+        "src-005",
+        "src-006"
+      ]
+    },
+    {
+      "id": "conf-002",
+      "topic": "brand",
+      "resolution": "DEPO retained as primary brand from input; ABAKUS/LORO attribution flagged pending physical label.",
+      "source_ids": [
+        "src-001",
+        "src-003",
+        "src-005",
+        "src-006",
+        "src-008"
+      ]
+    },
+    {
+      "id": "conf-003",
+      "topic": "OE suffixes",
+      "resolution": "Only C235-51-160E treated as confirmed OE reference; C235 family suffixes remain candidates.",
+      "source_ids": [
+        "src-002",
+        "src-005",
+        "src-009"
+      ]
+    },
+    {
+      "id": "conf-004",
+      "topic": "market-specific lamps",
+      "resolution": "North American/Canadian OE families not cross-mapped to this DEPO SKU.",
+      "source_ids": [
+        "src-002",
+        "src-010",
+        "src-011",
+        "src-012"
+      ]
+    },
+    {
+      "id": "conf-005",
+      "topic": "supplier label for C235-51-180E",
+      "resolution": "QWERTY supplier labels vary ('RUECKLEUCHTENEINSATZ' / 'Фонарь задний лев'), but Mazda EPC classifies C235-51-180E as LENS & BODY(L), RR COMB. The complete left lamp assembly is C235-51-160E.",
+      "source_ids": [
+        "src-018",
+        "src-019"
+      ]
+    },
+    {
+      "id": "conf-006",
+      "topic": "EPC diagram group versus aftermarket package contents",
+      "resolution": "Parts listed in the Mazda EPC illustration group are separate OE service references. They are not assumed to be included with the DEPO SKU; product specifications say without bulb holder and bulbs.",
+      "source_ids": [
+        "src-019",
+        "src-005"
+      ]
+    }
+  ]
+}

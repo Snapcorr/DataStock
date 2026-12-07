@@ -1,0 +1,576 @@
+{
+  "schema_version": "1.0",
+  "dossier": {
+    "dossier_id": "38ec7b0d-07ea-45fa-a54d-230059daff32",
+    "build_id": "26cf96b8-4a65-4978-ab63-3ecceaf268f9",
+    "catalog_number_original": "218-1114R-LD-EM",
+    "catalog_number_slug": "218-1114r-ld-em",
+    "dossier_version": "1.0",
+    "generated_date": "2026-12-08",
+    "research_status": "complete_with_gaps",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  },
+  "identity": {
+    "brand_primary": "DEPO (по исходному лоту)",
+    "brand_conflicts": [
+      "ABAKUS",
+      "LORO — требует отдельного физического подтверждения"
+    ],
+    "catalog_number_original": "218-1114R-LD-EM",
+    "name_ru": "Фара основная правая, для автомобилей с левым расположением руля",
+    "name_en": "Right main headlamp for left-hand-drive vehicles",
+    "brand_country_as_supplier_listed": null,
+    "material": null,
+    "finish": "Прозрачный рассеиватель указателя поворота; галогенная оптика",
+    "dimensions": null,
+    "weight_g": 2635,
+    "condition": null,
+    "quantity": null,
+    "source_ids": [
+      "S01",
+      "S04",
+      "S05",
+      "S11"
+    ]
+  },
+  "numbers": {
+    "oe_references": [
+      {
+        "number": "35120-65D21",
+        "brand": "Suzuki",
+        "description": "UNIT, HEADLAMP RH — complete right front headlamp assembly",
+        "status": "primary_oem_reference_epc_confirmed",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S08",
+          "S11"
+        ]
+      },
+      {
+        "number": "35320-65D21",
+        "brand": "Suzuki",
+        "description": "UNIT, HEADLAMP LH — paired complete left front headlamp assembly",
+        "status": "paired_opposite_side_not_interchangeable",
+        "source_ids": [
+          "S02",
+          "S03",
+          "S06"
+        ]
+      },
+      {
+        "number": "35120-65D21000",
+        "brand": "Suzuki",
+        "description": "Normalized/expanded OE number format appearing in catalogues",
+        "status": "format_variant_of_35120-65D21_not_separate_supersession",
+        "source_ids": [
+          "S05",
+          "S08",
+          "S11"
+        ]
+      }
+    ],
+    "aftermarket_cross_references": [
+      {
+        "brand": "TYC",
+        "number": "20-5667-08-2",
+        "side": "right",
+        "status": "confirmed_catalogue_cross",
+        "notes": "H4 right headlamp; TYC catalogue links it to 35120-65D210; left pair 20-5668-08-2.",
+        "source_ids": [
+          "S05",
+          "S06"
+        ]
+      },
+      {
+        "brand": "ALKAR",
+        "number": "2742992",
+        "side": "right",
+        "status": "confirmed_catalogue_cross",
+        "notes": "Right H4 halogen headlamp, LHD vehicle, electric operation; paired left 2741992.",
+        "source_ids": [
+          "S05",
+          "S07"
+        ]
+      },
+      {
+        "brand": "JOHNS",
+        "number": "74 44 10",
+        "side": "right",
+        "status": "confirmed_catalogue_cross",
+        "notes": "Right H4 halogen headlamp, LHD vehicle, without headlamp levelling motor; paired left 74 44 09.",
+        "source_ids": [
+          "S05",
+          "S07",
+          "S08"
+        ]
+      },
+      {
+        "brand": "KLOKKERHOLM",
+        "number": "68240126",
+        "side": "right",
+        "status": "confirmed_catalogue_cross_with_restriction",
+        "notes": "Right H4; without levelling motor; manufacturer restriction TYC appears in catalogue.",
+        "source_ids": [
+          "S05",
+          "S08"
+        ]
+      },
+      {
+        "brand": "VAN WEZEL",
+        "number": "5248962",
+        "side": "right",
+        "status": "confirmed_catalogue_cross",
+        "notes": "Right H4, LHD vehicle, right-hand traffic, no levelling motor; paired left 5248961.",
+        "source_ids": [
+          "S05",
+          "S08"
+        ]
+      },
+      {
+        "brand": "PRASCO",
+        "number": "SZ0544803",
+        "side": "right",
+        "status": "confirmed_catalogue_cross",
+        "notes": "Right H4, white/clear indicator, without levelling motor; paired left is SZ0544804.",
+        "source_ids": [
+          "S05",
+          "S08"
+        ]
+      },
+      {
+        "brand": "SCHLIECKMANN",
+        "number": "50909102",
+        "side": "right",
+        "status": "confirmed_catalogue_cross",
+        "notes": "Right H4, white indicator, LHD vehicle, right-hand traffic; verify levelling equipment and package contents.",
+        "source_ids": [
+          "S05",
+          "S10"
+        ]
+      },
+      {
+        "brand": "LUCAS",
+        "number": "LWC586",
+        "side": "right",
+        "status": "aggregator_cross_reference_only",
+        "notes": "Listed as a cross-reference by supplier aggregators; no independent detailed specification verified.",
+        "source_ids": [
+          "S04",
+          "S05"
+        ]
+      },
+      {
+        "brand": "MCS",
+        "number": "320638",
+        "side": "right",
+        "status": "aggregator_cross_reference_only",
+        "notes": "Listed as a cross-reference by supplier aggregators; no independent detailed specification verified.",
+        "source_ids": [
+          "S04",
+          "S05"
+        ]
+      },
+      {
+        "brand": "DIEDERICHS",
+        "number": "6432880",
+        "side": "right",
+        "status": "conflicting_specification_do_not_publish_as_exact_equivalent",
+        "notes": "Cross-referenced to OE, but catalogues show inconsistent technical descriptions; verify exact version and physical label before using.",
+        "source_ids": [
+          "S05",
+          "S07"
+        ]
+      }
+    ],
+    "excluded_numbers": [
+      {
+        "number": "35320-65D21",
+        "reason": "Left-side paired assembly; not interchangeable with right SKU."
+      },
+      {
+        "number": "35120-65D30 / 35320-65D30",
+        "reason": "Found in older DEPO catalogue for adjacent variant 218-1114-RD-E/EM, not exact SKU 218-1114R-LD-EM."
+      },
+      {
+        "number": "35120-65J10 / 35120-65J30",
+        "reason": "Later Grand Vitara JT generation; different headlamp design."
+      },
+      {
+        "number": "PRASCO SZ0544804",
+        "reason": "Paired left-side product, not the right-side equivalent."
+      }
+    ],
+    "oem_service_parts": [
+      {
+        "number": "09471-12182",
+        "description": "BULB (12V,60/55W,H4LL)",
+        "scope": "EPC front-lamp group; not confirmed included in DEPO package"
+      },
+      {
+        "number": "35125-65D00",
+        "description": "COVER, SOCKET",
+        "scope": "Separate Suzuki EPC service reference; package inclusion unknown"
+      },
+      {
+        "number": "09471-12186",
+        "description": "BULB (12V,21W)",
+        "scope": "EPC front-lamp group; not confirmed included in DEPO package"
+      },
+      {
+        "number": "09471-12216",
+        "description": "BULB (12V,5W)",
+        "scope": "EPC front-lamp group; not confirmed included in DEPO package"
+      },
+      {
+        "number": "35618-65D00",
+        "description": "SOCKET & CORD ASSY",
+        "scope": "Separate EPC service reference; not assumed included"
+      },
+      {
+        "number": "02162-06123",
+        "description": "SCREW",
+        "scope": "EPC diagram group; quantity is group-level"
+      },
+      {
+        "number": "35153-60G00",
+        "description": "GROMMET, HEADLAMP",
+        "scope": "EPC diagram group; quantity is group-level"
+      },
+      {
+        "number": "36410-75F01",
+        "description": "LAMP ASSY, SIDE TURN SIGNAL",
+        "scope": "Adjacent side-turn-signal assembly; not the main headlamp"
+      },
+      {
+        "number": "36412-75F00",
+        "description": "LENS (side turn signal)",
+        "scope": "Separate adjacent component; not the main headlamp"
+      }
+    ]
+  },
+  "applications": [
+    {
+      "application_id": "APP-01",
+      "model": "Suzuki Grand Vitara I",
+      "generation": "FT / HT / GT",
+      "years": "1998–2005 (catalogue range; production/VIN check required)",
+      "body_codes": [
+        "SQ420",
+        "SQ420XD",
+        "SQ625W"
+      ],
+      "engines": [
+        "1.6 G16B",
+        "2.0 J20A",
+        "2.5 H25A",
+        "2.0 TD / HDi variants where exact OE is 35120-65D21"
+      ],
+      "status": "confirmed_catalogue_range_with_vin_condition",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S06",
+        "S08",
+        "S11"
+      ],
+      "condition": "Only LHD vehicles for right-hand traffic, ECE headlamp configuration, right side, H4. Suzuki EPC confirms 35120-65D21 on specific LHD SQ420XD-3 and SQ625W configurations. Do not publish universal engine/body coverage without VIN."
+    },
+    {
+      "application_id": "APP-02",
+      "model": "Suzuki Grand Vitara XL-7 I",
+      "generation": "JA627 / early XL-7",
+      "years": "Conditional 2002–2003 only",
+      "body_codes": [
+        "JA627W"
+      ],
+      "engines": [
+        "2.7 V6 H27A; selected 2.0 HDi listings require exact OE confirmation"
+      ],
+      "status": "conditional_candidate_not_for_broad_publication",
+      "source_ids": [
+        "S12",
+        "S13"
+      ],
+      "condition": "Do not extend to 2004–2006 XL-7; guide identifies a different facelift headlamp from 2004. Confirm original OE, front appearance and VIN before use."
+    },
+    {
+      "application_id": "APP-03",
+      "model": "Suzuki Vitara",
+      "generation": "related platform",
+      "years": "1999–2004 — conditional",
+      "body_codes": [],
+      "engines": [],
+      "status": "candidate_not_epc_confirmed_for_this_exact_sku",
+      "source_ids": [
+        "S12",
+        "S14"
+      ],
+      "condition": "Shared design is reported in commercial guides, but the exact ECE/LHD SKU requires OE 35120-65D21 or VIN match. Do not publish as unconditional."
+    },
+    {
+      "application_id": "APP-04",
+      "model": "Chevrolet Tracker",
+      "generation": "related platform",
+      "years": "1999–2004 — unconfirmed",
+      "body_codes": [],
+      "engines": [],
+      "status": "excluded_pending_direct_oe_vin_check",
+      "source_ids": [
+        "S01",
+        "S14"
+      ],
+      "condition": "Supplier listings and general guides mention interchange, but no direct Chevrolet EPC/OE match to 35120-65D21 was established for this ECE/LHD SKU. Exclude from public listing until exact OE/VIN proof."
+    },
+    {
+      "application_id": "APP-05",
+      "model": "Suzuki Grand Vitara II",
+      "generation": "JT",
+      "years": "2005/2006 onward",
+      "body_codes": [
+        "JT"
+      ],
+      "engines": [],
+      "status": "excluded",
+      "source_ids": [
+        "S06",
+        "S12"
+      ],
+      "condition": "Different generation/headlamp family; later JT applications use H7/HB3 configurations and different OE numbers such as 35120-65J10/65J30. Not interchangeable."
+    }
+  ],
+  "technical_constraints": [
+    "Сторона установки — правая; не заменять левым SKU.",
+    "Предназначена для автомобилей с левым расположением руля и правосторонним дорожным движением; ECE configuration.",
+    "Галогенная лампа H4, цоколь P43t; не LED и не HID/Xenon.",
+    "Указатель поворота встроен; цвет его рассеивателя — прозрачный/clear.",
+    "В комплекте нет лампы (bulb); оригинальная H4 и другие сервисные лампы EPC — отдельные позиции.",
+    "Нет электромотора корректора дальности света; проверить наличие/перестановку штатного мотора и совместимость механизма.",
+    "EPC service parts are separate references; quantities are diagram-group quantities, not a per-headlamp BOM.",
+    "Exact VIN, market, body style, production date, beam pattern and original OE must be checked before sale fitment claim.",
+    "2004–2006 XL-7 and second-generation Grand Vitara JT are excluded.",
+    "No local physical-stock photo, packaging label, EAN or measured dimensions supplied."
+  ],
+  "demand_intelligence": {
+    "supplier_presence": [
+      "EXIST",
+      "ZZAP",
+      "QWERTY"
+    ],
+    "supplier_offer_snapshot": "Source file contains a large supplier-offer snapshot for the exact SKU; counts, prices, stock and delivery terms are intentionally excluded.",
+    "forum_results": "No independent owner installation report for exact 218-1114R-LD-EM found in the checked forum/community search. Commercial catalogues are not counted as user reviews.",
+    "exact_sku_forum_installation": false,
+    "search_volume": "not_measured",
+    "interpretation": "Supplier presence confirms catalogue circulation, not retail sales, demand, views or search frequency."
+  },
+  "seo": {
+    "primary_title": "Фара правая DEPO 218-1114R-LD-EM Suzuki Grand Vitara I 1998–2005 H4",
+    "avito_title": "Фара правая Suzuki Grand Vitara I 1998–2005 DEPO 218-1114R-LD-EM",
+    "description": "Правая основная галогенная фара DEPO 218-1114R-LD-EM для Suzuki Grand Vitara I. Исполнение для автомобилей с левым расположением руля, правостороннего движения, с прозрачным рассеивателем указателя поворота. Лампа H4, цоколь P43t. По каталожной спецификации поставляется без лампы и без электромотора корректора дальности света. Основной оригинальный номер Suzuki: 35120-65D21. Подбор обязателен по VIN, рынку, кузову, году выпуска и номеру старой фары. Chevrolet Tracker и XL-7 не указывать как универсальную применимость без дополнительной проверки.",
+    "keywords": [
+      "218-1114R-LD-EM",
+      "2181114RLDEM",
+      "35120-65D21",
+      "3512065D21",
+      "3512065D21000",
+      "Suzuki Grand Vitara",
+      "Grand Vitara I",
+      "SQ420",
+      "SQ420XD",
+      "SQ625W",
+      "фара правая",
+      "правая фара Suzuki",
+      "H4 P43t",
+      "DEPO headlamp"
+    ],
+    "volume_measured": false
+  },
+  "assets": [
+    {
+      "asset_id": "A01",
+      "type": "exact_sku_front_view",
+      "source_id": "S16",
+      "page_url": "https://www.ebay.com/itm/136699761429",
+      "direct_url": "https://i.ebayimg.com/images/g/TMgAAeSwIqVqHxQg/s-l1600.webp",
+      "description": "Front view shown in listing for exact MPN 218-1114R-LD-EM.",
+      "rights": "Not established; external marketplace image only.",
+      "local_path": null,
+      "status": "external_reference_only",
+      "public_image_approved": false
+    },
+    {
+      "asset_id": "A02",
+      "type": "similar_front_view",
+      "source_id": "S17",
+      "page_url": "https://allegro.pl/kategoria/lampy-przednie-i-elementy-lampy-przednie-255099?string=SUZUKI+GRAND+VITARA+1998-2005",
+      "direct_url": "https://a.allegroimg.com/original/1135a5/a4fb916241fd89baaca9ba6278cc/REFLEKTOR-LAMPA-PRZOD-SUZUKI-GRAND-VITARA-I-1998-2005-PRAWY-PRAWA-DEPO-H4",
+      "description": "Front view of related 218-1114R-LD-E listing; not exact -EM suffix.",
+      "rights": "Not established; external marketplace image only.",
+      "local_path": null,
+      "status": "external_reference_only",
+      "public_image_approved": false
+    },
+    {
+      "asset_id": "A03",
+      "type": "rear_housing_reference",
+      "source_id": "S18",
+      "page_url": "https://www.sbcpecas.com.br/farol-grand-vitara-9807",
+      "direct_url": "https://images.tcdn.com.br/img/img_prod/659062/farol_grand_vitara_1998_1999_2000_2001_2002_2003_2004_2005_2006_2007_45161_3_16d78b7916b4f62ea68ac4433fb1425c_20230522124915.jpg",
+      "description": "Generic rear housing view for Grand Vitara headlamp; not verified as exact DEPO SKU.",
+      "rights": "Not established; external reference only.",
+      "local_path": null,
+      "status": "external_reference_only",
+      "public_image_approved": false
+    },
+    {
+      "asset_id": "A04",
+      "type": "vehicle_generation_reference",
+      "source_id": "S19",
+      "page_url": "https://www.whatcar.com/suzuki/grand-vitara/4x4/used-review/n637",
+      "direct_url": "https://m.atcdn.co.uk/a/media/780ace6433a449a9b8ff7c75c2c98668.jpg",
+      "description": "Suzuki Grand Vitara I front view; generation illustration only.",
+      "rights": "Not established; external reference only.",
+      "local_path": null,
+      "status": "external_reference_only",
+      "public_image_approved": false
+    }
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20"
+  ],
+  "conflicts": [
+    {
+      "id": "D01",
+      "issue": "DEPO catalog code vs exact aftermarket SKU",
+      "resolution": "Older DEPO catalogue row 218-1114-RD-E/EM maps to OE 35120-65D30; exact SKU 218-1114R-LD-EM maps to 35120-65D21 in exact-SKU cross-references and Suzuki EPC. Do not mix these variants.",
+      "source_ids": [
+        "S02",
+        "S04",
+        "S05",
+        "S15"
+      ]
+    },
+    {
+      "id": "D02",
+      "issue": "Brand attribution DEPO / ABAKUS / LORO",
+      "resolution": "User source and some product listings label the part DEPO; AUTODOC lists exact SKU as ABAKUS and Trodo's manufacturer contact section identifies ABAKUS. Retain source brand as DEPO but flag physical packaging/marking check before publication.",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05",
+        "S11"
+      ]
+    },
+    {
+      "id": "D03",
+      "issue": "XL-7 years and facelift",
+      "resolution": "XL-7 is conditional only for early design, with guide indicating 2002–2003; 2004–2006 XL-7 uses a different headlamp. Do not publish 2001–2006 as one range.",
+      "source_ids": [
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "id": "D04",
+      "issue": "Chevrolet Tracker fitment",
+      "resolution": "Supplier export mentions Tracker, and a general guide reports interchange; no direct Tracker EPC/OE match to 35120-65D21 for this ECE/LHD SKU was established. Exclude from public application until VIN/OE confirmation.",
+      "source_ids": [
+        "S01",
+        "S14"
+      ]
+    },
+    {
+      "id": "D05",
+      "issue": "OE service parts vs DEPO carton contents",
+      "resolution": "Suzuki EPC diagram group includes bulbs, cover, socket/cord, screw and grommet. Exact DEPO SKU listing says without bulb and without levelling motor. Do not infer remaining parts are included; package BOM is unknown.",
+      "source_ids": [
+        "S02",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "id": "D06",
+      "issue": "DIEDERICHS cross-reference specification",
+      "resolution": "Aggregator maps 6432880 to OE 35120-65D21, but catalogue descriptions conflict. Keep as unverified cross-reference, not confirmed equivalent.",
+      "source_ids": [
+        "S05",
+        "S07"
+      ]
+    }
+  ],
+  "search_log": [
+    {
+      "query": "218-1114R-LD-EM exact SKU technical data, OE, paired article",
+      "result": "Confirmed H4/P43t, right, LHD, clear indicator, ECE, without bulb and without levelling motor.",
+      "source_ids": [
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "query": "Suzuki Grand Vitara SQ420XD-3 / SQ625W front lamp EPC",
+      "result": "Confirmed 35120-65D21 UNIT, HEADLAMP RH and paired 35320-65D21 UNIT, HEADLAMP LH in LHD catalogue configurations.",
+      "source_ids": [
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "query": "TYC / ALKAR / JOHNS / KLOKKERHOLM / VAN WEZEL / PRASCO cross references",
+      "result": "Cross references separated by side and specification; DIEDERICHS kept as conflict; Lucas/MCS remain aggregator-only.",
+      "source_ids": [
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ]
+    },
+    {
+      "query": "Grand Vitara / Vitara / XL-7 / Chevrolet Tracker generation split",
+      "result": "Grand Vitara I is the core range; XL-7 restricted to early 2002–2003 candidate; 2004–2006 XL-7 excluded; Tracker not confirmed by exact OE EPC.",
+      "source_ids": [
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ]
+    },
+    {
+      "query": "DEPO catalog 218-1114 variants",
+      "result": "Adjacent older catalogue code 218-1114-RD-E/EM maps to 65D30, not exact 218-1114R-LD-EM. Conflict documented.",
+      "source_ids": [
+        "S15",
+        "S04",
+        "S05"
+      ]
+    }
+  ]
+}

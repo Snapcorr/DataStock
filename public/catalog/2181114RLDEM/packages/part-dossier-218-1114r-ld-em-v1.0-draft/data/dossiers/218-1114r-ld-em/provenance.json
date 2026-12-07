@@ -1,0 +1,104 @@
+{
+  "dossier_id": "38ec7b0d-07ea-45fa-a54d-230059daff32",
+  "claims": [
+    {
+      "field": "identity.catalog_number_original",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05",
+        "S11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "numbers.oe_references[0]",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S11"
+      ],
+      "confidence": "high_epc_confirmed"
+    },
+    {
+      "field": "numbers.oe_references[1]",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S06"
+      ],
+      "confidence": "high_epc_confirmed_paired_side"
+    },
+    {
+      "field": "identity.technical_specification",
+      "source_ids": [
+        "S01",
+        "S04",
+        "S05"
+      ],
+      "confidence": "high_catalogue_consensus_with_brand_conflict"
+    },
+    {
+      "field": "applications[0]",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S06",
+        "S08",
+        "S11"
+      ],
+      "confidence": "high_for_specific_lhd_configurations_not_universal"
+    },
+    {
+      "field": "applications[1]",
+      "source_ids": [
+        "S12",
+        "S13"
+      ],
+      "confidence": "conditional_candidate"
+    },
+    {
+      "field": "applications[3]",
+      "source_ids": [
+        "S01",
+        "S14"
+      ],
+      "confidence": "unconfirmed_excluded"
+    },
+    {
+      "field": "numbers.aftermarket_cross_references",
+      "source_ids": [
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "confidence": "mixed_confirmed_and_aggregator_only"
+    },
+    {
+      "field": "numbers.oem_service_parts",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "confidence": "high_epc_diagram_group_scope_limited"
+    },
+    {
+      "field": "assets",
+      "source_ids": [
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "confidence": "external_reference_only_not_rights_cleared"
+    }
+  ],
+  "note": "All claims are traceable to the source registry. Commercial supplier data and prices were excluded. EPC quantities are group-level and are not treated as carton contents."
+}

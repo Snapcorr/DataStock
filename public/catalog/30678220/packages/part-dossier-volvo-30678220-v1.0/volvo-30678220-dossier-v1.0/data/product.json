@@ -1,0 +1,90 @@
+{
+  "product_id": "VOLVO-30678220",
+  "brand": "Volvo",
+  "oe_number": "30678220",
+  "name_ru": "Фонарь задний левый верхний",
+  "name_en": "Rear upper left tail lamp housing",
+  "model": "XC90 I (275)",
+  "model_years": [
+    2003,
+    2004,
+    2005,
+    2006
+  ],
+  "position": {
+    "side": "left",
+    "location": "rear",
+    "section": "upper"
+  },
+  "related_oe_reference": [
+    "9483771"
+  ],
+  "confirmed_aftermarket_crosses": [
+    {
+      "brand": "Professional Parts Sweden",
+      "number": "34438220",
+      "status": "confirmed"
+    },
+    {
+      "brand": "DEPO",
+      "number": "773-1924",
+      "status": "confirmed"
+    }
+  ],
+  "other_interchange_references": [
+    {
+      "brand": "HELLA",
+      "number": "157617",
+      "status": "manufacturer code seen in dismantler catalogues; new aftermarket status not independently confirmed"
+    },
+    {
+      "brand": "Partslink",
+      "number": "166-59585L",
+      "status": "interchange reference"
+    }
+  ],
+  "not_compatible_or_not_interchange": [
+    {
+      "number": "30678221",
+      "reason": "right upper side"
+    },
+    {
+      "number": "30698141",
+      "reason": "later upper left lamp for XC90 2007–2014"
+    },
+    {
+      "number": "30612811",
+      "reason": "lower left lamp"
+    },
+    {
+      "number": "773-1934",
+      "reason": "DEPO mapping is to OE 31213381"
+    }
+  ],
+  "inventory_quantity": null,
+  "condition": null,
+  "completeness": null,
+  "vin_verified": false,
+  "photo_status": "external reference URL only; stock photos not provided",
+  "pricing_snapshot": {
+    "date": "05.12.2026",
+    "zzap_in_stock": {
+      "offers": 19,
+      "min_rub": 292,
+      "average_rub": 666,
+      "max_rub": 4000
+    },
+    "zzap_order": {
+      "offers": 89,
+      "min_rub": 240,
+      "average_rub": 700,
+      "max_rub": 38400
+    },
+    "autopiter_used_offers_rub": [
+      914,
+      1403
+    ],
+    "note": "914 RUB offer labelled right rear; excluded as non-comparable."
+  },
+  "status": "catalog identity confirmed; physical stock details pending"
+}

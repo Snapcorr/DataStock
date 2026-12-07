@@ -1,0 +1,35 @@
+{
+  "dossier_id": "da284948-a7c8-42b9-8e8d-46202be2d130",
+  "deviations": [
+    {
+      "deviation_id": "dev-001",
+      "type": "asset_download_unavailable",
+      "asset_ids": [
+        "asset-part-001",
+        "asset-vehicle-001",
+        "asset-technical-001"
+      ],
+      "description": "External product photo, vehicle preview and EPC diagram were identified, but binary retrieval failed in the current build environment. Exact URLs and provenance are retained. No synthetic product image was substituted.",
+      "impact": "ZIP contains external asset references, not local image binaries; PDF contains source links, not embedded photos.",
+      "status": "documented"
+    },
+    {
+      "deviation_id": "dev-002",
+      "type": "supplier_description_ambiguity_resolved_by_oem_epc",
+      "asset_ids": [],
+      "description": "QWERTY labels C235-51-180E with mixed descriptions ('RUECKLEUCHTENEINSATZ' / 'Фонарь задний лев'). Mazda EPC classifies it as LENS & BODY(L), RR COMB.; complete left assembly is C235-51-160E.",
+      "impact": "The supplier wording is preserved as source evidence, but the dossier uses EPC classification.",
+      "status": "resolved_with_warning"
+    },
+    {
+      "deviation_id": "dev-003",
+      "type": "epc_diagram_group_not_carton_bom",
+      "asset_ids": [
+        "asset-technical-001"
+      ],
+      "description": "EPC diagram-group quantities are not confirmed per-lamp quantities and do not establish DEPO carton contents. Product specifications state without bulb holder and without bulbs.",
+      "impact": "All OE service parts are classified separately; no inclusion is claimed.",
+      "status": "documented"
+    }
+  ]
+}

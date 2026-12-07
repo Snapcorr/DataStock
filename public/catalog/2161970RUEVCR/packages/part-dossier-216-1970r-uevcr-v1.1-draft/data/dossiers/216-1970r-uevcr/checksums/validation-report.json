@@ -1,0 +1,62 @@
+{
+  "dossier_id": "950ab853-a28a-4900-a3a7-99ab5651db07",
+  "build_id": "b2d169c4-2e92-482f-b90d-5a0cdf88b036",
+  "generated_at": "2026-12-07T22:56:08Z",
+  "checks": [
+    {
+      "name": "json_parse",
+      "status": "PASS",
+      "detail": "7 JSON files parsed."
+    },
+    {
+      "name": "json_schema",
+      "status": "PASS",
+      "detail": "data.json validates against schema.json."
+    },
+    {
+      "name": "jsonl",
+      "status": "PASS",
+      "detail": "Every non-empty line in bundle.jsonl is valid JSON."
+    },
+    {
+      "name": "yaml",
+      "status": "PASS",
+      "detail": "meta.yaml parsed or basic fallback checked."
+    },
+    {
+      "name": "pdf",
+      "status": "PASS",
+      "detail": "PDF signature and page count checked; pages=4."
+    },
+    {
+      "name": "oem_assembly_mapping",
+      "status": "PASS",
+      "detail": "Complete assembly C235-51-150E distinguished from lens/body subassembly."
+    },
+    {
+      "name": "supplier_label_resolution",
+      "status": "PASS_WITH_WARNING",
+      "detail": "QWERTY wording for C235-51-180E is preserved; Mazda EPC classification is used."
+    },
+    {
+      "name": "assets",
+      "status": "WARN",
+      "detail": "External image references remain; no physical-stock photo or local diagram binary."
+    },
+    {
+      "name": "price_exclusion",
+      "status": "PASS",
+      "detail": "Supplier prices, stock, inventory, delivery and offer-count data are not included in product facts."
+    }
+  ],
+  "warnings": [
+    "No local binary product/vehicle/technical images; references only.",
+    "Operator approval pending; package remains draft.",
+    "2008 fitment requires VIN/market/trim confirmation.",
+    "Brand attribution DEPO vs ABAKUS/LORO requires physical label inspection.",
+    "QWERTY description for C235-51-180E is ambiguous; EPC resolves it as LENS & BODY(L), not complete assembly.",
+    "EPC diagram-group quantities are not per-lamp BOM and do not prove aftermarket carton contents."
+  ],
+  "result": "validated_with_warnings",
+  "scope": "File/schema/content checks before archive; ZIP CRC and extraction test are recorded in external receipt."
+}

@@ -1,0 +1,171 @@
+{
+  "dossier_id": "950ab853-a28a-4900-a3a7-99ab5651db07",
+  "claims": [
+    {
+      "claim_id": "claim-001",
+      "field": "identity.catalog_number_original",
+      "source_ids": [
+        "src-001",
+        "src-006",
+        "src-007",
+        "src-014"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "claim-002",
+      "field": "identity.position",
+      "source_ids": [
+        "src-001",
+        "src-006",
+        "src-007",
+        "src-008",
+        "src-014"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "claim-003",
+      "field": "numbers.oe_reference",
+      "source_ids": [
+        "src-003",
+        "src-004",
+        "src-005",
+        "src-006",
+        "src-007",
+        "src-008"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "claim-004",
+      "field": "identity.bulb_types / holder / bulbs",
+      "source_ids": [
+        "src-006",
+        "src-007",
+        "src-008"
+      ],
+      "confidence": "high_as_catalog_spec"
+    },
+    {
+      "claim_id": "claim-005",
+      "field": "applications[0].public_listing_policy",
+      "source_ids": [
+        "src-001",
+        "src-006",
+        "src-007",
+        "src-008",
+        "src-009",
+        "src-010",
+        "src-011",
+        "src-012"
+      ],
+      "confidence": "medium_high_with_market_limitations"
+    },
+    {
+      "claim_id": "claim-006",
+      "field": "engine_claims",
+      "source_ids": [
+        "src-001"
+      ],
+      "confidence": "supplier_claim_only"
+    },
+    {
+      "claim_id": "claim-007",
+      "field": "numbers.aftermarket_cross_references",
+      "source_ids": [
+        "src-006",
+        "src-007",
+        "src-014"
+      ],
+      "confidence": "catalog_cross_reference"
+    },
+    {
+      "claim_id": "claim-008",
+      "field": "demand_intelligence.forum_result",
+      "source_ids": [
+        "src-016",
+        "src-017"
+      ],
+      "confidence": "bounded_search_result"
+    },
+    {
+      "claim_id": "claim-009",
+      "field": "identity.brand_conflict",
+      "source_ids": [
+        "src-003",
+        "src-006",
+        "src-007",
+        "src-008",
+        "src-019"
+      ],
+      "confidence": "documented_conflict"
+    },
+    {
+      "claim_id": "claim-010",
+      "field": "identity.ean_claims",
+      "source_ids": [
+        "src-008",
+        "src-014"
+      ],
+      "confidence": "unresolved"
+    },
+    {
+      "claim_id": "claim-011",
+      "field": "numbers.oem_assembly_structure.primary_assembly",
+      "source_ids": [
+        "src-020",
+        "src-021",
+        "src-022"
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "claim-012",
+      "field": "numbers.oem_assembly_structure.lens_body_subassembly",
+      "source_ids": [
+        "src-021",
+        "src-020"
+      ],
+      "confidence": "high_epc_classification_supplier_label_conflict_resolved"
+    },
+    {
+      "claim_id": "claim-013",
+      "field": "numbers.oem_assembly_structure.shared_and_service_parts",
+      "source_ids": [
+        "src-021",
+        "src-020"
+      ],
+      "confidence": "high_as_epc_diagram_group; quantity_scope_limited"
+    },
+    {
+      "claim_id": "claim-014",
+      "field": "numbers.oem_assembly_structure.supplier_label_resolution",
+      "source_ids": [
+        "src-020",
+        "src-021"
+      ],
+      "confidence": "high_epc_overrides_ambiguous_supplier_description"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "asset-part-001",
+      "source_id": "src-006",
+      "url": "https://cdn.spareto.com/variants/images_webp/000/922/974/large/216-1970r-uevcr-8291E1A6.webp?1793640062=",
+      "status": "external_reference_only"
+    },
+    {
+      "asset_id": "asset-vehicle-001",
+      "source_id": "src-015",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mazda_5_rear_20071102.jpg",
+      "status": "external_reference_only"
+    },
+    {
+      "asset_id": "asset-technical-001",
+      "source_id": "src-004",
+      "url": null,
+      "status": "external_reference_only"
+    }
+  ]
+}

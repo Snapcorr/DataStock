@@ -1,0 +1,185 @@
+{
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Пользовательская выгрузка: EXIST / ZZAP / QWERTY",
+      "url": null,
+      "supports": "Exact SKU 218-1114R-LD-EM; right headlamp; LHD vehicle; clear indicator; H4/P43t; without headlamp-levelling motor; listed Suzuki OE 35120-65D21; supplier fitment claims.",
+      "limitations": "Commercial supplier export; broad application line is not a VIN-level EPC check. Supplier prices, stock, delivery, offer counts and commercial codes are excluded. File contains non-relevant commercial rows.",
+      "accessed_date": "2026-12-08",
+      "file_reference": "turn22file6",
+      "input_sha256": "6f99c4745e213af8fffeb5f13d3a0d3b4bb87dc22973bd85556ea805d848cc73"
+    },
+    {
+      "source_id": "S02",
+      "title": "Suzuki Europe EPC — Grand Vitara SQ420XD-3, Front Lamp",
+      "url": "https://partsouq.com/catalogs/suzuki/diagram/vin/jsaftb83v00207536/c1w7i/record/exact/4708994/electrical-sjs7i/front-lamp-djwni/plain/",
+      "supports": "Exact OE 35120-65D21 = UNIT, HEADLAMP RH; 35320-65D21 = UNIT, HEADLAMP LH; EPC lists bulb H4LL, socket cover, bulbs, socket/cord, screws and grommet.",
+      "limitations": "Specific Europe LHD SQ420XD-3 configuration; not every Grand Vitara VIN or market. EPC diagram-group quantities are not per-headlamp BOM or DEPO carton contents.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn861236view0"
+    },
+    {
+      "source_id": "S03",
+      "title": "Suzuki EPC — Grand Vitara SQ625W, Front Lamp, 1998 model",
+      "url": "https://partsouq.com/en/catalog/genuine/parts?c=Suzuki&gid=661&q=JSAFTD62V00114659&vid=17",
+      "supports": "35120-65D21 listed as UNIT, HEADLAMP RH and 35320-65D21 as UNIT, HEADLAMP LH for an LHD Grand Vitara SQ625W.",
+      "limitations": "Specific 1998 SQ625W configuration; does not establish all engines/body styles.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn426626search0"
+    },
+    {
+      "source_id": "S04",
+      "title": "Exact aftermarket SKU technical data — DEPO 218-1114R-LD-EM",
+      "url": "https://www.trodo.com/headlight-loro-218-1114r-ld-em",
+      "supports": "Right position; ECE; H4; P43t; with indicator; clear indicator lens; electric operation; no bulb; no headlamp levelling motor; paired article 218-1114L-LD-EM; manufacturer field DEPO.",
+      "limitations": "Commercial catalogue page. Same page carries ABAKUS manufacturer contact details; brand attribution is treated as a conflict pending physical label check.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn972975view2"
+    },
+    {
+      "source_id": "S05",
+      "title": "AUTODOC OEM cross-reference — Suzuki 35120-65D21 / ABAKUS 218-1114R-LD-EM",
+      "url": "https://www.autodoc.parts/car-parts/oem/3512065d21",
+      "supports": "Exact SKU 218-1114R-LD-EM; right; LHD vehicles; H4; indicator; without bulb; without levelling motor; crystal-clear indicator; halogen; ECE; electric; P43t; paired left SKU.",
+      "limitations": "AUTODOC labels the exact article ABAKUS, not DEPO. Aggregated catalogue data, not physical product inspection.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn457217view1"
+    },
+    {
+      "source_id": "S06",
+      "title": "TYC Automotive Lighting Catalog — Grand Vitara FT/GT",
+      "url": "https://images.carid.com/tyc/info/pdf/lighting-2016-catalog.pdf#page=385",
+      "supports": "Grand Vitara FT/GT 03/1998–03/2005; TYC 20-5667-08-2 RH and 20-5668-08-2 LH; OE 35120-65D210 / 35320-65D210; H4; E13.",
+      "limitations": "TYC cross-reference, not a DEPO manufacturer mapping; does not replace VIN/market check.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn400378search43"
+    },
+    {
+      "source_id": "S07",
+      "title": "AUTODOC — ALKAR / JOHNS / DIEDERICHS cross-references",
+      "url": "https://www.autodoc.parts/car-parts/oem/3512065d21",
+      "supports": "ALKAR 2742992 and JOHNS 74 44 10 are listed as right-side H4 units against OE 35120-65D21; DIEDERICHS 6432880 is also cross-referenced.",
+      "limitations": "DIEDERICHS specifications vary across catalogue records; not promoted as a confirmed exact-spec equivalent without checking its physical/technical label.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn457217view1"
+    },
+    {
+      "source_id": "S08",
+      "title": "VAN WEZEL 5248962 — right H4 headlamp",
+      "url": "https://www.autodoc.parts/van-wezel/1294293",
+      "supports": "Right; H4; halogen; LHD vehicles; right-hand traffic; no levelling motor; paired 5248961; OE 35120-65D21; Grand Vitara I FT/HT fitment rows including 1998–2005 variants.",
+      "limitations": "Catalogue application table aggregates engine/body variants; exact VIN, body and production date remain controlling.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn457217view2"
+    },
+    {
+      "source_id": "S09",
+      "title": "PRASCO SZ0544803 / SZ0544804 side-specific cross-reference",
+      "url": "https://www.autodoc.parts/van-wezel/1294293",
+      "supports": "PRASCO SZ0544803 is right H4, no levelling motor; paired product SZ0544804 is left.",
+      "limitations": "Cross-reference data from catalogue aggregation; do not assign SZ0544804 to the right-side SKU.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn457217view2"
+    },
+    {
+      "source_id": "S10",
+      "title": "SCHLIECKMANN 50909102 right H4 cross-reference",
+      "url": "https://www.autodoc.parts/car-parts/oem/3512065d21",
+      "supports": "Right H4, white indicator, LHD vehicle, right-hand traffic, electric headlamp levelling equipment; OE 35120-65D21.",
+      "limitations": "Cross-reference listing; confirm package contents and motor configuration on physical item.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn778065search0"
+    },
+    {
+      "source_id": "S11",
+      "title": "Exact SKU eBay listing — fitment table and seller item specifics",
+      "url": "https://www.ebay.com/itm/136699761429",
+      "supports": "Exact MPN 218-1114R-LD-EM; right side; 9 listed Suzuki Grand Vitara I FT/HT variants, predominantly 1998–2005; OE 35120-65D21; cross-reference list.",
+      "limitations": "Marketplace seller data, not Suzuki EPC. Compatibility table is limited to Grand Vitara I entries; do not extend to Tracker/XL-7 from title alone.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn426626view0"
+    },
+    {
+      "source_id": "S12",
+      "title": "Go-Parts — Grand Vitara / Vitara / XL-7 headlamp generation split",
+      "url": "https://www.go-parts.com/garage/headlight-assembly-suzuki-xl-7-suzuki-grand-vitara-suzuki-vitara-1999-2006",
+      "supports": "1999–2005 Grand Vitara and 1999–2004 Vitara common design; XL-7 pre-facelift fitment limited to 2002–2003 in this guide; 2004–2006 XL-7 uses a different headlamp.",
+      "limitations": "Commercial fitment guide; not EPC. Use only as a risk flag, not as sole proof of fitment.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn400378search0"
+    },
+    {
+      "source_id": "S13",
+      "title": "Oscaro — exact ABAKUS 218-1114R-LD-EM listed for Grand Vitara XL-7 variants",
+      "url": "https://www.oscaro.es/faro-principal-suzuki-grand-vitara-xl-7-2-7-i-v6-familiar-173cv-transmision-automatica-259-23181-0-gt",
+      "supports": "Exact SKU 218-1114R-LD-EM appears in XL-7 2.7 V6 and 2.0 HDi vehicle searches.",
+      "limitations": "Commercial fitment page; no Suzuki VIN/EPC proof supplied in result. XL-7 remains conditional and restricted to matching pre-facelift configuration.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn143847search1"
+    },
+    {
+      "source_id": "S14",
+      "title": "Go-Parts — Chevrolet Tracker / Vitara headlamp guide",
+      "url": "https://www.go-parts.com/garage/front-lamp-chevrolet-tracker-1999-2004",
+      "supports": "General guide reports shared headlamp design between 1999–2004 Tracker, Vitara and Grand Vitara.",
+      "limitations": "Not a direct OE 35120-65D21 EPC confirmation for the exact ECE/LHD DEPO SKU. Chevrolet Tracker excluded from publishable fitment pending OE/VIN proof.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn400378search1"
+    },
+    {
+      "source_id": "S15",
+      "title": "DEPO catalog — adjacent 218-1114-RD-E/EM variant",
+      "url": "https://automall.md/Files/0/Depo-SZ.pdf#page=21",
+      "supports": "Older catalogue lists 218-1114-RD-E/EM with OE 35120-65D30 / 35320-65D30.",
+      "limitations": "This is not the exact SKU 218-1114R-LD-EM. Do not substitute 65D30 for 65D21; the different code is retained as a documented catalogue conflict.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn972975view1"
+    },
+    {
+      "source_id": "S16",
+      "title": "Product photo — exact SKU eBay listing",
+      "url": "https://i.ebayimg.com/images/g/TMgAAeSwIqVqHxQg/s-l1600.webp",
+      "supports": "Front-view catalog image of exact listing MPN 218-1114R-LD-EM.",
+      "limitations": "External marketplace photo; not a photo of the user's physical stock; commercial reuse rights not established.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn161941view0"
+    },
+    {
+      "source_id": "S17",
+      "title": "Front-view image — Allegro DEPO/ABAKUS right headlamp listing",
+      "url": "https://a.allegroimg.com/original/1135a5/a4fb916241fd89baaca9ba6278cc/REFLEKTOR-LAMPA-PRZOD-SUZUKI-GRAND-VITARA-I-1998-2005-PRAWY-PRAWA-DEPO-H4",
+      "supports": "Front-view visual reference for Grand Vitara I right H4 headlamp.",
+      "limitations": "Listing uses closely related 218-1114R-LD-E suffix, not the exact -EM suffix; reference only, not proof of exact package.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn778065image0"
+    },
+    {
+      "source_id": "S18",
+      "title": "Rear housing image — Suzuki Grand Vitara headlamp",
+      "url": "https://images.tcdn.com.br/img/img_prod/659062/farol_grand_vitara_1998_1999_2000_2001_2002_2003_2004_2005_2006_2007_45161_3_16d78b7916b4f62ea68ac4433fb1425c_20230522124915.jpg",
+      "supports": "Rear-view visual reference for the Grand Vitara headlamp housing and mounting points.",
+      "limitations": "Generic product image; not verified as exact DEPO SKU 218-1114R-LD-EM. Reference only.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn426626image0"
+    },
+    {
+      "source_id": "S19",
+      "title": "Suzuki Grand Vitara I vehicle image",
+      "url": "https://m.atcdn.co.uk/a/media/780ace6433a449a9b8ff7c75c2c98668.jpg",
+      "supports": "Generation-level vehicle illustration.",
+      "limitations": "Vehicle image only; does not prove fitment or part identity; reuse rights not established.",
+      "accessed_date": "2026-12-08",
+      "web_reference": "turn561474image1"
+    },
+    {
+      "source_id": "S20",
+      "title": "Forum/community search audit",
+      "url": null,
+      "supports": "Search performed for exact SKU and model headlamp interchange discussions.",
+      "limitations": "No independent owner installation report for exact SKU found. Commercial fitment pages are not counted as forum feedback.",
+      "accessed_date": "2026-12-08"
+    }
+  ],
+  "input_sha256": "6f99c4745e213af8fffeb5f13d3a0d3b4bb87dc22973bd85556ea805d848cc73"
+}

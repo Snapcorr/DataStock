@@ -722,5 +722,9 @@
   "W71945": {
     "quantity": 2,
     "quantityNote": "2 шт."
+  },
+  "SZ20012A": {
+    "quantity": null,
+    "quantityNote": ""
   }
 }

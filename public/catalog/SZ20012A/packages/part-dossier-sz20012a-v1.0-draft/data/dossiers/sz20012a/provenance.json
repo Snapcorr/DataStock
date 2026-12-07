@@ -1,0 +1,268 @@
+{
+  "dossier_id": "320e751c-003d-4ef3-b975-abb890e8f7ec",
+  "claims": [
+    {
+      "field": "numbers.oe_references[0]",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S06",
+        "S10"
+      ]
+    },
+    {
+      "field": "numbers.oe_references[1]",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ]
+    },
+    {
+      "field": "numbers.oe_references[2]",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S17"
+      ]
+    },
+    {
+      "field": "numbers.oe_references[3]",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S08",
+        "S25"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[0]",
+      "source_ids": [
+        "S08",
+        "S10",
+        "S24"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[1]",
+      "source_ids": [
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[2]",
+      "source_ids": [
+        "S07",
+        "S17"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[3]",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[4]",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[5]",
+      "source_ids": [
+        "S24"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[6]",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[7]",
+      "source_ids": [
+        "S07"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[8]",
+      "source_ids": [
+        "S16"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[9]",
+      "source_ids": [
+        "S16"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[10]",
+      "source_ids": [
+        "S16"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[11]",
+      "source_ids": [
+        "S16"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[12]",
+      "source_ids": [
+        "S16"
+      ]
+    },
+    {
+      "field": "numbers.aftermarket_cross_references[13]",
+      "source_ids": [
+        "S16"
+      ]
+    },
+    {
+      "field": "applications[0]",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S08"
+      ]
+    },
+    {
+      "field": "applications[1]",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S11",
+        "S14"
+      ]
+    },
+    {
+      "field": "applications[2]",
+      "source_ids": [
+        "S07",
+        "S10",
+        "S12",
+        "S17"
+      ]
+    },
+    {
+      "field": "applications[3]",
+      "source_ids": [
+        "S06",
+        "S13"
+      ]
+    },
+    {
+      "field": "applications[4]",
+      "source_ids": [
+        "S21",
+        "S22"
+      ]
+    },
+    {
+      "field": "applications[5]",
+      "source_ids": [
+        "S18",
+        "S26"
+      ]
+    },
+    {
+      "field": "applications[6]",
+      "source_ids": [
+        "S04",
+        "S23"
+      ]
+    },
+    {
+      "field": "assets[0]",
+      "source_ids": [
+        "S09"
+      ]
+    },
+    {
+      "field": "assets[1]",
+      "source_ids": [
+        "S10"
+      ]
+    },
+    {
+      "field": "assets[2]",
+      "source_ids": [
+        "S10"
+      ]
+    },
+    {
+      "field": "assets[3]",
+      "source_ids": [
+        "S20"
+      ]
+    },
+    {
+      "field": "assets[4]",
+      "source_ids": [
+        "S03"
+      ]
+    },
+    {
+      "field": "conflicts[0]",
+      "source_ids": [
+        "S01",
+        "S04"
+      ]
+    },
+    {
+      "field": "conflicts[1]",
+      "source_ids": [
+        "S01",
+        "S08",
+        "S22"
+      ]
+    },
+    {
+      "field": "conflicts[2]",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    {
+      "field": "conflicts[3]",
+      "source_ids": [
+        "S09",
+        "S10",
+        "S20",
+        "S03"
+      ]
+    },
+    {
+      "field": "conflicts[4]",
+      "source_ids": [
+        "S18",
+        "S26"
+      ]
+    },
+    {
+      "field": "conflicts[5]",
+      "source_ids": [
+        "S06"
+      ]
+    },
+    {
+      "field": "identity",
+      "source_ids": [
+        "S01",
+        "S07",
+        "S08",
+        "S09"
+      ]
+    }
+  ],
+  "note": "Статус источника и ограничение следует читать в sources.json."
+}

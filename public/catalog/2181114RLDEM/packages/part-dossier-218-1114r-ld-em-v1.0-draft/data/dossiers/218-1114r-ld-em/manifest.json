@@ -1,0 +1,111 @@
+{
+  "manifest_version": "1.0",
+  "dossier": {
+    "dossier_id": "38ec7b0d-07ea-45fa-a54d-230059daff32",
+    "build_id": "26cf96b8-4a65-4978-ab63-3ecceaf268f9",
+    "catalog_number_original": "218-1114R-LD-EM",
+    "catalog_number_slug": "218-1114r-ld-em",
+    "dossier_version": "1.0",
+    "generated_at": "2026-12-08T00:00:00Z",
+    "research_status": "complete_with_gaps",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  },
+  "hashing": {
+    "algorithm": "SHA-256",
+    "checksum_file": "checksums/sha256sums.txt",
+    "content_fingerprint": "c4d3d911455a1bb0dd8036a55a84b5ef96803b0f652295988fc4fbe0843bcbe0"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 1057,
+      "sha256": "d246e120f176f64015015f3cbadf13b4371adf3629733c8fc0dc344239ade9fd"
+    },
+    {
+      "path": "assets/parts/README.md",
+      "size_bytes": 810,
+      "sha256": "151ed3346a33b9596fb5bfcb0d62386fe632496f1937909331c1f6f6692c41f1"
+    },
+    {
+      "path": "assets/technical/README.md",
+      "size_bytes": 656,
+      "sha256": "7ad124eb1c7a664b4d151ea26200ba651749322810b80cbeae7f1124386976b0"
+    },
+    {
+      "path": "assets/vehicles/README.md",
+      "size_bytes": 336,
+      "sha256": "e37843440ff88fb9fec60495376ca657404af08c47dde8898c14eb4b38d6968f"
+    },
+    {
+      "path": "bundle.jsonl",
+      "size_bytes": 13393,
+      "sha256": "acd24c7ed285a80cb49e6b9f91c60344e34dcbe0ee4b55e402b91018a5ee9b1d"
+    },
+    {
+      "path": "checksums/validation-report.json",
+      "size_bytes": 2274,
+      "sha256": "a6c473cc9023f78a0562ed0a03ecda1f06ae282d80a64e537cfd483d95974d6b"
+    },
+    {
+      "path": "compendium.md",
+      "size_bytes": 12266,
+      "sha256": "20232aa2afede4fbaa880044fb874c1ae7ff58d2443c8d4f2d4b2b8ac35df41d"
+    },
+    {
+      "path": "crosscheck.md",
+      "size_bytes": 1764,
+      "sha256": "e2f7f91ba202f1765d0467fb459cf0a6b269b6aa0599b15c16934fa1e1a15f49"
+    },
+    {
+      "path": "data.json",
+      "size_bytes": 21078,
+      "sha256": "8586838a8e05122545602788f809e363e3cb8502c0588b05235a79b555be2c5f"
+    },
+    {
+      "path": "deviations.json",
+      "size_bytes": 2330,
+      "sha256": "70f3d0e954ace96416b02d7fec437587d05e5662a7e02d99d008ea5aa1ba4232"
+    },
+    {
+      "path": "listing.md",
+      "size_bytes": 1772,
+      "sha256": "443979937e682ed82ef19c3fbe0ce38c22c002d52c0d7eeba169aa1946a2b3be"
+    },
+    {
+      "path": "meta.yaml",
+      "size_bytes": 503,
+      "sha256": "62531c017e5652588ca6312b5580c8246f0e6b088c1113ad6f96cb88a9504365"
+    },
+    {
+      "path": "pdf/218-1114r-ld-em.pdf",
+      "size_bytes": 61197,
+      "sha256": "774c362cae48eea85b12013f91875991ac8e6b479491acc5844a58ef028e222a"
+    },
+    {
+      "path": "prompt.txt",
+      "size_bytes": 1448,
+      "sha256": "7ef0204896a8ac6d4ac4aef38381113bacc5a83ddbb4d2d28f062c7b2bdc1458"
+    },
+    {
+      "path": "provenance.json",
+      "size_bytes": 2205,
+      "sha256": "d84727c52c56f01889ddb664a9d74d3e64d349cdcd8db199baab83153e6a93a2"
+    },
+    {
+      "path": "schema.json",
+      "size_bytes": 1877,
+      "sha256": "ec397575fd087ed2d2f479400458b54a7b3858ff71a8eea6f023fb17a3a69328"
+    },
+    {
+      "path": "source-extracts/user-source-extract.txt",
+      "size_bytes": 1538,
+      "sha256": "14852631fd459e7ebb3f8dc46ed96706b29a168f8b0ad15c15b935c61b06a1ec"
+    },
+    {
+      "path": "sources.json",
+      "size_bytes": 11444,
+      "sha256": "5492e229659976ebe78c922d37977dd6948aa23bb3278657077aaaf254570541"
+    }
+  ]
+}

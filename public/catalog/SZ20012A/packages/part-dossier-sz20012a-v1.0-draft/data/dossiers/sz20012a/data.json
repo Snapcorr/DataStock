@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "dossier": {
+    "dossier_id": "320e751c-003d-4ef3-b975-abb890e8f7ec",
+    "build_id": "e75b09d7-5fed-46af-8cae-8d7e28163133",
+    "catalog_number_original": "SZ20012A",
+    "catalog_number_slug": "sz20012a",
+    "dossier_version": "1.0",
+    "generated_date": "2026-12-07",
+    "research_status": "complete_with_gaps",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  },
+  "identity": {
+    "brand_primary": "TYG",
+    "catalog_number_original": "SZ20012A",
+    "name_ru": "Капот передний без отверстия под воздухозаборник",
+    "name_en": "Front hood panel without vent hole",
+    "brand_country_as_supplier_listed": "Тайвань",
+    "material": null,
+    "finish": null,
+    "dimensions": null,
+    "weight": null,
+    "condition": null,
+    "quantity": null,
+    "source_ids": [
+      "S01",
+      "S07",
+      "S08",
+      "S09"
+    ]
+  },
+  "numbers": {
+    "oe_references": [
+      {
+        "number": "58300-65812",
+        "brand": "Suzuki",
+        "status": "epc_and_cross_reference",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S06",
+          "S10"
+        ]
+      },
+      {
+        "number": "58300-65810",
+        "brand": "Suzuki",
+        "status": "direct_catalog_cross",
+        "source_ids": [
+          "S06",
+          "S07",
+          "S08",
+          "S09"
+        ]
+      },
+      {
+        "number": "58300-65811",
+        "brand": "Suzuki",
+        "status": "catalog_substitution",
+        "source_ids": [
+          "S06",
+          "S07",
+          "S17"
+        ]
+      },
+      {
+        "number": "58300-65D00",
+        "brand": "Suzuki",
+        "status": "direct_catalog_cross",
+        "source_ids": [
+          "S06",
+          "S07",
+          "S08",
+          "S25"
+        ]
+      }
+    ],
+    "aftermarket_cross_references": [
+      {
+        "brand": "PartsLink",
+        "number": "SZ1230106",
+        "status": "industry_reference",
+        "source_ids": [
+          "S08",
+          "S10",
+          "S24"
+        ]
+      },
+      {
+        "brand": "SAT",
+        "number": "ST-SZ82-015-A0",
+        "status": "catalog_cross",
+        "source_ids": [
+          "S15",
+          "S16"
+        ]
+      },
+      {
+        "brand": "Sigma",
+        "number": "SZ8200150-1000",
+        "status": "catalog_cross",
+        "source_ids": [
+          "S07",
+          "S17"
+        ]
+      },
+      {
+        "brand": "King",
+        "number": "SZ252-01A",
+        "status": "catalog_cross",
+        "source_ids": [
+          "S07"
+        ]
+      },
+      {
+        "brand": "King",
+        "number": "1792102-9",
+        "status": "catalog_reference_as_listed",
+        "source_ids": [
+          "S07"
+        ]
+      },
+      {
+        "brand": "Replacement AP",
+        "number": "SZ1105",
+        "status": "catalog_cross",
+        "source_ids": [
+          "S24"
+        ]
+      },
+      {
+        "brand": "Не установлен",
+        "number": "SK5301B",
+        "status": "candidate",
+        "source_ids": [
+          "S07"
+        ]
+      },
+      {
+        "brand": "Не установлен",
+        "number": "WL-423AN",
+        "status": "candidate",
+        "source_ids": [
+          "S07"
+        ]
+      },
+      {
+        "brand": "BLIC",
+        "number": "6803-00-6824280P",
+        "status": "candidate",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "brand": "Equal Quality",
+        "number": "L03510",
+        "status": "candidate",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "brand": "API",
+        "number": "SZ82001501000",
+        "status": "candidate",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "brand": "Body Parts",
+        "number": "SZGVT98-330",
+        "status": "candidate",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "brand": "Diederichs",
+        "number": "6432810",
+        "status": "candidate",
+        "source_ids": [
+          "S16"
+        ]
+      },
+      {
+        "brand": "Professional Parts",
+        "number": "6824280",
+        "status": "candidate",
+        "source_ids": [
+          "S16"
+        ]
+      }
+    ],
+    "excluded_numbers": [
+      "SZ20012B",
+      "58300-65D11",
+      "57300-65810",
+      "57300-65811",
+      "SZ20024A",
+      "SDSHSL",
+      "SDSHSXL",
+      "FCU55046XXX",
+      "FCU77067XXX"
+    ]
+  },
+  "applications": [
+    {
+      "application_id": "app-001",
+      "model": "Suzuki Grand Vitara",
+      "generation": "I / FT, HT (GT)",
+      "years": "1998–2005; каталог TYG 1999–2005",
+      "body_codes": [
+        "SQ420W-3",
+        "SQ625W-3"
+      ],
+      "engines": [
+        "J20A 2.0",
+        "H25A 2.5"
+      ],
+      "status": "epc_confirmed_configurations",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S08"
+      ],
+      "condition": "Только старый кузов без воздухозаборника; 1998 и переходный 2005 по VIN."
+    },
+    {
+      "application_id": "app-002",
+      "model": "Suzuki Escudo",
+      "generation": "II",
+      "years": "1997–2005",
+      "body_codes": [
+        "TA52W",
+        "TL52W"
+      ],
+      "engines": [
+        "J20A 2.0"
+      ],
+      "status": "conditional_catalog_and_used_record",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S11",
+        "S14"
+      ],
+      "condition": "TA52W и TL52W имеют отдельные подтверждения; прочие кузова только по VIN/номеру старого капота."
+    },
+    {
+      "application_id": "app-003",
+      "model": "Suzuki Grand Vitara XL-7",
+      "generation": "I",
+      "years": "2001–2006",
+      "body_codes": [
+        "JA627W-2"
+      ],
+      "engines": [
+        "H27A 2.7"
+      ],
+      "status": "conditional_catalog",
+      "source_ids": [
+        "S07",
+        "S10",
+        "S12",
+        "S17"
+      ],
+      "condition": "JA627W-2 MY2004 по индексу EPC; 2001/2006 проверить отдельно; дизель с воздухозаборником исключить."
+    },
+    {
+      "application_id": "app-004",
+      "model": "Suzuki Grand Escudo",
+      "generation": "I",
+      "years": "2000–2005",
+      "body_codes": [
+        "TX92W"
+      ],
+      "engines": [
+        "H27A 2.7"
+      ],
+      "status": "conditional_used_record",
+      "source_ids": [
+        "S06",
+        "S13"
+      ],
+      "condition": "Есть запись 2003 года; проверить frame и капот без воздухозаборника."
+    },
+    {
+      "application_id": "app-005",
+      "model": "Suzuki Vitara",
+      "generation": "II (Северная Америка)",
+      "years": "1999–2004",
+      "body_codes": [],
+      "engines": [
+        "2.0 (конфигурация 1999)"
+      ],
+      "status": "conditional_catalog",
+      "source_ids": [
+        "S21",
+        "S22"
+      ],
+      "condition": "Имеется OE в конкретной конфигурации; не все версии."
+    },
+    {
+      "application_id": "app-006",
+      "model": "Chevrolet Tracker",
+      "generation": "II",
+      "years": "1999–2004",
+      "body_codes": [],
+      "engines": [],
+      "status": "candidate_not_for_publication",
+      "source_ids": [
+        "S18",
+        "S26"
+      ],
+      "condition": "Различия передней кромки/решетки; обратная EPC-проверка не завершена."
+    },
+    {
+      "application_id": "app-007",
+      "model": "Suzuki Grand Vitara / Escudo",
+      "generation": "дизельные исполнения",
+      "years": "не задано",
+      "body_codes": [
+        "SQ420WD-3",
+        "JA420WD-4"
+      ],
+      "engines": [],
+      "status": "excluded_automatic_fitment",
+      "source_ids": [
+        "S04",
+        "S23"
+      ],
+      "condition": "58300-65D11 с отдельным воздухозаборником; не приравнивать к SZ20012A."
+    }
+  ],
+  "technical_constraints": [
+    "Без отверстия под воздухозаборник; не подменять SZ20012B.",
+    "Капот как кузовная панель; петли, замок, упор, утеплитель в EPC отдельные позиции; фактическая комплектация неизвестна.",
+    "Материал, толщина, масса, размеры, цвет и тип грунта именно TYG не проверены.",
+    "Проверить отверстия под форсунки, зеркало, молдинг и совпадение кромок с решеткой и фарами.",
+    "До окраски провести сухую примерку в кузовном сервисе, проверить зазоры, петли и фиксацию замка.",
+    "Не заявлять все двигатели или все кузова автоматически; мощность не является критерием идентификации капота."
+  ],
+  "demand_intelligence": {
+    "supplier_presence": [
+      "Exist",
+      "Автопитер",
+      "ЕвроАвто"
+    ],
+    "forum_results": [
+      {
+        "source_id": "S18",
+        "finding": "Обсуждение перестановки решетки и фар: участники отмечают отличия кромки капота, расходятся во мнениях."
+      },
+      {
+        "source_id": "S19",
+        "finding": "Владелец Escudo 2000 отмечает парковочное зеркало на капоте."
+      }
+    ],
+    "exact_sku_forum_installation": "Не найдено в просмотренных результатах.",
+    "search_volume": null,
+    "interpretation": "Торговая представленность не равна продажам; числовой спрос не измерялся."
+  },
+  "seo": {
+    "primary_title": "Капот TYG SZ20012A Suzuki Grand Vitara I 1998–2005 без воздухозаборника",
+    "avito_title": "Капот Suzuki Grand Vitara I TYG SZ20012A",
+    "description": "Капот TYG SZ20012A для Suzuki Grand Vitara первого поколения, исполнение без отверстия под воздухозаборник. Каталожные номера Suzuki: 58300-65812, 58300-65810, 58300-65811, 58300-65D00. Возможна применимость к Escudo II, XL-7 I и Grand Escudo при совпадении оригинального номера и кузова. Для переходного 2005 года и крайних годов выпуска необходима проверка VIN/номера кузова. Не для нового поколения JT и капота с воздухозаборником. Состояние, цвет, комплектность и маркировка уточняются по фактическому товару.",
+    "keywords": [
+      "SZ20012A",
+      "58300-65812",
+      "5830065812",
+      "58300-65810",
+      "5830065810",
+      "58300-65811",
+      "5830065811",
+      "58300-65D00",
+      "5830065D00",
+      "SZ1230106",
+      "капот Сузуки Гранд Витара",
+      "капот Suzuki Grand Vitara 1",
+      "капот Эскудо без воздухозаборника",
+      "капот Suzuki Escudo TA52W TL52W",
+      "капот XL-7 JA627",
+      "капот Grand Escudo TX92W"
+    ],
+    "volume_measured": false
+  },
+  "assets": [
+    {
+      "asset_id": "A01",
+      "type": "exact_sku_catalog_reference",
+      "source_id": "S09",
+      "page_url": "https://jepimportaciones.com.ec/todas/401-capot-suzuki-grand-vitara-99-.html",
+      "direct_url": "https://jepimportaciones.com.ec/401-large_default/capot-suzuki-grand-vitara-99-.jpg",
+      "description": "Точный артикул SZ20012A в карточке JEP; не складское фото",
+      "rights": "Не установлены права на коммерческую публикацию",
+      "local_path": null,
+      "status": "external_reference_only",
+      "public_image_approved": false
+    },
+    {
+      "asset_id": "A02",
+      "type": "analogue_reference",
+      "source_id": "S10",
+      "page_url": "https://www.go-parts.com/0106-suzuki-xl-7-hood-p-900169863.html",
+      "direct_url": "https://cdn.go-parts.com/w600/catalog/product/S/Z/SZ1105_1_2.jpg",
+      "description": "Вид аналога SZ1230106 спереди; не TYG",
+      "rights": "Не установлены",
+      "local_path": null,
+      "status": "external_reference_only",
+      "public_image_approved": false
+    },
+    {
+      "asset_id": "A03",
+      "type": "analogue_reference",
+      "source_id": "S10",
+      "page_url": "https://www.go-parts.com/0106-suzuki-xl-7-hood-p-900169863.html",
+      "direct_url": "https://cdn.go-parts.com/w600/catalog/product/S/Z/SZ1105_2_2.jpg",
+      "description": "Вид аналога SZ1230106 под углом; не TYG",
+      "rights": "Не установлены",
+      "local_path": null,
+      "status": "external_reference_only",
+      "public_image_approved": false
+    },
+    {
+      "asset_id": "A04",
+      "type": "vehicle_reference",
+      "source_id": "S20",
+      "page_url": "https://commons.wikimedia.org/wiki/File:01-03_Suzuki_Grand_Vitara.jpg",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/01-03_Suzuki_Grand_Vitara.jpg",
+      "description": "Grand Vitara 2001–2003; MercurySable99",
+      "rights": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "local_path": null,
+      "status": "external_reference_only",
+      "public_image_approved": false
+    },
+    {
+      "asset_id": "A05",
+      "type": "technical_diagram_reference",
+      "source_id": "S03",
+      "page_url": "https://partsouq.com/en/catalog/genuine/parts?c=Suzuki&gid=807&q=JSAFTD62V00204876&ssd=%24%2AKwEiFgcWXWF0JF5cI1Umc3puTklXbn9ybAl2JWZ4eFdaQldSHQNtIkcmJyIhIix-cQAAAAC0Mx0h%24&vid=17",
+      "direct_url": null,
+      "description": "EPC 204, FRONT HOOD PANEL, позиция 1",
+      "rights": "Не установлены",
+      "local_path": null,
+      "status": "external_reference_only",
+      "public_image_approved": false
+    }
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26"
+  ],
+  "conflicts": [
+    {
+      "id": "D01",
+      "issue": "SQ420WD-3 в исходнике",
+      "resolution": "Исключен из автоприменимости: EPC выделяет 58300-65D11",
+      "source_ids": [
+        "S01",
+        "S04"
+      ]
+    },
+    {
+      "id": "D02",
+      "issue": "1998–2005 vs 1999–2005",
+      "resolution": "1998 и переходный 2005 условно по VIN; новый кузов JT исключен",
+      "source_ids": [
+        "S01",
+        "S08",
+        "S22"
+      ]
+    },
+    {
+      "id": "D03",
+      "issue": "Утеплители в аналогах",
+      "resolution": "STP SDSHSL/SDSHSXL, SDS Exclusive FCU55046XXX/FCU77067XXX исключены",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    {
+      "id": "D04",
+      "issue": "Фото не скачаны",
+      "resolution": "DNS/сетевой доступ и отдельный инструмент загрузки не позволили получить бинарные файлы; 5 ссылок, без синтетических подмен",
+      "source_ids": [
+        "S09",
+        "S10",
+        "S20",
+        "S03"
+      ]
+    },
+    {
+      "id": "D05",
+      "issue": "Tracker и родственные кузова",
+      "resolution": "Не включены в публикацию без точной обратной EPC-проверки",
+      "source_ids": [
+        "S18",
+        "S26"
+      ]
+    },
+    {
+      "id": "D06",
+      "issue": "Оригинальная цепочка замен",
+      "resolution": "PartSouq показывает substitutions; порядок заводской замены не доказан",
+      "source_ids": [
+        "S06"
+      ]
+    }
+  ],
+  "search_log": [
+    "SZ20012A + hood / TYG / Suzuki",
+    "58300-65812 + SQ420W-3 / SQ420WD-3 / SQ625W-3",
+    "58300-65810 substitutions",
+    "SZ1230106 / ST-SZ82-015-A0 / cross references",
+    "Escudo TA52W / TL52W; XL-7 JA627W; TX92W",
+    "форумы Suzuki Club / Drom / ZukiWorld / Edmunds; hood interchange",
+    "каталожные изображения точного SKU, аналога и автомобиля"
+  ]
+}
