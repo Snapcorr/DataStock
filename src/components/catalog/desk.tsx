@@ -229,12 +229,20 @@ export function CatalogDesk({
                           <Link
                             to="/"
                             search={{ ...search, id: part.id }}
-                            className={active ? "lot-row is-on flex min-h-14 flex-col gap-1 px-4 py-3" : "lot-row flex min-h-14 flex-col gap-1 px-4 py-3"}
+                            className={
+                              part.status === "dossier"
+                                ? active
+                                  ? "lot-row is-on flex min-h-14 flex-col gap-1 px-4 py-3"
+                                  : "lot-row flex min-h-14 flex-col gap-1 px-4 py-3"
+                                : active
+                                  ? "lot-row is-wait is-on flex min-h-14 flex-col gap-1 px-4 py-3"
+                                  : "lot-row is-wait flex min-h-14 flex-col gap-1 px-4 py-3"
+                            }
                           >
                             <span className="flex items-center justify-between gap-3">
                               <span className="flex min-w-0 items-center gap-2">
-                                <StatusDot status={part.status} titled={Boolean(part.title.trim())} />
-                                <span className="truncate font-mono text-sm text-terra">{part.catalogNumber}</span>
+                                <StatusDot status={part.status} />
+                                <span className={part.status === "dossier" ? "truncate font-mono text-sm text-terra" : "truncate font-mono text-sm text-wait"}>{part.catalogNumber}</span>
                               </span>
                               <span className="shrink-0 text-xs text-muted">{part.quantityNote}</span>
                             </span>
@@ -259,7 +267,7 @@ export function CatalogDesk({
             <div className="sheet corner-plate px-6 py-8">
               <p className="sheet-title">Карточка</p>
               <p className="mt-4 max-w-md text-base leading-7 text-fg">Выберите номер слева. Откроется лот: название, количество, фото и файлы.</p>
-              <p className="mt-3 text-sm text-muted">Зелёная метка — досье уже лежит. Терракотовый номер — сам лот.</p>
+              <p className="mt-3 text-sm text-muted">Зелёная метка — досье уже лежит. Жёлтый номер — слот есть, досье ещё нет.</p>
             </div>
           )}
         </section>
@@ -346,10 +354,15 @@ function ShelfButton({
   );
 }
 
-function StatusDot({ status, titled }: { status: PartRecord["status"]; titled: boolean }) {
-  const tone = status === "dossier" ? "bg-ok" : titled ? "bg-terra" : "bg-line";
-  const label = status === "dossier" ? "досье" : titled ? "есть название" : "пустой слот";
-  return <span className={`size-2 shrink-0 ${tone}`} title={label} aria-hidden="true" />;
+function StatusDot({ status }: { status: PartRecord["status"] }) {
+  const loaded = status === "dossier";
+  return (
+    <span
+      className={loaded ? "size-2 shrink-0 bg-ok" : "size-2 shrink-0 bg-wait"}
+      title={loaded ? "досье уже лежит" : "номер есть, досье ещё нет"}
+      aria-hidden="true"
+    />
+  );
 }
 
 function downloadJson(payload: unknown, filename: string) {

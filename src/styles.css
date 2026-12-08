@@ -19,6 +19,7 @@
   --color-terra: #d4785a;
   --color-ink: #1c1412;
   --color-ok: #8fb184;
+  --color-wait: #e3c15a;
   --radius-card: 0px;
 }
 
@@ -275,6 +276,10 @@
   transform: translateX(4px);
   border-left-color: var(--color-terra);
   background: var(--color-raised);
+}
+
+.lot-row.is-wait {
+  border-left-color: var(--color-wait);
 }
 
 .lot-row.is-on {

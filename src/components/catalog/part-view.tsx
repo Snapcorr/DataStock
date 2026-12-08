@@ -69,17 +69,17 @@ export function PartView({
             className={
               part.status === "dossier"
                 ? "term-mark text-xs font-medium text-ok"
-                : "term-mark text-xs font-medium text-muted"
+                : "term-mark text-xs font-medium text-wait"
             }
           >
-            {part.status === "dossier" ? "Досье загружено" : "Каркас, ждёт ZIP"}
+            {part.status === "dossier" ? "Досье загружено" : "Номер есть, досье ещё нет"}
           </span>
           <span className="font-mono text-xs text-muted">правка {part.updatedAt}</span>
         </div>
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-0">
             <p className="text-xs tracking-widest text-ok uppercase">Лот</p>
-            <h1 className="font-mono text-3xl font-medium tracking-tight text-balance text-terra">
+            <h1 className={part.status === "dossier" ? "font-mono text-3xl font-medium tracking-tight text-balance text-terra" : "font-mono text-3xl font-medium tracking-tight text-balance text-wait"}>
               {part.catalogNumber}
             </h1>
           </div>
