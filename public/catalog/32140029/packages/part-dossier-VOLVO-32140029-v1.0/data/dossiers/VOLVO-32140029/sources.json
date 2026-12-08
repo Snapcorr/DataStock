@@ -1,0 +1,204 @@
+{
+  "sources": [
+    {
+      "id": "SRC-001",
+      "type": "user_uploaded_supplier_catalog",
+      "name": "QWERTY search results for VOLVO 32140029",
+      "locator": "assets/source-material/source-material-original.txt; lines 14-82, 85-683",
+      "supports": [
+        "Target VOLVO 32140029; oil filter; 7 target offers; Volvo 31372212 in original replacements; broad analogue list."
+      ],
+      "limitations": "Supplier listing, not OEM EPC. Repeated offers were deduplicated for the matrix."
+    },
+    {
+      "id": "SRC-002",
+      "type": "user_uploaded_supplier_catalog",
+      "name": "EXIST results for VOLVO 32140029",
+      "locator": "assets/source-material/source-material-original.txt; lines 697-1590",
+      "supports": [
+        "Requested part identified as engine oil filter cartridge; 80 search results; cross offers including Filtron, Hengst, Mahle, UFI, Bosch, MANN and others."
+      ],
+      "limitations": "Retailer results; listings are not all independently verified fitments."
+    },
+    {
+      "id": "SRC-003",
+      "type": "user_uploaded_supplier_catalog",
+      "name": "EXIST product detail for MAHLE OX 1206D",
+      "locator": "assets/source-material/source-material-original.txt; lines 1632-1674",
+      "supports": [
+        "OX 1206D; oil filter cartridge; stated applications across Volvo, Geely, Lynk & Co, Polestar and Mercedes; source-stated dimensions."
+      ],
+      "limitations": "The page does not itself show an OE cross-reference to 32140029. External catalogs were used to assess the relation."
+    },
+    {
+      "id": "SRC-004",
+      "type": "user_uploaded_supplier_catalog",
+      "name": "ZZap results for VOLVO 32140029",
+      "locator": "assets/source-material/source-material-original.txt; lines 2375-3434",
+      "supports": [
+        "31 replacement entries; 282 special offers for the requested number; in-stock and order offer counts; seller listings."
+      ],
+      "limitations": "Supplier marketplace counts are snapshot-specific and include duplicate sellers/locations; no prices carried into dossier."
+    },
+    {
+      "id": "SRC-005",
+      "type": "dealer_parts_catalog",
+      "name": "Volvo Dealer Parts — 32140029",
+      "url": "https://www.volvodealerparts.com/oem-parts/volvo-oil-filter-32140029",
+      "supports": [
+        "Volvo 32140029 is an engine oil filter element; replaces 31372212; 2020 S60 2.0L example."
+      ],
+      "limitations": "Dealer-retailer catalog; VIN confirmation still required."
+    },
+    {
+      "id": "SRC-006",
+      "type": "Volvo_specialist_catalog",
+      "name": "IPD — Volvo 32140029 interchange and fitment notes",
+      "url": "https://www.ipdusa.com/LP/aaia/cpcf/Volvo/32140029",
+      "supports": [
+        "Interchange to Volvo 31372212; MAHLE OX1075D/OX1075DECO; MANN HU8014Z; UFI 2511000; early-style 2.0 VEA cartridge."
+      ],
+      "limitations": "Aftermarket Volvo specialist, not Volvo factory EPC."
+    },
+    {
+      "id": "SRC-007",
+      "type": "Volvo_specialist_technical_note",
+      "name": "IPD — early filter / diamond-stamp housing warning",
+      "url": "https://www.ipdusa.com/products/11974/Engine-Oil-Filter-Cartridge-Early-Style-w-o-Diamond-Stamp-VEA-DrivE-20-4-Cylinder-Genuine-Volvo-32140029",
+      "supports": [
+        "32140029 is early style; 2019+ vehicles may have later housing with diamond stamp; later style requires Volvo OE 32257032; detailed factory-code/serial-number conditions."
+      ],
+      "limitations": "Specialist fitment guidance; VIN/engine serial must be checked."
+    },
+    {
+      "id": "SRC-008",
+      "type": "manufacturer_catalog",
+      "name": "MAHLE Filters Light Vehicle catalog FI-20-26",
+      "url": "https://www.mahle-aftermarket.com/media/local-media-north-america/catalogs-and-lit-pictures/fi-20-26_web.pdf",
+      "supports": [
+        "MAHLE OX1075D and OX1075D ECO cross to Volvo 31372212; OX1075D technical dimensions in the specification section."
+      ],
+      "limitations": "The retrieved MAHLE catalog lists 31372212 rather than the later 32140029 number; relationship to 32140029 is via supersession/interchange catalogs."
+    },
+    {
+      "id": "SRC-009",
+      "type": "manufacturer_catalog",
+      "name": "MANN-FILTER HU 8014 z product page",
+      "url": "https://www.mann-filter.com/en/catalog/search-results/product.html/hu8014z_mann-filter.html",
+      "supports": [
+        "HU 8014 z; dimensions 73 x 20 x 105 mm; gasket; Volvo S60/V60/S90/V90/V40/XC40/XC60/XC90 and Geely Tugella application."
+      ],
+      "limitations": "Manufacturer catalog fitment still requires engine/VIN check."
+    },
+    {
+      "id": "SRC-010",
+      "type": "manufacturer_catalog",
+      "name": "Hengst E217H D310 product page",
+      "url": "https://catalog.hengst.com/en/online-catalog/product/2778130000-02/sy/",
+      "supports": [
+        "E217H D310; EDP 2778130000; EAN 4030776032772; dimensions; OE 32140029 and 31372212/31372214; Volvo engine applications."
+      ],
+      "limitations": "Manufacturer application list varies by market and model year."
+    },
+    {
+      "id": "SRC-011",
+      "type": "manufacturer_catalog",
+      "name": "UFI 25.110.00 product PDF",
+      "url": "https://ufi-aftermarket.com/EU/en/product/item/25.110.00?download=true&print=true#page=6",
+      "supports": [
+        "UFI 25.110.00 dimensions and weight; application list; cross references to Volvo 32140029/31372212/31372214, Geely 1056025900/8888843536, MAHLE OX1075D, MANN HU8014Z, Hengst E217HD310 and other brands."
+      ],
+      "limitations": "Same cross-reference table also contains 32040129, which appears to be a digit-transposition anomaly and is not treated as valid without confirmation."
+    },
+    {
+      "id": "SRC-012",
+      "type": "manufacturer_catalog",
+      "name": "JS Filters OE0123 catalogue",
+      "url": "https://jsfilter.jp/catalogue/filter/627375/OE0123",
+      "supports": [
+        "OE0123 dimensions; Volvo and Geely cross references; engine codes and model applications."
+      ],
+      "limitations": "Aftermarket manufacturer catalog; its fitment data is not a substitute for VIN/EPC validation."
+    },
+    {
+      "id": "SRC-013",
+      "type": "manufacturer_catalog_pdf",
+      "name": "MEYLE Volvo catalogue",
+      "url": "https://www.meyle.com/fileadmin/user_upload/service/downloads/kataloge/092016/Kat_Linie-Volvo_en.pdf#page=183",
+      "supports": [
+        "MEYLE 514 322 0005; references 31372212 and 32140029; filter insert; catalogue dimensions and Volvo model families."
+      ],
+      "limitations": "Older catalog edition; verify current product status."
+    },
+    {
+      "id": "SRC-014",
+      "type": "manufacturer_catalog",
+      "name": "METACO 1020-282",
+      "url": "https://metaco.parts/en/catalog/1020282",
+      "supports": [
+        "Cross references including Volvo 32140029/31372212/31372214 and Geely references; analogue list includes OX1075D, OX1075DECO and OX1206D; broad Volvo/Geely fitment."
+      ],
+      "limitations": "METACO aftermarket catalog, not Volvo factory EPC."
+    },
+    {
+      "id": "SRC-015",
+      "type": "aftermarket_catalog",
+      "name": "FitinPart MAHLE/KNECHT OX1206D",
+      "url": "https://www.fitinpart.sg/v2/de-de/product/50384192/mahleknecht-ox-1206d",
+      "supports": [
+        "OX1206D catalog page lists Volvo 32140029, 31372212, 31372214 and Geely OE references; Volvo and Geely applications."
+      ],
+      "limitations": "Third-party catalog; no official MAHLE technical sheet for OX1206D was located in this research pass."
+    },
+    {
+      "id": "SRC-016",
+      "type": "community_discussion",
+      "name": "Reddit r/Volvo — oil service discussion",
+      "url": "https://www.reddit.com/r/Volvo/comments/1khg2r6",
+      "supports": [
+        "A service invoice quoted in the discussion includes a MAHLE oil filter kit with part number 32140029."
+      ],
+      "limitations": "The thread does not assess filter performance or interchangeability; insufficient for community-frequency ranking."
+    },
+    {
+      "id": "SRC-017",
+      "type": "product_image_reference",
+      "name": "Genuine Volvo 32140029 image",
+      "url": "https://i.ebayimg.com/images/g/MpsAAOSw-7lik5RO/s-l1200.jpg",
+      "supports": [
+        "Illustrative image reference for the genuine Volvo cartridge and seals."
+      ],
+      "limitations": "Retailer/marketplace image, not a manufacturer image; not embedded in the ZIP."
+    },
+    {
+      "id": "SRC-018",
+      "type": "product_image_reference",
+      "name": "MAHLE OX1075D image",
+      "url": "https://shop.r10s.jp/jpit/cabinet/oil-yunyu/202012/ox1075d-1.jpg",
+      "supports": [
+        "Illustrative image reference for MAHLE OX1075D cartridge and seals."
+      ],
+      "limitations": "Retailer image; not embedded in the ZIP."
+    },
+    {
+      "id": "SRC-019",
+      "type": "product_image_reference",
+      "name": "MANN HU 8014 z image",
+      "url": "https://www.filterfinder.fr/cdn/shop/files/HU_8014_z_image1_1280x1147_to_1280x1280_e93afef2-2a0e-4aea-97fd-5efb9679e01c_1000x1000.webp?v=1772715458",
+      "supports": [
+        "Illustrative image reference for MANN HU 8014 z cartridge and seals."
+      ],
+      "limitations": "Retailer image; not embedded in the ZIP."
+    },
+    {
+      "id": "SRC-020",
+      "type": "product_image_reference",
+      "name": "Hengst E217H D310 image",
+      "url": "https://cdn.autodoc.de/thumb?id=11066489&lng=pl&m=0&n=0&rev=94078007",
+      "supports": [
+        "Illustrative image reference for Hengst E217H D310 cartridge and seals."
+      ],
+      "limitations": "Retailer image; not embedded in the ZIP."
+    }
+  ]
+}

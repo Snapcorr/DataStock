@@ -1,0 +1,66 @@
+{
+  "dossier_id": "VOLVO-32140029-2026-12-08-v1.0",
+  "generated_at": "2026-12-08T03:26:18Z",
+  "claims": [
+    {
+      "claim": "VOLVO 32140029 is an engine oil filter insert/cartridge and Volvo 31372212 is its predecessor/replacement number",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002",
+        "SRC-005",
+        "SRC-006"
+      ],
+      "strength": "supplier_and_dealer_catalog"
+    },
+    {
+      "claim": "MAHLE OX1075D is a strong cross-reference; MAHLE catalog maps older Volvo OE 31372212 to OX1075D",
+      "source_ids": [
+        "SRC-006",
+        "SRC-008",
+        "SRC-011"
+      ],
+      "strength": "multiple_catalogs_including_manufacturer"
+    },
+    {
+      "claim": "MANN HU8014Z, HENGST E217H D310, UFI 25.110.00 cross-reference the target OE number",
+      "source_ids": [
+        "SRC-009",
+        "SRC-010",
+        "SRC-011"
+      ],
+      "strength": "manufacturer_catalogs"
+    },
+    {
+      "claim": "MAHLE OX1206D is a separate catalog-listed candidate cross but lacks official MAHLE catalog confirmation in this research pass",
+      "source_ids": [
+        "SRC-003",
+        "SRC-014",
+        "SRC-015"
+      ],
+      "strength": "multiple_aftermarket_catalogs",
+      "limitation": "not confirmed in retrieved MAHLE FI-20-26"
+    },
+    {
+      "claim": "2019+ Volvo vehicles may have later diamond-stamp housing requiring OE 32257032",
+      "source_ids": [
+        "SRC-007"
+      ],
+      "strength": "Volvo_specialist_technical_fitment_note"
+    },
+    {
+      "claim": "32040129 is likely a digit-transposition anomaly",
+      "source_ids": [
+        "SRC-011"
+      ],
+      "strength": "single_catalog_anomaly",
+      "limitation": "do not use without confirmation"
+    },
+    {
+      "claim": "Community frequency cannot be ranked from available evidence",
+      "source_ids": [
+        "SRC-016"
+      ],
+      "strength": "limited_forum_review"
+    }
+  ]
+}

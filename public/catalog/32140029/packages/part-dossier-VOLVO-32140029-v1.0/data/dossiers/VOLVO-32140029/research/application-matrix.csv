@@ -1,0 +1,18 @@
+﻿make;model_family;engine_code_examples;application_source;fitment_status;notes
+VOLVO;S60 II / S60 III;"B4154T5; B4204T11; B4204T23; B4204T29; D4204T5; D4204T14; D4204T20";"SRC-009;SRC-010;SRC-011;SRC-012";catalogue-level;Exact engine/year and housing version must be verified
+VOLVO;S80 II;B4204T11;"SRC-010;SRC-011;SRC-012";catalogue-level;Do not generalize to every S80 engine
+VOLVO;S90 II;"B4204T23; B4204T27; B4204T35; D4204T14";"SRC-009;SRC-011;SRC-012";catalogue-level;Late housing may require 32257032
+VOLVO;V40 / V40 Cross Country;"B4154T4; B4154T5; B4204T19; D4204T8; D4204T14";"SRC-010;SRC-012";catalogue-level;Engine-specific
+VOLVO;V60 / V60 II;"B4204T11; B4204T23; B420T5; D4204T5";"SRC-009;SRC-010;SRC-011;SRC-012";catalogue-level;Engine-specific
+VOLVO;V70 III / V90 II;"D4204T5; D4204T7; D4204T14; D4204T23; B4204T23; B4204T29";"SRC-010;SRC-011;SRC-012";catalogue-level;Engine-specific
+VOLVO;XC40;"B420T4; B420T5; B420T2; D4204T16; D4204T12; B4204T47";"SRC-009;SRC-011;SRC-012";catalogue-level;Check factory code/serial for later vehicles
+VOLVO;XC60 I / XC60 II;"B4204T11; B4204T20; B4204T23; D4204T5; D4204T14; D420T2";"SRC-009;SRC-010;SRC-011;SRC-012";catalogue-level;Late housing may require 32257032
+VOLVO;XC70 II;"B4204T11; D4204T5";"SRC-010;SRC-011";catalogue-level;Engine-specific
+VOLVO;XC90 II;"B4204T26; B4204T29; B4204T35; D4204T14; D4204T23";"SRC-009;SRC-010;SRC-011";catalogue-level;Later 2019+ filter housing must be inspected
+GEELY;Tugella (FY11);JLH-4G20TDB / 4G20TDB;"SRC-009;SRC-011;SRC-012;SRC-014;SRC-015";catalogue-level;Catalogues differ on production date ranges
+GEELY;Monjaro / Xingyue L (KX11);"JLH-4G20TDB; JLH-4G20TDJ; JLH-4G20TDH";"SRC-012;SRC-014;SRC-015";catalogue-level;Verify local-market engine code
+GEELY;Atlas II (FX11-J1);JLH-4G20TDJ;"SRC-012;SRC-015";catalogue-level;Verify exact market and engine
+GEELY;Okavango L (VX11-A1);JLH-4G20TDJ;"SRC-012;SRC-015";catalogue-level;Verify exact market and engine
+GEELY;Preface (FS11);JLH-4G20TD / JLH-4G20TDJ;"SRC-012;SRC-015";catalogue-level;Verify exact market and engine
+LYNK & CO;05 / 09 / 900;JLH-4G20TDC;"SRC-012;SRC-015";catalogue-level;Third-party/aftermarket catalogue application
+POLESTAR;Polestar 1;B4204T25;"SRC-011;SRC-015";catalogue-level;Verify exact vehicle/VIN

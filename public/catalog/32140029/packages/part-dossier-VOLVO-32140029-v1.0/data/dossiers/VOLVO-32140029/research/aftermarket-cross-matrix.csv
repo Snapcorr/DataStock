@@ -1,0 +1,21 @@
+﻿brand;part_number;confidence;basis;source_ids;notes
+MAHLE/KNECHT;OX1075D;strong;"IPD interchange; MAHLE catalogue lists older Volvo OE 31372212; UFI lists OX1075D and Volvo 32140029 in the same cross-reference set.";"SRC-006;SRC-008;SRC-011";
+MAHLE/KNECHT;OX1075DECO;catalogue_cross;IPD interchange and METACO catalogue.;"SRC-006;SRC-014";
+MAHLE/KNECHT;OX1206D;multi_catalogue_cross_needs_official_MAHLE_confirmation;"EXIST product detail; FitinPart lists Volvo 32140029; METACO and aftermarket cross catalogues list OX1206D.";"SRC-003;SRC-014;SRC-015";
+MANN-FILTER;HU 8014 z;manufacturer_catalog_confirmed;Official MANN product page and IPD interchange.;"SRC-006;SRC-009;SRC-011";
+HENGST;E217H D310;manufacturer_catalog_confirmed;Official Hengst OE number listing includes 32140029.;"SRC-010;SRC-011";
+UFI;25.110.00;manufacturer_catalog_confirmed;Official UFI product page lists Volvo 32140029 and cross references.;SRC-011;
+FILTRON;OE662/4;manufacturer_catalog_cross;UFI official cross-reference and QWERTY/EXIST listings.;"SRC-002;SRC-011";
+PURFLUX;L1050;manufacturer_catalog_cross;UFI official cross-reference.;SRC-011;
+BOSCH;F026407152 / P7152;manufacturer_catalog_cross;UFI official cross-reference.;SRC-011;
+BLUE PRINT;ADF122110;manufacturer_catalog_cross;UFI official cross-reference and supplier listings.;"SRC-001;SRC-011";
+MEYLE;5143220005;catalogue_cross;"MEYLE Volvo catalogue references 32140029; cross supported by aftermarket catalogues.";"SRC-013;SRC-014";
+COOPERSFIAAM;FA6150ECO;manufacturer_catalog_cross;UFI official cross-reference.;SRC-011;
+FRAM;CH11816ECO;manufacturer_catalog_cross;UFI official cross-reference.;SRC-011;
+MECAFILTER;ELH4468;manufacturer_catalog_cross;UFI official cross-reference.;SRC-011;
+SOFIMA;S 5110 PE;manufacturer_catalog_cross;UFI official cross-reference.;SRC-011;
+TECNOCAR;OP1029;manufacturer_catalog_cross;UFI official cross-reference.;SRC-011;
+VAICO;V950327;manufacturer_catalog_cross;UFI official cross-reference.;SRC-011;
+VALEO;586626;catalogue_cross;Valeo cross-reference listing includes Volvo 32140029 and other equivalents.;SRC-014;
+WIX;WL7536;manufacturer_catalog_cross;UFI official cross-reference.;SRC-011;
+JS ASAKASHI;OE0123;manufacturer_catalog_cross;JS Filters page cross-references Volvo 32140029.;SRC-012;

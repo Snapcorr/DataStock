@@ -1,0 +1,13 @@
+﻿brand;number;relation;status;source_ids;notes
+VOLVO;32140029;target part number;confirmed;"SRC-001;SRC-002;SRC-004;SRC-005";Oil filter insert / cartridge
+VOLVO;31372212;superseded/replaced by target;strong;"SRC-005;SRC-006";Dealer catalog and IPD interchange
+VOLVO;31372214;aftermarket OE cross-reference;catalogue only;"SRC-010;SRC-011;SRC-014";Not established as direct Volvo supersession
+VOLVO;31321084 / 31321084-0;MAHLE OX1075D OE reference;catalogue reference;SRC-008;MAHLE catalog cross-reference
+VOLVO;09153008001;cross-reference;catalogue only;"SRC-012;SRC-015";Not independently confirmed by Volvo EPC
+GEELY;1056025900;cross-reference;manufacturer catalogue reference;"SRC-011;SRC-012;SRC-014"
+GEELY;8888843536;cross-reference;manufacturer catalogue reference;"SRC-011;SRC-012;SRC-014"
+GEELY;5511692378;cross-reference;third-party catalogue;"SRC-014;SRC-015"
+GEELY;5511699396 / 1056528800;cross-reference;METACO catalogue only;SRC-014
+VOLVO;32321084;cross-reference;METACO catalogue only;SRC-014
+VOLVO;32040129;suspected typo;excluded pending confirmation;SRC-011;"UFI table contains this alongside 32140029; do not order by this number"
+VOLVO;32140028;unresolved reference;excluded pending confirmation;SRC-015;Third-party OX1206D catalogue only

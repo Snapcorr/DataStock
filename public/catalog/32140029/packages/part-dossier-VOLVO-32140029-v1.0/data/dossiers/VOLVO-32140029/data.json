@@ -1,0 +1,773 @@
+{
+  "dossier_id": "VOLVO-32140029-2026-12-08-v1.0",
+  "version": "1.0",
+  "generated_at": "2026-12-08T03:26:18Z",
+  "status": "complete_with_gaps",
+  "identity": {
+    "brand": "VOLVO",
+    "part_number": "32140029",
+    "formatted_part_number": "32 140 029",
+    "name_ru": "Фильтр масляный, сменный картридж / фильтрующий элемент",
+    "name_en": "Engine oil filter element / cartridge",
+    "part_type": "Oil filter insert (cartridge)",
+    "original_replacement": "31372212",
+    "part_category": "Engine lubrication / oil filtration",
+    "identity_status": "confirmed_by_supplier_sources_and_dealer_catalog"
+  },
+  "oe_numbers": {
+    "target": "VOLVO 32140029",
+    "superseded_or_replaced": [
+      {
+        "brand": "VOLVO",
+        "number": "31372212",
+        "status": "replacement/supersession reported by dealer catalog and IPD",
+        "source_ids": [
+          "SRC-005",
+          "SRC-006"
+        ]
+      }
+    ],
+    "catalogue_cross_references": [
+      {
+        "brand": "VOLVO",
+        "number": "31372214",
+        "status": "aftermarket manufacturer cross-reference; not confirmed as direct Volvo supersession",
+        "source_ids": [
+          "SRC-010",
+          "SRC-011",
+          "SRC-014"
+        ]
+      },
+      {
+        "brand": "VOLVO",
+        "number": "31321084",
+        "status": "MAHLE OX1075D OE cross-reference",
+        "source_ids": [
+          "SRC-008"
+        ]
+      },
+      {
+        "brand": "VOLVO",
+        "number": "31321084-0",
+        "status": "MAHLE OX1075D OE cross-reference",
+        "source_ids": [
+          "SRC-008"
+        ]
+      },
+      {
+        "brand": "VOLVO",
+        "number": "09153008001",
+        "status": "third-party catalogue cross-reference only",
+        "source_ids": [
+          "SRC-012",
+          "SRC-015"
+        ]
+      },
+      {
+        "brand": "GEELY",
+        "number": "1056025900",
+        "status": "aftermarket manufacturer cross-reference",
+        "source_ids": [
+          "SRC-011",
+          "SRC-012",
+          "SRC-014",
+          "SRC-015"
+        ]
+      },
+      {
+        "brand": "GEELY",
+        "number": "8888843536",
+        "status": "aftermarket manufacturer cross-reference",
+        "source_ids": [
+          "SRC-011",
+          "SRC-012",
+          "SRC-014",
+          "SRC-015"
+        ]
+      },
+      {
+        "brand": "GEELY",
+        "number": "5511692378",
+        "status": "third-party catalogue cross-reference",
+        "source_ids": [
+          "SRC-014",
+          "SRC-015"
+        ]
+      },
+      {
+        "brand": "GEELY",
+        "number": "5511699396",
+        "status": "METACO catalogue reference only",
+        "source_ids": [
+          "SRC-014"
+        ]
+      },
+      {
+        "brand": "GEELY",
+        "number": "1056528800",
+        "status": "METACO catalogue reference only",
+        "source_ids": [
+          "SRC-014"
+        ]
+      },
+      {
+        "brand": "VOLVO",
+        "number": "32321084",
+        "status": "METACO catalogue reference only",
+        "source_ids": [
+          "SRC-014"
+        ]
+      },
+      {
+        "brand": "POLESTAR",
+        "number": "32140029",
+        "status": "same OE number listed for Polestar application",
+        "source_ids": [
+          "SRC-008",
+          "SRC-014"
+        ]
+      }
+    ],
+    "anomalies": [
+      {
+        "number": "32040129",
+        "status": "suspected_typo_or_digit_transposition",
+        "reason": "UFI cross-reference table lists 32040129 alongside 32140029; no independent corroboration found. Do not use as an ordering number.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "number": "32140028",
+        "status": "secondary_catalog_reference_unresolved",
+        "reason": "Appears in a third-party catalogue for OX1206D but is not established as an equivalent to target 32140029.",
+        "source_ids": [
+          "SRC-015"
+        ]
+      }
+    ]
+  },
+  "aftermarket_crosses": {
+    "strong_catalog_crosses": [
+      {
+        "brand": "MAHLE/KNECHT",
+        "number": "OX1075D",
+        "status": "strong",
+        "basis": "IPD interchange; MAHLE catalogue lists older Volvo OE 31372212; UFI lists OX1075D and Volvo 32140029 in the same cross-reference set.",
+        "source_ids": [
+          "SRC-006",
+          "SRC-008",
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "MAHLE/KNECHT",
+        "number": "OX1075DECO",
+        "status": "catalogue_cross",
+        "basis": "IPD interchange and METACO catalogue.",
+        "source_ids": [
+          "SRC-006",
+          "SRC-014"
+        ]
+      },
+      {
+        "brand": "MAHLE/KNECHT",
+        "number": "OX1206D",
+        "status": "multi_catalogue_cross_needs_official_MAHLE_confirmation",
+        "basis": "EXIST product detail; FitinPart lists Volvo 32140029; METACO and aftermarket cross catalogues list OX1206D.",
+        "source_ids": [
+          "SRC-003",
+          "SRC-014",
+          "SRC-015"
+        ]
+      },
+      {
+        "brand": "MANN-FILTER",
+        "number": "HU 8014 z",
+        "status": "manufacturer_catalog_confirmed",
+        "basis": "Official MANN product page and IPD interchange.",
+        "source_ids": [
+          "SRC-006",
+          "SRC-009",
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "HENGST",
+        "number": "E217H D310",
+        "status": "manufacturer_catalog_confirmed",
+        "basis": "Official Hengst OE number listing includes 32140029.",
+        "source_ids": [
+          "SRC-010",
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "UFI",
+        "number": "25.110.00",
+        "status": "manufacturer_catalog_confirmed",
+        "basis": "Official UFI product page lists Volvo 32140029 and cross references.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "FILTRON",
+        "number": "OE662/4",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference and QWERTY/EXIST listings.",
+        "source_ids": [
+          "SRC-002",
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "PURFLUX",
+        "number": "L1050",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "BOSCH",
+        "number": "F026407152 / P7152",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "BLUE PRINT",
+        "number": "ADF122110",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference and supplier listings.",
+        "source_ids": [
+          "SRC-001",
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "MEYLE",
+        "number": "5143220005",
+        "status": "catalogue_cross",
+        "basis": "MEYLE Volvo catalogue references 32140029; cross supported by aftermarket catalogues.",
+        "source_ids": [
+          "SRC-013",
+          "SRC-014"
+        ]
+      },
+      {
+        "brand": "COOPERSFIAAM",
+        "number": "FA6150ECO",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "FRAM",
+        "number": "CH11816ECO",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "MECAFILTER",
+        "number": "ELH4468",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "SOFIMA",
+        "number": "S 5110 PE",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "TECNOCAR",
+        "number": "OP1029",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "VAICO",
+        "number": "V950327",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "VALEO",
+        "number": "586626",
+        "status": "catalogue_cross",
+        "basis": "Valeo cross-reference listing includes Volvo 32140029 and other equivalents.",
+        "source_ids": [
+          "SRC-014"
+        ]
+      },
+      {
+        "brand": "WIX",
+        "number": "WL7536",
+        "status": "manufacturer_catalog_cross",
+        "basis": "UFI official cross-reference.",
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "JS ASAKASHI",
+        "number": "OE0123",
+        "status": "manufacturer_catalog_cross",
+        "basis": "JS Filters page cross-references Volvo 32140029.",
+        "source_ids": [
+          "SRC-012"
+        ]
+      }
+    ],
+    "supplier_listed_only": [
+      {
+        "brand": "DOUBLE FORCE",
+        "number": "DFO136"
+      },
+      {
+        "brand": "KOMTECHNOLOGY",
+        "number": "KT000002271"
+      },
+      {
+        "brand": "MV-Parts",
+        "number": "MV-FILT104"
+      },
+      {
+        "brand": "SAT",
+        "number": "ST-108-0019"
+      },
+      {
+        "brand": "KORWIN",
+        "number": "KWFB0068"
+      },
+      {
+        "brand": "CAREADY",
+        "number": "C401010423"
+      },
+      {
+        "brand": "LECAR",
+        "number": "LECAR000502501"
+      },
+      {
+        "brand": "LOGEM",
+        "number": "LFM0010"
+      },
+      {
+        "brand": "LIVCAR",
+        "number": "LCQ005HU"
+      },
+      {
+        "brand": "FORTECH",
+        "number": "FO121 / FO125"
+      },
+      {
+        "brand": "SUFIX",
+        "number": "SP-1273"
+      },
+      {
+        "brand": "QUATTRO FRENI",
+        "number": "QF14A00225"
+      },
+      {
+        "brand": "SUMOMOTO",
+        "number": "SM-31372212"
+      },
+      {
+        "brand": "REDREX",
+        "number": "ROE0123"
+      },
+      {
+        "brand": "BRONCO",
+        "number": "BRO-2137"
+      },
+      {
+        "brand": "HOLARS",
+        "number": "HLFO0036"
+      },
+      {
+        "brand": "CGA",
+        "number": "3LFL029RA"
+      },
+      {
+        "brand": "SENFINECO",
+        "number": "OE2450"
+      },
+      {
+        "brand": "FATHER",
+        "number": "F3668R74"
+      },
+      {
+        "brand": "ZENTPARTS",
+        "number": "Z33870"
+      },
+      {
+        "brand": "KORTEX",
+        "number": "KO0205"
+      },
+      {
+        "brand": "SCT",
+        "number": "SH4808P"
+      },
+      {
+        "brand": "PILENGA",
+        "number": "FO-P 7261"
+      },
+      {
+        "brand": "UNIO",
+        "number": "FLT-20133"
+      },
+      {
+        "brand": "MASUMA",
+        "number": "MFCE483"
+      },
+      {
+        "brand": "MILES",
+        "number": "AFOE446"
+      },
+      {
+        "brand": "CWORKS",
+        "number": "B16CR0508"
+      },
+      {
+        "brand": "ALPIC",
+        "number": "AFO161X"
+      },
+      {
+        "brand": "ROSPART",
+        "number": "RF4004"
+      },
+      {
+        "brand": "MARSHALL",
+        "number": "ML7708"
+      },
+      {
+        "brand": "METACO",
+        "number": "1020-282"
+      },
+      {
+        "brand": "FREY",
+        "number": "D03104901"
+      },
+      {
+        "brand": "GOODWILL",
+        "number": "OG159ECO"
+      },
+      {
+        "brand": "COMLINE",
+        "number": "EOF306"
+      },
+      {
+        "brand": "GPARTS",
+        "number": "VO31372212"
+      },
+      {
+        "brand": "PATRON",
+        "number": "PF4343"
+      },
+      {
+        "brand": "TOTACHI",
+        "number": "TO-1701"
+      },
+      {
+        "brand": "GREEN FILTER",
+        "number": "OK0185"
+      },
+      {
+        "brand": "HENGST",
+        "number": "E217H D310"
+      },
+      {
+        "brand": "GANZ",
+        "number": "GIR01278"
+      },
+      {
+        "brand": "TECNECO",
+        "number": "OL2155E"
+      },
+      {
+        "brand": "SAKURA",
+        "number": "EO24150"
+      },
+      {
+        "brand": "UFI",
+        "number": "25.110.00"
+      },
+      {
+        "brand": "TATSUMI",
+        "number": "TBB1095"
+      },
+      {
+        "brand": "CARVILLE RACING",
+        "number": "CRLR55619"
+      },
+      {
+        "brand": "RAF FILTER",
+        "number": "ROF080"
+      }
+    ],
+    "not_all_supplier_listed_codes_are_independently_verified": true
+  },
+  "technical": {
+    "type": "replaceable cartridge / filter insert",
+    "kit_contents": "Filter element; some aftermarket kits include sealing rings. Check each manufacturer's pack contents.",
+    "specifications_by_brand": [
+      {
+        "brand": "MAHLE",
+        "number": "OX1075D",
+        "height_mm": 104.6,
+        "filter_diameter_mm": 73.5,
+        "seal_ring_diameter_mm": 81.5,
+        "inner_diameters_mm": [
+          22,
+          21.1
+        ],
+        "thickness_mm": 3.9,
+        "weight_g": 81,
+        "includes_seals": true,
+        "source_ids": [
+          "SRC-008"
+        ]
+      },
+      {
+        "brand": "MANN-FILTER",
+        "number": "HU8014Z",
+        "outer_diameter_mm": 73,
+        "inner_diameter_mm": 20,
+        "height_mm": 105,
+        "includes_gasket": true,
+        "source_ids": [
+          "SRC-009"
+        ]
+      },
+      {
+        "brand": "HENGST",
+        "number": "E217H D310",
+        "outer_diameter_mm": 82,
+        "inner_diameter_1_mm": 24.5,
+        "inner_diameter_mm": 22,
+        "height_mm": 104.5,
+        "source_ids": [
+          "SRC-010"
+        ]
+      },
+      {
+        "brand": "UFI",
+        "number": "25.110.00",
+        "dimensions_mm": {
+          "A": 73,
+          "B": 22,
+          "C": 24,
+          "H": 104.5
+        },
+        "net_weight_g": 90,
+        "pack_quantity": 1,
+        "source_ids": [
+          "SRC-011"
+        ]
+      },
+      {
+        "brand": "JS ASAKASHI",
+        "number": "OE0123",
+        "height_mm": 105,
+        "outer_diameter_mm": 82,
+        "inner_diameter_mm": 26,
+        "inner_diameter_D_mm": 14,
+        "o_ring_mm": "92x84x3.9",
+        "source_ids": [
+          "SRC-012"
+        ]
+      },
+      {
+        "brand": "MAHLE/KNECHT",
+        "number": "OX1206D",
+        "source_reported_dimensions_mm": {
+          "diameter": 73,
+          "height": 103.6,
+          "inner_diameter_2": 26,
+          "outer_diameter": 73
+        },
+        "source_ids": [
+          "SRC-003"
+        ],
+        "note": "Dimensions transcribed from the user-provided EXIST product detail; do not merge with OX1075D specifications."
+      }
+    ],
+    "measurement_warning": "Dimensions are reported by each manufacturer's catalog using different reference surfaces and labels. Do not infer interchangeability from nominal dimensions alone; use the manufacturer cross-reference and verify the housing/seal configuration."
+  },
+  "applications": {
+    "status": "catalogue_level_only_no_vin",
+    "volvo_model_families": [
+      "S60 II",
+      "S60 III",
+      "S80 II",
+      "S90 II",
+      "V40",
+      "V40 Cross Country",
+      "V60",
+      "V60 II",
+      "V70 III",
+      "V90 II",
+      "XC40",
+      "XC60 I/II",
+      "XC70 II",
+      "XC90 II"
+    ],
+    "geely_model_families": [
+      "Tugella",
+      "Monjaro",
+      "Atlas II",
+      "Okavango L",
+      "Preface",
+      "Xingyue L"
+    ],
+    "lynk_co_model_families": [
+      "05",
+      "09",
+      "900"
+    ],
+    "polestar_model_families": [
+      "Polestar 1"
+    ],
+    "engine_code_examples": [
+      "B4204T11",
+      "B4204T14",
+      "B4204T20",
+      "B4204T23",
+      "B4204T26",
+      "B4204T29",
+      "D4204T5",
+      "D4204T14",
+      "D4204T23",
+      "JLH-4G20TDB",
+      "JLH-4G20TDJ",
+      "JLH-4G20TD"
+    ],
+    "additional_reported_applications": {
+      "Mercedes-Benz": [
+        "A-Class W176",
+        "C-Class W205",
+        "CLA C117",
+        "CLS C218",
+        "G-Class W463",
+        "GL X166",
+        "GLA X156",
+        "ML W166",
+        "S-Class W222",
+        "SL R231"
+      ],
+      "status": "shown on the user-provided OX1206D catalog page and some aftermarket catalogues; not established as Volvo OE fitment and must be verified independently"
+    },
+    "critical_fitment_limit": "For Volvo 2019+ vehicles, inspect oil-filter housing. If a diamond stamp is present, IPD states later-style Volvo OE 32257032 is required instead of 32140029. Exact factory code, engine serial number or VIN may be required."
+  },
+  "market_snapshot": {
+    "supplier_sources": [
+      "QWERTY",
+      "EXIST",
+      "ZZap"
+    ],
+    "qwerty": {
+      "target_offers": 7,
+      "original_replacement_offers": 2,
+      "unique_supplier_analogue_codes_deduplicated": 50,
+      "source_ids": [
+        "SRC-001"
+      ]
+    },
+    "exist": {
+      "search_results": 80,
+      "source_ids": [
+        "SRC-002"
+      ],
+      "prices_excluded": true
+    },
+    "zzap": {
+      "replacement_entries_labelled": 31,
+      "requested_number_special_offers": 282,
+      "in_stock_offer_count": 126,
+      "backorder_offer_count": 525,
+      "additional_bought_counter": 4566,
+      "source_ids": [
+        "SRC-004"
+      ],
+      "note": "Snapshot-specific marketplace counters; not a measure of actual installed fleet or demand frequency."
+    },
+    "prices_included": false
+  },
+  "community_check": {
+    "status": "not_rankable",
+    "finding": "One Reddit service discussion contains a shop invoice line for a MAHLE oil filter kit with part number 32140029, but the thread does not assess filter performance or compatibility. No adequate independent forum sample was found.",
+    "source_ids": [
+      "SRC-016"
+    ]
+  },
+  "seo": {
+    "title": "Фильтр масляный VOLVO 32140029 / 31372212 — сменный картридж",
+    "keywords": [
+      "VOLVO 32140029",
+      "Volvo 31372212",
+      "32140029 oil filter",
+      "масляный фильтр Volvo 32140029",
+      "MAHLE OX1075D",
+      "MAHLE OX1206D",
+      "MANN HU8014Z",
+      "Hengst E217H D310",
+      "UFI 25.110.00",
+      "Geely 1056025900"
+    ],
+    "restriction": "Do not state universal fitment for all model years. Add the diamond-stamp / late housing caveat."
+  },
+  "photo_assets": {
+    "embedded_in_zip": false,
+    "reason": "External image hosts could not be downloaded into the build environment. Verified image references are recorded in research/photo-sources.csv and displayed separately in the chat.",
+    "source_ids": [
+      "SRC-017",
+      "SRC-018",
+      "SRC-019",
+      "SRC-020"
+    ]
+  },
+  "source_ids": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-005",
+    "SRC-006",
+    "SRC-007",
+    "SRC-008",
+    "SRC-009",
+    "SRC-010",
+    "SRC-011",
+    "SRC-012",
+    "SRC-013",
+    "SRC-014",
+    "SRC-015",
+    "SRC-016",
+    "SRC-017",
+    "SRC-018",
+    "SRC-019",
+    "SRC-020"
+  ]
+}

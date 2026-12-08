@@ -1,0 +1,7 @@
+﻿brand;part_number;height_mm;outer_diameter_mm;inner_diameter_mm;other_dimensions;weight_g;seal_contents;source_ids;notes
+MAHLE;OX1075D;104.6;73.5;22 / 21.1;"seal ring diameter 81.5; thickness 3.9";81;with gaskets/seals;SRC-008;Manufacturer catalog dimensions
+MANN-FILTER;HU8014Z;105;73;20;;;with gasket;SRC-009;Manufacturer catalog dimensions
+HENGST;E217H D310;104.5;82;22;inner diameter 1: 24.5;;gaskets/seals;SRC-010;Manufacturer catalog dimensions
+UFI;25.110.00;104.5;73;22;"A 73; B 22; C 24; H 104.5";90;sealing components shown;SRC-011;Manufacturer catalog dimensions
+JS ASAKASHI;OE0123;105;82;26;"inner D 14; O-ring 92x84x3.9";;;SRC-012;Manufacturer catalog dimensions
+MAHLE/KNECHT;OX1206D;103.6;73;26;"source also states diameter 73; duplicated measurement labels";90;not confirmed in source detail;SRC-003;"Transcribed from uploaded EXIST detail; not the OX1075D spec"

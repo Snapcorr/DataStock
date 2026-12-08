@@ -1,0 +1,9 @@
+﻿supplier;source_observation;count_or_detail;classification;source_ids;notes
+QWERTY;Target VOLVO 32140029 offers;7;target listings;SRC-001;Prices excluded
+QWERTY;Original replacement VOLVO 31372212 offers;2;original replacement listings;SRC-001;Supplier section explicitly labels as original replacements
+QWERTY;Unique analogue codes after deduplication;50;supplier-listed analogue codes;SRC-001;"Duplicates removed; not every code independently verified"
+EXIST;Search results;80;search-result count;SRC-002;Not all results are confirmed vehicle fitments
+EXIST;MAHLE OX1206D detail;1 product detail;candidate cross;SRC-003;Applications and dimensions captured separately
+ZZap;All replacements;31;marketplace replacement counter;SRC-004;Not equivalent to 31 official OEM numbers
+ZZap;Requested number special offers;282;marketplace offer counter;SRC-004;Snapshot-specific
+ZZap;In-stock offers / backorder offers;126 / 525;marketplace counts;SRC-004;"Prices excluded; counts may include duplicate sellers/locations"
