@@ -1,0 +1,3 @@
+﻿position;supplier_brand;supplier_part_number;supplier_formatted_number;oem_brand;oem_number;oem_description;status;source_ids;notes
+LH;TYC;20B848001A;20-B848-00-1A;Hyundai-KIA;921012F511;LAMP ASSY - HEAD, LH;supplier listing + independent catalogue pair corroboration;"SRC-001;SRC-003;SRC-004";"F511 pair is confirmed in CERATO 06 KMESPLD06; exact TYC SKU-to-OE interchange not independently verified"
+RH;TYC;20B847001A;20-B847-00-1A;Hyundai-KIA;921022F511;LAMP ASSY - HEAD, RH;supplier listing + independent catalogue pair corroboration;"SRC-002;SRC-003;SRC-004";"F511 pair is confirmed in CERATO 06 KMESPLD06; exact TYC SKU-to-OE interchange not independently verified"

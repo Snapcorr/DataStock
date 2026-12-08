@@ -1,0 +1,5 @@
+﻿source;position;make_model_family;platform_code;region;production_period;status;notes
+QWERTY;LH;KIA CERATO / FORTE;LD / CERATO 06;"GEN; MES";from 04.09.2006;supplier catalogue listing;Differs from LH title which says Spectra / USA Type
+QWERTY;RH;KIA SPECTRA / SHUMA / SEPHIA / MENTOR;LD / SPECTRA 06;"CAN; USA";from 04.09.2006;supplier catalogue listing;Differs from LH application block
+KoreanaParts;LH;KIA CERATO 06;KMESPLD06;catalogue model;20.09.2007–10.12.2009;independent catalogue corroboration;"OEM 921012F511; parameter code 921BA1"
+KoreanaParts;RH;KIA CERATO 06;KMESPLD06;catalogue model;20.09.2007–10.12.2009;independent catalogue corroboration;"OEM 921022F511; parameter code 921BA1"

@@ -1,0 +1,31 @@
+РЕЕСТР ИСТОЧНИКОВ
+Дата фиксации исследования: 09.12.2026
+
+1. Honda Car Parts — назначение и каталог Civic 1996 1.4 I
+   https://www.honda-car-parts.com/honda-cars/CIVIC/1996/14I/ENGINE/INTAKE-MANIFOLD-SOHC-/17S0301/E__0300/1/12028
+2. Honda Car Parts — назначение OEM 17100P2A000
+   https://www.honda-car-parts.com/honda-cars/assignment_spare_parts/17100P2A000
+3. HondaPartsNow — 17100-P2A-000 Intake Manifold
+   https://www.hondapartsnow.com/genuine/honda~manifold~17100-p2a-000.html
+4. PartSouq — Civic EXI D15Z5, 1997
+   https://partsouq.com/en/catalog/genuine/unit?c=Honda&cid=1
+5. PartSouq — Civic EK3 D15B, Japan
+   https://partsouq.com/en/catalog/genuine/parts?c=Honda&gid=276&q=EK3-1003299
+6. PartSouq — Domani parts catalog
+   https://partsouq.com/en/catalog/genuine/unit?c=Honda&cid=713
+7. MegaZip — Civic EJ9 D14A intake manifold diagram
+   https://www.megazip.net/zapchasti-dlya-avtomobilej/honda/civic-8547/ej9-17502/s04z2-z5-529251/intake-manifold-7030147
+8. Drom — listing with 17100P2A000 and broad seller fitment
+   https://baza.drom.ru/biisk/sell_spare_parts/kollektor-vpusknoj-isuzu-gemini-1999-17100p2a000-mj4-d15b-g14560566284.html
+9. Greenparts — price sample, 19.11.2026
+   https://greenparts.ru/services/howmuch/car/view?hash=3ac586184dcd5acef361439e06f02272
+10. Honda-Tech — intake manifold / idle and installation discussions
+   https://honda-tech.com/forums/honda-civic-del-sol-1992-2000-1/just-replaced-intake-manifold-having-idling-problem-2351161/
+11. Honda-Tech — D15 air leak discussion
+   https://honda-tech.com/forums/honda-civic-del-sol-1992-2000-1/d15-air-leak-3292982/
+
+ОГРАНИЧЕНИЯ
+- Каталожное назначение подтверждено каталогами Honda / каталогами оригинальных запчастей.
+- Дополнительная применимость к Capa, City, Civic Ferio, Integra SJ и Partner заявлена продавцом на Drom; перед продажей требуется проверка VIN/кода двигателя.
+- Форумные обсуждения относятся к монтажу впускных коллекторов Honda D-series в целом, а не к отказам именно OEM 17100-P2A-000.
+- Цены из ABCP / Exist / ZZap — снимки из пользовательского файла, не текущие гарантированные предложения.

@@ -1,0 +1,16 @@
+QWERTY supplier listing — RIGHT HEADLAMP
+Source file: Новый текстовый документ(20261208-205245).TXT
+Requested item:
+TYC 20B847001A
+Formatted listing code: 20-B847-00-1A
+Description: Фара правая KIA SPECTRA 2007-2009 MANUAL
+Status: Нет в продаже
+
+Retained original replacement:
+Hyundai-KIA 921022F511
+Supplier listing shows an original replacement entry with this number.
+Other OEM entries from the source were omitted from the deliverable in accordance with the user's instruction.
+
+QWERTY application rows:
+KIA SPECTRA / SHUMA / SEPHIA / MENTOR [LD], model code SPECTRA 06 (2006-), regions CAN and USA; period shown from 04.09.2006 onward.
+This application block differs from the left-side application block and must not be treated as unconditional vehicle fitment.

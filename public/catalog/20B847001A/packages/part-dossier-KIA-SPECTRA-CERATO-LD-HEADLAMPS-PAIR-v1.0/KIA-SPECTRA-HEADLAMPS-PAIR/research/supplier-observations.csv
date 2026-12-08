@@ -1,0 +1,8 @@
+﻿supplier;position;observation;count_or_detail;classification;source_ids
+QWERTY;LH;Target TYC item;"20B848001A; no sale";target listing;SRC-001
+QWERTY;LH;Original replacement rows;"5 rows; all retained rows show 921012F511";supplier availability snapshot;SRC-001
+QWERTY;LH;NTP candidate;"KI031013L; stock 5; 4 days";supplier-listed analogue;SRC-001
+QWERTY;LH;API candidate;"KA41021202L00; stock 3; 4 days";supplier-listed analogue;SRC-001
+QWERTY;RH;Target TYC item;"20B847001A; no sale";target listing;SRC-002
+QWERTY;RH;Retained original replacement;921022F511;supplier listing;SRC-002
+QWERTY;RH;Aftermarket candidates;None in supplied extract;not present;SRC-002

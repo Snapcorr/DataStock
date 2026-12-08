@@ -1,0 +1,95 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "type": "user_supplier_listing",
+      "name": "QWERTY — left headlamp",
+      "file": "source-extracts/left-qwerty-extract.txt",
+      "original_file": "Новый текстовый документ(20261208-204434).TXT",
+      "supports": [
+        "TYC 20B848001A / 20-B848-00-1A",
+        "Hyundai-KIA 921012F511",
+        "NTP KI031013L",
+        "API KA41021202L00",
+        "left-side supplier description and application rows"
+      ],
+      "limitations": "Supplier listing, not official TYC or Kia EPC confirmation; offer prices omitted."
+    },
+    {
+      "source_id": "SRC-002",
+      "type": "user_supplier_listing",
+      "name": "QWERTY — right headlamp",
+      "file": "source-extracts/right-qwerty-extract.txt",
+      "original_file": "Новый текстовый документ(20261208-205245).TXT",
+      "supports": [
+        "TYC 20B847001A / 20-B847-00-1A",
+        "Hyundai-KIA 921022F511",
+        "right-side supplier description and application rows"
+      ],
+      "limitations": "Supplier listing, not official TYC or Kia EPC confirmation; excluded OEM entries are not reproduced in the analytical extract."
+    },
+    {
+      "source_id": "SRC-003",
+      "type": "catalogue_application",
+      "name": "KoreanaParts — KIA CERATO 06 (2006-) KMESPLD06, headlights",
+      "url": "https://koreanaparts.ru/parts/kia/cerato/kmespld06/EL/9192111",
+      "supports": [
+        "921012F511 = left headlamp assembly",
+        "921022F511 = right headlamp assembly",
+        "both shown for production period 20.09.2007–10.12.2009",
+        "same model group CERATO 06 / KMESPLD06 and parameter code 921BA1"
+      ],
+      "limitations": "Independent catalogue presentation, not a VIN-specific official EPC extract; page itself advises VIN verification."
+    },
+    {
+      "source_id": "SRC-004",
+      "type": "catalogue_reference",
+      "name": "PartSouq — KIA electrical/headlamp listing for a specific Cerato VIN",
+      "url": "https://partsouq.com/es/catalog/genuine/parts?c=KIA&gid=623&q=KNAFE227285567615&ssd=%24%2AKwHg3eDxhOG3oaqTr_Top6PwmJOQnIOYkruzu_7xsffo8Z-fyqe18L727_CQkIW_wavk4uH3_vGn9LGn3_D_9qPw6fadxcTfl-Hm4uDr4eO9sq_j5vaorIyUheLjrKvis7uZtez39drGkuXs5-Oti6b48dmElpyckZ-Rn8_A14aAgIebnZOo1PXqpJOfm5OVkeS5sqvq5uHj5eXl4wAAAACt2uhx",
+      "supports": [
+        "search-result catalogue extract shows both retained F511 numbers in the same KIA headlamp assembly listing"
+      ],
+      "limitations": "The page redirect did not preserve the full VIN-specific parts table on open; use as corroboration only."
+    },
+    {
+      "source_id": "SRC-005",
+      "type": "aftermarket_catalogue",
+      "name": "Plenty.parts — NTP KI031013L",
+      "url": "https://plenty.parts/parts/ntp/electrics/ntp-ki031013l-left-headlight-p4353145",
+      "supports": [
+        "NTP KI031013L is listed as an aftermarket left headlight"
+      ],
+      "limitations": "The retrieved page does not establish exact equivalence to Hyundai-KIA 921012F511 or exact vehicle/market fitment."
+    },
+    {
+      "source_id": "SRC-006",
+      "type": "manufacturer_catalogue_check",
+      "name": "TYC Americas — Kia Spectra 2007–2009 headlamp catalog entries",
+      "url": "https://www.tycamericas.com/tyc-headlight-assembly/5637153898.p",
+      "supports": [
+        "TYC official catalogue has Spectra 2007–2009 left headlamp entries and links a corresponding right-side TYC item"
+      ],
+      "limitations": "The official TYC catalogue uses a different SKU family from the exact user-provided 20B848001A / 20B847001A codes. It does not verify those exact SKUs or their F511 interchange."
+    },
+    {
+      "source_id": "SRC-007",
+      "type": "manufacturer_catalogue_check",
+      "name": "TYC Americas — Kia Spectra 2007–2009 right headlamp catalog entry",
+      "url": "https://www.tycamericas.com/tyc-headlight-assembly/5637153271.p",
+      "supports": [
+        "TYC official catalogue has a right-side Spectra 2007–2009 entry and identifies the paired side SKU"
+      ],
+      "limitations": "Different TYC SKU family; not proof of exact target TYC numbers or F511 fitment."
+    },
+    {
+      "source_id": "SRC-008",
+      "type": "vehicle_catalogue",
+      "name": "KiaPartsNow — 2007–2009 Spectra headlamp catalogue",
+      "url": "https://www.kiapartsnow.com/parts-list/2009-kia-spectra/electrical/head_lamp.html",
+      "supports": [
+        "US Spectra catalogue shows production-date/trim-specific headlamp part-number variants; supports need for VIN/date/trim verification."
+      ],
+      "limitations": "The US Spectra catalogue does not establish the F511 pair as universal US Spectra fitment."
+    }
+  ]
+}

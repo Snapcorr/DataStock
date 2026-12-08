@@ -1,0 +1,128 @@
+{
+  "dossier_id": "KIA-SPECTRA-CERATO-LD-HEADLAMPS-PAIR-v1.0",
+  "version": "1.0",
+  "generated_at": "2026-12-08T21:12:22Z",
+  "status": "complete_with_fitment_reservations",
+  "title": "KIA Spectra / Cerato LD — paired left and right headlamps",
+  "user_instruction_applied": {
+    "excluded_from_final_deliverable": true,
+    "excluded_item": "One additional right-side OEM number from the supplier listing was removed from all analytical matrices and final report.",
+    "excluded_item_number_reproduced": false
+  },
+  "pair": {
+    "left": {
+      "position": "LH / left / driver side",
+      "brand": "TYC",
+      "part_number": "20B848001A",
+      "formatted_number": "20-B848-00-1A",
+      "supplier_description": "Фара левая KIA SPECTRA 2007-2009 MANUAL USA TYPE",
+      "supplier_status": "Нет в продаже",
+      "oem_number": "921012F511",
+      "oem_description": "LAMP ASSY - HEAD, LH",
+      "supplier_analogues": [
+        {
+          "brand": "NTP",
+          "number": "KI031013L",
+          "supplier_description": "KI03-101-3L Фара Левая 07->HB2/ХРОМ/МЕХАНИКА",
+          "status": "supplier_listed_only",
+          "independent_check": "NTP left headlight category confirmed; exact OE interchange and vehicle fitment not confirmed",
+          "source_ids": [
+            "SRC-001",
+            "SRC-005"
+          ]
+        },
+        {
+          "brand": "API",
+          "number": "KA41021202L00",
+          "supplier_description": "KI03-101-3L Фара Левая 07->HB2/ХРОМ/МЕХАНИКА",
+          "status": "supplier_listed_only",
+          "independent_check": "No independent manufacturer cross-reference found in this research pass",
+          "source_ids": [
+            "SRC-001"
+          ]
+        }
+      ]
+    },
+    "right": {
+      "position": "RH / right / passenger side",
+      "brand": "TYC",
+      "part_number": "20B847001A",
+      "formatted_number": "20-B847-00-1A",
+      "supplier_description": "Фара правая KIA SPECTRA 2007-2009 MANUAL",
+      "supplier_status": "Нет в продаже",
+      "oem_number": "921022F511",
+      "oem_description": "LAMP ASSY - HEAD, RH",
+      "supplier_analogues": [],
+      "notes": "No aftermarket analogue was present in the supplied right-side listing."
+    },
+    "oem_pair_status": "catalogue_pair_confirmed_for_KIA_CERATO_06_KMESPLD06",
+    "oem_pair_production_period": "20.09.2007–10.12.2009",
+    "parameter_code": "921BA1",
+    "application_reservation": "Do not publish as unconditional US Spectra 2007–2009 fitment. QWERTY left-side and right-side application blocks differ by model aliases/region. F511 pair is corroborated in the CERATO 06 KMESPLD06 catalogue; VIN-specific confirmation remains required."
+  },
+  "fitment": {
+    "supplier_left_application": "KIA CERATO / FORTE [LD], CERATO 06 (2006-), regions GEN and MES; displayed from 04.09.2006 onward.",
+    "supplier_right_application": "KIA SPECTRA / SHUMA / SEPHIA / MENTOR [LD], SPECTRA 06 (2006-), regions CAN and USA; displayed from 04.09.2006 onward.",
+    "independent_catalogue_confirmation": "Both F511 OE numbers are listed for KIA CERATO 06 / KMESPLD06 with matching production period 20.09.2007–10.12.2009.",
+    "fitment_status": "catalogue_level_with_region_alias_conflict",
+    "vin_required": true,
+    "critical_checks": [
+      "VIN / frame number",
+      "market/region specification",
+      "production date",
+      "body code LD",
+      "manual/mechanical headlamp adjustment and bulb/reflector specification"
+    ]
+  },
+  "supplier_snapshot": {
+    "supplier": "QWERTY",
+    "left_oem_offer_rows": 5,
+    "left_analogue_rows": 2,
+    "left_analogue_stock_counts": {
+      "NTP KI031013L": 5,
+      "API KA41021202L00": 3
+    },
+    "left_analogue_delivery_estimate": "4 days",
+    "right_oem_retained_rows": 1,
+    "right_analogue_rows": 0,
+    "prices_included": false,
+    "note": "Offer counts and availability are a supplier snapshot, not evidence of installed frequency or universal compatibility."
+  },
+  "technical": {
+    "part_type": "complete headlamp assembly",
+    "lighting_technology": "not conclusively established for the exact TYC codes from the supplied extracts",
+    "adjustment": "supplier description says MANUAL; NTP/API analogue descriptions specify mechanical adjustment",
+    "bulb_specification": "supplier analogue description says HB2; not independently verified for exact target TYC SKUs",
+    "lens_or_trim": "supplier analogue description says chrome; not independently verified for exact target TYC SKUs",
+    "specification_status": "supplier_description_only_for_HB2_chrome_mechanical_details"
+  },
+  "images": {
+    "embedded": false,
+    "reason": "No reliable product photograph tied to the exact target TYC part numbers was verified. Generic or visually similar headlamp images were not substituted."
+  },
+  "seo": {
+    "title": "Фары KIA Cerato LD / Spectra — TYC 20B848001A левая и 20B847001A правая",
+    "keywords": [
+      "TYC 20B848001A",
+      "TYC 20B847001A",
+      "921012F511",
+      "921022F511",
+      "фара левая KIA Cerato LD",
+      "фара правая KIA Cerato LD",
+      "фара KIA Spectra 2007 2009",
+      "KI031013L",
+      "KA41021202L00"
+    ],
+    "restriction": "Avoid claiming universal US Spectra fitment without VIN confirmation."
+  },
+  "source_ids": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-005",
+    "SRC-006",
+    "SRC-007",
+    "SRC-008"
+  ]
+}

@@ -1,0 +1,22 @@
+QWERTY supplier listing — LEFT HEADLAMP
+Source file: Новый текстовый документ(20261208-204434).TXT
+Requested item:
+TYC 20B848001A
+Formatted listing code: 20-B848-00-1A
+Description: Фара левая KIA SPECTRA 2007-2009 MANUAL USA TYPE
+Status: Нет в продаже
+
+Original replacement listed:
+Hyundai-KIA 921012F511
+Five offer rows for this same OEM number; listed quantities/warehouses/delivery differ.
+Displayed offer details include SKL022 / SKL018 / SKL019 and delivery estimates from 36 to 81 days.
+Prices omitted from dossier.
+
+Supplier-listed analogues:
+NTP KI031013L — "KI03-101-3L Фара Левая 07->HB2/ХРОМ/МЕХАНИКА"; stock 5; warehouse SKL022; expected 4 days.
+API KA41021202L00 — "KI03-101-3L Фара Левая 07->HB2/ХРОМ/МЕХАНИКА"; stock 3; warehouse SKL022; expected 4 days.
+Displayed prices omitted.
+
+QWERTY application rows:
+KIA CERATO / FORTE [LD], model code CERATO 06 (2006-), regions GEN and MES; period shown from 04.09.2006 onward.
+This application block differs from the product title's SPECTRA / USA wording and must not be treated as unconditional vehicle fitment.

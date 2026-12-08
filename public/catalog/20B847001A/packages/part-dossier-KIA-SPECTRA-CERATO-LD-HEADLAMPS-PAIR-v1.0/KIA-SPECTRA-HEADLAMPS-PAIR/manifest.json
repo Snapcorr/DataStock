@@ -1,0 +1,74 @@
+{
+  "manifest_version": "1.0",
+  "dossier_id": "KIA-SPECTRA-CERATO-LD-HEADLAMPS-PAIR-v1.0",
+  "generated_at": "2026-12-08T21:12:22Z",
+  "status": "complete_with_fitment_reservations",
+  "hash_algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 1128,
+      "sha256": "6cb3d9f1bef6a3f1f558d33c86d875757e25d066bf6967da33e98ac0fa6e6cc5"
+    },
+    {
+      "path": "assets/images/PHOTO_STATUS.md",
+      "size_bytes": 326,
+      "sha256": "e4110f65227dad437e0e56348179289fc1af89186b2b111296f859776ed0d62d"
+    },
+    {
+      "path": "compendium.md",
+      "size_bytes": 9357,
+      "sha256": "360a3ac9a90e47d50e470c3e8818095e68ebdc71ac957ecad8d6248e79c6d8ef"
+    },
+    {
+      "path": "data.json",
+      "size_bytes": 5530,
+      "sha256": "2afb7efc2085edc88a958c9c02232de9620d614fa80a4e65323fd78a02c1bb82"
+    },
+    {
+      "path": "pdf/KIA-SPECTRA-CERATO-LD-HEADLAMPS-PAIR.pdf",
+      "size_bytes": 54139,
+      "sha256": "44971f09904cfa0511b316c49c31b4d4a83c2bc7cadb73941911a98a314bf04d"
+    },
+    {
+      "path": "provenance.json",
+      "size_bytes": 2130,
+      "sha256": "0de9ef9cfd398105dd99cf6431c33cf1f647f045882180d8955793b6fa749d0d"
+    },
+    {
+      "path": "research/aftermarket-analogue-matrix.csv",
+      "size_bytes": 587,
+      "sha256": "21a413e64b01ebc38f43b508dd3633e2e4719b829af870fe6b946a2f634173a0"
+    },
+    {
+      "path": "research/application-matrix.csv",
+      "size_bytes": 708,
+      "sha256": "7cafa15861e7ec8ca0ef083d429d83ccec3bcd457325baf0723a850cc48a2b0c"
+    },
+    {
+      "path": "research/oem-pair-matrix.csv",
+      "size_bytes": 678,
+      "sha256": "b11bae331057ba37104e73ea00125c9bbd8d622356068321ec77b67aa97620b7"
+    },
+    {
+      "path": "research/supplier-observations.csv",
+      "size_bytes": 674,
+      "sha256": "463abf2f1d99abc4819b5918c9aa1276ef3883a0c2b93e67989a5514f5773fc7"
+    },
+    {
+      "path": "source-extracts/left-qwerty-extract.txt",
+      "size_bytes": 1161,
+      "sha256": "243faea4a2f4e7367797f2e1f30685a621dc8767febc7305f462845af07c266c"
+    },
+    {
+      "path": "source-extracts/right-qwerty-extract.txt",
+      "size_bytes": 812,
+      "sha256": "887a724f155c8cd030e061f3b6fdb62868bdd9c785f7b1a0171c65ca9e58f5a4"
+    },
+    {
+      "path": "sources.json",
+      "size_bytes": 4731,
+      "sha256": "ce3e3e2cf7d2cc1c76298732c20f122fb922f68898f1cba5df66919d47301591"
+    }
+  ]
+}

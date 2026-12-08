@@ -1,0 +1,68 @@
+{
+  "dossier_id": "KIA-SPECTRA-CERATO-LD-HEADLAMPS-PAIR-v1.0",
+  "generated_at": "2026-12-08T21:12:22Z",
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim": "Supplier lists TYC 20B848001A as left headlamp and Hyundai-KIA 921012F511 as its original replacement",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "strength": "supplier_listing",
+      "limitation": "exact TYC manufacturer cross not independently verified"
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim": "Supplier lists TYC 20B847001A as right headlamp and Hyundai-KIA 921022F511 as its retained original replacement",
+      "source_ids": [
+        "SRC-002"
+      ],
+      "strength": "supplier_listing",
+      "limitation": "exact TYC manufacturer cross not independently verified"
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim": "Hyundai-KIA 921012F511 and 921022F511 are left/right headlamp assemblies for CERATO 06 KMESPLD06, production period 20.09.2007–10.12.2009",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "strength": "independent_catalogue_pair"
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim": "Supplier left/right application aliases and region labels differ",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "strength": "direct_source_comparison"
+    },
+    {
+      "claim_id": "CLM-005",
+      "claim": "NTP KI031013L is a left headlight catalogue item",
+      "source_ids": [
+        "SRC-001",
+        "SRC-005"
+      ],
+      "strength": "supplier_listing_plus_category_catalogue",
+      "limitation": "exact OE/vehicle application not confirmed"
+    },
+    {
+      "claim_id": "CLM-006",
+      "claim": "API KA41021202L00 is a left-side supplier-listed candidate only",
+      "source_ids": [
+        "SRC-001"
+      ],
+      "strength": "single_supplier_listing"
+    },
+    {
+      "claim_id": "CLM-007",
+      "claim": "Exact TYC target numbers have not been independently verified in a public manufacturer product page in this pass",
+      "source_ids": [
+        "SRC-006",
+        "SRC-007"
+      ],
+      "strength": "research_scope_limitation"
+    }
+  ]
+}
