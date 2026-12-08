@@ -35,6 +35,7 @@ export function CatalogDesk({
 }) {
   const navigate = useNavigate();
   const [log, setLog] = useState<DeskEvent[]>([]);
+  const [bar, setBar] = useState<"show" | "sort" | null>(null);
 
   useEffect(() => {
     setLog(noteOncePerKey("opis", { action: "open-opis" }));
@@ -77,66 +78,89 @@ export function CatalogDesk({
     setLog(pushLog({ action: "export-card", catalogNumber: part.catalogNumber }));
   }
 
+  const showLabel = search.f === "dossier" ? "С досье" : search.f === "skeleton" ? "Только каркас" : "Все";
+  const sortLabel = search.s === "title" ? "По названию" : search.s === "fresh" ? "Сначала досье" : "По номеру";
+
   return (
     <div className="desk-ground min-h-screen text-fg lg:flex lg:h-screen lg:flex-col lg:overflow-hidden">
       <span className="pointer-events-none fixed top-2 right-2 z-30 size-4 border-t-2 border-r-2 border-ok" aria-hidden="true" />
       <span className="pointer-events-none fixed bottom-2 left-2 z-30 size-4 border-b-2 border-l-2 border-terra" aria-hidden="true" />
       <header className="min-w-0 shrink-0 border-b border-line bg-surface">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-5">
-          <div className="flex flex-wrap items-end justify-between gap-3">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3">
+          <div className="flex items-end justify-between gap-3">
             <div>
               <p className="text-xs tracking-widest text-ok uppercase">PairParts</p>
-              <h1 className="text-3xl font-semibold text-balance text-fg">DataStock</h1>
-              <p className="mt-1 max-w-xl text-sm text-muted">Опись карточек. Номер — это лот. Название и файлы лежат в той же карточке.</p>
+              <h1 className="text-2xl font-semibold text-fg">DataStock</h1>
             </div>
             <p className="font-mono text-sm text-ok">редакция {catalogEdition.version}</p>
           </div>
 
-          <dl className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+          <dl className="head-facts">
             <Fact label="Опись заведена" value={stampDate(facts.openedAt)} />
             <Fact label="Последняя правка" value={stampDate(facts.lastChange)} />
             <Fact
               label="Последнее досье"
-              value={facts.lastDossierNumber ? `${facts.lastDossierNumber}` : "ещё нет"}
+              value={facts.lastDossierNumber ? facts.lastDossierNumber : "ещё нет"}
               hint={facts.lastDossierAt ? stampDate(facts.lastDossierAt) : undefined}
             />
             <Fact label="Покрытие" value={`${facts.dossiers} из ${facts.total}`} hint={`${facts.titled} с названием`} />
           </dl>
 
-          <form className="flex flex-col gap-4" onSubmit={(event) => event.preventDefault()}>
-            <label className="block">
-              <span className="mb-2 block text-sm text-fg">Найти лот</span>
-              <span className="relative block">
+          <form className="flex flex-col gap-3" onSubmit={(event) => event.preventDefault()}>
+            <label className="flex items-center gap-3">
+              <span className="shrink-0 text-sm text-fg">Найти лот</span>
+              <span className="relative block min-w-0 flex-1">
                 <span className="sr-only">Поиск по номеру, названию или описанию</span>
-                <Search className="pointer-events-none absolute top-3.5 left-3 size-4 text-terra" aria-hidden="true" />
+                <Search className="pointer-events-none absolute top-3 left-3 size-4 text-terra" aria-hidden="true" />
                 <input
                   value={search.q}
                   onChange={(event) => go({ q: event.target.value })}
                   placeholder="Номер, название или слова из карточки"
-                  className="term-field min-h-12 w-full border border-line bg-bg py-3 pr-4 pl-10 font-mono text-sm text-fg outline-none placeholder:text-muted"
+                  className="term-field min-h-11 w-full border border-line bg-bg py-2 pr-4 pl-10 font-mono text-sm text-fg outline-none placeholder:text-muted"
                 />
               </span>
             </label>
-            <div className="flex flex-col gap-2">
-              <p className="text-sm text-fg">Что показать</p>
-              <div className="flex flex-wrap gap-2">
+            <div className="head-actions">
+              <button
+                type="button"
+                aria-expanded={bar === "show"}
+                onClick={() => setBar((current) => (current === "show" ? null : "show"))}
+                className={bar === "show" ? "term-btn head-cmd is-open" : "term-btn head-cmd"}
+              >
+                <span className="head-cmd-k">Отобразить</span>
+                <span>{showLabel}</span>
+              </button>
+              <button
+                type="button"
+                aria-expanded={bar === "sort"}
+                onClick={() => setBar((current) => (current === "sort" ? null : "sort"))}
+                className={bar === "sort" ? "term-btn head-cmd is-open" : "term-btn head-cmd"}
+              >
+                <span className="head-cmd-k">Сортировать</span>
+                <span>{sortLabel}</span>
+              </button>
+              <button type="button" onClick={exportOpis} className="term-btn head-cmd">
+                <span className="head-cmd-k">Выгрузить</span>
+                <span className="inline-flex items-center gap-2">
+                  <Download className="size-4 text-ok" aria-hidden="true" />
+                  опись
+                </span>
+              </button>
+            </div>
+            {bar === "show" ? (
+              <div className="head-choice" role="group" aria-label="Отобразить">
                 <FilterChip search={search} value="all" label="Все" />
                 <FilterChip search={search} value="dossier" label="С досье" />
                 <FilterChip search={search} value="skeleton" label="Только каркас" />
               </div>
-            </div>
-            <div className="flex flex-col gap-2">
-              <p className="text-sm text-fg">Как разложить</p>
-              <div className="flex flex-wrap items-center gap-2">
+            ) : null}
+            {bar === "sort" ? (
+              <div className="head-choice" role="group" aria-label="Сортировать">
                 <SortChip search={search} value="number" label="По номеру" />
                 <SortChip search={search} value="title" label="По названию" />
                 <SortChip search={search} value="fresh" label="Сначала досье" />
-                <button type="button" onClick={exportOpis} className="term-btn">
-                  <Download className="size-4 text-ok" aria-hidden="true" />
-                  Выгрузить опись
-                </button>
               </div>
-            </div>
+            ) : null}
           </form>
         </div>
         <div className="flex max-w-full gap-1 overflow-x-auto border-t border-line px-4 py-2">
@@ -265,7 +289,7 @@ function FilterChip({
     <Link
       to="/"
       search={{ ...search, f: value, id: search.id }}
-      className={on ? "term-btn is-on" : "term-btn"}
+      className={on ? "term-btn head-tab is-on" : "term-btn head-tab"}
     >
       {label}
     </Link>
@@ -286,7 +310,7 @@ function SortChip({
     <Link
       to="/"
       search={{ ...search, s: value }}
-      className={on ? "term-btn is-on" : "term-btn"}
+      className={on ? "term-btn head-tab is-on" : "term-btn head-tab"}
     >
       {label}
     </Link>
