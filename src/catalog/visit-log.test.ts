@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { actorFrom, clientLabel, pushVisit, visitResource, type Visit } from "./visit-log.ts";
+import { actorFrom, clientLabel, pushVisit, visitResource, visitWho, type Visit } from "./visit-log.ts";
 
 test("an unnamed caller stays unnamed", () => {
   const actor = actorFrom({
@@ -32,6 +32,18 @@ test("a utf-8 name that arrived as latin-1 is repaired", () => {
     },
   });
   assert.equal(actor.actor, "проверка журнала");
+});
+
+test("a stored broken name is shown as the real words", () => {
+  const who = visitWho({
+    at: "2026-12-08T02:45:52.872Z",
+    actor: Buffer.from("проверка журнала", "utf8").toString("latin1"),
+    client: "datastock-check",
+    kind: "slot",
+    catalogNumber: "441-1111L-LD-E",
+    took: "карточка целиком",
+  });
+  assert.equal(who, "проверка журнала · datastock-check");
 });
 
 test("the journal keeps the newest call and names the lot", () => {

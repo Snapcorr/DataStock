@@ -88,8 +88,8 @@ export function CatalogDesk({
       <span className="pointer-events-none fixed top-2 right-2 z-30 size-4 border-t-2 border-r-2 border-ok" aria-hidden="true" />
       <span className="pointer-events-none fixed bottom-2 left-2 z-30 size-4 border-b-2 border-l-2 border-terra" aria-hidden="true" />
       <header className="min-w-0 shrink-0 border-b border-line bg-surface">
+        <VisitWindow />
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3">
-          <VisitWindow />
           <div className="flex items-end justify-between gap-3">
             <div>
               <p className="text-xs tracking-widest text-ok uppercase">PairParts</p>

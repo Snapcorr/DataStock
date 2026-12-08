@@ -205,15 +205,26 @@
   }
 }
 .visit-window {
-  border: 1px solid var(--color-line);
-  background: rgb(28 31 34 / 92%);
-  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--color-line);
+  background: #1c1f22;
+  padding: 0.3rem 1rem 0.4rem;
+}
+
+.visit-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  min-height: 1.6rem;
+  overflow: hidden;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  white-space: nowrap;
 }
 
 .visit-refresh {
-  min-height: 2rem;
-  padding: 0 0.65rem;
-  font-size: 0.8rem;
+  min-height: 1.6rem;
+  padding: 0 0.45rem;
+  font-size: 0.75rem;
 }
 
 .sheet {

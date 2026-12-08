@@ -50,12 +50,25 @@ export function pushVisit(list: Visit[], visit: Visit, limit = 80): Visit[] {
 
 export function visitResource(visit: Visit): string {
   if (visit.kind === "catalog") return "опись";
-  if (visit.kind === "search") return visit.query ? `поиск «${visit.query}»` : "поиск";
+  if (visit.kind === "search") {
+    const query = cleanText(visit.query ?? "");
+    return query ? `поиск «${query}»` : "поиск";
+  }
   if (visit.kind === "export") return "выгрузка описи";
-  return visit.catalogNumber ? `лот ${visit.catalogNumber}` : "лот";
+  const number = cleanText(visit.catalogNumber ?? "");
+  return number ? `лот ${number}` : "лот";
+}
+
+export function cleanText(value: string): string {
+  const repaired = repairHeader(value).replace(/\s+/g, " ").trim();
+  if (!repaired) return "";
+  const broken = /[ÐÃÂ]/.test(repaired) && !/[А-Яа-яЁё]/.test(repaired);
+  return broken ? "" : repaired;
 }
 
 export function visitWho(visit: Visit): string {
-  if (visit.actor === "имя не передано") return `${visit.actor}, ${visit.client}`;
-  return `${visit.actor} · ${visit.client}`;
+  const actor = cleanText(visit.actor) || "имя не передано";
+  const client = cleanText(visit.client) || visit.client;
+  if (actor === "имя не передано") return `${actor}, ${client}`;
+  return `${actor} · ${client}`;
 }
