@@ -1,0 +1,20 @@
+NEXT-ASSISTANT HANDOFF — 441-1111L-LD-E — v1.0
+
+Read README.md, compendium.md, listing.md, data.json, schema.json, sources.json, provenance.json, crosscheck.md, deviations.json and source-extracts/user-source-extract.txt. Do not rely on the original chat.
+
+Exact SKU: 441-1111L-LD-E; left H4/P43t halogen headlamp, ECE.
+Primary complete VAG OE: 1H6941017AN — VALEO left H4 headlamp.
+Other exact-SKU catalogue OE references: 1H6941017AL (BOSCH), 1H6941017AM (SATURNUS), 1H6941017AJ (HELLA), 1H6941017R.
+Paired right SKU: 441-1111R-LD-E; not interchangeable.
+Exact product catalogue states without bulb and without headlamp-levelling motor.
+VAG motor service reference: 1H0941295E; verify physical connector and actuator fit before transfer.
+Bulbs: N 017 7632 (H4 12V 60/55W), N 017 7532 (W5W 12V 5W); not included.
+Brand attribution conflict: source/Spareto says DEPO; AUTODOC/Trodo says ABAKUS. Inspect physical package and molded label.
+H4 is not the separate H1/H1 GT/GTI/VR6 lamp family. Exclude high trims unless VIN and original OE prove H4.
+For pre-01/1993, verify connector; TYC lists adapter 20-5443-WA-1 / OE 1H0971671. Do not claim adapter included.
+Core application candidates: Golf III Hatchback 1H1/1W1, Variant 1H5, Cabriolet 1E7, only when VIN, OE and H4 configuration match.
+Glass-only codes from source remain separate component references; never show them as complete headlamp equivalents.
+No exact-SKU owner installation review found. Forum notes about levelling motor/connector are community evidence, not certification.
+External image links only; no local binary photo and no commercial image rights clearance.
+No supplier prices, stock, delivery, offer-count data or seller details in product facts.
+Before final release, inspect physical MPN, brand, E-mark, connectors, mounting tabs, levelling motor aperture and package contents; obtain operator approval.

@@ -1,0 +1,28 @@
+USER-SUPPLIED SOURCE EXTRACT — COMMERCIAL DATA OMITTED
+Source file: Новый текстовый документ(20261207-234228).TXT
+Source SHA-256: 67ebede2d8fafbdf188819296880d2e3d17235717af8f62b850db41933c45dd3
+Extracted source line ranges: 14-15, 42-78, 111-339, 342-440, 448-535.
+All prices, supplier stock, supplier warehouses, delivery estimates, offer counts and seller contact details are excluded.
+
+IDENTITY
+14-15: Depo 4411111LLDE — GOLF '92-97 ФАРА ЛЕВ ОДНОЛАМП (DEPO)
+42-43: DEPO 441-1111L-LD-E — Фара VW GOLF III 92- (H4/W5W) лев.
+72-78: Supplier listing also shows HELLA 1AJ 007 235-231 as H4 left Golf III (except GT/GTI/VR6) 01/93-08/97, and a mechanical H4 lamp without motor for Golf III 08.91-04.99.
+
+ORIGINAL REPLACEMENTS — UNIQUE OE NUMBERS FROM SOURCE
+1H6941017AN; 1H6941017AJ; 1H6941017AL; 1H6941017AA; 1H6941017R; 1H6941017AM; 1H6941017T; 1H6941017; 1H6941017F.
+
+SOURCE ANALOGUES — COMPONENTS, NOT COMPLETE HEADLAMP ASSEMBLIES
+NTP VW0310209L / VW03-102-09L — left H4 headlamp glass.
+SDS AOV00026XXX and AOV00024XXX — left headlamp glass.
+Astera BR37412063L — left clear headlamp lens; BR3741ASR2063L — left single-lamp lens.
+SDS AOV00028XXX — right headlamp glass; opposite side, excluded from left-headlamp equivalence.
+
+TECHNICAL SPECIFICATION — SOURCE LINE 457
+P43t; halogen; H4; left side; without headlamp-levelling motor; item weight 2,200 g; package dimensions 273 x 158 x 145 mm; brand DEPO.
+
+APPLICATION — SOURCE LINES 459-535
+Golf Cabriolet III (1E7): 1.6, 1.8, 2.0, 1.9 TDI; model years 1993-1998.
+Golf Variant III (1H5): 1.4, 1.6, 1.8, 1.9 D/TD/TDI/SDI, 2.0, Syncro and 2.9 VR6 Syncro; model years 1993-1999.
+Golf hatchback III (1H1, 1W1): 1.4, 1.6, 1.8, 1.9 D/TD/SDI/TDI, 2.0, GTI 16V, VR6, Syncro and Citystromer; model years 1991-1997.
+Detailed engine codes remain in the full compendium and data.json.

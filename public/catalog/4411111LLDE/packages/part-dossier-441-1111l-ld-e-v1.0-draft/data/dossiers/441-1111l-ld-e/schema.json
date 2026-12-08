@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dossier",
+    "identity",
+    "numbers",
+    "applications",
+    "technical_constraints",
+    "demand_intelligence",
+    "seo",
+    "assets",
+    "source_ids",
+    "conflicts",
+    "search_log"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "dossier": {
+      "type": "object",
+      "required": [
+        "dossier_id",
+        "build_id",
+        "catalog_number_original",
+        "catalog_number_slug",
+        "dossier_version",
+        "generated_date",
+        "research_status",
+        "operator_approval",
+        "package_status"
+      ],
+      "properties": {
+        "catalog_number_original": {
+          "const": "441-1111L-LD-E"
+        },
+        "package_status": {
+          "const": "draft"
+        },
+        "operator_approval": {
+          "const": "pending"
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "brand_primary",
+        "brand_conflicts",
+        "catalog_number_original",
+        "name_ru",
+        "side",
+        "bulb_type",
+        "socket_type",
+        "source_ids"
+      ]
+    },
+    "numbers": {
+      "type": "object",
+      "required": [
+        "primary_oe_reference",
+        "oe_references",
+        "aftermarket_cross_references",
+        "oem_service_parts",
+        "glass_only_components",
+        "paired_article"
+      ]
+    },
+    "applications": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "application_id",
+          "model",
+          "status",
+          "source_ids",
+          "conditions"
+        ]
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "asset_id",
+          "source_id",
+          "status",
+          "local_path"
+        ]
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "uniqueItems": true
+    }
+  }
+}

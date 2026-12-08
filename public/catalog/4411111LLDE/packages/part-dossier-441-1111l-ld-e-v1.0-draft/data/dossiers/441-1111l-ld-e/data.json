@@ -1,0 +1,850 @@
+{
+  "schema_version": "1.0",
+  "dossier": {
+    "dossier_id": "3f6ac830-afe5-4323-a51e-768925582742",
+    "build_id": "0d694f20-63f3-44e8-80bd-b8a5a7e9421f",
+    "catalog_number_original": "441-1111L-LD-E",
+    "catalog_number_slug": "441-1111l-ld-e",
+    "dossier_version": "1.0",
+    "generated_date": "2026-12-08",
+    "research_status": "complete_with_gaps",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  },
+  "identity": {
+    "brand_primary": "DEPO (по исходной пользовательской выгрузке и заголовку Spareto)",
+    "brand_conflicts": [
+      "ABAKUS (AUTODOC/Trodo)"
+    ],
+    "catalog_number_original": "441-1111L-LD-E",
+    "name_ru": "Фара основная левая, галогенная, H4",
+    "name_en": "Left main halogen headlamp, H4",
+    "side": "left",
+    "bulb_type": "H4",
+    "socket_type": "P43t",
+    "homologation": "ECE",
+    "vehicle_equipment": "for vehicles with headlight levelling",
+    "bulb_included": false,
+    "levelling_motor_included": false,
+    "item_weight_g": 2200,
+    "package_dimensions_mm": {
+      "length": 273,
+      "width": 158,
+      "height": 145
+    },
+    "shipping_weight_catalogue_kg": 2.948,
+    "country_of_origin_catalogue": "Taiwan (Spareto catalogue; packaging not inspected)",
+    "source_ids": [
+      "S01",
+      "S02",
+      "S03",
+      "S04"
+    ]
+  },
+  "numbers": {
+    "primary_oe_reference": {
+      "number": "1H6941017AN",
+      "brand": "VAG / VALEO",
+      "description": "Headlamp, left, H4 — original complete headlamp assembly reference",
+      "status": "primary_oem_reference_exact_sku_catalogue_and_vag_catalogue",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S10"
+      ]
+    },
+    "oe_references": [
+      {
+        "number": "1H6941017AN",
+        "brand": "VAG / VALEO",
+        "description": "Headlamp, left, H4 — original complete headlamp assembly reference",
+        "status": "primary_oem_reference_exact_sku_catalogue_and_vag_catalogue",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S05",
+          "S10"
+        ]
+      },
+      {
+        "number": "1H6941017AL",
+        "brand": "VAG / BOSCH",
+        "description": "Headlamp, left, H4 — original supplier-coded assembly reference",
+        "status": "exact_sku_oe_reference",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S05"
+        ]
+      },
+      {
+        "number": "1H6941017AJ",
+        "brand": "VAG / HELLA",
+        "description": "Headlamp, left, H4 — original supplier-coded assembly reference",
+        "status": "source_and_family_reference; verify VIN",
+        "source_ids": [
+          "S01",
+          "S05",
+          "S06",
+          "S09"
+        ]
+      },
+      {
+        "number": "1H6941017AM",
+        "brand": "VAG / SATURNUS",
+        "description": "Headlamp, left, H4 — original supplier-coded assembly reference",
+        "status": "exact_sku_oe_reference",
+        "source_ids": [
+          "S01",
+          "S02",
+          "S05"
+        ]
+      },
+      {
+        "number": "1H6941017R",
+        "brand": "VAG",
+        "description": "Left headlamp reference listed by exact SKU catalogue",
+        "status": "exact_sku_catalogue_reference; supplier/VIN verification required",
+        "source_ids": [
+          "S01",
+          "S02"
+        ]
+      }
+    ],
+    "broader_h4_family_references": [
+      {
+        "number": "1H6941017",
+        "brand": "VAG",
+        "description": "Broader H4 left-headlamp family reference in TYC competitor catalogue; not a verified supersession chain",
+        "status": "family_cross_reference_only",
+        "source_ids": [
+          "S06",
+          "S09"
+        ]
+      },
+      {
+        "number": "1H6941017AA",
+        "brand": "VAG",
+        "description": "Broader H4 left-headlamp family reference in TYC competitor catalogue; not a verified supersession chain",
+        "status": "family_cross_reference_only",
+        "source_ids": [
+          "S06",
+          "S09"
+        ]
+      },
+      {
+        "number": "1H6941017E",
+        "brand": "VAG",
+        "description": "Broader H4 left-headlamp family reference in TYC competitor catalogue; not a verified supersession chain",
+        "status": "family_cross_reference_only",
+        "source_ids": [
+          "S06",
+          "S09"
+        ]
+      },
+      {
+        "number": "1H6941017F",
+        "brand": "VAG",
+        "description": "Broader H4 left-headlamp family reference in TYC competitor catalogue; not a verified supersession chain",
+        "status": "family_cross_reference_only",
+        "source_ids": [
+          "S06",
+          "S09"
+        ]
+      },
+      {
+        "number": "1H6941017J",
+        "brand": "VAG",
+        "description": "Broader H4 left-headlamp family reference in TYC competitor catalogue; not a verified supersession chain",
+        "status": "family_cross_reference_only",
+        "source_ids": [
+          "S06",
+          "S09"
+        ]
+      },
+      {
+        "number": "1H6941017Q",
+        "brand": "VAG",
+        "description": "Broader H4 left-headlamp family reference in TYC competitor catalogue; not a verified supersession chain",
+        "status": "family_cross_reference_only",
+        "source_ids": [
+          "S06",
+          "S09"
+        ]
+      },
+      {
+        "number": "1H6941017T",
+        "brand": "VAG",
+        "description": "Broader H4 left-headlamp family reference in TYC competitor catalogue; not a verified supersession chain",
+        "status": "family_cross_reference_only",
+        "source_ids": [
+          "S06",
+          "S09"
+        ]
+      }
+    ],
+    "excluded_oe_references": [
+      {
+        "number": "1H6941017AK",
+        "reason": "VAG catalogue labels this left HELLA headlamp for left-hand traffic; not the right-hand-traffic configuration of this SKU.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "1H6941017AF",
+        "reason": "Separate H1/H1 twin-headlamp version for GT/GTI/VR6, not this H4 single-headlamp SKU.",
+        "source_ids": [
+          "S06",
+          "S07",
+          "S05"
+        ]
+      },
+      {
+        "number": "1H6941017B / 1H6941017L / 1H6941017AC",
+        "reason": "H1/H1 GT/GTI/VR6 family, not the H4 assembly.",
+        "source_ids": [
+          "S06"
+        ]
+      },
+      {
+        "number": "1H6941018AN / 1H6941018AL / 1H6941018AM",
+        "reason": "Right-side counterpart numbers; wrong side for this left SKU.",
+        "source_ids": [
+          "S05",
+          "S06"
+        ]
+      }
+    ],
+    "aftermarket_cross_references": [
+      {
+        "brand": "ALKAR",
+        "number": "2701125",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02",
+          "S09"
+        ]
+      },
+      {
+        "brand": "BOSCH",
+        "number": "0 301 034 103",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02",
+          "S09"
+        ]
+      },
+      {
+        "brand": "DIEDERICHS",
+        "number": "2212085",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02"
+        ]
+      },
+      {
+        "brand": "DJ AUTO",
+        "number": "HVW704-1L00E1",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02"
+        ]
+      },
+      {
+        "brand": "JOHNS",
+        "number": "953809",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02",
+          "S09"
+        ]
+      },
+      {
+        "brand": "KLOKKERHOLM",
+        "number": "95220123A1",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02"
+        ]
+      },
+      {
+        "brand": "LUCAS",
+        "number": "LWB957",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02"
+        ]
+      },
+      {
+        "brand": "MCS",
+        "number": "327000264",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02"
+        ]
+      },
+      {
+        "brand": "PRASCO",
+        "number": "VG0324604 / VW0324604",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02",
+          "S10"
+        ]
+      },
+      {
+        "brand": "SCHLIECKMANN",
+        "number": "50451101",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02"
+        ]
+      },
+      {
+        "brand": "TYC",
+        "number": "20-3472-05-2",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02",
+          "S06",
+          "S09"
+        ]
+      },
+      {
+        "brand": "VAN WEZEL",
+        "number": "5880947",
+        "side": "left",
+        "status": "exact_sku_catalogue_cross_reference",
+        "source_ids": [
+          "S02",
+          "S09"
+        ]
+      },
+      {
+        "brand": "HELLA",
+        "number": "1AJ 007 235-231",
+        "side": "left",
+        "status": "supplier_source_and_hella_catalogue_match",
+        "notes": "H4 left; HELLA catalogue lists Golf III/Variant standard H4 configuration; exclude GT/GTI/VR6 H1/H1 versions unless VIN and lamp type prove H4.",
+        "source_ids": [
+          "S01",
+          "S08"
+        ]
+      },
+      {
+        "brand": "VALEO",
+        "number": "085740",
+        "side": "left",
+        "status": "original_supplier_reference",
+        "notes": "Original supplier assembly associated with OE 1H6941017AN; not an aftermarket equivalent number.",
+        "source_ids": [
+          "S06",
+          "S09"
+        ]
+      }
+    ],
+    "oem_service_parts": [
+      {
+        "number": "1H0941295E",
+        "description": "Headlight range-control motor / actuator",
+        "scope": "Separate original component; DEPO assembly supplied without motor. Check connector and model year before transfer.",
+        "source_ids": [
+          "S05",
+          "S12",
+          "S13"
+        ]
+      },
+      {
+        "number": "N 017 7632",
+        "description": "Halogen bulb H4 12V 60/55W",
+        "scope": "Separate bulb; exact DEPO product listing says without bulb.",
+        "source_ids": [
+          "S05",
+          "S06"
+        ]
+      },
+      {
+        "number": "N 017 7532",
+        "description": "Bulb W5W 12V 5W",
+        "scope": "Separate position/parking bulb listed in VAG lighting group; not confirmed included.",
+        "source_ids": [
+          "S05",
+          "S06"
+        ]
+      },
+      {
+        "number": "1H6941607B",
+        "description": "Protective cap",
+        "scope": "Separate service item in VAG catalogue; not assumed included.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "357941607",
+        "description": "Protective cap",
+        "scope": "Separate service item in VAG catalogue; not assumed included.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "7M0941953",
+        "description": "Bulb carrier with cables and coupling element",
+        "scope": "Separate electrical service item in VAG catalogue; package inclusion unknown.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "7M0941953A",
+        "description": "Side-light lamp socket with wiring set and coupling element",
+        "scope": "Separate electrical service item; package inclusion unknown.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "1H6941141",
+        "description": "Headlamp adjusting screw M5x40",
+        "scope": "Separate adjustment/fastener item.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "357941160",
+        "description": "Spring for halogen bulb",
+        "scope": "Separate bulb-retaining item.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "443941323",
+        "description": "O-ring",
+        "scope": "Separate sealing item in 1998 VIN catalogue group.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "N 013 8882",
+        "description": "Hexagon-head panel screw 5.5x19",
+        "scope": "Separate mounting hardware.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "N 011 6733 / N 011 6735",
+        "description": "Washers",
+        "scope": "Separate mounting hardware; quantities in VAG page are vehicle/group-level.",
+        "source_ids": [
+          "S05"
+        ]
+      },
+      {
+        "number": "111971939B",
+        "description": "Watertight butt connector",
+        "scope": "Wiring repair connector; not part of DEPO package.",
+        "source_ids": [
+          "S05"
+        ]
+      }
+    ],
+    "glass_only_components": [
+      {
+        "brand": "NTP",
+        "number": "VW0310209L / VW03-102-09L",
+        "description": "Left H4 headlamp glass",
+        "classification": "glass/lens component, not complete assembly",
+        "source_ids": [
+          "S01"
+        ]
+      },
+      {
+        "brand": "SDS Exclusive",
+        "number": "AOV00026XXX",
+        "description": "Left Golf III headlamp glass",
+        "classification": "glass/lens component, not complete assembly",
+        "source_ids": [
+          "S01"
+        ]
+      },
+      {
+        "brand": "SDS Exclusive",
+        "number": "AOV00024XXX",
+        "description": "Left clear headlamp glass",
+        "classification": "glass/lens component, not complete assembly",
+        "source_ids": [
+          "S01"
+        ]
+      },
+      {
+        "brand": "Astera",
+        "number": "BR37412063L",
+        "description": "Left clear Golf III headlamp lens",
+        "classification": "glass/lens component, not complete assembly",
+        "source_ids": [
+          "S01"
+        ]
+      },
+      {
+        "brand": "Astera",
+        "number": "BR3741ASR2063L",
+        "description": "Left single-lamp Golf III headlamp lens",
+        "classification": "glass/lens component, not complete assembly",
+        "source_ids": [
+          "S01"
+        ]
+      },
+      {
+        "brand": "SDS Exclusive",
+        "number": "AOV00028XXX",
+        "description": "Right headlamp glass",
+        "classification": "opposite-side component; excluded from left-headlamp interchange",
+        "source_ids": [
+          "S01"
+        ]
+      }
+    ],
+    "paired_article": {
+      "number": "441-1111R-LD-E",
+      "side": "right",
+      "status": "paired_article_exact_catalogue",
+      "source_ids": [
+        "S02",
+        "S03"
+      ]
+    }
+  },
+  "applications": [
+    {
+      "application_id": "APP-01",
+      "model": "Volkswagen Golf III Hatchback",
+      "body_code": "1H1 / 1W1",
+      "source_range": "1991–1997",
+      "catalogue_range": "1991/10–1997/08 (cross-reference range)",
+      "engine_groups": [
+        "1.4 ABD/AEX 55 hp (1991–1997); 1.4 ABD/AEX 60 hp (1992–1997)",
+        "1.6 ABU/AEA/AEE 75 hp (1992–1997); 1.6 AEK/AFT/AKS 101 hp (1995–1997)",
+        "1.8 AAM 75 hp; 1.8 ADD/ABS/ACC/ADZ 90 hp; 1.8 Syncro ABS/ADZ 90 hp",
+        "1.9 D 1Y 64 hp; 1.9 TD/GTD AAZ 75 hp; 1.9 SDI AEY 64 hp; 1.9 TDI 1Z/AHU/ALE 90 hp; 1.9 TDI AFN 110 hp; TDI Syncro 1Z/AHU/ALE 90 hp",
+        "2.0 2E/ADY/AGG/AKR/ABA/ADC 115 hp; 2.0 Syncro AGG 115 hp",
+        "Citystromer S20 27 hp"
+      ],
+      "status": "catalogue_supported_with_vin_and_optics_check",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S07",
+        "S09"
+      ],
+      "conditions": "H4 single-headlamp configuration only. Early production up to 01/1993 may use a different connector and adapter. GT/GTI/VR6 variants are not automatically approved: catalogues also identify separate H1/H1 lamps for these trims. Confirm OE 1H6941017AN/AL/AM/AJ family and physical connector."
+    },
+    {
+      "application_id": "APP-02",
+      "model": "Volkswagen Golf III Variant",
+      "body_code": "1H5",
+      "source_range": "1993–1999",
+      "catalogue_range": "1993/07–1999/04 (cross-reference range)",
+      "engine_groups": [
+        "1.4 ABD/AEX 55/60 hp; 1.6 AEK/AFT/AKS 100 hp",
+        "1.8 AAM/ANN 75 hp; 1.8 ABS/ADZ/ANP 90 hp; 1.8 Syncro ADZ 90 hp",
+        "1.9 D 1Y 65 hp; 1.9 TD AAZ 75 hp; 1.9 SDI AEY 64 hp; 1.9 TDI 1Z/AHU/ALE 90 hp; AFN 110 hp; TDI Syncro",
+        "2.0 2E/ADY/AGG/AKR 115 hp; 2.0 Syncro AGG 115 hp"
+      ],
+      "status": "catalogue_supported_with_vin_and_optics_check",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S08",
+        "S09"
+      ],
+      "conditions": "H4 single-headlamp configuration only. 2.9 VR6 Syncro ABV is listed in the user supplier export but must be excluded from unconditional fitment until the actual H4/H1 headlamp type is verified."
+    },
+    {
+      "application_id": "APP-03",
+      "model": "Volkswagen Golf III Cabriolet",
+      "body_code": "1E7",
+      "source_range": "1993–1998",
+      "catalogue_range": "1993/07–1998/05 (cross-reference range)",
+      "engine_groups": [
+        "1.6 AEK/AFT/AKS 100/101 hp",
+        "1.8 AAM/ANN 75 hp; 1.8 ABS/ADZ/ANP 90 hp",
+        "1.9 TDI 1Z/AHU/ALE 90 hp; AFN 110 hp",
+        "2.0 2E/ADY/AGG/AKR 115 hp"
+      ],
+      "status": "catalogue_supported_candidate_with_optics_check",
+      "source_ids": [
+        "S01",
+        "S08",
+        "S09"
+      ],
+      "conditions": "Exact VIN and optical type must be checked. HELLA catalogue lists H1/H1 versions in Convertible applications; do not infer all Cabriolet trims use this H4 lamp."
+    },
+    {
+      "application_id": "APP-04",
+      "model": "Golf III GT / GTI / VR6 high-trim variants",
+      "body_code": "1H1 / 1H5 / 1E7",
+      "source_range": "Various",
+      "catalogue_range": "Varies",
+      "engine_groups": [
+        "2.0 GTI 16V ABF; 2.8 VR6 AAA; 2.9 VR6 Syncro ABV; GT/GTI/VR6 trim variants"
+      ],
+      "status": "conditional_excluded_from_public_listing",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "conditions": "Hella and TYC catalogues identify separate H1/H1 headlamp family for GT/GTI/VR6. Do not advertise this H4 SKU for these vehicles unless the VIN and original headlamp OE confirm H4."
+    }
+  ],
+  "technical_constraints": [
+    "Side is LEFT. The paired right part is 441-1111R-LD-E and is not interchangeable.",
+    "H4/P43t halogen single-headlamp assembly; not H1/H1 twin-headlamp configuration.",
+    "ECE version; catalogue says without bulb and without headlamp-levelling motor.",
+    "Vehicle equipment is for vehicles with headlight levelling, but motor is supplied separately; transfer only after physical compatibility check.",
+    "For pre-01/1993 cars, check connector; some catalogues require adapter 20-5443-WA-1 / OE 1H0971671.",
+    "Check road-traffic beam pattern and left-hand-drive vehicle configuration; do not infer from 'left' alone.",
+    "GT/GTI/VR6 versions may use separate H1/H1 headlights; exclude unless VIN/OE confirms H4.",
+    "Do not treat glass-only part numbers as complete headlamp equivalents.",
+    "VAG component list comes from a specific 1998 VIN-range catalogue page and is not a package bill of materials.",
+    "No physical-stock photograph, box label, E-mark close-up or connector photo supplied."
+  ],
+  "demand_intelligence": {
+    "supplier_presence": [
+      "QWERTY",
+      "EXIST",
+      "ZZAP"
+    ],
+    "supplier_snapshot": "The user file contains a supplier snapshot for exact SKU and original replacements. Commercial prices, stock, delivery, seller data and offer counts are intentionally excluded.",
+    "forum_results": "No independent owner installation report for exact DEPO/ABAKUS SKU found in the checked forum search. Community sources discuss Golf III headlamp motor/connector changes and installation, but are not exact-SKU reviews.",
+    "exact_sku_forum_installation": false,
+    "search_volume": "not_measured",
+    "interpretation": "Supplier presence is catalogue circulation evidence, not proof of retail sales, demand, views or search frequency."
+  },
+  "seo": {
+    "primary_title": "Фара левая DEPO 441-1111L-LD-E Volkswagen Golf III H4",
+    "avito_title": "Фара левая VW Golf 3 DEPO 441-1111L-LD-E H4",
+    "description": "Левая основная галогенная фара DEPO 441-1111L-LD-E для Volkswagen Golf III. Лампа H4, цоколь P43t, исполнение ECE. По каталожной спецификации поставляется без лампы и без электромотора корректора фар. Основной оригинальный номер VAG: 1H6941017AN (VALEO); дополнительные каталожные OE-ссылки: 1H6941017AL, 1H6941017AM, 1H6941017AJ и 1H6941017R. Подбор только по VIN, кузову, году выпуска, типу оптики H4/H1 и форме разъёма. Для машин до 01.1993 требуется отдельная проверка разъёма/адаптера. GT/GTI/VR6 не указывать как подтверждённую применимость без проверки, поскольку встречается отдельная оптика H1/H1.",
+    "keywords": [
+      "441-1111L-LD-E",
+      "4411111LLDE",
+      "1H6941017AN",
+      "1H6941017AL",
+      "1H6941017AM",
+      "1H6941017AJ",
+      "1H6941017R",
+      "VW Golf III",
+      "Golf 3",
+      "Golf Variant 1H5",
+      "Golf Cabriolet 1E7",
+      "фара левая",
+      "H4",
+      "P43t",
+      "DEPO headlamp"
+    ],
+    "volume_measured": false
+  },
+  "assets": [
+    {
+      "asset_id": "A01",
+      "type": "exact_sku_front_view",
+      "source_id": "S15",
+      "page_url": "https://spareto.com/products/depo-headlight/441-1111l-ld-e",
+      "direct_url": "https://cdn.spareto.com/variants/images_webp/000/873/766/large/441-1111l-ld-e-9C4DACCF.webp?1793642816=",
+      "description": "Front view associated with exact SKU 441-1111L-LD-E product page.",
+      "status": "external_reference_only",
+      "local_path": null,
+      "rights": "Commercial reuse permission not established.",
+      "public_image_approved": false
+    },
+    {
+      "asset_id": "A02",
+      "type": "similar_h4_left_front_view",
+      "source_id": "S06",
+      "page_url": "https://images.carid.com/tyc/info/pdf/2018-lighting-catalog.pdf#page=514",
+      "direct_url": null,
+      "description": "TYC 20-3472-05-2 H4 left headlamp catalog illustration; competitor reference, not DEPO stock.",
+      "status": "external_catalog_reference_only",
+      "local_path": null,
+      "rights": "Catalog copyright; no commercial reuse permission established.",
+      "public_image_approved": false
+    },
+    {
+      "asset_id": "A03",
+      "type": "vehicle_generation_reference",
+      "source_id": "S09",
+      "page_url": "https://www.kmotorshop.com/en/article-detail/view/105754/headlight-20-3472-05-2-tyc-1h6941017-1h6941017aa-1h6941017aj",
+      "direct_url": null,
+      "description": "Catalog fitment and product reference for Golf III Hatchback, Cabriolet and Variant.",
+      "status": "external_reference_only",
+      "local_path": null,
+      "rights": "No commercial image reuse permission established.",
+      "public_image_approved": false
+    }
+  ],
+  "source_ids": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15"
+  ],
+  "conflicts": [
+    {
+      "id": "D01",
+      "issue": "DEPO vs ABAKUS brand attribution",
+      "resolution": "User source and Spareto title the SKU DEPO; AUTODOC and Trodo show the same MPN as ABAKUS. Record DEPO as user-source brand, but leave final physical brand attribution open until packaging/marking is inspected.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "id": "D02",
+      "issue": "Exact SKU vs adjacent DEPO catalog number",
+      "resolution": "Exact SKU is 441-1111L-LD-E. Older DEPO catalogue lists adjacent 441-1111-RD-E / 441-1111-RD-EN variants. These are not the exact SKU; do not substitute their OE and connector details without cross-check.",
+      "source_ids": [
+        "S01",
+        "S11"
+      ]
+    },
+    {
+      "id": "D03",
+      "issue": "H4 vs H1/H1 high-trim headlamps",
+      "resolution": "Exact SKU is H4. HELLA/TYC catalogues show separate H1/H1 versions for GT/GTI/VR6. The user supplier list contains high-trim engine rows; mark them conditional/excluded pending OE/VIN check.",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "id": "D04",
+      "issue": "Pre-1993 connector variant",
+      "resolution": "TYC catalogue says vehicles until 01/1993 use adapter 20-5443-WA-1 / OE 1H0971671 for flat-male to oval-female connection. Exact DEPO SKU page does not establish the included connector/adapter; inspect the physical connector.",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S09"
+      ]
+    },
+    {
+      "id": "D05",
+      "issue": "Headlamp levelling motor absent",
+      "resolution": "Exact SKU is supplied without levelling motor. The motor is a separate VAG service item 1H0941295E. Forum reports actuator/connector changes around 1991–1994; transfer is not guaranteed without connector and fit check.",
+      "source_ids": [
+        "S02",
+        "S05",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "id": "D06",
+      "issue": "Bulbs absent",
+      "resolution": "Exact SKU is supplied without bulb. VAG catalogue group lists H4 12V 60/55W and W5W 12V 5W separately. Do not claim bulbs are included.",
+      "source_ids": [
+        "S02",
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "D07",
+      "issue": "Glass-only analogues mixed with complete lamp",
+      "resolution": "NTP/SDS/Astera entries in the source are glass/lens components only, not complete headlamp assemblies. Keep them in a separate component section; right-side SDS code is excluded.",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    {
+      "id": "D08",
+      "issue": "OE number family and supersession",
+      "resolution": "1H6941017AN is the primary specific reference (VALEO). AL/AM/AJ are manufacturer-coded original variants; R is an exact SKU catalogue OE reference. Wider TYC family references are not a confirmed VAG supersession chain.",
+      "source_ids": [
+        "S02",
+        "S05",
+        "S06",
+        "S09"
+      ]
+    }
+  ],
+  "search_log": [
+    {
+      "query": "Exact SKU 441-1111L-LD-E technical data and OE numbers",
+      "result": "Confirmed left, H4/P43t, ECE, without bulb and levelling motor; paired right SKU; OE AL/AM/AN/R; brand conflict.",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "query": "VAG OE headlamp family 1H6941017AN",
+      "result": "AN = left VALEO; AL = left BOSCH; AM = left SATURNUS; AJ = left HELLA for a specific 1998 RHT VIN catalogue page. AK is LHT and excluded.",
+      "source_ids": [
+        "S05"
+      ]
+    },
+    {
+      "query": "Golf III H4 versus H1/H1 headlamp split",
+      "result": "H4 family is separate from H1/H1 GT/GTI/VR6 versions; check trim and VIN.",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "query": "Golf III Hatchback, Cabriolet, Variant engine fitment",
+      "result": "Supplier source and TYC equivalent catalogue list three body styles; exact VIN and optical configuration remain mandatory.",
+      "source_ids": [
+        "S01",
+        "S09"
+      ]
+    },
+    {
+      "query": "Golf III headlamp motor and connector forum review",
+      "result": "Forum technical discussions note separate levelling actuator and connector changes around 1991–1994; no exact-SKU user review found.",
+      "source_ids": [
+        "S12",
+        "S13",
+        "S14"
+      ]
+    }
+  ]
+}

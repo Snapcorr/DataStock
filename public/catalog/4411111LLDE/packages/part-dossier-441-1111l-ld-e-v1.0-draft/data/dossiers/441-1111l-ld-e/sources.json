@@ -1,0 +1,127 @@
+{
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Пользовательская выгрузка QWERTY / EXIST / ZZAP",
+      "url": null,
+      "supports": "Exact SKU 441-1111L-LD-E; DEPO brand as shown in user source; left H4/W5W headlamp; P43t; no headlamp-levelling motor; 2,200 g; package dimensions; source application matrix; source VAG OE replacement list; glass-only analogues.",
+      "limitations": "Supplier snapshot includes commercial rows; prices, stock, warehouse, delivery and offer counts excluded. Supplier fitment is not VIN-level EPC proof.",
+      "source_file": "Новый текстовый документ(20261207-234228).TXT",
+      "input_sha256": "67ebede2d8fafbdf188819296880d2e3d17235717af8f62b850db41933c45dd3",
+      "file_reference": "turn29file0"
+    },
+    {
+      "source_id": "S02",
+      "title": "Spareto — exact DEPO 441-1111L-LD-E product page",
+      "url": "https://spareto.com/products/depo-headlight/441-1111l-ld-e",
+      "supports": "Exact SKU; left; ECE; H4/P43t; without bulb; without headlamp-levelling motor; paired right SKU 441-1111R-LD-E; OE references 1H6941017AL/AM/AN/R; aftermarket cross-reference list.",
+      "limitations": "Catalogue page lists shipping weight 2.948 kg, not item weight. No customer reviews. Brand label is not physical stock inspection.",
+      "web_reference": "turn448874view0"
+    },
+    {
+      "source_id": "S03",
+      "title": "AUTODOC — exact ABAKUS 441-1111L-LD-E",
+      "url": "https://www.autodoc.parts/car-parts/oem/1h6941017an",
+      "supports": "Exact MPN; brand shown as ABAKUS; H4/P43t; left; LHD vehicles; ECE; without bulb and without levelling motor; OE 1H6941017AN; paired right SKU.",
+      "limitations": "Conflicts with user source and Spareto DEPO branding; catalog data, not physical label.",
+      "web_reference": "turn259177search5"
+    },
+    {
+      "source_id": "S04",
+      "title": "Trodo — exact SKU 441-1111L-LD-E / ABAKUS manufacturer information",
+      "url": "https://www.trodo.com/headlight-loro-441-1111l-ld-e",
+      "supports": "Exact SKU; cross references including OE 1H6941017AL/AM/AN/R; manufacturer information names ABAKUS.",
+      "limitations": "Conflicting brand attribution; not physical stock inspection.",
+      "web_reference": "turn259177search2"
+    },
+    {
+      "source_id": "S05",
+      "title": "VAG OEM catalogue reproduction — Golf 1998 VIN range, headlamps",
+      "url": "https://oemwolf.com/volkswagen/local_market/golf/1998_for_vins_from_1h_w_000_001_to_1h_w_500_000/electrics/headlights_fog_lamps_central_console_switches.html",
+      "supports": "1H6941017AN = left VALEO; 1H6941017AL = left BOSCH; 1H6941017AM = left SATURNUS; 1H6941017AJ = left HELLA; all listed for right-hand traffic. Separate 1H6941017AK is for left-hand traffic. Also lists levelling motor, bulb, socket, cap and mounting parts.",
+      "limitations": "Specific 1998 VIN range and local market page; not universal across all production dates and markets.",
+      "web_reference": "turn907101view2"
+    },
+    {
+      "source_id": "S06",
+      "title": "TYC Automotive Lighting Catalog 2018 — Golf III H4 and H1/H1 split",
+      "url": "https://images.carid.com/tyc/info/pdf/2018-lighting-catalog.pdf#page=514",
+      "supports": "H4 left headlamp TYC 20-3472-05-2 and broad H4 OE family; H1/H1 separate left part 20-5018-08-2 for GT/GTI/VR6; connector adapter 20-5443-WA-1 for vehicles until 01/1993; OE adapter 1H0971671.",
+      "limitations": "TYC competitor catalogue, not DEPO installation manual; connector and exact VIN must be checked.",
+      "web_reference": "turn768008search55"
+    },
+    {
+      "source_id": "S07",
+      "title": "TYC Automotive Lighting Catalog 2016 — Golf III H4 / H1-H1 split",
+      "url": "https://images.carid.com/tyc/info/pdf/lighting-2016-catalog.pdf#page=417",
+      "supports": "Golf III 1H1/1H5 H4 headlamp family and H1/H1 GT/GTI/VR6 variant.",
+      "limitations": "Competitor catalogue; not direct DEPO fitment proof.",
+      "web_reference": "turn163409search56"
+    },
+    {
+      "source_id": "S08",
+      "title": "HELLA Main Catalogue — Golf III H4 and H1 variants",
+      "url": "https://forum.amadeus-project.com/documents/hella.pdf#page=162",
+      "supports": "H4 headlamp application for Golf III / Estate, excluding GT/GTI/VR6 in the cited row; separate H1 headlamp for GT/GTI/VR6 and related Convertible/Estate variants; model-year ranges.",
+      "limitations": "HELLA catalogue competitor reference; specific product codes are not the DEPO SKU.",
+      "web_reference": "turn475042view0"
+    },
+    {
+      "source_id": "S09",
+      "title": "K MOTORSHOP / TecDoc — TYC 20-3472-05-2",
+      "url": "https://www.kmotorshop.com/en/article-detail/view/105754/headlight-20-3472-05-2-tyc-1h6941017-1h6941017aa-1h6941017aj",
+      "supports": "TYC equivalent: left, right-hand traffic, H4, ECE, electric levelling vehicle equipment, without electric motor, oval connector; OE family and fitment for Golf III Hatchback, Cabriolet and Variant; engine list.",
+      "limitations": "Competitor equivalent, not direct DEPO VIN validation. Early connector note applies to version before 01/1993.",
+      "web_reference": "turn720208view2"
+    },
+    {
+      "source_id": "S10",
+      "title": "AUTODOC — OE 1H6941017AN cross references",
+      "url": "https://www.autodoc.parts/car-parts/oem/1h6941017an",
+      "supports": "Exact DEPO/ABAKUS article 441-1111L-LD-E mapped to OE 1H6941017AN; left H4; no bulb; no levelling motor; paired right SKU.",
+      "limitations": "Aggregator catalogue; not a VIN-specific VAG build sheet.",
+      "web_reference": "turn259177search5"
+    },
+    {
+      "source_id": "S11",
+      "title": "DEPO catalogue — adjacent 441-1111-RD-E / 441-1115-RD-E variants",
+      "url": "https://automall.md/Files/0/Depo-VW.pdf#page=10",
+      "supports": "Adjacent 441-1111-RD-E family shows Golf III 92-97, H4/W5W and base OE 1H6941017/1018; 441-1115 is a distinct GTI H1/H1 family.",
+      "limitations": "Not the exact SKU 441-1111L-LD-E. Must not substitute the adjacent RD code or its bare OE reference as exact-SKU proof.",
+      "web_reference": "turn259177search59"
+    },
+    {
+      "source_id": "S12",
+      "title": "VWTS forum — Golf III headlamp levelling actuator and connector changes",
+      "url": "https://vwts.ru/vw_faq13.html",
+      "supports": "Forum/technical FAQ reports headlamp levelling actuator connector changes around model years 1991-1994 and discusses actuator interchange.",
+      "limitations": "Community technical discussion, not manufacturer service bulletin; exact actuator/connector must be physically checked.",
+      "web_reference": "turn919726search1"
+    },
+    {
+      "source_id": "S13",
+      "title": "VWTS forum — Golf III headlamp levelling device",
+      "url": "https://vwts.ru/forum/topic/85688/",
+      "supports": "Explains separate headlamp levelling motor fitted to rear of headlamp, removal/installation and three-contact connection.",
+      "limitations": "Owner/community technical discussion; not a DEPO fitment certification.",
+      "web_reference": "turn919726search2"
+    },
+    {
+      "source_id": "S14",
+      "title": "VWTS forum — Golf III headlamp replacement procedure",
+      "url": "https://vwts.ru/forum/topic/139400/",
+      "supports": "Community replacement procedure notes disconnecting headlamp and, where present, levelling actuator connectors.",
+      "limitations": "General repair discussion; no exact SKU installation report.",
+      "web_reference": "turn919726search0"
+    },
+    {
+      "source_id": "S15",
+      "title": "Spareto product photo — exact 441-1111L-LD-E",
+      "url": "https://cdn.spareto.com/variants/images_webp/000/873/766/large/441-1111l-ld-e-9C4DACCF.webp?1793642816=",
+      "supports": "Front-view catalogue photo associated with the exact SKU product page.",
+      "limitations": "External manufacturer/product catalogue image; no commercial reuse permission established; not a photograph of user's physical stock.",
+      "web_reference": "turn639448view0"
+    }
+  ],
+  "input_sha256": "67ebede2d8fafbdf188819296880d2e3d17235717af8f62b850db41933c45dd3"
+}

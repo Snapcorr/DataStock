@@ -1,0 +1,87 @@
+{
+  "dossier_id": "3f6ac830-afe5-4323-a51e-768925582742",
+  "build_id": "0d694f20-63f3-44e8-80bd-b8a5a7e9421f",
+  "generated_at": "2026-12-08T00:00:00+03:00",
+  "checks": [
+    {
+      "name": "json_parse",
+      "status": "PASS",
+      "detail": "data.json, schema.json, sources.json, provenance.json, deviations.json parse."
+    },
+    {
+      "name": "json_schema",
+      "status": "PASS",
+      "detail": "data.json validates against schema.json."
+    },
+    {
+      "name": "jsonl",
+      "status": "PASS",
+      "detail": "All bundle.jsonl lines parse."
+    },
+    {
+      "name": "yaml",
+      "status": "PASS",
+      "detail": "meta.yaml parses."
+    },
+    {
+      "name": "pdf",
+      "status": "PASS",
+      "detail": "PDF generated and 5 pages verified."
+    },
+    {
+      "name": "exact_sku",
+      "status": "PASS",
+      "detail": "441-1111L-LD-E exact SKU confirmed."
+    },
+    {
+      "name": "primary_oe",
+      "status": "PASS",
+      "detail": "1H6941017AN mapped to left VALEO headlamp in catalogue sources."
+    },
+    {
+      "name": "technical_specs",
+      "status": "PASS",
+      "detail": "H4/P43t, left, ECE, without bulb and without levelling motor."
+    },
+    {
+      "name": "brand_attribution",
+      "status": "WARN",
+      "detail": "DEPO vs ABAKUS conflict; physical package label required."
+    },
+    {
+      "name": "fitment",
+      "status": "WARN",
+      "detail": "VIN, H4/H1, early connector and GT/GTI/VR6 checks required."
+    },
+    {
+      "name": "service_parts",
+      "status": "WARN",
+      "detail": "VAG parts group is not DEPO carton BOM."
+    },
+    {
+      "name": "assets",
+      "status": "WARN",
+      "detail": "External links only; no local binaries or rights clearance."
+    },
+    {
+      "name": "forum",
+      "status": "WARN",
+      "detail": "No exact-SKU owner review; forum data is general technical context."
+    },
+    {
+      "name": "commercial_data_exclusion",
+      "status": "PASS",
+      "detail": "Prices, stock, delivery, offer counts and seller details excluded."
+    }
+  ],
+  "warnings": [
+    "DEPO/ABAKUS brand conflict requires physical label inspection.",
+    "H4/H1 distinction: GT/GTI/VR6 may use H1/H1; VIN/OE confirmation required.",
+    "Pre-01/1993 connector and adapter require physical verification.",
+    "Cabriolet and Variant high-trim applications require VIN and optical type check.",
+    "Levelling motor and bulbs are not included.",
+    "No local product image binary or commercial image rights clearance.",
+    "Operator approval pending."
+  ],
+  "result": "validated_with_warnings"
+}

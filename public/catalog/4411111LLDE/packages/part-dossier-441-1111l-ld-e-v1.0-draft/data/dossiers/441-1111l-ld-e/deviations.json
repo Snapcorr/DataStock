@@ -1,0 +1,86 @@
+{
+  "dossier_id": "3f6ac830-afe5-4323-a51e-768925582742",
+  "deviations": [
+    {
+      "id": "D01",
+      "issue": "DEPO vs ABAKUS brand attribution",
+      "resolution": "User source and Spareto title the SKU DEPO; AUTODOC and Trodo show the same MPN as ABAKUS. Record DEPO as user-source brand, but leave final physical brand attribution open until packaging/marking is inspected.",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "id": "D02",
+      "issue": "Exact SKU vs adjacent DEPO catalog number",
+      "resolution": "Exact SKU is 441-1111L-LD-E. Older DEPO catalogue lists adjacent 441-1111-RD-E / 441-1111-RD-EN variants. These are not the exact SKU; do not substitute their OE and connector details without cross-check.",
+      "source_ids": [
+        "S01",
+        "S11"
+      ]
+    },
+    {
+      "id": "D03",
+      "issue": "H4 vs H1/H1 high-trim headlamps",
+      "resolution": "Exact SKU is H4. HELLA/TYC catalogues show separate H1/H1 versions for GT/GTI/VR6. The user supplier list contains high-trim engine rows; mark them conditional/excluded pending OE/VIN check.",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "id": "D04",
+      "issue": "Pre-1993 connector variant",
+      "resolution": "TYC catalogue says vehicles until 01/1993 use adapter 20-5443-WA-1 / OE 1H0971671 for flat-male to oval-female connection. Exact DEPO SKU page does not establish the included connector/adapter; inspect the physical connector.",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S09"
+      ]
+    },
+    {
+      "id": "D05",
+      "issue": "Headlamp levelling motor absent",
+      "resolution": "Exact SKU is supplied without levelling motor. The motor is a separate VAG service item 1H0941295E. Forum reports actuator/connector changes around 1991–1994; transfer is not guaranteed without connector and fit check.",
+      "source_ids": [
+        "S02",
+        "S05",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "id": "D06",
+      "issue": "Bulbs absent",
+      "resolution": "Exact SKU is supplied without bulb. VAG catalogue group lists H4 12V 60/55W and W5W 12V 5W separately. Do not claim bulbs are included.",
+      "source_ids": [
+        "S02",
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "D07",
+      "issue": "Glass-only analogues mixed with complete lamp",
+      "resolution": "NTP/SDS/Astera entries in the source are glass/lens components only, not complete headlamp assemblies. Keep them in a separate component section; right-side SDS code is excluded.",
+      "source_ids": [
+        "S01"
+      ]
+    },
+    {
+      "id": "D08",
+      "issue": "OE number family and supersession",
+      "resolution": "1H6941017AN is the primary specific reference (VALEO). AL/AM/AJ are manufacturer-coded original variants; R is an exact SKU catalogue OE reference. Wider TYC family references are not a confirmed VAG supersession chain.",
+      "source_ids": [
+        "S02",
+        "S05",
+        "S06",
+        "S09"
+      ]
+    }
+  ]
+}

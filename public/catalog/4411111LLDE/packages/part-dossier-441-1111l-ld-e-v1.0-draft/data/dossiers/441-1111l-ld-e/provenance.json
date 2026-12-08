@@ -1,0 +1,101 @@
+{
+  "dossier_id": "3f6ac830-afe5-4323-a51e-768925582742",
+  "claims": [
+    {
+      "field": "identity.catalog_number_original",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "confidence": "high_exact_sku"
+    },
+    {
+      "field": "identity.technical_specification",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "confidence": "high_catalogue_consensus"
+    },
+    {
+      "field": "numbers.primary_oe_reference",
+      "source_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S10"
+      ],
+      "confidence": "high_specific_original_supplier_mapping"
+    },
+    {
+      "field": "numbers.oe_references",
+      "source_ids": [
+        "S02",
+        "S05",
+        "S06"
+      ],
+      "confidence": "high_for_specific_supplier_codes"
+    },
+    {
+      "field": "applications.APP-01_to_APP-03",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S08",
+        "S09"
+      ],
+      "confidence": "catalogue_supported_but_vin_and_optics_check_required"
+    },
+    {
+      "field": "applications.APP-04",
+      "source_ids": [
+        "S01",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "confidence": "conditional_exclusion_due_h1_h1_variant"
+    },
+    {
+      "field": "numbers.oem_service_parts",
+      "source_ids": [
+        "S05"
+      ],
+      "confidence": "vag_catalogue_page_for_specific_1998_vin_range"
+    },
+    {
+      "field": "numbers.aftermarket_cross_references",
+      "source_ids": [
+        "S02",
+        "S09"
+      ],
+      "confidence": "exact_sku_catalogue_cross_reference"
+    },
+    {
+      "field": "numbers.glass_only_components",
+      "source_ids": [
+        "S01"
+      ],
+      "confidence": "user_supplier_listing_classified_by_description"
+    },
+    {
+      "field": "demand_intelligence.forum_results",
+      "source_ids": [
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "confidence": "community_search_no_exact_sku_owner_review"
+    },
+    {
+      "field": "assets",
+      "source_ids": [
+        "S15"
+      ],
+      "confidence": "external_catalogue_image_only"
+    }
+  ],
+  "note": "Prices, stock, delivery, supplier offer counts and seller details are excluded. The 1998 VAG page is VIN-range specific. Catalogue cross-references do not replace VIN/EPC verification."
+}
