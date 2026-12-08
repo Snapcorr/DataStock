@@ -1,0 +1,84 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "type": "user_uploaded_supplier_screenshot",
+      "name": "ZZap.ru search results for MAHLE 1HL10220075",
+      "file": "assets/source-screenshots/Запчасти-для-иномарок-и-грузовых-авто-Поиск-запчастей-Купить-запчасти-Москва-и-область--12-02-2026_05_26_AM.pdf",
+      "supports": [
+        "Requested number 001HL10220075; supplier replacement listings including Kolbenschmidt 78586630 and 87505630; ZZap marks 78586630 as main bearing pair +0.75 MAN D2066/2866/2876 and 87505630 as connecting-rod bearings."
+      ],
+      "limitation": "Screenshot only; supplier listings, not OEM catalog."
+    },
+    {
+      "source_id": "SRC-002",
+      "type": "user_uploaded_supplier_screenshot",
+      "name": "Autopiter product card for KNECHT/MAHLE 001HL10220075",
+      "file": "assets/source-screenshots/Купить-Вкладыши-коренные-пара-Ремонтные-0-75-001HL10220075-001HL10220075-Knecht-Mahle-цена-в-интернет-магазине-Автопитер-12-02-2026_05_27_AM.pdf",
+      "supports": [
+        "Part number 001HL10220075; KNECHT/MAHLE; main bearing shells, pair, repair size 0.75; product listing; replacement section lists 78586630 and 87505630."
+      ],
+      "limitation": "Screenshot only; supplier cross references must be independently evaluated."
+    },
+    {
+      "source_id": "SRC-003",
+      "type": "user_uploaded_screenshot",
+      "name": "EXIST screenshot with open product overlay",
+      "file": "assets/source-screenshots/Mahle-001-HL-10220-075-Вкладыш-коренной-12-02-2026_05_28_AM.pdf",
+      "supports": [
+        "Visible overlay identifies Mercedes A 407 030 11 40 and a standard-size main bearing/bearing-set description."
+      ],
+      "limitation": "Overlay does not display 001HL10220075; likely a different opened item. Not used as cross-reference or fitment evidence for the subject part."
+    },
+    {
+      "source_id": "SRC-004",
+      "type": "web_catalog",
+      "name": "Spareto — Kolbenschmidt 78586630",
+      "url": "https://spareto.com/products/kolbenschmidt-crankshaft-bearings/78586630",
+      "supports": [
+        "78586630; component numbers 74169630 and 74170630; repair grade 0.75; quantity pair; OE reference numbers for MAN, Mercedes-Benz and Renault Trucks; cross-reference MAHLE 001 HL 10220 075; vehicle brand list."
+      ],
+      "limitation": "Aftermarket catalog cross-reference, not an OEM EPC record."
+    },
+    {
+      "source_id": "SRC-005",
+      "type": "web_catalog",
+      "name": "K MOTORSHOP — MAHLE 001HL10220075 product page",
+      "url": "https://www.kmotorshop.com/de/article-detail/view/64204/kurbelwellenlagerschale-001hl10220075-mahle-78586630-h083-70-75mm-78690630",
+      "supports": [
+        "Exact MAHLE number; pair; +0.75; coated surface; dimensions; broad MAN and Mercedes engine application listing; KS 78586630, Glyco H083/7 0.75 and KS 78690630 listed as reference numbers."
+      ],
+      "limitation": "Aftermarket catalog data; automatic fitment list requires vehicle/engine confirmation."
+    },
+    {
+      "source_id": "SRC-006",
+      "type": "web_catalog",
+      "name": "K MOTORSHOP — Kolbenschmidt 78586630 product page",
+      "url": "https://www.kmotorshop.com/de/article-detail/view/38202/kurbelwellenlagerschale-78586630-kolbenschmidt-4470300440-5000281999-51-01110-0751",
+      "supports": [
+        "78586630; component numbers 74169630 and 74170630; +0.75; pair; listed OE numbers 4470300440, 5000281999, MAN 51.01110-0751/-0752/-6376/-6411/-6418 and 51.01113-6015; engine applications."
+      ],
+      "limitation": "Supplier page notes its generated description should be checked before ordering; does not prove all OE references apply to every engine variant."
+    },
+    {
+      "source_id": "SRC-007",
+      "type": "web_catalog",
+      "name": "K MOTORSHOP — OE reference 51.01113-6040 listing",
+      "url": "https://www.kmotorshop.com/en/article-list/oe-list/51.01113-6040",
+      "supports": [
+        "Cross-reference list shows Kolbenschmidt 78586630; component numbers 74169630 and 74170630; +0.75; pair."
+      ],
+      "limitation": "Aftermarket cross-reference list, not official MAN EPC."
+    },
+    {
+      "source_id": "SRC-008",
+      "type": "technical_reference",
+      "name": "OE Germany MIBA bearing product news for D2066/D2676",
+      "url": "https://www.oe-germany.com/media/news/product-news/2023-08-miba-bearings-for-d2066-d2676.pdf",
+      "supports": [
+        "Contextual reference for MAN D2066/D2676 engine bearing catalogue and MAN/OE number distinctions."
+      ],
+      "limitation": "Does not independently certify the target +0.75 MAHLE number's full fitment."
+    }
+  ]
+}

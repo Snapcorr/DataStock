@@ -1,0 +1,237 @@
+{
+  "dossier_id": "9f1910df-c081-4b2e-90b6-43b683d968c4",
+  "build_id": "4f924e3b-59b6-4ee1-b675-175f90c75aba",
+  "catalog_number_original": "001HL10220075",
+  "catalog_number_normalized": "001HL10220075",
+  "dossier_version": "1.0",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-08T03:09:20Z",
+  "identity": {
+    "brand": "MAHLE",
+    "brand_label": "KNECHT/MAHLE",
+    "part_number": "001HL10220075",
+    "part_name": "Crankshaft main bearing shells / main bearing pair",
+    "name_ru": "Вкладыши коренные, комплект парой",
+    "repair_grade_mm": 0.75,
+    "quantity_unit": "pair",
+    "brand_country": "Germany",
+    "part_category": "crankshaft main bearing pair",
+    "identity_status": "confirmed_by_user_supplier_screenshots"
+  },
+  "numbers": {
+    "original": "001HL10220075",
+    "format_variants": [
+      "001 HL 10220 075",
+      "1HL10220075"
+    ],
+    "confirmed_aftermarket_crosses": [
+      {
+        "brand": "Kolbenschmidt",
+        "number": "78586630",
+        "status": "strong_catalog_cross_reference",
+        "source_ids": [
+          "SRC-001",
+          "SRC-004",
+          "SRC-005",
+          "SRC-006",
+          "SRC-007"
+        ],
+        "basis": "Exact MAHLE number is listed as a cross-reference for KS 78586630; same 0.75 repair grade and pair quantity."
+      },
+      {
+        "brand": "Glyco",
+        "number": "H083/7 0.75 mm",
+        "status": "catalog_cross_reference",
+        "source_ids": [
+          "SRC-005"
+        ],
+        "basis": "Listed as a reference number for MAHLE 001HL10220075 on K MOTORSHOP."
+      },
+      {
+        "brand": "Kolbenschmidt",
+        "number": "78690630",
+        "status": "catalog_cross_reference_unresolved",
+        "source_ids": [
+          "SRC-005"
+        ],
+        "basis": "Shown in product title/reference line; detailed pack composition not established."
+      }
+    ],
+    "oem_reference_numbers": [
+      {
+        "brand": "MAN",
+        "numbers": [
+          "51.01110-0751",
+          "51.01110-0752",
+          "51.01110-6376",
+          "51.01110-6411",
+          "51.01110-6418",
+          "51.01113-6015",
+          "51.01113-6077",
+          "51.01113.6040",
+          "51.01113.6048"
+        ],
+        "status": "aftermarket_catalog_oe_reference",
+        "source_ids": [
+          "SRC-004"
+        ]
+      },
+      {
+        "brand": "Mercedes-Benz",
+        "numbers": [
+          "447 030 04 40",
+          "A 447 030 04 40"
+        ],
+        "status": "aftermarket_catalog_oe_reference",
+        "source_ids": [
+          "SRC-004",
+          "SRC-006"
+        ]
+      },
+      {
+        "brand": "Renault Trucks",
+        "numbers": [
+          "50 00 281 999"
+        ],
+        "status": "aftermarket_catalog_oe_reference",
+        "source_ids": [
+          "SRC-004"
+        ]
+      }
+    ],
+    "component_numbers": [
+      "74169630",
+      "74170630"
+    ],
+    "not_same_part_warning": [
+      {
+        "number": "87505630",
+        "brand": "Kolbenschmidt",
+        "classification": "connecting_rod_bearing_listing_not_main_bearing_cross",
+        "source_ids": [
+          "SRC-001",
+          "SRC-002"
+        ],
+        "reason": "ZZap and Autopiter identify this code as connecting-rod bearings / conrod bearing kit, not the target main-bearing pair."
+      }
+    ]
+  },
+  "technical": {
+    "repair_grade_mm": 0.75,
+    "quantity": "pair",
+    "coating": "galvanically coated (K MOTORSHOP)",
+    "component_numbers": [
+      "74169630",
+      "74170630"
+    ],
+    "dimensions": {
+      "housing_bore_mm": "111.000–111.022",
+      "shaft_journal_mm": "103.980–104.000",
+      "bearing_width_mm": "35.95",
+      "wall_thickness_mm": "3.841–3.853",
+      "oil_clearance_mm": "0.0600–0.1260",
+      "source_ids": [
+        "SRC-005"
+      ]
+    },
+    "technical_note": "These dimensions are reported by an aftermarket catalog for the exact MAHLE number; verify against crankshaft machining measurement and engine repair manual before ordering/installing."
+  },
+  "applications": {
+    "engine_families_catalog_listed": [
+      "MAN D2066",
+      "MAN D2676",
+      "MAN D2866",
+      "MAN D2876",
+      "MAN E2876",
+      "Mercedes-Benz OM447",
+      "Mercedes-Benz OM476"
+    ],
+    "vehicle_brands_catalog_listed": [
+      "MAN",
+      "Mercedes-Benz",
+      "Renault Trucks",
+      "ERF",
+      "Fendt",
+      "Neoplan",
+      "Setra",
+      "Solaris",
+      "Temsa",
+      "Van Hool",
+      "Plaxton",
+      "Viseon",
+      "MAZ-MAN"
+    ],
+    "application_status": "aftermarket_catalog_level_only",
+    "limitations": [
+      "No chassis/VIN-specific fitment verified.",
+      "Not every engine family/vehicle brand in broad catalog list is necessarily applicable to every 0.75 bearing variant.",
+      "The repair grade must match the actual crankshaft journal machining."
+    ]
+  },
+  "market_presence": {
+    "user_suppliers": [
+      "ZZap",
+      "Autopiter",
+      "EXIST screenshot supplied"
+    ],
+    "prices_excluded": true,
+    "supplier_observations": [
+      "Autopiter displays requested MAHLE 001HL10220075 and five requested-number offers; supplier names/availability vary by region.",
+      "ZZap shows 33 replacement offers and highlights KS 78586630 for main bearing pair +0.75 MAN D2066/2866/2876.",
+      "ZZap/Autopiter also show KS 87505630, but it is described as connecting-rod bearings and must not be merged with the main-bearing pair."
+    ]
+  },
+  "community_frequency": {
+    "status": "not_rankable",
+    "reason": "No independently verified owner forum sample or installation count retrieved."
+  },
+  "seo": {
+    "title": "Вкладыши коренные MAHLE 001HL10220075 +0,75 — комплект парой",
+    "base_terms": [
+      "001HL10220075",
+      "MAHLE 001 HL 10220 075",
+      "вкладыши коренные MAHLE +0.75",
+      "Kolbenschmidt 78586630",
+      "MAN D2066 коренные вкладыши 0.75",
+      "MAN D2866 коренные вкладыши 0.75",
+      "MAN D2876 коренные вкладыши 0.75"
+    ],
+    "restriction": "Do not add 87505630 as an equivalent main-bearing number; it is listed as connecting-rod bearings."
+  },
+  "assets": [
+    {
+      "asset_id": "SRC-SCREEN-001",
+      "path": "assets/source-screenshots/Запчасти-для-иномарок-и-грузовых-авто-Поиск-запчастей-Купить-запчасти-Москва-и-область--12-02-2026_05_26_AM.pdf",
+      "kind": "supplier_search_screenshot"
+    },
+    {
+      "asset_id": "SRC-SCREEN-002",
+      "path": "assets/source-screenshots/Купить-Вкладыши-коренные-пара-Ремонтные-0-75-001HL10220075-001HL10220075-Knecht-Mahle-цена-в-интернет-магазине-Автопитер-12-02-2026_05_27_AM.pdf",
+      "kind": "supplier_product_card"
+    },
+    {
+      "asset_id": "SRC-SCREEN-003",
+      "path": "assets/source-screenshots/Mahle-001-HL-10220-075-Вкладыш-коренной-12-02-2026_05_28_AM.pdf",
+      "kind": "potentially_mismatched_product_overlay"
+    }
+  ],
+  "source_ids": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-005",
+    "SRC-006",
+    "SRC-007",
+    "SRC-008"
+  ],
+  "status": {
+    "research_status": "complete_with_gaps",
+    "operator_approval": "pending",
+    "package_status": "draft"
+  },
+  "commercial_data_policy": {
+    "prices_included": false,
+    "delivery_costs_included": false
+  }
+}

@@ -1,0 +1,5 @@
+﻿brand;engine_family;vehicle_families;application_evidence;status;limitation;source_ids
+MAN;D2066 / D2676 / D2866 / D2876 / E2876;E2000 and listed MAN truck/bus families;Aftermarket catalogs show broad use for cross-number 78586630;catalog_level_only;Need exact engine code, crankshaft machining grade, VIN/serial and OEM EPC check;"SRC-004;SRC-005;SRC-006"
+Mercedes-Benz;OM447 / OM476;Mercedes commercial vehicles listed by catalog;Aftermarket catalog lists Mercedes application and OE references;catalog_level_only;No vehicle chassis/VIN mapping or official Mercedes EPC confirmation;"SRC-004;SRC-005"
+Renault Trucks;not resolved;not resolved;Renault OE reference 50 00 281 999 appears in cross-reference list;OE_reference_only;No exact model/engine application independently verified;SRC-004
+Other catalog brands;not resolved;ERF, Fendt, Neoplan, Setra, Solaris, Temsa, Van Hool, Plaxton, Viseon, MAZ-MAN;Broad catalog vehicle brand list;catalog_level_only;"Do not infer every model/year/engine; resolve by engine/VIN";"SRC-004;SRC-005;SRC-006"

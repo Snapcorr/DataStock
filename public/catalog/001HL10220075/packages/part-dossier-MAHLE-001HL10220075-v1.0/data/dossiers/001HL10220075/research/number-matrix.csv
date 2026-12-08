@@ -1,0 +1,9 @@
+﻿number;brand;relation;status;basis;source_ids;notes
+001HL10220075;MAHLE;target;confirmed;Exact supplier card;"SRC-001;SRC-002";Main bearing pair +0.75
+78586630;Kolbenschmidt;aftermarket cross;strong catalog cross-reference;"Exact MAHLE cross-ref; pair; +0.75";"SRC-001;SRC-004;SRC-005;SRC-006;SRC-007";Component numbers 74169630 and 74170630
+H083/7 0.75 mm;Glyco;aftermarket cross-reference;catalog-listed;K MOTORSHOP reference number;SRC-005;Verify exact kit content
+78690630;Kolbenschmidt;related catalog number;unresolved;Appears in K MOTORSHOP product title;SRC-005;Do not publish as confirmed until composition and application checked
+"51.01110-0751; 51.01110-0752; 51.01110-6376; 51.01110-6411; 51.01110-6418; 51.01113-6015; 51.01113-6077; 51.01113.6040; 51.01113.6048";MAN;OE references;aftermarket catalog reference;Listed on KS 78586630 cross-reference page;SRC-004;Not independently confirmed against MAN EPC
+"447 030 04 40; A 447 030 04 40";Mercedes-Benz;OE references;aftermarket catalog reference;Listed on KS 78586630 page;"SRC-004;SRC-006";Not independently confirmed against Mercedes EPC
+50 00 281 999;Renault Trucks;OE reference;aftermarket catalog reference;Listed on KS 78586630 page;SRC-004;Not independently confirmed against Renault EPC
+87505630;Kolbenschmidt;not equivalent;excluded from main-bearing crosses;Supplier screenshot calls it connecting-rod bearings;"SRC-001;SRC-002";Do not merge with target main-bearing pair

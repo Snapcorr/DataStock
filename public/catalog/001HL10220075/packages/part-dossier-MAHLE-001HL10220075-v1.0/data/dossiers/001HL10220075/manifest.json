@@ -1,0 +1,81 @@
+{
+  "manifest_version": "1.0",
+  "dossier_id": "9f1910df-c081-4b2e-90b6-43b683d968c4",
+  "catalog_number": "001HL10220075",
+  "version": "1.0",
+  "generated_at": "2026-12-08T03:09:20Z",
+  "status": "complete_with_gaps",
+  "hash_algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 792,
+      "sha256": "3b14300208471c8f594fe8dffc1b759e39986ba28457c4a864c6dd474021ff14"
+    },
+    {
+      "path": "assets/source-screenshots/Mahle-001-HL-10220-075-Вкладыш-коренной-12-02-2026_05_28_AM.pdf",
+      "size_bytes": 189363,
+      "sha256": "e475489f0881383e60ba3a5023d6bcca2c96e13ed09ce0b8969acd9cd7dd897d"
+    },
+    {
+      "path": "assets/source-screenshots/Запчасти-для-иномарок-и-грузовых-авто-Поиск-запчастей-Купить-запчасти-Москва-и-область--12-02-2026_05_26_AM.pdf",
+      "size_bytes": 4591692,
+      "sha256": "74c98e5d59393529094b47fa583e855f468f5d273c0120b5a19da85574305381"
+    },
+    {
+      "path": "assets/source-screenshots/Купить-Вкладыши-коренные-пара-Ремонтные-0-75-001HL10220075-001HL10220075-Knecht-Mahle-цена-в-интернет-магазине-Автопитер-12-02-2026_05_27_AM.pdf",
+      "size_bytes": 1882775,
+      "sha256": "636db426f838f06c9e9d55fe1ba083d04ad67b391d18663fd5f9deb0fa300956"
+    },
+    {
+      "path": "compendium.md",
+      "size_bytes": 7927,
+      "sha256": "dc07b8357ccd5e33300b8ac55bfa2698a859c837aa9f9e8913bf016293656321"
+    },
+    {
+      "path": "data.json",
+      "size_bytes": 7482,
+      "sha256": "5d958c1bf688981e8bc2baf60e170ba6aa800a1de019ea6dc7dff76a92f061d6"
+    },
+    {
+      "path": "pdf/001HL10220075.pdf",
+      "size_bytes": 55813,
+      "sha256": "92ffdcda2a9ae8dede41edb4c30e0c518a9d7a5eea78775deed818d0bc4f2727"
+    },
+    {
+      "path": "prompt.txt",
+      "size_bytes": 656,
+      "sha256": "0aec101fbaea340a6a2ecc4cb9c9841c0fc6c8e5b37509c46a1284b73c4bc3c6"
+    },
+    {
+      "path": "provenance.json",
+      "size_bytes": 1537,
+      "sha256": "07f152485f31ca1a5e3f89c34e56ff0795c73ae1dd35fab5a89b8adda0d6a7dd"
+    },
+    {
+      "path": "research/application-matrix.csv",
+      "size_bytes": 1055,
+      "sha256": "108a694b3c1a58249c801e8fabe23d667f7fc410a5bafe47b3e8c583dc5f9245"
+    },
+    {
+      "path": "research/number-matrix.csv",
+      "size_bytes": 1458,
+      "sha256": "dfc445549319f2079e5b9dc50a53ebcef00822a3dad5c969a63930c24a974d78"
+    },
+    {
+      "path": "research/source-register.csv",
+      "size_bytes": 2421,
+      "sha256": "9a5ca4b3f6d70d1c0bb364bfc225f2f7fdb2dbf806e6b539f1e56c66278b7e3e"
+    },
+    {
+      "path": "research/supplier-observations.csv",
+      "size_bytes": 896,
+      "sha256": "b2097e8a0ce3aa86b6b91af8428e04a5074e92c70446610dd777dbdd1b1ab730"
+    },
+    {
+      "path": "sources.json",
+      "size_bytes": 4816,
+      "sha256": "51d6177aa7fede516add0f2d8bf9e326d9eef4316d19ce6899073e32c6ecd89e"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "dossier_id": "9f1910df-c081-4b2e-90b6-43b683d968c4",
+  "build_id": "4f924e3b-59b6-4ee1-b675-175f90c75aba",
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim": "Exact MAHLE part number and +0.75 pair description",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "strength": "user_supplier_screenshots"
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim": "KS 78586630 cross-reference for MAHLE 001HL10220075, pair, +0.75",
+      "source_ids": [
+        "SRC-004",
+        "SRC-005",
+        "SRC-006",
+        "SRC-007"
+      ],
+      "strength": "multiple_aftermarket_catalogs",
+      "limitation": "not official OEM EPC"
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim": "MAN, Mercedes-Benz and Renault OE references appear in KS 78586630 aftermarket catalog",
+      "source_ids": [
+        "SRC-004",
+        "SRC-006"
+      ],
+      "strength": "aftermarket_catalog_oe_reference",
+      "limitation": "not independently verified in OEM EPC"
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim": "KS 87505630 is connecting-rod bearings, not target main-bearing pair",
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ],
+      "strength": "supplier_screenshot_component_description"
+    },
+    {
+      "claim_id": "CLM-005",
+      "claim": "EXIST screenshot overlay A 407 030 11 40 is not linked to target number",
+      "source_ids": [
+        "SRC-003"
+      ],
+      "strength": "visual_source_inspection"
+    }
+  ],
+  "generated_at": "2026-12-08T03:09:20Z"
+}

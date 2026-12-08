@@ -1,0 +1,6 @@
+﻿supplier;requested_number;related_number;description;availability_or_note;source_id;classification
+Autopiter;001HL10220075;;KNECHT/MAHLE main bearing shells pair repair 0.75;"Screenshot displays product card and five offers; commercial values excluded";SRC-002;exact target listing
+ZZap;001HL10220075;78586630;Main bearing pair +0.75 MAN D2066/2866/2876;"33 replacements in page summary; KS item prominently shown";SRC-001;strong candidate cross
+ZZap;001HL10220075;87505630;Connecting-rod bearing kit MAN/MB 0.75;Different component type;SRC-001;exclude as main-bearing cross
+Autopiter;001HL10220075;87505630;Connecting-rod bearings, 6-cylinder, +0.75;Different component type;SRC-002;exclude as main-bearing cross
+EXIST;;A 407 030 11 40;Standard main bearing / support item shown in open overlay;Screenshot does not visibly tie this number to 001HL10220075;SRC-003;"unlinked; excluded"
