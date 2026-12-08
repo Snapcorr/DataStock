@@ -24180,8 +24180,8 @@
   {
     "id": "4411111LLDE",
     "catalogNumber": "441-1111L-LD-E",
-    "quantity": null,
-    "quantityNote": "",
+    "quantity": 1,
+    "quantityNote": "1 шт.",
     "status": "dossier",
     "title": "Фара основная левая, галогенная, H4",
     "summary": "Left main halogen headlamp, H4",
