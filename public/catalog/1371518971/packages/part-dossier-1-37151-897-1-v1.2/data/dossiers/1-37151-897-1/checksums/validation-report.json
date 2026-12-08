@@ -1,0 +1,85 @@
+{
+  "dossier_id": "8a78690d-9160-4c73-b9ef-76caf61ae77d",
+  "build_id": "f4854491-2cbf-4d99-b47e-0367c3e8aee6",
+  "generated_at": "2026-12-08T01:57:36Z",
+  "research_status": "complete_with_gaps",
+  "operator_approval": "partial_confirmation_received",
+  "package_status": "draft",
+  "checks": [
+    {
+      "check": "subject_number_preserved",
+      "status": "PASS",
+      "detail": "1-37151-897-1 retained literally."
+    },
+    {
+      "check": "cross_8970_8971",
+      "status": "PASS_OPERATOR_CONFIRMED",
+      "detail": "Explicit Operator confirmation recorded as SRC-024 / OP-001."
+    },
+    {
+      "check": "official_supersession_separated",
+      "status": "PASS_WITH_LIMIT",
+      "detail": "cross_numbers contains 8970; supersessions remains empty because official Isuzu supersession was not independently obtained."
+    },
+    {
+      "check": "FRR550_application_transfer",
+      "status": "PASS_OPERATOR_CONFIRMED",
+      "detail": "FRR550 1997 / 6HH1 STD / MBJ6T transferred from SRC-022 to subject application on SRC-024 cross confirmation."
+    },
+    {
+      "check": "application_scope",
+      "status": "PASS_WITH_LIMIT",
+      "detail": "Only the listed FRR550 configuration is included; no other years/engines/transmissions inferred."
+    },
+    {
+      "check": "official_EPC_MD_VIN",
+      "status": "WARN",
+      "detail": "Exact official Isuzu EPC record remains outstanding."
+    },
+    {
+      "check": "technical_dimensions",
+      "status": "WARN",
+      "detail": "Dimensions, front/rear position, section count and physical configuration remain unknown."
+    },
+    {
+      "check": "community_frequency",
+      "status": "PASS_WITH_LIMIT",
+      "detail": "Not rankable; no independent forum/installation sample."
+    },
+    {
+      "check": "pricing_excluded",
+      "status": "PASS",
+      "detail": "No price values or comparisons included."
+    },
+    {
+      "check": "source_registry",
+      "status": "PASS",
+      "detail": "24 source records; SRC-024 records operator confirmation."
+    },
+    {
+      "check": "provenance",
+      "status": "PASS",
+      "detail": "CLM-013 marked historical; CLM-015 and CLM-016 record v1.2 confirmation and application transfer."
+    },
+    {
+      "check": "JSON_schema_JSONL_YAML",
+      "status": "PASS",
+      "detail": "All JSON files parsed; data.json validated against schema.json; JSONL and YAML parsed."
+    },
+    {
+      "check": "local_images",
+      "status": "PASS",
+      "detail": "Two generic local illustrations retained."
+    },
+    {
+      "check": "PDF",
+      "status": "PASS",
+      "detail": "PDF generated from v1.2 content and contains the confirmed cross/application."
+    },
+    {
+      "check": "manifest_and_SHA256",
+      "status": "PASS",
+      "detail": "Manifest and checksum inventory generated from final bytes."
+    }
+  ]
+}

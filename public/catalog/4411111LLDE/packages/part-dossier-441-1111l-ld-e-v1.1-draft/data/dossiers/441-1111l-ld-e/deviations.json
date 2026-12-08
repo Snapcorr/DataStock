@@ -1,0 +1,72 @@
+[
+  {
+    "id": "D01",
+    "topic": "DEPO/ABAKUS brand conflict",
+    "action": "Inspect actual carton and molded mark."
+  },
+  {
+    "id": "D02",
+    "topic": "AN/AL/AM/AJ supplier mapping",
+    "action": "Scope mapping to the 1998 VIN-range RHT catalogue only."
+  },
+  {
+    "id": "D03",
+    "topic": "OE family vs supersession",
+    "action": "Keep base OE, exact-SKU suffixes and TYC family separate."
+  },
+  {
+    "id": "D04",
+    "topic": "AK traffic-side",
+    "action": "Exclude left-hand-traffic variant from RHT target unless VIN/market requires it."
+  },
+  {
+    "id": "D05",
+    "topic": "H4/H1 and high trims",
+    "action": "Verify VIN and physical optics; no blanket GTI/VR6 claims."
+  },
+  {
+    "id": "D06",
+    "topic": "Connector / pre-1993",
+    "action": "Check plug; adapter may be needed and is not confirmed in carton."
+  },
+  {
+    "id": "D07",
+    "topic": "Levelling motor",
+    "action": "Motor absent; transfer only after connector/mount/actuator check."
+  },
+  {
+    "id": "D08",
+    "topic": "VAG EPC service parts",
+    "action": "Not a DEPO carton BOM."
+  },
+  {
+    "id": "D09",
+    "topic": "Glass-only references",
+    "action": "Keep glass and complete lamps separate; exclude right glass."
+  },
+  {
+    "id": "D10",
+    "topic": "Fitment",
+    "action": "40 source rows preserved; Cabriolet and high-trim conditional."
+  },
+  {
+    "id": "D11",
+    "topic": "Commercial snapshot",
+    "action": "Prices/stock captured 07.12.2026; verify live."
+  },
+  {
+    "id": "D12",
+    "topic": "Images",
+    "action": "External links only; no rights clearance; get real stock photos."
+  },
+  {
+    "id": "D13",
+    "topic": "L/R weight discrepancy",
+    "action": "Left 2,200 g vs right 2,900 g; verify physical weights."
+  },
+  {
+    "id": "D14",
+    "topic": "Forum evidence",
+    "action": "General connector/motor discussion only; no exact-SKU review."
+  }
+]

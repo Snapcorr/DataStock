@@ -1,0 +1,1 @@
+DEPO 441-1111L-LD-E: left H4/P43t, W5W, ECE, no bulb or levelling motor. Base OE 1H6941017. VAG 1998 VIN-range RHT variants AN=VALEO, AL=BOSCH, AM=SATURNUS, AJ=HELLA. TYC H4 20-3472-05-2; H1/H1 family 20-5018-08-2. Motor 1H0941295E; adapter 20-5443-WA-1 / 1H0971671 for early plug. Verify VIN and old connector.

@@ -1,0 +1,15 @@
+dossier_id: f2f8d1a7-7f9e-4db1-8b6c-4411111c0001
+build_id: b7c6e2a4-4411-4e11-9a1c-202612080001
+version: 1.1
+generated_date: 2026-12-08
+source_snapshot: "2026-12-07 23:42:28 +03:00"
+catalog_number: 441-1111L-LD-E
+brand: DEPO
+side: left
+lamp_type: H4
+socket: P43t
+base_oe: 1H6941017
+specific_oem_reference: 1H6941017AN
+research_status: validated_with_warnings
+operator_approval: pending
+package_status: draft

@@ -1,0 +1,16 @@
+{
+  "dossier_id": "f2f8d1a7-7f9e-4db1-8b6c-4411111c0001",
+  "build_id": "b7c6e2a4-4411-4e11-9a1c-202612080001",
+  "source_sha256": "67ebede2d8fafbdf188819296880d2e3d17235717af8f62b850db41933c45dd3",
+  "prior_v1_zip_sha256": "73a9949bda7fdd5c3ebc648f3ce11db367612a09a4893e7f8c6e8060740edeb1",
+  "paired_right_v1_zip_sha256": "9e4712ee234cf07163da817d2c236145199b676c6125a17167d06137634c489f",
+  "method": "Exact SKU → DEPO base OE → VIN-scoped VAG supplier variants → TYC H4 family → separate H1/H1 → service parts → fitment → supplier snapshot → photo references.",
+  "limitations": [
+    "VIN not supplied",
+    "Physical brand/MPN not inspected",
+    "No local images embedded",
+    "Image rights not cleared",
+    "Supplier snapshot not live",
+    "VAG supplier mapping is limited to one 1998 VIN range"
+  ]
+}

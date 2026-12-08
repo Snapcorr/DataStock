@@ -1,0 +1,26 @@
+{
+  "dossier_id": "d4546f0c-7951-4d74-ad57-d34d88801b8a",
+  "build_id": "c1d0dd48-0776-4ab1-bc12-52b3a1ff75f9",
+  "generated_date": "2026-12-08",
+  "primary_user_source": "turn32file0",
+  "external_source_ids": [
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12"
+  ],
+  "method": "Cross-check exact SKU, base OE family, suffix variants, side, H4/H1 split, fitment, component numbers, supplier snapshot, forum evidence and source limitations.",
+  "limitations": [
+    "No VIN supplied",
+    "No physical lamp/carton inspected",
+    "No local image binaries embedded",
+    "Supplier prices and stock are a snapshot"
+  ]
+}

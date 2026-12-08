@@ -1,0 +1,288 @@
+{
+  "dossier_id": "8a78690d-9160-4c73-b9ef-76caf61ae77d",
+  "catalog_number_original": "1-37151-897-1",
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim": "Catalog listing identifies ISUZU Shaft; Prop for 1-37151-897-1.",
+      "field_paths": [
+        "identity.brand",
+        "identity.part_name_original",
+        "identity.part_type"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "strength": "third_party_catalog_listing",
+      "limitation": "not OEM/EPC"
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim": "1371518971, 137151-8971 and 1-37151897-1 are displayed as formatting variants in the same catalog entry.",
+      "field_paths": [
+        "numbers.format_variants"
+      ],
+      "source_ids": [
+        "SRC-001"
+      ],
+      "strength": "same_listing_same_digit_sequence"
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim": "EQ-HIT lookup requires vehicle specification data such as MD, production date, option codes and/or VIN.",
+      "field_paths": [
+        "technical.chassis_or_MD",
+        "application_status"
+      ],
+      "source_ids": [
+        "SRC-002",
+        "SRC-003"
+      ],
+      "strength": "official_catalog_workflow"
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim": "No exact subject number was found in the searchable text of the 2011 FRR catalog mirror.",
+      "field_paths": [
+        "market_presence",
+        "applications"
+      ],
+      "source_ids": [
+        "SRC-004"
+      ],
+      "search_record_ids": [
+        "Q-014"
+      ],
+      "strength": "limited_negative_search",
+      "limitation": "only this catalog copy and searchable text"
+    },
+    {
+      "claim_id": "CLM-005",
+      "claim": "N-Series service material is generic context and does not establish subject-number fitment.",
+      "field_paths": [
+        "technical.generic_context_source_ids",
+        "applications"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-006",
+        "SRC-007",
+        "SRC-008"
+      ],
+      "strength": "category_context_only"
+    },
+    {
+      "claim_id": "CLM-006",
+      "claim": "Neighboring Shaft; Prop numbers are separate catalog entries and not confirmed crosses.",
+      "field_paths": [
+        "numbers.neighboring_catalog_entries",
+        "numbers.cross_numbers"
+      ],
+      "source_ids": [
+        "SRC-016",
+        "SRC-017",
+        "SRC-018"
+      ],
+      "strength": "catalog_entry_comparison"
+    },
+    {
+      "claim_id": "CLM-007",
+      "claim": "Russian-language terms were extracted from technical and supplier pages; component phrases are separated from the full shaft.",
+      "field_paths": [
+        "user_language.phrases",
+        "seo.base_terms"
+      ],
+      "source_ids": [
+        "SRC-005",
+        "SRC-006",
+        "SRC-008",
+        "SRC-011",
+        "SRC-012",
+        "SRC-013",
+        "SRC-014"
+      ],
+      "strength": "source_derived_market_language"
+    },
+    {
+      "claim_id": "CLM-008",
+      "claim": "No confirmed application exists in this dossier; model frequency is therefore not rankable.",
+      "field_paths": [
+        "applications",
+        "community_frequency"
+      ],
+      "search_record_ids": [
+        "Q-006",
+        "Q-007",
+        "Q-013",
+        "Q-014",
+        "Q-019",
+        "Q-020",
+        "Q-021",
+        "Q-022"
+      ],
+      "strength": "bounded_search_result"
+    },
+    {
+      "claim_id": "CLM-009",
+      "claim": "Generated visual assets are generic and do not depict the exact OEM part.",
+      "field_paths": [
+        "assets"
+      ],
+      "generated_asset_ids": [
+        "ASSET-001",
+        "ASSET-002"
+      ],
+      "strength": "asset_provenance"
+    },
+    {
+      "claim_id": "CLM-010",
+      "claim": "QWERTY extract lists 1371518971 and labels 1371518970 as an analogue candidate.",
+      "field_paths": [
+        "market_presence.exact_number_supplier_presence",
+        "numbers.candidate_related_numbers"
+      ],
+      "source_ids": [
+        "SRC-019"
+      ],
+      "strength": "user_supplied_supplier_snapshot",
+      "limitation": "Supplier label is not official supersession or physical interchangeability; price data excluded."
+    },
+    {
+      "claim_id": "CLM-011",
+      "claim": "Used-parts listing ties 1371518970 to Isuzu F-Series FRR 550 1997, 6HH1 STD, MBJ6T.",
+      "field_paths": [
+        "related_number_application_leads"
+      ],
+      "source_ids": [
+        "SRC-022"
+      ],
+      "strength": "specific_used_dismantler_listing",
+      "limitation": "Applies to 1371518970 only; not transferred to target."
+    },
+    {
+      "claim_id": "CLM-012",
+      "claim": "Isuzu workshop material gives generic propeller-shaft construction and phasing context.",
+      "field_paths": [
+        "technical.generic_isuzu_manual_context"
+      ],
+      "source_ids": [
+        "SRC-023"
+      ],
+      "strength": "manufacturer_workshop_manual_context",
+      "limitation": "Not an exact-number specification."
+    },
+    {
+      "claim_id": "CLM-013",
+      "claim": "No official supersession or confirmed interchangeability between 897-1 and 897-0 was established.",
+      "field_paths": [
+        "numbers.cross_numbers",
+        "numbers.supersessions",
+        "numbers.candidate_related_numbers"
+      ],
+      "source_ids": [
+        "SRC-002",
+        "SRC-003",
+        "SRC-019",
+        "SRC-022"
+      ],
+      "search_record_ids": [
+        "Q-030",
+        "Q-033",
+        "Q-034"
+      ],
+      "strength": "bounded_search_and_source_comparison",
+      "limitation": "This claim accurately reflected the v1.1 evidence state; it is superseded by the Operator's explicit confirmation recorded in v1.2.",
+      "status": "historical_v1.1_superseded",
+      "superseded_by": "CLM-015"
+    },
+    {
+      "claim_id": "CLM-014",
+      "claim": "Exact target photo not found; external image belongs to related number 1371518970.",
+      "field_paths": [
+        "assets",
+        "visual_search_brief"
+      ],
+      "source_ids": [
+        "SRC-022"
+      ],
+      "strength": "asset_provenance",
+      "limitation": "Not a target SKU image."
+    },
+    {
+      "claim_id": "CLM-015",
+      "claim": "The Operator explicitly confirmed that Isuzu 1-37151-897-0 and 1-37151-897-1 are interchangeable.",
+      "field_paths": [
+        "numbers.cross_numbers",
+        "operator_confirmations",
+        "technical.cross_reference_status"
+      ],
+      "source_ids": [
+        "SRC-024"
+      ],
+      "strength": "explicit_operator_confirmation",
+      "limitation": "Not an independently obtained Isuzu EPC supersession record."
+    },
+    {
+      "claim_id": "CLM-016",
+      "claim": "The FRR 550 1997 / 6HH1 STD / MBJ6T application described for 1371518970 is carried to 1-37151-897-1 on the basis of the Operator-confirmed interchangeable cross.",
+      "field_paths": [
+        "applications",
+        "related_number_application_leads",
+        "seo.priority_models"
+      ],
+      "source_ids": [
+        "SRC-022",
+        "SRC-024"
+      ],
+      "strength": "source_listing_plus_operator_confirmed_cross",
+      "limitation": "Not an independent Isuzu EPC/MD/VIN application. No other year, chassis, engine or transmission variants are implied."
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "ASSET-001",
+      "relative_path": "assets/parts/part-01-generic-propeller-shaft-reference.png",
+      "origin": "generated",
+      "generation_note": "Generic studio-style visual of a propeller shaft; not branded or represented as the exact OEM."
+    },
+    {
+      "asset_id": "ASSET-002",
+      "relative_path": "assets/technical/propeller-shaft-generic-schematic-01.png",
+      "origin": "generated",
+      "generation_note": "Generic schematic of possible propeller-shaft elements; not an OEM drawing."
+    }
+  ],
+  "derived_files": [
+    {
+      "path": "compendium.md",
+      "derived_from": [
+        "data.json",
+        "sources.json",
+        "research/search-log.csv",
+        "research/number-matrix.csv",
+        "research/application-matrix.csv",
+        "research/related-number-application-leads.csv",
+        "research/community-frequency.csv",
+        "research/image-register.csv",
+        "research/supplier-presence.csv"
+      ]
+    },
+    {
+      "path": "pdf/1-37151-897-1.pdf",
+      "derived_from": [
+        "compendium.md",
+        "assets/parts/part-01-generic-propeller-shaft-reference.png",
+        "assets/technical/propeller-shaft-generic-schematic-01.png"
+      ]
+    },
+    {
+      "path": "bundle.jsonl",
+      "derived_from": [
+        "data.json"
+      ]
+    }
+  ],
+  "build_id": "f4854491-2cbf-4d99-b47e-0367c3e8aee6",
+  "dossier_version": "1.2",
+  "generated_at": "2026-12-08T01:57:36Z"
+}

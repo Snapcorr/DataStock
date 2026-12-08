@@ -1,0 +1,23 @@
+dossier_id: 8a78690d-9160-4c73-b9ef-76caf61ae77d
+build_id: f4854491-2cbf-4d99-b47e-0367c3e8aee6
+catalog_number_original: 1-37151-897-1
+catalog_number_slug: 1-37151-897-1
+catalog_number_normalized: 1371518971
+dossier_version: '1.2'
+generated_at: '2026-12-08T01:57:36Z'
+schema_version: '1.2'
+research_status: complete_with_gaps
+operator_approval: partial_confirmation_received
+package_status: draft
+hash_algorithm: SHA-256
+previous_version:
+  version: '1.1'
+  archive_name: 'part-dossier-1-37151-897-1-v1.1.zip'
+  archive_sha256: 'b9cbf5a94fdb8e7c30cfe6074c097e9798c8b3041c99fb795099496e33991fb7'
+pricing_included: false
+confirmed_cross:
+  number: 1-37151-897-0
+  relation: interchangeable
+  confirmation_source: SRC-024
+  evidence_class: operator_confirmation
+official_isuzu_supersession: not_established

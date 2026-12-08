@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dossier",
+    "identity",
+    "numbers",
+    "applications",
+    "fitment_rows",
+    "components",
+    "supplier_intelligence",
+    "assets"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.1"
+    },
+    "dossier": {
+      "type": "object"
+    },
+    "identity": {
+      "type": "object"
+    },
+    "numbers": {
+      "type": "object"
+    },
+    "applications": {
+      "type": "array",
+      "minItems": 3
+    },
+    "fitment_rows": {
+      "type": "array",
+      "minItems": 40
+    },
+    "components": {
+      "type": "array"
+    },
+    "supplier_intelligence": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "array"
+    }
+  }
+}

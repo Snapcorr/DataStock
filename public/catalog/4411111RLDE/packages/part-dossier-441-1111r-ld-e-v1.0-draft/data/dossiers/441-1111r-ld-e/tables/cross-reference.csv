@@ -1,0 +1,22 @@
+﻿brand,part_number,part_type,lamp_type,status
+DEPO,441-1111R-LD-E,Полная правая фара,H4,Целевая позиция
+VAG,1H6941018,Полная правая фара,H4 family,Базовый OE-корень из DEPO-каталога
+VAG,1H6941018AN,Полная правая фара,H4,Прямая ссылка exact-SKU в каталоге DEPO-дистрибьютора
+VAG,1H6941018AJ / 1H6941018AM,Полная правая фара,H4 family,Прямые OE-ссылки exact-SKU в каталоге кросс-референсов
+VAG,1H6941018R / AL / AM / AN,Полная правая фара,H4 family,Список OE-ссылок Trodo
+VAG,1H6941018J,Полная правая фара,H4 family,Присутствует в исходной выгрузке как VAG original replacement; не единственный OE
+VAG,1H6941018F / E / S / AA / Q / T,Полная правая фара,H4 family,Кросс-ссылки TYC 20-3471-05-2
+ALKAR,2702125,Полная правая фара,H4,Aftermarket cross-reference
+BOSCH,0 301 034 104,Полная правая фара,H4,Aftermarket cross-reference
+DIEDERICHS,2212084,Полная правая фара,H4,Aftermarket cross-reference
+DJ AUTO,HVW704-1R00E1,Полная правая фара,H4,Aftermarket cross-reference
+JOHNS,953810,Полная правая фара,H4,Aftermarket cross-reference
+KLOKKERHOLM,95220124A1,Полная правая фара,H4,Aftermarket cross-reference
+LUCAS,LWB956,Полная правая фара,H4,Aftermarket cross-reference
+MCS,327000263,Полная правая фара,H4,Aftermarket cross-reference
+PRASCO,VG0324603 / VW0324603,Полная правая фара,H4,Aftermarket cross-reference
+SCHLIECKMANN,50451102,Полная правая фара,H4,Aftermarket cross-reference
+TYC,20-3471-05-2,Полная правая фара,H4,Каталог TYC; правая сторона
+VAN WEZEL,5880948,Полная правая фара,H4,Aftermarket cross-reference
+HELLA,1AJ 007 235-241,Полная правая фара,H4,"Отдельный Hella-кросс; проверить год/исполнение, GT/GTI/VR6 исключить без VIN"
+Magneti Marelli,710301034104,Полная правая фара,H4 family,Вторичный кросс-референс; сверить каталог производителя

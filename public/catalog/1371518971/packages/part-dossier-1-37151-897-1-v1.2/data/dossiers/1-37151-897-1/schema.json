@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fullstocksp.local/schema/part-dossier-1.2.json",
+  "title": "FULLSTOCKSP PART-DOSSIER data schema 1.2",
+  "type": "object",
+  "required": [
+    "dossier_id",
+    "build_id",
+    "catalog_number_original",
+    "catalog_number_slug",
+    "catalog_number_normalized",
+    "dossier_version",
+    "generated_at",
+    "schema_version",
+    "identity",
+    "numbers",
+    "technical",
+    "applications",
+    "application_status",
+    "related_number_application_leads",
+    "community_frequency",
+    "user_language",
+    "seo",
+    "assets",
+    "source_ids",
+    "status",
+    "commercial_data_policy",
+    "operator_confirmations"
+  ],
+  "properties": {
+    "dossier_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "build_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "catalog_number_original": {
+      "const": "1-37151-897-1"
+    },
+    "catalog_number_slug": {
+      "const": "1-37151-897-1"
+    },
+    "catalog_number_normalized": {
+      "const": "1371518971"
+    },
+    "dossier_version": {
+      "const": "1.2"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "schema_version": {
+      "const": "1.2"
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "numbers": {
+      "type": "object",
+      "required": [
+        "original_number",
+        "format_variants",
+        "cross_numbers",
+        "supersessions",
+        "candidate_related_numbers"
+      ],
+      "additionalProperties": true
+    },
+    "technical": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "applications": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "part_number",
+          "cross_number",
+          "make",
+          "model",
+          "year",
+          "engine",
+          "transmission",
+          "source_ids",
+          "fitment_status",
+          "limitation"
+        ]
+      }
+    },
+    "application_status": {
+      "const": "operator_confirmed_via_cross_reference_epc_pending"
+    },
+    "related_number_application_leads": {
+      "type": "array"
+    },
+    "market_presence": {
+      "type": "object"
+    },
+    "community_frequency": {
+      "type": "object",
+      "required": [
+        "status",
+        "model_ranking",
+        "reason"
+      ],
+      "additionalProperties": true
+    },
+    "user_language": {
+      "type": "object"
+    },
+    "seo": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "asset_id",
+          "relative_path",
+          "asset_type",
+          "caption",
+          "source_id"
+        ]
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "object",
+      "required": [
+        "research_status",
+        "operator_approval",
+        "package_status"
+      ]
+    },
+    "commercial_data_policy": {
+      "type": "object",
+      "required": [
+        "pricing_included",
+        "reason",
+        "input_snapshot_sha256"
+      ]
+    },
+    "operator_confirmations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "confirmation_id",
+          "subject_numbers",
+          "confirmed_relation",
+          "source_id",
+          "not_confirmed_by_this_record"
+        ]
+      }
+    }
+  },
+  "additionalProperties": true
+}

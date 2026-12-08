@@ -1,0 +1,10 @@
+﻿brand,oe_number,level,description,scope_or_warning
+VAG,1H6941017,Base OE root,Левая фара Golf III H4 family,DEPO family catalogue
+VAG / VALEO,1H6941017AN,Original supplier variant,1998 VIN range; right-hand traffic; Valeo 085740,Not universal across all years/markets
+VAG / BOSCH,1H6941017AL,Original supplier variant,1998 VIN range; right-hand traffic,Not universal across all years/markets
+VAG / SATURNUS,1H6941017AM,Original supplier variant,1998 VIN range; right-hand traffic,Not universal across all years/markets
+VAG / HELLA,1H6941017AJ,Original supplier variant,1998 VIN range; right-hand traffic,Not universal across all years/markets
+VAG,1H6941017R,Exact-SKU OE cross-reference,Supplier not established,VIN verification required
+VAG,1H6941017F / E / J / Q / AA / T,Broader H4 family,TYC cross-reference set,Not a VAG supersession chain
+VAG,1H6941017AK,Traffic-side variant,Left HELLA for left-hand traffic in 1998 catalogue,Exclude from RHT version
+VAG,1H6941017B / L / AC / AF,H1/H1 twin-headlamp family,Separate optical system,Not H4

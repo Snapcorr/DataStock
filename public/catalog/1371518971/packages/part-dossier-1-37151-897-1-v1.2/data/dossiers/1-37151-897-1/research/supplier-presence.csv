@@ -1,0 +1,5 @@
+﻿supplier;source_id;number_as_listed;presence_status;technical_weight;restriction
+QWERTY;SRC-019;1371518971;Exact requested number listed in supplied snapshot;Supplier presence only;"No prices included; does not prove application"
+QWERTY;SRC-019;1371518970;"Listed under platform heading 'Аналоги'; cross subsequently confirmed by Operator";Supplier lead + separate Operator confirmation;"Supplier label alone is not proof; see SRC-024"
+Zzap;SRC-020;1371518971;Exact requested number listed in supplied snapshot;Supplier presence only;"No prices included; does not prove application"
+EXIST;SRC-021;1-37151-897-1;Exact requested number listed in supplied snapshot;Supplier presence only;"No prices included; does not prove application"

@@ -1,0 +1,456 @@
+{
+  "dossier_id": "8a78690d-9160-4c73-b9ef-76caf61ae77d",
+  "build_id": "f4854491-2cbf-4d99-b47e-0367c3e8aee6",
+  "catalog_number_original": "1-37151-897-1",
+  "catalog_number_slug": "1-37151-897-1",
+  "catalog_number_normalized": "1371518971",
+  "dossier_version": "1.2",
+  "generated_at": "2026-12-08T01:57:36Z",
+  "schema_version": "1.2",
+  "identity": {
+    "brand": "Isuzu",
+    "part_name_original": "Shaft; Prop",
+    "part_name_ru": "Карданный вал",
+    "part_type": "propeller_shaft",
+    "identity_status": "catalog_category_confirmed; 8970_cross_confirmed_by_operator; official_EPC_pending",
+    "catalog_name_source_id": "SRC-001",
+    "brand_basis": "operator_input_and_SRC-001",
+    "description": "The available catalog listing identifies the number as ISUZU Shaft; Prop. This establishes the catalog category, not the exact assembly configuration.",
+    "identity_note": "Third-party catalog confirms the Shaft; Prop category for the exact subject number. Operator has explicitly confirmed interchangeability of 1-37151-897-0 and 1-37151-897-1. This does not convert the confirmation into an official Isuzu EPC supersession record."
+  },
+  "numbers": {
+    "original_number": "1-37151-897-1",
+    "format_variants": [
+      {
+        "number": "1371518971",
+        "relation": "same digit sequence without separators",
+        "source_ids": [
+          "SRC-001"
+        ]
+      },
+      {
+        "number": "137151-8971",
+        "relation": "same digit sequence with alternate separators",
+        "source_ids": [
+          "SRC-001"
+        ]
+      },
+      {
+        "number": "1-37151897-1",
+        "relation": "same digit sequence with alternate separators",
+        "source_ids": [
+          "SRC-001"
+        ]
+      }
+    ],
+    "cross_numbers": [
+      {
+        "number": "1-37151-897-0",
+        "normalized": "1371518970",
+        "brand": "Isuzu",
+        "relation_type": "operator_confirmed_interchangeable_cross",
+        "interchangeability": "confirmed_by_operator",
+        "confirmation_source_ids": [
+          "SRC-024"
+        ],
+        "supporting_context_source_ids": [
+          "SRC-019",
+          "SRC-022"
+        ],
+        "status": "confirmed_cross_operator_approved",
+        "official_supersession": "not_established",
+        "notes": "Operator explicitly confirmed that 897-0 was checked and is interchangeable with 897-1. Retain this evidence class; do not label it as an official Isuzu supersession."
+      }
+    ],
+    "supersessions": [],
+    "neighboring_catalog_entries": [
+      {
+        "number": "1-37151-893-0",
+        "catalog_name": "Shaft; Prop",
+        "relation": "separate neighboring catalog entry",
+        "source_ids": [
+          "SRC-016"
+        ],
+        "interchangeability": "not established"
+      },
+      {
+        "number": "1-37151-896-0",
+        "catalog_name": "Shaft; Prop",
+        "relation": "separate neighboring catalog entry",
+        "source_ids": [
+          "SRC-017"
+        ],
+        "interchangeability": "not established"
+      },
+      {
+        "number": "1-37151-634-0",
+        "catalog_name": "Shaft; Prop",
+        "relation": "separate neighboring catalog entry",
+        "source_ids": [
+          "SRC-018"
+        ],
+        "interchangeability": "not established"
+      }
+    ],
+    "candidate_related_numbers": []
+  },
+  "technical": {
+    "functional_category": "propeller shaft / карданный вал",
+    "assembly_completeness": null,
+    "position_front_rear": null,
+    "shaft_section_count": null,
+    "overall_length": null,
+    "tube_diameter": null,
+    "flange_pattern": null,
+    "flange_dimensions": null,
+    "spline_type_and_count": null,
+    "universal_joint_type_and_dimensions": null,
+    "center_support_bearing": null,
+    "wheelbase": null,
+    "drivetrain": null,
+    "transmission": null,
+    "engine": null,
+    "chassis_or_MD": null,
+    "technical_note": "No part-specific dimensions or construction details were found in the available exact-number listing. Generic N-Series service material is contextual only and is not transferred to this part.",
+    "generic_context_source_ids": [
+      "SRC-005",
+      "SRC-006",
+      "SRC-007",
+      "SRC-008"
+    ],
+    "catalog_description_confidence": "third_party_catalog_exact_number_match",
+    "official_epc_record": "not_obtained",
+    "assembly_configuration": "not_established",
+    "related_number_context": "The 1371518970 listing describes a used driveshaft with universal joint and yoke for FRR 550 1997 / 6HH1 STD / MBJ6T. The Operator explicitly confirmed interchangeability between 1371518970 and 1371518971; the FRR 550 configuration is therefore included as an operator-confirmed cross-reference application. Official Isuzu EPC/MD/VIN validation remains outstanding.",
+    "generic_isuzu_manual_context": {
+      "source_ids": [
+        "SRC-023"
+      ],
+      "facts": [
+        "Isuzu workshop material describes universal and slip joints",
+        "A center bearing may support two or three coupled shaft sections",
+        "Phasing/alignment marks should be preserved to avoid vibration"
+      ],
+      "restriction": "General context only; not a specification for the subject number."
+    },
+    "cross_reference_status": {
+      "cross_number": "1-37151-897-0",
+      "interchangeability": "confirmed_by_operator",
+      "confirmation_source_id": "SRC-024",
+      "official_isuzu_supersession": "not_established",
+      "official_epc_confirmation": "pending"
+    },
+    "application_basis": "operator_confirmed_cross_reference_transfer_from_1-37151-897-0_listing"
+  },
+  "applications": [
+    {
+      "part_number": "1-37151-897-1",
+      "cross_number": "1-37151-897-0",
+      "make": "Isuzu",
+      "model": "F-Series FRR 550",
+      "year": "1997",
+      "engine": "6HH1 STD",
+      "transmission": "MBJ6T",
+      "description": "Used driveshaft with universal joint and yoke, as described in the donor listing for 1371518970",
+      "source_ids": [
+        "SRC-022",
+        "SRC-024"
+      ],
+      "source_part_number": "1-37151-897-0",
+      "fitment_status": "operator_confirmed_via_interchangeable_cross",
+      "evidence_chain": [
+        "SRC-022 identifies a used driveshaft 1371518970 for Isuzu F-Series FRR 550, 1997, 6HH1 STD, MBJ6T",
+        "SRC-024 records the Operator's explicit confirmation that 1-37151-897-0 is interchangeable with 1-37151-897-1"
+      ],
+      "limitation": "Application transfer is operator-approved through the confirmed cross. It is not an independent Isuzu EPC/VIN record; the dismantler listing does not state chassis/MD code, production date range or vehicle option restrictions."
+    }
+  ],
+  "application_status": "operator_confirmed_via_cross_reference_epc_pending",
+  "market_presence": {
+    "exact_number_supplier_presence": [
+      {
+        "supplier": "QWERTY",
+        "source_id": "SRC-019",
+        "number": "1371518971",
+        "status": "listed_in_user_snapshot"
+      },
+      {
+        "supplier": "Zzap",
+        "source_id": "SRC-020",
+        "number": "1371518971",
+        "status": "listed_in_user_snapshot"
+      },
+      {
+        "supplier": "EXIST",
+        "source_id": "SRC-021",
+        "number": "1-37151-897-1",
+        "status": "listed_in_user_snapshot"
+      }
+    ],
+    "technical_value": "Supplier presence only; does not prove fitment, dimensions, interchangeability or supersession.",
+    "pricing_scope": "excluded_from_this_technical_dossier",
+    "source_file_sha256": "dd5fb44ff7de1cdfa3db05cac37f6b2d018511f831e3a5ef311493f4844e63f5"
+  },
+  "community_frequency": {
+    "status": "not_rankable",
+    "model_ranking": [],
+    "reason": "A single operator-confirmed application configuration is now recorded, but there is still no verified sample of independent owner discussions, installations, views or replies sufficient to rank community frequency.",
+    "direct_exact_number_discussions": "none surfaced in the checked accessible search set",
+    "related_number_discussions": "no qualifying independent owner-installation thread verified",
+    "access_limitations": [
+      "Some community pages may be blocked or not indexed",
+      "Supplier listings are not counted as forum discussions",
+      "Search-result absence is not proof that no discussions exist"
+    ],
+    "search_volume_metrics": null
+  },
+  "user_language": {
+    "phrases": [
+      {
+        "phrase": "карданный вал Isuzu",
+        "scope": "категория",
+        "source_ids": [
+          "SRC-005",
+          "SRC-009",
+          "SRC-010"
+        ],
+        "status": "source-derived category wording"
+      },
+      {
+        "phrase": "карданная передача Isuzu",
+        "scope": "категория/узел",
+        "source_ids": [
+          "SRC-005"
+        ],
+        "status": "source-derived technical wording"
+      },
+      {
+        "phrase": "передний карданный вал",
+        "scope": "тип/положение узла",
+        "source_ids": [
+          "SRC-010"
+        ],
+        "status": "source-derived wording; not the subject position"
+      },
+      {
+        "phrase": "задний и передний карданные валы",
+        "scope": "категория/узел",
+        "source_ids": [
+          "SRC-005"
+        ],
+        "status": "source-derived wording; not a fitment assertion"
+      },
+      {
+        "phrase": "карданный вал короткобазных автомобилей",
+        "scope": "категория/конструктивная группа",
+        "source_ids": [
+          "SRC-005"
+        ],
+        "status": "source-derived page title; not a subject fitment"
+      },
+      {
+        "phrase": "карданный вал длиннобазных автомобилей",
+        "scope": "категория/конструктивная группа",
+        "source_ids": [
+          "SRC-005"
+        ],
+        "status": "source-derived page title; not a subject fitment"
+      },
+      {
+        "phrase": "крестовина кардана Isuzu",
+        "scope": "отдельный компонент",
+        "source_ids": [
+          "SRC-011"
+        ],
+        "status": "component phrase; not a full-shaft synonym"
+      },
+      {
+        "phrase": "крестовина карданного вала",
+        "scope": "отдельный компонент",
+        "source_ids": [
+          "SRC-012",
+          "SRC-013",
+          "SRC-014"
+        ],
+        "status": "component phrase; not a full-shaft synonym"
+      },
+      {
+        "phrase": "подвесной подшипник карданного вала",
+        "scope": "отдельный компонент",
+        "source_ids": [
+          "SRC-008"
+        ],
+        "status": "component phrase; presence in subject part unknown"
+      },
+      {
+        "phrase": "шарнир, продольный вал",
+        "scope": "отдельный компонент",
+        "source_ids": [
+          "SRC-012"
+        ],
+        "status": "supplier wording for a component; not a full-shaft synonym"
+      }
+    ],
+    "note": "Phrases are sourced from category-level technical pages and supplier descriptions. Component terms are explicitly separated from the complete shaft."
+  },
+  "seo": {
+    "base_terms": [
+      "карданный вал Isuzu 1-37151-897-1",
+      "1-37151-897-1 карданный вал",
+      "1371518971 карданный вал",
+      "Isuzu Shaft; Prop",
+      "пропеллерный вал Isuzu",
+      "карданный вал Isuzu 1-37151-897-0"
+    ],
+    "model_specific_terms": [
+      "карданный вал Isuzu F-Series FRR 550 1997",
+      "Isuzu FRR 550 6HH1 STD MBJ6T карданный вал"
+    ],
+    "priority_models": [
+      {
+        "make": "Isuzu",
+        "model": "F-Series FRR 550",
+        "year": "1997",
+        "engine": "6HH1 STD",
+        "transmission": "MBJ6T",
+        "basis": "operator-confirmed interchangeability with 1-37151-897-0; donor listing SRC-022",
+        "status": "operator_confirmed_cross_reference_application"
+      }
+    ],
+    "recommended_neutral_title": "Карданный вал Isuzu 1-37151-897-1 / 1-37151-897-0",
+    "restriction": "FRR 550 / 1997 / 6HH1 STD / MBJ6T is included on an operator-confirmed cross-reference basis, not as an independently verified Isuzu EPC application. Do not extend this fitment to other years, chassis, engines or transmissions without evidence."
+  },
+  "assets": [
+    {
+      "asset_id": "ASSET-001",
+      "relative_path": "assets/parts/part-01-generic-propeller-shaft-reference.png",
+      "asset_type": "generated_category_illustration",
+      "caption": "Обобщённая визуализация типового карданного вала. Не является фотографией артикула 1-37151-897-1.",
+      "source_id": "GEN-001",
+      "related_application": null
+    },
+    {
+      "asset_id": "ASSET-002",
+      "relative_path": "assets/technical/propeller-shaft-generic-schematic-01.png",
+      "asset_type": "generated_generic_schematic",
+      "caption": "Обобщённая схема возможных элементов карданной передачи; не OEM-чертёж и не подтверждение состава исследуемой позиции.",
+      "source_id": "GEN-002",
+      "related_application": null
+    },
+    {
+      "asset_id": "EXT-IMG-003",
+      "relative_path": null,
+      "asset_type": "external_reference_image_confirmed_cross",
+      "caption": "Used driveshaft photo from a listing for 1371518970 / Isuzu FRR 550 1997. Operator-confirmed interchangeable cross to 1-37151-897-1; image is not a labelled photo of a 8971 unit.",
+      "source_id": "SRC-022",
+      "external_page_url": "https://justisuzuwrecking.com.au/eziparts/Display_Product.asp?Location=justisuzuwreckingcomau&PartDesc=Isuzu+F-Series+FRR+FRR+550+Driveshaft&PurchaseOrderID=0&StockItemID=131483&VehicleID=2014",
+      "direct_image_url": "https://justisuzuwrecking.com.au/eziparts/images/justisuzuwreckingcomau/p2836_640.jpg",
+      "related_application": "1371518970 only",
+      "cross_confirmation_source_id": "SRC-024"
+    }
+  ],
+  "source_ids": [
+    "SRC-001",
+    "SRC-002",
+    "SRC-003",
+    "SRC-004",
+    "SRC-005",
+    "SRC-006",
+    "SRC-007",
+    "SRC-008",
+    "SRC-009",
+    "SRC-010",
+    "SRC-011",
+    "SRC-012",
+    "SRC-013",
+    "SRC-014",
+    "SRC-015",
+    "SRC-016",
+    "SRC-017",
+    "SRC-018",
+    "SRC-019",
+    "SRC-020",
+    "SRC-021",
+    "SRC-022",
+    "SRC-023",
+    "SRC-024"
+  ],
+  "status": {
+    "research_status": "complete_with_gaps",
+    "operator_approval": "partial_confirmation_received",
+    "package_status": "draft",
+    "operator_confirmed_items": [
+      "cross-number interchangeability 1-37151-897-0 ↔ 1-37151-897-1"
+    ],
+    "pending_items": [
+      "official Isuzu EPC/MD/VIN confirmation",
+      "additional configurations and restrictions",
+      "exact labelled photo of 1-37151-897-1"
+    ]
+  },
+  "visual_search_brief": {
+    "status": "exact_8971_label_photo_not_found; confirmed_cross_number_reference_available",
+    "required_evidence": [
+      "Readable factory marking or label tied to 1-37151-897-1",
+      "Full view of target shaft",
+      "Both end connections",
+      "Spline/slip-joint details only if physically present",
+      "Center support only if physically present",
+      "Measured dimensions"
+    ],
+    "available_related_reference": {
+      "number": "1371518970",
+      "source_id": "SRC-022",
+      "cross_confirmation_source_id": "SRC-024",
+      "url": "https://justisuzuwrecking.com.au/eziparts/Display_Product.asp?Location=justisuzuwreckingcomau&PartDesc=Isuzu+F-Series+FRR+FRR+550+Driveshaft&PurchaseOrderID=0&StockItemID=131483&VehicleID=2014",
+      "classification": "photo_of_operator_confirmed_interchangeable_cross_number",
+      "restriction": "The photo is from a 1371518970 dismantler listing, not a product photographed and labelled 1-37151-897-1. Do not caption it as an exact 8971 unit."
+    },
+    "restriction": "Do not assume center support, slip spline, joint type or assembly completeness before inspecting the physical item."
+  },
+  "related_number_application_leads": [
+    {
+      "part_number": "1-37151-897-0",
+      "normalized": "1371518970",
+      "make": "Isuzu",
+      "model": "F-Series FRR 550",
+      "year": "1997",
+      "engine": "6HH1 STD",
+      "transmission": "MBJ6T",
+      "description": "Used driveshaft with universal joint and yoke",
+      "source_ids": [
+        "SRC-022"
+      ],
+      "application_status": "listed_for_cross_number; transfer_to_subject_approved_by_operator",
+      "transfer_to_subject_number": true,
+      "cross_reference_confirmation_source_id": "SRC-024",
+      "restriction": "The listing itself is for 1371518970. Its application is carried to 1-37151-897-1 only on the basis of the Operator's explicit interchangeability confirmation; this is not an Isuzu EPC record."
+    }
+  ],
+  "commercial_data_policy": {
+    "pricing_included": false,
+    "reason": "Pricing is outside the technical research scope previously set for this workflow.",
+    "input_snapshot_sha256": "dd5fb44ff7de1cdfa3db05cac37f6b2d018511f831e3a5ef311493f4844e63f5",
+    "input_snapshot_file": "Новый текстовый документ(20261208-012227).TXT",
+    "note": "Supplier listing presence retained; price, delivery-cost and price-comparison values excluded."
+  },
+  "operator_confirmations": [
+    {
+      "confirmation_id": "OP-001",
+      "date": "2026-12-08",
+      "subject_numbers": [
+        "1-37151-897-0",
+        "1-37151-897-1"
+      ],
+      "confirmed_relation": "interchangeable",
+      "scope": "cross-number interchangeability",
+      "source_id": "SRC-024",
+      "effect": "8970 promoted from candidate to operator-confirmed cross; FRR 550 1997 / 6HH1 STD / MBJ6T listing may be transferred to subject application on this basis.",
+      "not_confirmed_by_this_record": [
+        "Official Isuzu supersession chain",
+        "Independent Isuzu EPC/MD/VIN application",
+        "Other model years, chassis, engines or transmission variants"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "title": "CATALOG — Isuzu Shaft; Prop 1371518971 / 1-37151-897-1",
+      "publisher": "OTTO EXCAVATOR PARTS CO.,LIMITED (operator shown on hitachi-isuzu.com)",
+      "source_type": "third_party_supplier_catalog",
+      "url": "https://www.hitachi-isuzu.com/catalog_nc4_1659",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Exact catalog listing ISUZU Shaft; Prop",
+        "Same listing displays 1371518971, 137151-8971, 1-37151897-1 and 1-37151-897-1"
+      ],
+      "status": "available",
+      "limitations": "Third-party supplier catalog, not an Isuzu OEM/EPC screen; no model, MD, VIN, engine, transmission, dimensions or supersession."
+    },
+    {
+      "source_id": "SRC-002",
+      "title": "EQ-Hit Operation Manual",
+      "publisher": "Isuzu / EQ-HIT",
+      "source_type": "official_catalog_operation_manual",
+      "url": "https://dist.eqhit.net/manual/manual/en.html",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Catalog workflow uses MD, production date, option codes or VIN",
+        "Parts lists can show applied dates, restrictions and remarks"
+      ],
+      "status": "available",
+      "limitations": "Operation manual, not a part-specific fitment record; exact logged-in lookup was not completed."
+    },
+    {
+      "source_id": "SRC-003",
+      "title": "Isuzu Repair and Maintenance Information — FAQ",
+      "publisher": "Isuzu RMI",
+      "source_type": "official_manufacturer_support",
+      "url": "https://rmi.isuzu.co.jp/faq",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "EQ-HIT identified as the Isuzu parts catalog for genuine part numbers"
+      ],
+      "status": "available",
+      "limitations": "No fitment record for the subject number."
+    },
+    {
+      "source_id": "SRC-004",
+      "title": "Isuzu FRR Parts Catalog (Engine 4HK1-TCC), 2011",
+      "publisher": "Isuzu Motors Ltd. catalog document mirrored on Scribd by a third party",
+      "source_type": "third_party_document_mirror",
+      "url": "https://fr.scribd.com/doc/294730158/Isuzu-FRR-Parts-Catalog-Engine-4HK1-TCC-2011",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "2011 FRR Indonesia catalog; model designator, production date, wheelbase, engine and drive distinctions",
+        "A Shaft: Prop group exists; exact subject number not found in searchable text"
+      ],
+      "status": "available_with_limits",
+      "limitations": "Third-party mirror and OCR/searchable text may be incomplete; negative match is limited to this copy."
+    },
+    {
+      "source_id": "SRC-005",
+      "title": "Карданная передача и мосты Isuzu N-Series — разделы 00, 4A, 4B, 4C",
+      "publisher": "AutoSave Tech (third-party presentation/translation of service-manual PDFs)",
+      "source_type": "third_party_technical_manual_presentation",
+      "url": "https://autosavetech.com/guide/isuzu/n-series/propeller-shaft-axles",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Category-level propeller shaft context for NHR/NKR/NPR/NQR/NPS"
+      ],
+      "status": "available_with_limits",
+      "limitations": "Not an EPC application record for the subject number."
+    },
+    {
+      "source_id": "SRC-006",
+      "title": "Разборка и ремонт карданного шарнира — Isuzu N-Series, лист 4A-9",
+      "publisher": "AutoSave Tech",
+      "source_type": "third_party_technical_manual_translation",
+      "url": "https://autosavetech.com/guide/isuzu/n-series/propeller-shaft-axles/manual/sec4-4a-9",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Generic N-Series examples of universal-joint configurations"
+      ],
+      "status": "available_with_limits",
+      "limitations": "Not evidence for the subject OEM number."
+    },
+    {
+      "source_id": "SRC-007",
+      "title": "Разборка и ремонт карданного шарнира — Isuzu N-Series, лист 4A-10",
+      "publisher": "AutoSave Tech",
+      "source_type": "third_party_technical_manual_translation",
+      "url": "https://autosavetech.com/guide/isuzu/n-series/propeller-shaft-axles/manual/sec4-4a-10",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Generic N-Series propeller-shaft joint components"
+      ],
+      "status": "available_with_limits",
+      "limitations": "Not evidence that these components/dimensions belong to 1-37151-897-1."
+    },
+    {
+      "source_id": "SRC-008",
+      "title": "Снятие и установка подвесного подшипника — Isuzu N-Series, лист 4A-15",
+      "publisher": "AutoSave Tech",
+      "source_type": "third_party_technical_manual_translation",
+      "url": "https://autosavetech.com/guide/isuzu/n-series/propeller-shaft-axles/manual/sec4-4a-15",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Category-level example of center-support-bearing service on listed N-Series variants"
+      ],
+      "status": "available_with_limits",
+      "limitations": "Not evidence of center-bearing presence or fitment for the subject number."
+    },
+    {
+      "source_id": "SRC-009",
+      "title": "Isuzu NPR NQR NRR Drive Shaft 8973503733 8973676482",
+      "publisher": "Raney's Truck Parts",
+      "source_type": "supplier_product_page",
+      "url": "https://www.raneystruckparts.com/isuzu-npr-nqr-nrr-drive-shaft-8973503733-8973676482/",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Visual/category reference for a different Isuzu drive shaft"
+      ],
+      "status": "available",
+      "limitations": "Different OEM numbers; not a cross or fitment record for 1-37151-897-1. Image not locally embedded."
+    },
+    {
+      "source_id": "SRC-010",
+      "title": "Propeller Shaft Front For ISUZU NPR NQR — SKU 8973503874",
+      "publisher": "AMD Store",
+      "source_type": "supplier_product_page",
+      "url": "https://amdstore.net/en/perednia-chastyna-kardannoho-valu-4ng1-4hg1-t/",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Visual/category reference for a front propeller-shaft listing with a different OEM number"
+      ],
+      "status": "available",
+      "limitations": "Different OEM 8973503874 and variants; not evidence for the subject part. Image not locally embedded."
+    },
+    {
+      "source_id": "SRC-011",
+      "title": "Крестовина кардана Isuzu — GMB GUIS62",
+      "publisher": "Sumo-East",
+      "source_type": "aftermarket_component_catalog",
+      "url": "https://sumo-east.ru/universal-joint-kit/gmb-guis62",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Russian market terminology for a propeller-shaft universal joint"
+      ],
+      "status": "available",
+      "limitations": "Universal-joint component, not a complete shaft and not a cross for 1-37151-897-1."
+    },
+    {
+      "source_id": "SRC-012",
+      "title": "Каталог аналогов — шарнир продольного вала Isuzu",
+      "publisher": "ST-Spares",
+      "source_type": "supplier_catalog",
+      "url": "https://st-spares.ru/index.php?product=451&route=product%2Fproduct%2Fanalog",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Supplier wording 'шарнир, продольный вал' for other Isuzu component numbers"
+      ],
+      "status": "available",
+      "limitations": "Different component references, not the subject shaft."
+    },
+    {
+      "source_id": "SRC-013",
+      "title": "Запчасти Isuzu — трансмиссия и карданные крестовины",
+      "publisher": "TTM Part",
+      "source_type": "supplier_catalog",
+      "url": "https://www.ttm-part.ru/cgi-bin/main.cgi?id=a63d7c70-29c1-11e4-aab3-0800278b4174&what=catalog",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Russian wording for Isuzu propeller-shaft universal-joint components"
+      ],
+      "status": "available",
+      "limitations": "Other component references; no subject-number fitment."
+    },
+    {
+      "source_id": "SRC-014",
+      "title": "Запчасти ходовой части для Isuzu — карданные крестовины",
+      "publisher": "Hiftrans",
+      "source_type": "supplier_catalog",
+      "url": "https://hiftrans.ru/catalog/zapchasti/isuzu/hodovaya-chast/",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Russian supplier wording for Isuzu propeller-shaft cross joints"
+      ],
+      "status": "available",
+      "limitations": "Different OEM numbers and separate components."
+    },
+    {
+      "source_id": "SRC-015",
+      "title": "Isuzu Parts Catalogs — Wizard/Alive UER/UES, Propeller Shaft group",
+      "publisher": "PartSouq (third-party catalog interface)",
+      "source_type": "third_party_catalog_interface",
+      "url": "https://partsouq.com/en/catalog/genuine/unit?c=Isuzu&cid=5&q=&ssd=%24%2AKwExBRQ9YXBVd3B4U0ouI2l9XVpENTo3NiQLOHB2RVFNSUtIDRo2XHJ2ckNVTF0bBgwxOOq5sO24r7Xp8-y8m-u-suq53rv2nS3qubDtuK-16fPsvJvrvrLqud679p0i6rmy7buQten67LyJ672ce2MzJyNDMXtxYEIxN2sqPXNCRHp0azdHb2R_OjIAAAAAXBzl3Q%3D%3D%24&uid=750945&vid=",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Model-specific Propeller Shaft catalog group with different OEM references"
+      ],
+      "status": "available",
+      "limitations": "Different model and different numbers; not subject-number fitment."
+    },
+    {
+      "source_id": "SRC-016",
+      "title": "Isuzu catalog listing — Shaft; Prop 1-37151-893-0",
+      "publisher": "OTTO EXCAVATOR PARTS CO.,LIMITED (third-party catalog)",
+      "source_type": "third_party_supplier_catalog",
+      "url": "https://www.hitachi-isuzu.com/catalog_nc4_1650",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Separate Isuzu Shaft; Prop catalog entry 1-37151-893-0"
+      ],
+      "status": "available",
+      "limitations": "Different catalog number; no interchangeability or fitment link to 1-37151-897-1."
+    },
+    {
+      "source_id": "SRC-017",
+      "title": "Isuzu catalog listing — Shaft; Prop 1-37151-896-0",
+      "publisher": "OTTO EXCAVATOR PARTS CO.,LIMITED (third-party catalog)",
+      "source_type": "third_party_supplier_catalog",
+      "url": "https://www.hitachi-isuzu.com/catalog_nc4_1608",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Separate Isuzu Shaft; Prop catalog entry 1-37151-896-0"
+      ],
+      "status": "available",
+      "limitations": "Different catalog number; no interchangeability or fitment link to 1-37151-897-1."
+    },
+    {
+      "source_id": "SRC-018",
+      "title": "Isuzu catalog listing — Shaft; Prop 1-37151-634-0",
+      "publisher": "OTTO EXCAVATOR PARTS CO.,LIMITED (third-party catalog)",
+      "source_type": "third_party_supplier_catalog",
+      "url": "https://www.hitachi-isuzu.com/catalog_nc4_1613",
+      "accessed_at": "2026-11-28T01:29:40Z",
+      "supports": [
+        "Separate Isuzu Shaft; Prop catalog entry 1-37151-634-0"
+      ],
+      "status": "available",
+      "limitations": "Different catalog number; no interchangeability or fitment link to 1-37151-897-1."
+    },
+    {
+      "publisher": "User-provided supplier export",
+      "source_type": "user_uploaded_supplier_snapshot",
+      "url": null,
+      "source_locator": "Conversation upload: Новый текстовый документ(20261208-012227).TXT",
+      "source_file_sha256": "dd5fb44ff7de1cdfa3db05cac37f6b2d018511f831e3a5ef311493f4844e63f5",
+      "source_file_size_bytes": 6444,
+      "source_file_mtime_utc": "2026-12-08T01:22:57Z",
+      "accessed_at": "2026-12-08T01:41:03Z",
+      "status": "available_with_scope_restriction",
+      "limitations": "The upload contains commercial pricing and delivery fields. Price values and price comparisons are excluded from this technical dossier; only exact-number supplier listing presence and the analogue label are retained. The supplier label is not official OEM supersession or proof of physical interchangeability.",
+      "source_id": "SRC-019",
+      "title": "QWERTY supplier snapshot — Isuzu 1371518971 and seller-labelled analogue 1371518970",
+      "supports": [
+        "Exact requested number 1371518971 appears in the supplied result",
+        "1371518970 appears under the platform heading Аналоги"
+      ]
+    },
+    {
+      "publisher": "User-provided supplier export",
+      "source_type": "user_uploaded_supplier_snapshot",
+      "url": null,
+      "source_locator": "Conversation upload: Новый текстовый документ(20261208-012227).TXT",
+      "source_file_sha256": "dd5fb44ff7de1cdfa3db05cac37f6b2d018511f831e3a5ef311493f4844e63f5",
+      "source_file_size_bytes": 6444,
+      "source_file_mtime_utc": "2026-12-08T01:22:57Z",
+      "accessed_at": "2026-12-08T01:41:03Z",
+      "status": "available_with_scope_restriction",
+      "limitations": "The upload contains commercial pricing and delivery fields. Price values and price comparisons are excluded from this technical dossier; only exact-number supplier listing presence and the analogue label are retained.",
+      "source_id": "SRC-020",
+      "title": "Zzap supplier snapshot — Isuzu 1371518971",
+      "supports": [
+        "An exact-number supplier listing for 1371518971 is present in the supplied extract"
+      ]
+    },
+    {
+      "publisher": "User-provided supplier export",
+      "source_type": "user_uploaded_supplier_snapshot",
+      "url": null,
+      "source_locator": "Conversation upload: Новый текстовый документ(20261208-012227).TXT",
+      "source_file_sha256": "dd5fb44ff7de1cdfa3db05cac37f6b2d018511f831e3a5ef311493f4844e63f5",
+      "source_file_size_bytes": 6444,
+      "source_file_mtime_utc": "2026-12-08T01:22:57Z",
+      "accessed_at": "2026-12-08T01:41:03Z",
+      "status": "available_with_scope_restriction",
+      "limitations": "The upload contains commercial pricing and delivery fields. Price values and price comparisons are excluded from this technical dossier; only exact-number supplier listing presence and the analogue label are retained.",
+      "source_id": "SRC-021",
+      "title": "EXIST supplier snapshot — Isuzu 1-37151-897-1",
+      "supports": [
+        "An exact-number supplier listing for 1-37151-897-1 is present in the supplied extract"
+      ]
+    },
+    {
+      "source_id": "SRC-022",
+      "title": "Just Isuzu Wrecking — used Driveshaft, Isuzu F-Series FRR 550, 1997; seller description cites 1371518970",
+      "publisher": "Just Isuzu Wrecking",
+      "source_type": "used_parts_dismantler_listing",
+      "url": "https://justisuzuwrecking.com.au/eziparts/Display_Product.asp?Location=justisuzuwreckingcomau&PartDesc=Isuzu+F-Series+FRR+FRR+550+Driveshaft&PurchaseOrderID=0&StockItemID=131483&VehicleID=2014",
+      "image_url": "https://justisuzuwrecking.com.au/eziparts/images/justisuzuwreckingcomau/p2836_640.jpg",
+      "accessed_at": "2026-12-08T01:41:03Z",
+      "supports": [
+        "Listing identifies 1371518970",
+        "Vehicle: Isuzu F-Series FRR 550, 1997",
+        "Engine: 6HH1 STD",
+        "Transmission: MBJ6T",
+        "Seller description: driveshaft with universal joint and yoke"
+      ],
+      "status": "available",
+      "limitations": "Different number from the target; used dismantler listing, not EPC supersession or interchangeability evidence."
+    },
+    {
+      "source_id": "SRC-023",
+      "title": "Isuzu Forward workshop manual — Maintenance Information, Driveline and Axle, section 17B",
+      "publisher": "Isuzu production model workshop manual hosted on Isuzu Mexico website",
+      "source_type": "manufacturer_workshop_manual",
+      "url": "https://www.isuzumex.com.mx/socioComercial/Manuales%2C%20Euro%20V/VF82%20E1_E2-Gr_GExp_MEX/03_DRIVELINE%20%20AXLE/17B%28Isuzu%20production%20model%29-Maintenance%20Information.pdf#page=11",
+      "accessed_at": "2026-12-08T01:41:03Z",
+      "supports": [
+        "General propeller-shaft construction: universal joint and slip joint",
+        "Center bearing may support two or three coupled shaft sections",
+        "Phasing/alignment marks matter to avoid vibration"
+      ],
+      "status": "available_with_limits",
+      "limitations": "Generic workshop information; not exact construction, fitment or dimensions for 1-37151-897-1."
+    },
+    {
+      "source_id": "SRC-024",
+      "title": "Operator confirmation — Isuzu 1-37151-897-0 is interchangeable with 1-37151-897-1",
+      "publisher": "Operator confirmation in this conversation",
+      "source_type": "operator_confirmation",
+      "url": null,
+      "source_locator": "Conversation confirmation dated 2026-12-08: user confirmed 1-37151-897-0 was checked and is OK after explicit question about interchangeability with 1-37151-897-1.",
+      "accessed_at": "2026-12-08T01:57:36Z",
+      "supports": [
+        "Operator confirms interchangeability of Isuzu 1-37151-897-0 and 1-37151-897-1",
+        "Operator authorizes promotion of 1-37151-897-0 from candidate to confirmed cross-number in the working dossier",
+        "Operator authorizes application transfer from the 1371518970 listing to the subject number on the basis of confirmed interchangeability"
+      ],
+      "status": "confirmed_by_operator",
+      "limitations": "This is an operator confirmation, not an independently retrieved Isuzu EPC supersession record. It does not establish official factory supersession, MD/VIN-specific EPC applicability, or additional vehicle configurations beyond the cited listing."
+    }
+  ]
+}

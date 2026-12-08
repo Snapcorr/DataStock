@@ -1,0 +1,29 @@
+{
+  "dossier_id": "d4546f0c-7951-4d74-ad57-d34d88801b8a",
+  "build_id": "c1d0dd48-0776-4ab1-bc12-52b3a1ff75f9",
+  "status": "PASS_WITH_WARNINGS",
+  "checks": {
+    "data_json_parse": true,
+    "schema_json_parse": true,
+    "sources_json_parse": true,
+    "deviations_json_parse": true,
+    "fitment_csv_rows": 20,
+    "cross_reference_rows": 21,
+    "components_rows": 13,
+    "supplier_summary_rows": 10,
+    "selected_supplier_offers_rows": 12,
+    "pdf_exists": true,
+    "pdf_bytes": 87412,
+    "local_product_images_embedded": false,
+    "warnings_count": 11,
+    "pdf_pages": 3,
+    "zip_crc_test": "PASS",
+    "zip_entries": 25
+  },
+  "warnings": [
+    "VIN not provided",
+    "Physical brand/MPN marking not inspected",
+    "External images not embedded locally",
+    "Supplier offers are snapshot data"
+  ]
+}

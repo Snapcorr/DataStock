@@ -1,0 +1,41 @@
+﻿model,body,body_code,engine,engine_codes,power_hp,fuel,years,status,source_line
+Golf Cabriolet III (1E7),Cabriolet,1E7,1.8,AAM; ANN,75,Бензиновый,1993-1998,conditional_H4_H1_VIN_check,460
+Golf Cabriolet III (1E7),Cabriolet,1E7,2.0,2E; ADY; AGG; AKR,115,Бензиновый,1993-1998,conditional_H4_H1_VIN_check,461
+Golf Cabriolet III (1E7),Cabriolet,1E7,1.8,ABS; ADZ; ANP,90,Бензиновый,1993-1998,conditional_H4_H1_VIN_check,462
+Golf Cabriolet III (1E7),Cabriolet,1E7,1.6,AEK; AFT; AKS,100,Бензиновый,1994-1998,conditional_H4_H1_VIN_check,463
+Golf Cabriolet III (1E7),Cabriolet,1E7,1.9 TDI,1Z; AHU; ALE,90,Дизель,1995-1998,conditional_H4_H1_VIN_check,464
+Golf Cabriolet III (1E7),Cabriolet,1E7,1.9 TDI,AFN,110,Дизель,1996-1998,conditional_H4_H1_VIN_check,465
+Golf Variant III (1H5),Variant,1H5,1.9 TD,AAZ,75,Дизель,1993-1999,source_listed_H4_candidate_VIN_required,466
+Golf Variant III (1H5),Variant,1H5,1.4,ABD; AEX,55,Бензиновый,1993-1999,source_listed_H4_candidate_VIN_required,467
+Golf Variant III (1H5),Variant,1H5,1.4,ABD; AEX; APQ,60,Бензиновый,1993-1999,source_listed_H4_candidate_VIN_required,468
+Golf Variant III (1H5),Variant,1H5,1.8,ABS; ADZ; ANP,90,Бензиновый,1993-1999,source_listed_H4_candidate_VIN_required,469
+Golf Variant III (1H5),Variant,1H5,1.8,AAM; ANN,75,Бензиновый,1993-1999,source_listed_H4_candidate_VIN_required,475
+Golf Variant III (1H5),Variant,1H5,2.0,2E; ADY; AGG; AKR,115,Бензиновый,1993-1999,source_listed_H4_candidate_VIN_required,476
+Golf Variant III (1H5),Variant,1H5,1.9 D,1Y,65,Дизель,1993-1999,source_listed_H4_candidate_VIN_required,477
+Golf Variant III (1H5),Variant,1H5,1.9 TDI,1Z; AHU; ALE,90,Дизель,1994-1999,source_listed_H4_candidate_VIN_required,478
+Golf Variant III (1H5),Variant,1H5,1.6,AEK; AFT; AKS,100,Бензиновый,1994-1999,source_listed_H4_candidate_VIN_required,479
+Golf Variant III (1H5),Variant,1H5,2.9 VR6 Syncro,ABV,190,Бензиновый,1994-1999,conditional_H4_H1_VIN_check,480
+Golf Variant III (1H5),Variant,1H5,1.8 Syncro,ADZ,90,Бензиновый,1994-1999,source_listed_H4_candidate_VIN_required,481
+Golf Variant III (1H5),Variant,1H5,1.9 TDI Syncro,1Z; AHU; ALE,90,Дизель,1995-1999,source_listed_H4_candidate_VIN_required,482
+Golf Variant III (1H5),Variant,1H5,1.9 SDI,AEY,64,Дизель,1995-1999,source_listed_H4_candidate_VIN_required,483
+Golf Variant III (1H5),Variant,1H5,2.0 Syncro,AGG,115,Бензиновый,1995-1999,source_listed_H4_candidate_VIN_required,484
+Golf Variant III (1H5),Variant,1H5,1.9 TDI,AFN,110,Дизель,1996-1999,source_listed_H4_candidate_VIN_required,490
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.4,ABD; AEX,55,Бензиновый,1991-1997,source_listed_H4_candidate_VIN_required,491
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.4,ABD; AEX,60,Бензиновый,1992-1997,source_listed_H4_candidate_VIN_required,492
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.8,AAM,75,Бензиновый,1992-1997,source_listed_H4_candidate_VIN_required,493
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,2.0,2E; ADY; AGG; AKR; ABA; ADC,115,Бензиновый,1992-1997,source_listed_H4_candidate_VIN_required,494
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.9 D,1Y,64,Дизель,1992-1997,source_listed_H4_candidate_VIN_required,495
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,2.8 VR6,AAA,174,Бензиновый,1992-1997,conditional_H4_H1_VIN_check,496
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,"1.9 TD,GTD",AAZ,75,Дизель,1992-1997,source_listed_H4_candidate_VIN_required,497
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.8,ADD; ABS; ACC; ADZ,90,Бензиновый,1992-1997,source_listed_H4_candidate_VIN_required,498
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,2.0 GTI 16V,ABF,150,Бензиновый,1992-1997,conditional_H4_H1_VIN_check,499
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.6,ABU; AEA; AEE,75,Бензиновый,1992-1997,source_listed_H4_candidate_VIN_required,526
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.8 Syncro,ABS; ADZ,90,Бензиновый,1993-1997,source_listed_H4_candidate_VIN_required,527
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.9 TDI,1Z; AHU; ALE,90,Дизель,1993-1997,source_listed_H4_candidate_VIN_required,528
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,2.9 VR6 Syncro,ABV,190,Бензиновый,1994-1997,conditional_H4_H1_VIN_check,529
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,Citystromer,S20,27,Электрический,1994-1997,source_listed_H4_candidate_VIN_required,530
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.9 SDI,AEY,64,Дизель,1995-1997,source_listed_H4_candidate_VIN_required,531
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.6,AEK; AFT; AKS,101,Бензиновый,1995-1997,source_listed_H4_candidate_VIN_required,532
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,2.0 Syncro,AGG,115,Бензиновый,1995-1997,source_listed_H4_candidate_VIN_required,533
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.9 TDI Syncro,1Z; AHU; ALE,90,Дизель,1995-1997,source_listed_H4_candidate_VIN_required,534
+"Golf хэтчбек III (1H1,1W1)",Hatchback,1H1/1W1,1.9 TDI,AFN,110,Дизель,1996-1997,source_listed_H4_candidate_VIN_required,535

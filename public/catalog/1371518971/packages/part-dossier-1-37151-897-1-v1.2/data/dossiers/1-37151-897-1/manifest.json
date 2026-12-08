@@ -1,0 +1,215 @@
+{
+  "manifest_version": "1.2",
+  "dossier": {
+    "dossier_id": "8a78690d-9160-4c73-b9ef-76caf61ae77d",
+    "build_id": "f4854491-2cbf-4d99-b47e-0367c3e8aee6",
+    "catalog_number_original": "1-37151-897-1",
+    "catalog_number_slug": "1-37151-897-1",
+    "dossier_version": "1.2",
+    "generated_at": "2026-12-08T01:57:36Z",
+    "research_status": "complete_with_gaps",
+    "operator_approval": "partial_confirmation_received",
+    "package_status": "draft",
+    "schema_version": "1.2"
+  },
+  "previous_version": {
+    "version": "1.1",
+    "archive_name": "part-dossier-1-37151-897-1-v1.1.zip",
+    "archive_sha256": "b9cbf5a94fdb8e7c30cfe6074c097e9798c8b3041c99fb795099496e33991fb7",
+    "preserved_unchanged": true
+  },
+  "confirmed_cross": {
+    "number": "1-37151-897-0",
+    "relation": "interchangeable",
+    "confirmation_source": "SRC-024",
+    "evidence_class": "operator_confirmation"
+  },
+  "content_fingerprint": "006291763540b5e4f968cabe814dc22de98f944b66a84f67f039ac69abe3b282",
+  "hash_algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "README.md",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 2517,
+      "sha256": "abfad16a2380a1058d9c2febd4959b511b8b431d3320494e6258018b031c585c"
+    },
+    {
+      "path": "assets/parts/part-01-generic-propeller-shaft-reference.png",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 1722450,
+      "sha256": "7bd3889662c6b766c5c4b10cbc22adf8443b9b01e5a90a5d36cb3696b8313dff"
+    },
+    {
+      "path": "assets/technical/propeller-shaft-generic-schematic-01.png",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 56523,
+      "sha256": "3e7f34bde23050a4012fb9cc3ee35038b9cbd32bf03e44a84d32477ea646f878"
+    },
+    {
+      "path": "bundle.jsonl",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 13244,
+      "sha256": "1f9e242f6263c2026e3e6eb5bb35c42eb83ca70d5d4513d1c158de190e8d02bb"
+    },
+    {
+      "path": "checksums/sha256sums.txt",
+      "role": "checksum_inventory",
+      "required": true,
+      "size_bytes": null,
+      "sha256": null,
+      "integrity_note": "self-reference; covered by external/other checksum records"
+    },
+    {
+      "path": "checksums/validation-report.json",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 2841,
+      "sha256": "dd2b8fd0712cc253427ea68026c95ed7682afa662504c0cccc981a6efef6a4d4"
+    },
+    {
+      "path": "compendium.md",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 13682,
+      "sha256": "85957b4d96be2226a31643e3e3883fe874394d733560c2a9170ad4fcc41b3bf0"
+    },
+    {
+      "path": "crosscheck.md",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 3849,
+      "sha256": "a77cd74ab0a3e96ad05005db61dda2b82bce9232f57d2ec2dc8df13a51d2474d"
+    },
+    {
+      "path": "data.json",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 18278,
+      "sha256": "01b8062b9910ddf711610977c2b44911bde8bcffd33626815118f1668d83f652"
+    },
+    {
+      "path": "deviations.json",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 4741,
+      "sha256": "630158b2dc9e307c94c88f6b10e067f39a35351e676274828f7c5ea958e64b2e"
+    },
+    {
+      "path": "manifest.json",
+      "role": "manifest",
+      "required": true,
+      "size_bytes": null,
+      "sha256": null,
+      "integrity_note": "self-reference; covered by external/other checksum records"
+    },
+    {
+      "path": "meta.yaml",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 804,
+      "sha256": "6396b0168f0f44c0ffd91d518ea00bb9dd38cb255dd30a4ad81319f9de824d12"
+    },
+    {
+      "path": "pdf/1-37151-897-1.pdf",
+      "role": "human_readable_pdf",
+      "required": true,
+      "size_bytes": 2123460,
+      "sha256": "6ac757c30ba2e2d7cd3ea5c6e4fa55934313f6dde118562b6999db9d9ec358c7"
+    },
+    {
+      "path": "prompt.txt",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 2442,
+      "sha256": "82e76dfa22644fb51757b8d16914eaca8b5f5d186f8d21334099913cc1bf2e3a"
+    },
+    {
+      "path": "provenance.json",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 8701,
+      "sha256": "769c56d47d7767811ac287496187336e39f0475adc6565a1cabf642c5a54bade"
+    },
+    {
+      "path": "research/application-matrix.csv",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 566,
+      "sha256": "c435128fdd2637b4b1a93737d6d14a061d73846d85f0fb9e0f8413e3d179e04d"
+    },
+    {
+      "path": "research/community-frequency.csv",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 404,
+      "sha256": "41b485b448f3164dd9c8768bbfb91f182a4f5fe66ea4ddd2e22174c222237a33"
+    },
+    {
+      "path": "research/image-register.csv",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 1965,
+      "sha256": "141c1b2fa32e127fa68498f494faa2f29dd78574410271d200bad9378f7cd617"
+    },
+    {
+      "path": "research/number-matrix.csv",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 1562,
+      "sha256": "4f7a975a787801261f0e4a74c32bd769576454ba45512454a901c2ee5ecd6d8b"
+    },
+    {
+      "path": "research/related-number-application-leads.csv",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 481,
+      "sha256": "2a1b8763534fe12aec25b396a8d9c1855a8025a56b7bef79c93d67425650c908"
+    },
+    {
+      "path": "research/search-log.csv",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 10281,
+      "sha256": "ee51e994a9e54908dbbb44f770cf73a46b09acb9edeb371db4379270124af453"
+    },
+    {
+      "path": "research/supplier-presence.csv",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 749,
+      "sha256": "0f9b05b0af91fa005efc168aa39f1d1869189d1b24f7397c80e38c241e7a1999"
+    },
+    {
+      "path": "schema.json",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 3639,
+      "sha256": "09eb451062881b82225922386fd343ac7d8d3db2e8900d887a4f39c9cd03cce4"
+    },
+    {
+      "path": "source-extracts/input-source-index.md",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 891,
+      "sha256": "1423b629d78d90c511bdae22267ede6f442d77111578a86e84b5ce38440cc5d2"
+    },
+    {
+      "path": "source-extracts/operator-confirmation-index.md",
+      "role": "content_or_research_file",
+      "required": true,
+      "size_bytes": 558,
+      "sha256": "6203910080a165880c4d30b47f8134cc3c6e18f0d3078597db27fa225f01c527"
+    },
+    {
+      "path": "sources.json",
+      "role": "source_registry",
+      "required": true,
+      "size_bytes": 17716,
+      "sha256": "42ce1a697407c8fa6c7a95e999ddfddb2dfdc9d9cdaad568e901514e931cce2c"
+    }
+  ]
+}

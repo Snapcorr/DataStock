@@ -730,5 +730,9 @@
   "4411111LLDE": {
     "quantity": 1,
     "quantityNote": "1 шт."
+  },
+  "4411111RLDE": {
+    "quantity": null,
+    "quantityNote": ""
   }
 }

@@ -1,0 +1,1 @@
+Four external image references are in tables/image-references.csv. They are catalogue/used reference images, not user's stock. No local binaries or commercial rights clearance.

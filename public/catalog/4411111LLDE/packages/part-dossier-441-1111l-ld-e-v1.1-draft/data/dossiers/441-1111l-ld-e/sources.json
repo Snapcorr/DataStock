@@ -1,0 +1,155 @@
+[
+  {
+    "id": "S01",
+    "title": "User source Новый текстовый документ(20261207-234228).TXT",
+    "type": "user_upload",
+    "file": "source-extracts/user-source-extract.txt",
+    "sha256": "67ebede2d8fafbdf188819296880d2e3d17235717af8f62b850db41933c45dd3",
+    "supports": "Exact SKU, specs, 40 fitment rows, supplier snapshot, VAG OE rows, glass-only parts",
+    "limits": "Supplier data and fitment are not VIN-level proof."
+  },
+  {
+    "id": "S02",
+    "title": "Prior left dossier v1.0",
+    "type": "prior_artifact",
+    "file": "source-extracts/prior-left-dossier-v1.0.pdf",
+    "supports": "Previous mapping/components/warnings",
+    "limits": "Superseded by this v1.1 where qualified."
+  },
+  {
+    "id": "S03",
+    "title": "DEPO Autolamps catalogue 2012 Golf III",
+    "url": "https://www.autosluzby.cz/asl_katalog/asl_katalog/pdfdwnload/DEPO_autolamps201205.pdf#page=168",
+    "web_ref": "turn275105search57",
+    "supports": "Left OE root 1H6941017; right 1H6941018; DEPO 441-1111 family",
+    "limits": "Family catalogue."
+  },
+  {
+    "id": "S04",
+    "title": "DEPO VW catalogue Golf III",
+    "url": "https://automall.md/Files/0/Depo-VW.pdf#page=10",
+    "web_ref": "turn368476search12",
+    "supports": "H4/W5W and distinct 441-1115 H1/H1 family",
+    "limits": "Adjacent family reference."
+  },
+  {
+    "id": "S05",
+    "title": "VAG OEM catalogue reproduction 1998 VIN range",
+    "url": "https://oemwolf.com/volkswagen/local_market/golf/1998_for_vins_from_1h_w_000_001_to_1h_w_500_000/electrics/headlights_fog_lamps_central_console_switches.html",
+    "web_ref": "turn922372view0",
+    "supports": "AN=VALEO, AL=BOSCH, AM=SATURNUS, AJ=HELLA for RHT; AK=LHT; EPC service parts",
+    "limits": "Specific 1998 VIN range only."
+  },
+  {
+    "id": "S06",
+    "title": "TYC Automotive Lighting Catalog 2018 Golf III",
+    "url": "https://images.carid.com/tyc/info/pdf/2018-lighting-catalog.pdf#page=514",
+    "web_ref": "turn221244search56",
+    "supports": "20-3472-05-2 H4 left, OE family, H1/H1 split, early connector adapter",
+    "limits": "Competitor catalogue."
+  },
+  {
+    "id": "S07",
+    "title": "Valeo Lighting catalogue 2014",
+    "url": "https://images-eu.ssl-images-amazon.com/images/I/D1NpUkyXPXS.pdf#page=334",
+    "web_ref": "turn275105search50",
+    "supports": "085740 / 1H6941017AN left H4",
+    "limits": "VIN/market check required."
+  },
+  {
+    "id": "S08",
+    "title": "Trodo exact SKU DEPO 441-1111L-LD-E",
+    "url": "https://www.trodo.com/headlight-loro-441-1111l-ld-e",
+    "web_ref": "turn173029view1",
+    "supports": "Exact SKU, side, H4/P43t, ECE, no bulb/motor, OE and aftermarket references",
+    "limits": "Legal manufacturer field says ABAKUS; brand conflict."
+  },
+  {
+    "id": "S09",
+    "title": "Spareto exact SKU DEPO 441-1111L-LD-E",
+    "url": "https://spareto.com/products/depo-headlight/441-1111l-ld-e",
+    "web_ref": "turn173029view0",
+    "supports": "Exact SKU product image and technical identity",
+    "limits": "External image; rights not cleared."
+  },
+  {
+    "id": "S10",
+    "title": "Cars245 exact SKU cross-references",
+    "url": "https://cars245.com/en/item/depo-4411111LLDE-headlight/",
+    "web_ref": "turn480387search8",
+    "supports": "Technical identity and secondary analogues",
+    "limits": "Aggregator references."
+  },
+  {
+    "id": "S11",
+    "title": "HELLA 1AJ 007 235-231 left headlamp",
+    "url": "https://www.autodoc.parts/hella/929187",
+    "web_ref": "turn305916view4",
+    "supports": "H4 left competitor headlamp",
+    "limits": "Application exclusions apply."
+  },
+  {
+    "id": "S12",
+    "title": "HELLA Golf III lighting catalogue",
+    "url": "https://forum.amadeus-project.com/documents/hella.pdf#page=162",
+    "web_ref": "turn275105search54",
+    "supports": "H4/H1 application split",
+    "limits": "Catalogue copy."
+  },
+  {
+    "id": "S13",
+    "title": "VALEO 087538 range-control motor",
+    "url": "https://www.niparts.com/Fac/20D768/VALEO/087538.html",
+    "web_ref": "turn336586search9",
+    "supports": "OE motor references 1H0941295E/1H0641295E",
+    "limits": "Separate service part."
+  },
+  {
+    "id": "S14",
+    "title": "Volkswagen Classic Parts 1H6941141",
+    "url": "https://www.volkswagen-classic-parts.com/catalog/en_global/part/1H6941141",
+    "web_ref": "turn336586search1",
+    "supports": "Golf Mk3 adjusting screw M5×40",
+    "limits": "Separate service part."
+  },
+  {
+    "id": "S15",
+    "title": "VWTS FAQ actuator connector change",
+    "url": "https://vwts.ru/vw_faq13.html",
+    "web_ref": "turn480387search0",
+    "supports": "Connector changes around 1991–1994",
+    "limits": "Community source."
+  },
+  {
+    "id": "S16",
+    "title": "VWTS Golf III headlamp levelling device",
+    "url": "https://vwts.ru/forum/topic/85688/",
+    "web_ref": "turn480387search3",
+    "supports": "Motor location and 3-contact connection",
+    "limits": "Community source."
+  },
+  {
+    "id": "S17",
+    "title": "RétrOptic'Auto exact left DEPO H4 product",
+    "url": "https://www.retroptic-auto.com/fr/golf/4058-phare-gauche-h4-depo-441-1111-ld-e.html",
+    "web_ref": "turn173029view3",
+    "supports": "Exact left H4; VALEO 085740; condition-A photos",
+    "limits": "Used reference item, not new stock."
+  },
+  {
+    "id": "S18",
+    "title": "JAFC Golf III H4 lamps",
+    "url": "https://www.jafc.pt/produtos/carro%C3%A7aria/far%C3%B3is-frente-vw-golf-iii-mk3-detail",
+    "web_ref": "turn173029view2",
+    "supports": "New right and left H4 optics; product image",
+    "limits": "Image side not identified."
+  },
+  {
+    "id": "S19",
+    "title": "Yandex Market exact SKU listing",
+    "url": "https://m.integration.vs.market.yandex.net/card/depo-441-1111l-ld-e-fara-levaya/101803815000",
+    "web_ref": "turn480387search5",
+    "supports": "Indexed listing from 3,950 ₽; 9 offers",
+    "limits": "Price/stock snapshot, not live quote."
+  }
+]

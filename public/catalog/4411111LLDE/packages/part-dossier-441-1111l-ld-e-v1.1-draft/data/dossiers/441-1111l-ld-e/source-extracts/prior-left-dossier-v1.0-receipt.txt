@@ -1,0 +1,28 @@
+PART-DOSSIER HANDOFF RECEIPT
+Catalog: 441-1111L-LD-E
+Dossier ID: 3f6ac830-afe5-4323-a51e-768925582742
+Build ID: 0d694f20-63f3-44e8-80bd-b8a5a7e9421f
+Version: 1.0
+Generated: 2026-12-08T00:00:00+03:00
+Research status: complete_with_gaps
+Operator approval: pending
+Package status: draft
+PDF pages: 5
+Files in archive: 20
+ZIP CRC: PASS
+Controlled extraction + SHA-256: PASS (19 files)
+ZIP SHA-256: 73a9949bda7fdd5c3ebc648f3ce11db367612a09a4893e7f8c6e8060740edeb1
+
+Primary OE: 1H6941017AN — VAG / VALEO left H4 headlamp.
+Additional OE refs: 1H6941017AL / AM / AJ / R.
+Exact SKU: left, H4/P43t, ECE, without bulb, without levelling motor.
+Paired right SKU: 441-1111R-LD-E.
+
+Warnings:
+- DEPO/ABAKUS brand conflict; physical label check required.
+- GT/GTI/VR6 may use H1/H1; do not publish without VIN/OE proof.
+- Pre-01/1993 connector/adapter requires physical verification.
+- Motor and bulbs not included.
+- VAG service parts are not a DEPO carton BOM.
+- External image links only; no local binary or commercial rights clearance.
+- Operator approval pending; draft only.

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "D01",
+    "severity": "warning",
+    "topic": "Brand label",
+    "finding": "Exact MPN 441-1111R-LD-E is DEPO in user source and a DEPO distributor page; some aggregators label it ABAKUS.",
+    "action": "Photograph physical carton and molded/printed brand before publication."
+  },
+  {
+    "id": "D02",
+    "severity": "warning",
+    "topic": "OE suffix family",
+    "finding": "Base OE 1H6941018 and suffixes AN/AJ/AM/R/AL/J/F/E/S/AA/Q/T appear across catalogs.",
+    "action": "Treat as OE cross-references, not proven supersession chain; verify VIN and old lamp marking."
+  },
+  {
+    "id": "D03",
+    "severity": "warning",
+    "topic": "H4 versus H1/H1",
+    "finding": "H1/H1 OE suffixes B/L/AC/AF and separate DEPO 441-1115 series exist.",
+    "action": "Do not list as fitment for H1/H1 vehicles; verify physical optical system."
+  },
+  {
+    "id": "D04",
+    "severity": "warning",
+    "topic": "GT/GTI/VR6",
+    "finding": "Some supplier descriptions claim GT/GTI/VR6, while DEPO/Hella catalogs show separate high-trim H1/H1 versions.",
+    "action": "Exclude from confirmed fitment unless VIN and H4 marking establish match."
+  },
+  {
+    "id": "D05",
+    "severity": "warning",
+    "topic": "Vento",
+    "finding": "Some sellers mention Vento, but DEPO catalog maps Vento/Jetta III to separate 441-1112 series.",
+    "action": "Do not advertise Vento as confirmed application for this SKU."
+  },
+  {
+    "id": "D06",
+    "severity": "warning",
+    "topic": "Connector",
+    "finding": "Early cars may use a different connector; TYC lists adapter 20-5443-WA-1 / OE 1H0971671 before 01.1993.",
+    "action": "Compare old connector and harness; adapter inclusion in DEPO carton not established."
+  },
+  {
+    "id": "D07",
+    "severity": "warning",
+    "topic": "HELLA cross-reference",
+    "finding": "HELLA 1AJ 007 235-241 is a right H4 lamp, but its catalogue application does not support the supplier claim for GT/GTI/VR6.",
+    "action": "Keep HELLA as a separate conditional cross-reference."
+  },
+  {
+    "id": "D08",
+    "severity": "warning",
+    "topic": "1H6941018AM",
+    "finding": "A supplier line describes this number as headlamp glass while other catalogs include it in full headlamp OE references.",
+    "action": "Do not classify the number as a standalone glass without a VIN/EPC page."
+  },
+  {
+    "id": "D09",
+    "severity": "warning",
+    "topic": "Images",
+    "finding": "Exact product photo URLs were verified; host prevented local binary retrieval in this build.",
+    "action": "Download original images separately and check commercial image rights before publishing."
+  },
+  {
+    "id": "D10",
+    "severity": "warning",
+    "topic": "Forum feedback",
+    "finding": "VWTS discussion is from 2009 and concerns DEPO generally, not this exact SKU.",
+    "action": "Treat as anecdotal brand-level feedback only."
+  },
+  {
+    "id": "D11",
+    "severity": "warning",
+    "topic": "Prices",
+    "finding": "Supplier prices/stock/delivery are from the uploaded snapshot and may change.",
+    "action": "Recheck offer, seller, condition, exact SKU and return terms before order."
+  }
+]

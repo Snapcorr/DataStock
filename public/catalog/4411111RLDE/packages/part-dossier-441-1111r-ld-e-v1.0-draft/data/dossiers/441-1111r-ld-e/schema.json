@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dossier",
+    "identity",
+    "numbers",
+    "applications",
+    "components",
+    "supplier_intelligence",
+    "seo",
+    "assets",
+    "source_ids",
+    "conflicts"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "dossier": {
+      "type": "object",
+      "required": [
+        "dossier_id",
+        "build_id",
+        "catalog_number_original",
+        "dossier_version",
+        "generated_date",
+        "research_status",
+        "operator_approval",
+        "package_status"
+      ],
+      "properties": {
+        "catalog_number_original": {
+          "const": "441-1111R-LD-E"
+        },
+        "package_status": {
+          "const": "draft"
+        },
+        "operator_approval": {
+          "const": "pending"
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "required": [
+        "brand_primary",
+        "catalog_number_original",
+        "side",
+        "bulb_type",
+        "socket_type",
+        "paired_article"
+      ]
+    },
+    "numbers": {
+      "type": "object",
+      "required": [
+        "primary_oe_reference",
+        "direct_exact_sku_oe_references",
+        "broader_h4_oe_family",
+        "aftermarket_cross_references"
+      ]
+    },
+    "applications": {
+      "type": "array",
+      "minItems": 1
+    },
+    "components": {
+      "type": "array"
+    },
+    "supplier_intelligence": {
+      "type": "object"
+    },
+    "seo": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "array"
+    },
+    "source_ids": {
+      "type": "array",
+      "uniqueItems": true
+    },
+    "conflicts": {
+      "type": "array"
+    }
+  }
+}

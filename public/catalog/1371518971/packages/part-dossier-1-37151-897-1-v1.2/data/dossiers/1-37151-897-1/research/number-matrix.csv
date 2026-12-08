@@ -1,0 +1,9 @@
+﻿number;relation_type;brand;object_type;source_ids;basis;status;interchangeability;restriction
+1-37151-897-1;original_input;Isuzu;"Shaft; Prop";SRC-001;Exact third-party catalog listing;confirmed_catalog_category_only;not_applicable;Official EPC application pending
+1371518971;same_number_format_variant;Isuzu;same catalog item;SRC-001;Same digit sequence without separators;confirmed_format_variant;not_applicable;Search form only
+137151-8971;same_number_format_variant;Isuzu;same catalog item;SRC-001;Same digit sequence with alternate separators;confirmed_format_variant;not_applicable;Search form only
+1-37151897-1;same_number_format_variant;Isuzu;same catalog item;SRC-001;Same digit sequence with alternate separators;confirmed_format_variant;not_applicable;Search form only
+1-37151-897-0;operator_confirmed_interchangeable_cross;Isuzu;"Shaft; Prop / driveshaft listing";"SRC-019; SRC-022; SRC-024";QWERTY analogue label + dismantler listing for 8970 + explicit Operator confirmation;confirmed_by_operator;confirmed_by_operator;"Not an official Isuzu supersession record; exact EPC/MD/VIN still pending"
+1-37151-893-0;neighboring_catalog_entry;Isuzu;"Shaft; Prop";SRC-016;Separate third-party catalog entry;separate_number;not_established;Not a cross
+1-37151-896-0;neighboring_catalog_entry;Isuzu;"Shaft; Prop";SRC-017;Separate third-party catalog entry;separate_number;not_established;Not a cross
+1-37151-634-0;neighboring_catalog_entry;Isuzu;"Shaft; Prop";SRC-018;Separate third-party catalog entry;separate_number;not_established;Not a cross

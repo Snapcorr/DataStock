@@ -1,0 +1,17 @@
+{
+  "status": "PASS_WITH_WARNINGS",
+  "fitment_rows": 40,
+  "cross_reference_rows": 23,
+  "components_rows": 16,
+  "glass_component_rows": 6,
+  "pdf_bytes": 65267,
+  "local_images_embedded": false,
+  "warnings": [
+    "VIN missing",
+    "Physical brand/MPN not inspected",
+    "External images only",
+    "Image rights not cleared",
+    "Supplier snapshot not live",
+    "L/R mass discrepancy"
+  ]
+}

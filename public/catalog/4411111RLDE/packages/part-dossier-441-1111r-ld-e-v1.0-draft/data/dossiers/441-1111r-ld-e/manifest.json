@@ -1,0 +1,126 @@
+{
+  "dossier_id": "d4546f0c-7951-4d74-ad57-d34d88801b8a",
+  "build_id": "c1d0dd48-0776-4ab1-bc12-52b3a1ff75f9",
+  "version": "1.0",
+  "generated_date": "2026-12-08",
+  "root": "data/dossiers/441-1111r-ld-e",
+  "files": [
+    {
+      "path": "data/dossiers/441-1111r-ld-e/README.md",
+      "bytes": 3599,
+      "sha256": "d158e4c5632994504bd3fa5fafd3d165c6ae59c55cd5e2af2627768055369e2a"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/assets/parts/README.md",
+      "bytes": 796,
+      "sha256": "e1608a7858fef4d26b99578c84364d23b832193122d00c1bba81e30451f5edb7"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/assets/technical/README.md",
+      "bytes": 455,
+      "sha256": "f59d638297ca846468e75fc8c9eea6194209d34863c3102295a57f1a93b9124c"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/assets/vehicles/README.md",
+      "bytes": 572,
+      "sha256": "1a4a2189da99c4fc2547ce99938c28fd17f4302459ee13fe7dc7e08e5c2de1da"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/bundle.jsonl",
+      "bytes": 11525,
+      "sha256": "a78c6861c150c5c4374a4f02d60b33241c689ead34d6f99b86bba9017bb7d7e0"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/checksums/validation-report.json",
+      "bytes": 818,
+      "sha256": "7c8a114abce081e1f4d528a6bcbb04a5c3043ac910e4cb4d95137cd64d957f3c"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/compendium.md",
+      "bytes": 13888,
+      "sha256": "5c035269a9246eaf5554cca1ef2c943820dd296b6563d6b2ec6b497eb24c5f02"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/crosscheck.md",
+      "bytes": 1973,
+      "sha256": "a273abeadf5db0ea6f9f08353357f03e1f09bc1541de9b57100b842ba8be6795"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/data.json",
+      "bytes": 16668,
+      "sha256": "315a09f2839286e49cf73dc0c9173234a8313a7eb18dd4c432e4c0bdb641e02d"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/deviations.json",
+      "bytes": 3136,
+      "sha256": "d6c64b8d5275c9fe92bcd0224d6a99f8d092d203fddff4393f37337d1bde1ba9"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/listing.md",
+      "bytes": 2138,
+      "sha256": "6e55fb3620a68397847a57342487d0a6ee2d906f4b337c6803ce4cbfbf5e6178"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/meta.yaml",
+      "bytes": 308,
+      "sha256": "fe2ca387bd8b64c62f8da546a80db38732eda113521450d2ca2ed60cbcf54b77"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/pdf/441-1111r-ld-e.pdf",
+      "bytes": 62451,
+      "sha256": "95d88aa2fddfc342999240c92feac1110359cab72787a36683b2fea0da4a8fb4"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/prompt.txt",
+      "bytes": 1112,
+      "sha256": "e9de9dc2ce6ac3112a50f2b07145367f13bb2525339e6624da242d55139275fe"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/provenance.json",
+      "bytes": 689,
+      "sha256": "9a05fb20a62d69a2c7b7cf3ff1f866695aae021966f1cf9915478712020def93"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/schema.json",
+      "bytes": 1747,
+      "sha256": "7c5a63cb42fe235e08c516fc0e2ac227de37ba855f4cbba679c5bd99fdd4d574"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/source-extracts/user-source-extract.txt",
+      "bytes": 56195,
+      "sha256": "b48f0474dcf4764078740a78cba5783e8190cbfb73c51a8b044e048aaf74e9a8"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/sources.json",
+      "bytes": 4387,
+      "sha256": "17b920a424ce7307524980e53b603c619d808a923948fa11840b7a7775a2a3f6"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/tables/components.csv",
+      "bytes": 2272,
+      "sha256": "e74253da04412297a8a97572f653d398235bb6b73ba2fd75867d2ac9441649e8"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/tables/cross-reference.csv",
+      "bytes": 2406,
+      "sha256": "f2fccc06354160f36a2b35e2092f8481b62c6d44843fdaa22059888031240285"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/tables/fitment.csv",
+      "bytes": 1547,
+      "sha256": "c0822ce047d015caa9889bb08721c5e6954e0602cbc83c89540f5b2a0e5fff03"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/tables/selected-supplier-offers.csv",
+      "bytes": 1804,
+      "sha256": "959835939092d5e01650e99f179436e93a11dedb546ca7175380048a9aaa9497"
+    },
+    {
+      "path": "data/dossiers/441-1111r-ld-e/tables/supplier-summary.csv",
+      "bytes": 1707,
+      "sha256": "18f306474fb028fa662b0c97b6254c94233103719568b74cb2ca99175c4def6d"
+    }
+  ],
+  "status": "draft",
+  "manifest_note": "manifest.json and checksums/sha256sums.txt are excluded from the manifest file list to avoid recursive checksum references; sha256sums.txt covers all other package files including manifest.json."
+}

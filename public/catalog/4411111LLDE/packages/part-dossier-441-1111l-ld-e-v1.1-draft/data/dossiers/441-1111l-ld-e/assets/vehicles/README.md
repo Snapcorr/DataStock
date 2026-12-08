@@ -1,0 +1,1 @@
+40 fitment rows transcribed from user source. Hatchback 1H1/1W1 1991–1997; Variant 1H5 1993–1999; Cabriolet 1E7 1993–1998. Cabriolet and GT/GTI/VR6 conditional pending VIN and H4/H1 check.

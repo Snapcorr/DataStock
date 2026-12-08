@@ -1,0 +1,1 @@
+External photo references: exact SKU front image from Spareto; condition-A front/rear images from Retroptic (used reference); generic DEPO Golf III H4 image from JAFC (side not identified). No local binaries; rights not cleared; do not present as user's stock photos. URLs are in tables/image-references.csv.
