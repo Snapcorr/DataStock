@@ -204,6 +204,18 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+.visit-window {
+  border: 1px solid var(--color-line);
+  background: rgb(28 31 34 / 92%);
+  padding: 0.55rem 0.75rem;
+}
+
+.visit-refresh {
+  min-height: 2rem;
+  padding: 0 0.65rem;
+  font-size: 0.8rem;
+}
+
 .sheet {
   background: rgb(28 31 34 / 92%);
   border: 1px solid var(--color-line);

@@ -22,6 +22,7 @@ import {
   readLog,
   type DeskEvent,
 } from "@/catalog/desk-log";
+import { VisitWindow } from "./visit-window";
 import { PartView } from "./part-view";
 
 const facts = catalogFacts(parts);
@@ -67,6 +68,7 @@ export function CatalogDesk({
   function exportOpis() {
     downloadJson(parts, `datastock-opis-${catalogEdition.version}.json`);
     setLog(pushLog({ action: "export" }));
+    void fetch("/api/visits", { method: "POST" });
   }
 
   function onCopied(part: PartRecord) {
@@ -87,6 +89,7 @@ export function CatalogDesk({
       <span className="pointer-events-none fixed bottom-2 left-2 z-30 size-4 border-b-2 border-l-2 border-terra" aria-hidden="true" />
       <header className="min-w-0 shrink-0 border-b border-line bg-surface">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3">
+          <VisitWindow />
           <div className="flex items-end justify-between gap-3">
             <div>
               <p className="text-xs tracking-widest text-ok uppercase">PairParts</p>

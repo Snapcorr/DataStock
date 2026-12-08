@@ -6,7 +6,7 @@ import type { PartRecord } from "./types";
 
 const headers = {
   "content-type": "application/json; charset=utf-8",
-  "cache-control": "public, max-age=60",
+  "cache-control": "no-store",
   "access-control-allow-origin": "*",
 };
 
@@ -30,6 +30,7 @@ function stamp() {
   return {
     edition: catalogEdition.version,
     updatedAt: facts.lastChange,
+    actorHeader: "X-DataStock-Actor",
     counts: {
       total: facts.total,
       dossiers: facts.dossiers,
