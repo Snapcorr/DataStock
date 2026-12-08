@@ -24,6 +24,16 @@ test("the actor header is kept and a browser is not called by its engine", () =>
   assert.equal(clientLabel("Mozilla/5.0"), "браузер");
 });
 
+test("a utf-8 name that arrived as latin-1 is repaired", () => {
+  const mojibake = Buffer.from("проверка журнала", "utf8").toString("latin1");
+  const actor = actorFrom({
+    get(name: string) {
+      return name === "x-datastock-actor" ? mojibake : null;
+    },
+  });
+  assert.equal(actor.actor, "проверка журнала");
+});
+
 test("the journal keeps the newest call and names the lot", () => {
   const older: Visit = { at: "2026-12-08T01:00:00Z", actor: "имя не передано", client: "curl", kind: "catalog", took: "шапки слотов: 1" };
   const newer: Visit = {

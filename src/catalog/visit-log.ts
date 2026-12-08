@@ -26,8 +26,18 @@ export function clientLabel(userAgent: string): string {
   return token.slice(0, 48);
 }
 
+function repairHeader(value: string): string {
+  if (![...value].every((char) => char.charCodeAt(0) < 256)) return value;
+  try {
+    const bytes = Uint8Array.from(value, (char) => char.charCodeAt(0));
+    return new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+  } catch {
+    return value;
+  }
+}
+
 export function actorFrom(headers: { get(name: string): string | null }): { actor: string; client: string } {
-  const named = headers.get("x-datastock-actor")?.trim().replace(/\s+/g, " ").slice(0, 80) ?? "";
+  const named = repairHeader(headers.get("x-datastock-actor") ?? "").trim().replace(/\s+/g, " ").slice(0, 80);
   return {
     actor: named || "имя не передано",
     client: clientLabel(headers.get("user-agent") ?? ""),
