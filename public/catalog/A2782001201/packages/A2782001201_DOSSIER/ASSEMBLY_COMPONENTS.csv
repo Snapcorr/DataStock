@@ -1,0 +1,22 @@
+﻿category,part_number,description,quantity,status,source
+EPC water pump group,A2782001201,Water pump,1 (group item),pump itself,SRC_EPC_01
+EPC water pump group,A2782000501,Water pump; alternative/earlier item shown in same EPC group,alternative item,OEM family; separately confirm VIN and supersession,SRC_EPC_01; SRC_MB_OEM_01
+EPC water pump group,A0009931202,Catch spring SCB36 46.4 mm,catalogue item; count not explicit in extracted row,associated component,SRC_EPC_01
+EPC water pump group,A2782010280,Elastomer molded seal,catalogue item,"separate seal, not pump",SRC_EPC_01
+EPC water pump group,A2782010180,"Metal seal, single layer, water pump to timing case cover / crankcase",catalogue item,"separate seal, not pump",SRC_EPC_01
+EPC water pump group,A2782010380,"Metal seal, single layer, water pump to timing case cover / crankcase",catalogue item,"separate seal, not pump",SRC_EPC_01
+EPC water pump group,N000000001433,Hexalobular bolt M8x80,4,fastener,SRC_EPC_01
+EPC water pump group,N000000006376,Hexalobular bolt M7x25,11,fastener,SRC_EPC_01
+Adjacent cooling group,A2782000415 / A2782000515 / A2782000715 / A2782000815,Coolant thermostat with housing variants,alternative variants,separate assembly; not part of pump kit,SRC_EPC_01
+Adjacent cooling group,A0229976445,Thermostat O-ring,catalogue item,separate seal,SRC_EPC_01
+Adjacent cooling group,A0239974445,"O-ring on cover / coolant line, 11.2x2",4 shown in EPC for cover group,associated cooling-circuit seal,SRC_EPC_01
+Adjacent drive group,A2782000470 / A2782000570,Belt tensioner variants,alternative variants,separate drive component,SRC_EPC_01
+Adjacent drive group,A2782020519,Guide pulley at water pump housing,1 catalogue item,separate drive component,SRC_EPC_01
+Water pump cover,A2782010103,Water pump cover / pulley bolt cover,2 reported for several model applications,"separate cover, not pump",SRC_TRADECLUB_01; SRC_FCPEURO_01
+Turbo coolant circuit,A2782000800 / A2782001051 / A2782001951,Right turbocharger coolant feed line variants,variants,adjacent service parts; not included in pump kit,SRC_EPC_01
+Aftermarket kit composition,LUZAR LWP 1510,Pump with pulley; gasket x1; O-rings x5; rubber bushings x2; clips x2; product passport x1,as listed by manufacturer,manufacturer-stated aftermarket package,SRC_LUZAR_01
+Aftermarket kit composition,FEBI 172281,"Water pump; gasket; sealing ring; metal impeller, 6 blades; cast iron body; 2.103 kg",as listed by manufacturer/catalogue,aftermarket package data,SRC_FEBI_01
+Aftermarket kit composition,HEPU P1573,Mechanical pump; gaskets/seals; accessories; sealing plug,as listed by catalogue,aftermarket package data,SRC_HEPU_01
+Aftermarket kit composition,TruckTec 02.19.369,"Water pump; supplier ABCP describes metal kit with gasket, OE quality",1 pump set,supplier/catalogue description; confirm contents on box,SRC_USER_01; SRC_TRUCKTEC_01
+Aftermarket kit composition,GMB 147-3090,GMB says required hardware included; reseller lists 1 metal gasket and pulley,1,aftermarket package data; verify exact package by region,SRC_GMB_01; SRC_GMB_RESELLER_01
+Aftermarket technical construction,URO 2782001201,Pulley included; aluminum housing; PPS impeller; 17 mounting holes; two outlets; mounting hardware not included,1 pump assembly,aftermarket construction data; not OEM material specification,SRC_URO_01

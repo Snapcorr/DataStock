@@ -1,0 +1,54 @@
+﻿model,submodel,engine,year,chassis,restriction,status
+CL63 AMG,Base,V8 5.5L 157.980,2014,216.374,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+CLS63 AMG,4Matic,V8 5.5L 157.981,2014,218.392,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+CLS63 AMG,4Matic S-Model,V8 5.5L 157.981,2014,218.376,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+CLS63 AMG S,4Matic,V8 5.5L,2015,218.376,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+CLS63 AMG S,4Matic,V8 5.5L,2016,218.376,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+CLS63 AMG S,4Matic,V8 5.5L,2017,218.376,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+CLS63 AMG S,4Matic,V8 5.5L,2018,218.376,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+E63 AMG,4Matic,V8 5.5L,2015,212.092,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+E63 AMG,4Matic,V8 5.5L 157.981,2014,212.092,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+E63 AMG,4Matic S-Model,V8 5.5L 157.981,2014,212.076,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+E63 AMG,4Matic S-Model,V8 5.5L 157.981,2014,212.276,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+E63 AMG S,4Matic,V8 5.5L,2015,212.076,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+E63 AMG S,4Matic,V8 5.5L,2015,212.276,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+E63 AMG S,4Matic,V8 5.5L,2016,212.076,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+E63 AMG S,4Matic,V8 5.5L,2016,212.276,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+G63 AMG,4Matic,V8 5.5L,2017,463.273,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+G63 AMG,Base,V8 5.5L,2015,463.273,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+G63 AMG,Base,V8 5.5L,2016,463.273,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+G63 AMG,Base,V8 5.5L,2018,463.273,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+G63 AMG,Base,V8 5.5L 157.984,2014,463.273,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+GL63 AMG,Base,V8 5.5L,2015,166.874,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+GL63 AMG,Base,V8 5.5L,2016,166.874,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GL63 AMG,Base,V8 5.5L 157.982,2014,166.874,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG,4Matic,V8 5.5L,2016,166.074,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG,4Matic,V8 5.5L,2017,166.074,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG,4Matic,V8 5.5L,2018,166.074,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG,Base,V8 5.5L 157.982,2019,166.074,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG S,4Matic,V8 5.5L,2016,166.075,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG S,4Matic,V8 5.5L,2016,292.375,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG S,4Matic,V8 5.5L,2017,166.075,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG S,4Matic,V8 5.5L,2017,292.375,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG S,4Matic,V8 5.5L,2018,166.075,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG S,4Matic,V8 5.5L,2018,166.375,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG S,Base,V8 5.5L 157.982,2019,166.075,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLE63 AMG S,Base,V8 5.5L 157.982,2019,292.375,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLS63 AMG,4Matic,V8 5.5L,2017,166.875,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLS63 AMG,Base,V8 5.5L,2018,166.875,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+GLS63 AMG,Base,V8 5.5L 157.982,2019,166.875,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+ML63 AMG,Base,V8 5.5L,2015,166.074,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+ML63 AMG,Base,V8 5.5L 157.982,2014,166.074,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+S63 AMG,4Matic,V8 5.5L,2015,217.378,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+S63 AMG,4Matic,V8 5.5L,2016,217.378,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+S63 AMG,4Matic,V8 5.5L,2016,222.178,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+S63 AMG,4Matic,V8 5.5L,2017,217.378,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+S63 AMG,4Matic,V8 5.5L,2017,222.178,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+S63 AMG,4Matic,V8 5.5L 157.985,2014,222.178,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+S63 AMG,Base,V8 5.5L 157.985,2015,222.178,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+SL63 AMG,Base,V8 5.5L,2015,231.474,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+SL63 AMG,Base,V8 5.5L,2016,231.474,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+SL63 AMG,Base,V8 5.5L,2017,231.474,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+SL63 AMG,Base,V8 5.5L,2018,231.474,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required
+SL63 AMG,Base,V8 5.5L 157.983,2014,231.474,from engine # 60 060809 from 08/09/14 (source notation; date format unspecified),conditional aftermarket fitment; VIN/engine number required
+SL63 AMG,Base,V8 5.5L 157.983,2019,231.474,Use vehicle selector to confirm fitment,conditional aftermarket fitment; VIN/engine number required

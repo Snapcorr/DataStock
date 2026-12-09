@@ -1,0 +1,15 @@
+NEXT-ASSISTANT HANDOFF INSTRUCTIONS
+
+This is the A2782001201 Mercedes-Benz water-pump dossier. Read COMPENDIUM.md first, then DATA.json and SCHEMA.json.
+
+Do not ask the user to resend data already included. Preserve RAW_SOURCE_01.txt unchanged. Treat ABCP_OFFERS.csv, EXIST_OFFERS.csv and ZZAP_OFFERS.csv as source-level ledgers. Never deduplicate repeated supplier/seller rows. Do not fill missing masked codes from guesses.
+
+For fitment: use FITMENT_M278.csv as the primary manufacturer-catalogue M278 matrix; confirm exact vehicle by VIN. FITMENT_M157_CONDITIONAL.csv is a separate conditional aftermarket branch and must not be advertised without engine-number/VIN validation.
+
+For OEM: only A2782000501, A278200050180 and A278200120180 are shown as official replacements for A2782001201 by the Mercedes-Benz genuine-parts listing. Other OE-family numbers in CROSS_REFERENCES.csv are aftermarket catalogue references, not official supersession unless separately proven.
+
+For assembly: separate the pump from seals, cover, thermostat, belt tensioner, pulley, turbo coolant lines and other adjacent parts. Package contents vary by manufacturer; see ASSEMBLY_COMPONENTS.csv.
+
+For ads: maintain two independent structures, LISTING_PAID.json and LISTING_FIXED.json. Do not invent price, condition, quantity, seller location or warranty. M157 fitment caveat must remain.
+
+For archive ingestion: this ZIP is flat ZIP32 with root-level ASCII filenames, no encryption/compression/nested archives. If archive metadata is not parsed, open COMPENDIUM.md or extract RAW_SOURCE_01.txt and CSV files directly; do not treat the ZIP as empty.

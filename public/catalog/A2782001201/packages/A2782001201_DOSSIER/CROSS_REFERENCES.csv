@@ -1,0 +1,102 @@
+﻿code,brand_or_oem,kind,status,evidence,note
+A2782000501,MERCEDES-BENZ,OEM supersession,A — official dealer OEM page,SRC_MB_OEM_01,Official OEM superseded by A2782001201
+A278200050180,MERCEDES-BENZ,OEM supersession,A — official dealer OEM page,SRC_MB_OEM_01,Official OEM remanufactured number replaced by A2782001201
+A278200120180,MERCEDES-BENZ,OEM supersession,A — official dealer OEM page,SRC_MB_OEM_01,Official OEM remanufactured number replaced by A2782001201
+A2782000007,MERCEDES-BENZ,secondary OE family reference,B — aftermarket catalogue equivalence; VIN check required,SRC_LUZAR_01; SRC_SALERI_01; SRC_TRUCKTEC_01,"EPC-listed on a separate GL500 M278 application; shared aftermarket reference, not an official supersession statement"
+A2782000701,MERCEDES-BENZ,secondary OE family reference,B — aftermarket catalogue equivalence; VIN check required,SRC_LUZAR_01; SRC_SALERI_01; SRC_TRUCKTEC_01,Shared OE reference in LUZAR/OSCCA/TecDoc aftermarket catalogues; not in official supersession list
+A2782000601,MERCEDES-BENZ,secondary OE family reference,B — aftermarket catalogue equivalence; VIN check required,SRC_LUZAR_01; SRC_SALERI_01; SRC_TRUCKTEC_01,Shared OE reference in Saleri SIL PA1730 catalogue; not in official supersession list
+A1572000107,MERCEDES-BENZ,secondary OE family reference,B — aftermarket catalogue equivalence; VIN check required,SRC_LUZAR_01; SRC_SALERI_01; SRC_TRUCKTEC_01,M157 AMG water-pump OE family; shared aftermarket cross-reference only
+A1572000201,MERCEDES-BENZ,secondary OE family reference,B — aftermarket catalogue equivalence; VIN check required,SRC_LUZAR_01; SRC_SALERI_01; SRC_TRUCKTEC_01,M157 AMG water-pump OE family; shared aftermarket cross-reference only
+172281,FEBI BILSTEIN,aftermarket replacement,A — catalogue cross reference,SRC_FEBI_01; SRC_SALERI_01,Also appears in ABCP and Exist.
+P1573,HEPU,aftermarket replacement,A — catalogue cross reference,SRC_HEPU_01; SRC_SALERI_01,Mechanical pump; gasket/seals/accessories/plug per catalogue.
+PA1730,SALERI SIL,aftermarket replacement,A — catalogue cross reference,SRC_SALERI_01,OE list includes A2782001201 and related 278/A157 family.
+LWP 1510,LUZAR,aftermarket replacement,A — manufacturer catalogue,SRC_LUZAR_01,Manufacturer page provides M278 fitment and package composition.
+02.19.369,TRUCKTEC AUTOMOTIVE,aftermarket replacement,A — manufacturer reference catalogue,SRC_TRUCKTEC_01,"Cross references A1572000107, A1572000201, A2782000007, A2782000501, A2782000701, A2782001201."
+02.19.969,TRUCKTEC AUTOMOTIVE,aftermarket replacement,B — secondary cross reference; family variant,SRC_SPARETO_01; SRC_AUTODOC_TRUCKTEC_01,AUTODOC ties it to OE 2782000007; Spareto lists it among alternatives to A2782001201. Keep distinct from 02.19.369.
+13165,GEBA,aftermarket replacement,B — catalogue alternative,SRC_SALERI_01; SRC_PARTSOUQ_01,Also displayed as GBA13165 in PartSouq.
+980468,GK,aftermarket replacement,B — catalogue alternative,SRC_SALERI_01; SRC_SPARETO_01,
+147-3090,GMB,aftermarket replacement,B — OE replacement; reseller cross reference,SRC_GMB_01; SRC_GMB_RESELLER_01,GMB official page describes mechanical water pump; reseller maps to 2782000501/1201.
+8600 23083,TRISCAN,aftermarket replacement,B — catalogue alternative,SRC_SPARETO_01,
+V30-50093-1,VAICO,aftermarket replacement,B — catalogue alternative,SRC_SPARETO_01,ABCP/Exist source not shown; confirm variant.
+V30-50093,VAICO,aftermarket replacement,C — marketplace/catalogue reference,SRC_DROM_01,
+V30-50108,VAICO,aftermarket replacement,C — marketplace/catalogue reference,SRC_DROM_01,
+M283,DOLZ,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+FWP3086,FIRST LINE,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+PA13457,GGT,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+YH-ME216,GNS,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+PA1560,GRAF,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+101560,KWP,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+24-1560,METELLI,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+NWP1606,NAPA,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+AQ-2531,OPTIMAL,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01; SRC_SPARETO_01,
+QCP3895,QUINTON HAZELL,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+VPME216-3,STARLINE,aftermarket replacement,B — TecDoc alternative to Saleri PA1730,SRC_SALERI_01,
+BF0426350016,BAPMIC,aftermarket replacement,B — OE reference listing,SRC_BAPMIC_01,Package listing says one engine water pump.
+98980321,EXTREME,aftermarket replacement,C — alternative listing,SRC_SPARETO_01,
+13566MR,4U AUTOPARTS,aftermarket replacement,C — alternative listing,SRC_SPARETO_01,
+561730,RUVILLE,aftermarket replacement,C — alternative listing,SRC_SPARETO_01,
+BME901-161,BTAP,aftermarket replacement,C — alternative listing,SRC_SPARETO_01,
+352316171555,MAGNETI MARELLI,aftermarket replacement,C — alternative listing,SRC_SPARETO_01,
+352316171465 / 352316171494,MAGNETI MARELLI,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Separate catalogue codes; do not merge with 352316171555.
+980565,GK,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Distinct from GK 980468.
+2782001201,URO PARTS,aftermarket replacement,B — aftermarket product code,SRC_URO_01,URO product page states pulley included; aluminum housing/PPS impeller.
+US8217,US MOTOR WORKS,aftermarket replacement,C — alternative listing,SRC_PLENTY_01,
+723023201,FREY,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,ABCP also shows this code as a water pump; the separate masked Exist FREY row is not conclusively the same code.
+723015801,FREY,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+724551901,FREY,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+41378,OSSCA,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Also present in ABCP supplier list.
+19624801,VIKA,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01; SRC_AVTOPRO_01,Also present in ABCP and Exist.
+PWP1379,PATRON,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Also present in ABCP and Exist; keep distinct from PWP1754.
+PWP1754,PATRON,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Keep distinct from PWP1379.
+MX02200120,MATRIX PRO,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+TM22C0133,TIBAO,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Distinct from TB-WP0160 and TB-WP0154.
+BWP3086,BORG & BECK,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+ANB0902,ANDEL,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+BM2782012001 / BM2787012000,ALBRO,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+374792,AUTOSTAR GERMANY,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+DP2310.11.116,DR!VE+,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+BF0426350149 / BF0426350165 / BF0426350169 / BF0426350190 / BF0426350198,BAPMIC,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,BF0426350016 also appears in ABCP/Exist and is separately listed.
+P1583,HEPU,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Distinct from P1573.
+YH-ME216-2 / YH-ME216-3,GNS,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Distinct from seller-masked YHME2162.
+GWBE-09A,GMB OCEANIA,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Distinct from GMB 147-3090.
+AQ-2600,OPTIMAL,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Distinct from AQ-2531.
+57882 / 88648,OSSCA,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,Distinct OSSCA numbers; do not merge with 41378.
+BZS15.00213,SCHNIEDER AUTOTECH,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+WG2010816 / WG2355216 / WG2359631,WILMINK GROUP,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+WP-1476,ZEKKERT,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+Z14747,ZENTPARTS,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+Z02354,YOUPARTS,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+121947,WXQP,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+10460035,SPICER SELECT,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+I03010007,RACEORLY,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+ROM283,RECOFICIAL,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+SYNC 40469,SYNCRONIX,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+77-7523,HANA,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+WPK10258 / WPK10259 / WPK10260,KABIS,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+NF0170180 / NF0170181,NANFENG,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+B1204 12489 / B1204 18073-02,BMTSR,aftermarket replacement,B — cross-reference listed in FEBI 172281 alternatives,SRC_SPARETO_FEBI_01,
+A2782001301,MERCEDES-BENZ,aftermarket replacement,B — secondary OE reference in FEBI 172281 listing,SRC_SPARETO_FEBI_01,Aftermarket OE-reference list; not official MB supersession chain.
+TB-WP0160,TIBAO,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,ABCP offer only; independent catalogue confirmation not located.
+TB-WP0154,TIBAO,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,ABCP offer only; independent catalogue confirmation not located.
+723023201,FREY,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,Conflicting source description: ABCP says water pump; Exist displays a truncated FREY code with description “стеклоподъемник”. Do not publish as confirmed cross.
+13WTP278RA,CGA,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,"ABCP says A2782001201/A2782000501; Exist masks code as 13...RA. Retain, but verify manufacturer data."
+F3545R70,FATHER,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,ABCP/Exist supplier listings only; no independent cross reference located.
+SM-A2782000501,SUMOMOTO,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,ABCP code; Exist shows masked SM...01. Retain source-only.
+ADE-1201,ACQ,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,ABCP and Exist supplier listing; independent catalogue not found.
+Z69635R,ZIKMAR,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,ABCP and Exist supplier listing; seller/market cross references.
+QF05A00176,QUATTRO FRENI,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,ABCP and Exist supplier listing; independent manufacturer catalogue not found.
+STP0178,STRON,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,ABCP and Drom seller cross list; independent catalogue not found.
+5381098100,INA,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,ABCP labels as water pump; independent verification not located.
+4500-0526-SX,STELLOX,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,Exist description explicitly describes a pump; additional price lines retained.
+KWZ1695DZ,KRAUF,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,Exist supplier listing only.
+KWZ1695JK,KRAUF,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,Exist supplier listing; Drom seller cross list.
+21......01,SAKES,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,Exist code masked; do not infer missing digits.
+NP465NY,unresolved brand/code,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,Drom seller cross-list only; brand not identified.
+YHME2162,unresolved brand/code,source-only candidate,C/D — not independently confirmed,SRC_USER_01; SRC_DROM_01,Drom seller cross-list only; do not normalize to YH-ME216 without maker confirmation.
+A2782010000,MERCEDES-BENZ,related assembly component,A/B — EPC or manufacturer/service evidence,SRC_EPC_01; SRC_LUZAR_01; SRC_TRADECLUB_01,"Water pump seal/gasket reference; separate component, not pump"
+A2782010380,MERCEDES-BENZ,related assembly component,A/B — EPC or manufacturer/service evidence,SRC_EPC_01; SRC_LUZAR_01; SRC_TRADECLUB_01,"Metal seal for water pump assembly; separate component, not pump"
+A2782010180,MERCEDES-BENZ,related assembly component,A/B — EPC or manufacturer/service evidence,SRC_EPC_01; SRC_LUZAR_01; SRC_TRADECLUB_01,"Metal seal for water pump assembly; separate component, not pump"
+A2782010280,MERCEDES-BENZ,related assembly component,A/B — EPC or manufacturer/service evidence,SRC_EPC_01; SRC_LUZAR_01; SRC_TRADECLUB_01,"Elastomer seal; separate component, not pump"
+A2782010103,MERCEDES-BENZ,related assembly component,A/B — EPC or manufacturer/service evidence,SRC_EPC_01; SRC_LUZAR_01; SRC_TRADECLUB_01,"Water pump cover / pulley bolt cover; separate component, not pump"
+A2782031217,MERCEDES-BENZ,related assembly component,A/B — EPC or manufacturer/service evidence,SRC_EPC_01; SRC_LUZAR_01; SRC_TRADECLUB_01,"Turbo coolant line reported in service discussion; associated part, not pump"
+A2782000415 / A2782000515 / A2782000715 / A2782000815,MERCEDES-BENZ,related assembly component,A/B — EPC or manufacturer/service evidence,SRC_EPC_01; SRC_LUZAR_01; SRC_TRADECLUB_01,"Thermostat-with-housing variants; separate assembly, not pump"

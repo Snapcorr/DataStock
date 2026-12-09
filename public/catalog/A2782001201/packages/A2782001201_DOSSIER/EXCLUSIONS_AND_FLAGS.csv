@@ -1,0 +1,9 @@
+﻿code,decision,reason
+Exist FREY 72......01 (masked),HOLD / do not map to full code,The masked Exist row description says “стеклоподъемник”; the uploaded ABCP full code FREY 723023201 is separately listed as a water pump and external FEBI cross-reference. The masked Exist row cannot be proven to be the same code.
+H108WK,EXCLUDE,PartSouq result contains contradictory category labels (fuel filter and water pump). Not a valid pump cross-reference without independent confirmation.
+A2782010103,RELATED COMPONENT ONLY,"Water pump cover / pulley bolt cover, not the water pump."
+A2782010000 / A2782010380 / A2782010180 / A2782010280,RELATED COMPONENT ONLY,"Seals/gaskets, not complete water pump assemblies."
+A2782000415 / A2782000515 / A2782000715 / A2782000815,RELATED COMPONENT ONLY,"Thermostat-with-housing variants, not water pump."
+Auxiliary electric coolant pump references,EXCLUDE FROM THIS SKU,A2782001201 is the mechanical engine water pump. Auxiliary circulation pumps are separate components; do not mix search results.
+A2782000701 / A2782000007 / A2782000601 / A1572000107 / A1572000201,CONDITIONAL CROSS-REFERENCE,Appear in aftermarket shared-equivalence families; not all are listed in the official MB supersession chain for A2782001201. VIN/engine-number check required.
+ZZap visible seller cards,"PRESERVE, DO NOT DEDUPLICATE",Repeated seller cards may be separate offers/locations/stock records. Keep all 47 rows and raw excerpts.

@@ -1,0 +1,22 @@
+{
+  "description": "Data dictionary for the A2782001201 dossier. CSV files preserve source-level rows; DATA.json is the normalized master summary.",
+  "files": {
+    "ABCP_OFFERS.csv": "One row per priced ABCP supplier offer. Repeated brand/article rows are preserved as separate offers.",
+    "EXIST_OFFERS.csv": "One row per visible Exist product group. Masked codes remain masked exactly as displayed.",
+    "ZZAP_OFFERS.csv": "One row per visible ZZap seller card. Repeated seller cards are not deduplicated. raw_excerpt preserves OCR text.",
+    "CROSS_REFERENCES.csv": "Cross references with explicit evidence class and caution; related components are not pump interchange numbers.",
+    "FITMENT_M278.csv": "Exact row-level M278 applications from LUZAR manufacturer catalogue; drive/body/year rows are preserved.",
+    "FITMENT_M278_SUMMARY.csv": "Grouped M278 application summary for human reading; see exact CSV for row-level differences.",
+    "FITMENT_M157_CONDITIONAL.csv": "Exact row-level M157 AMG applications from ECS aftermarket listing; engine-number restrictions and selector notes retained.",
+    "ASSEMBLY_COMPONENTS.csv": "EPC adjacent components and aftermarket package contents separated by category.",
+    "SOURCE_REGISTER.csv": "Source registry and limitations.",
+    "RAW_SOURCE_01.txt": "Exact user-provided TXT, unchanged."
+  },
+  "confidence_levels": {
+    "A": "OEM / manufacturer catalogue",
+    "B": "independent catalogue / TecDoc / reputable parts supplier",
+    "C": "marketplace / seller-generated listing",
+    "D": "unverified / conflicting source"
+  },
+  "null_policy": "Missing seller-owned fields such as price, condition, quantity, warranty and location remain null; never infer from supplier-market prices."
+}

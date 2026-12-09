@@ -1,0 +1,1657 @@
+{
+  "dossier_id": "MB-A2782001201-2026-12-09",
+  "version": "1.0",
+  "created_date": "2026-12-09",
+  "product": {
+    "brand": "MERCEDES-BENZ",
+    "oem": "A2782001201",
+    "name": "Water pump / mechanical coolant pump",
+    "primary_engine_family": "M278 V8 4.7 petrol",
+    "status": "research complete with fitment caveats"
+  },
+  "source_capture": {
+    "filename": "Новый текстовый документ(20261209-013715).TXT",
+    "filename_timestamp": "2026-12-09 01:37:15 (timezone not specified)",
+    "abcp_rows": 26,
+    "abcp_oem_rows": 2,
+    "abcp_analog_rows": 24,
+    "exist_groups": 29,
+    "zzap_visible_cards": 47,
+    "zzap_total_rows_reported": 1500,
+    "zzap_pages_reported": 31,
+    "zzap_extract_scope": "first 47 visible seller cards only; later pages are not present in supplied TXT"
+  },
+  "oem_supersession": {
+    "current": "A2782001201",
+    "official_replaced": [
+      "A2782000501",
+      "A278200050180",
+      "A278200120180"
+    ],
+    "not_officially_confirmed_supersession": [
+      "A2782000007",
+      "A2782000701",
+      "A2782000601",
+      "A1572000107",
+      "A1572000201"
+    ]
+  },
+  "aftermarket_crossrefs_confirmed": [
+    {
+      "brand": "FEBI BILSTEIN",
+      "part_number": "172281",
+      "status": "A — catalogue cross reference"
+    },
+    {
+      "brand": "HEPU",
+      "part_number": "P1573",
+      "status": "A — catalogue cross reference"
+    },
+    {
+      "brand": "SALERI SIL",
+      "part_number": "PA1730",
+      "status": "A — catalogue cross reference"
+    },
+    {
+      "brand": "LUZAR",
+      "part_number": "LWP 1510",
+      "status": "A — manufacturer catalogue"
+    },
+    {
+      "brand": "TRUCKTEC AUTOMOTIVE",
+      "part_number": "02.19.369",
+      "status": "A — manufacturer reference catalogue"
+    },
+    {
+      "brand": "TRUCKTEC AUTOMOTIVE",
+      "part_number": "02.19.969",
+      "status": "B — secondary cross reference; family variant"
+    },
+    {
+      "brand": "GEBA",
+      "part_number": "13165",
+      "status": "B — catalogue alternative"
+    },
+    {
+      "brand": "GK",
+      "part_number": "980468",
+      "status": "B — catalogue alternative"
+    },
+    {
+      "brand": "GMB",
+      "part_number": "147-3090",
+      "status": "B — OE replacement; reseller cross reference"
+    },
+    {
+      "brand": "TRISCAN",
+      "part_number": "8600 23083",
+      "status": "B — catalogue alternative"
+    },
+    {
+      "brand": "VAICO",
+      "part_number": "V30-50093-1",
+      "status": "B — catalogue alternative"
+    },
+    {
+      "brand": "VAICO",
+      "part_number": "V30-50093",
+      "status": "C — marketplace/catalogue reference"
+    },
+    {
+      "brand": "VAICO",
+      "part_number": "V30-50108",
+      "status": "C — marketplace/catalogue reference"
+    },
+    {
+      "brand": "DOLZ",
+      "part_number": "M283",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "FIRST LINE",
+      "part_number": "FWP3086",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "GGT",
+      "part_number": "PA13457",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "GNS",
+      "part_number": "YH-ME216",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "GRAF",
+      "part_number": "PA1560",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "KWP",
+      "part_number": "101560",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "METELLI",
+      "part_number": "24-1560",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "NAPA",
+      "part_number": "NWP1606",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "OPTIMAL",
+      "part_number": "AQ-2531",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "QUINTON HAZELL",
+      "part_number": "QCP3895",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "STARLINE",
+      "part_number": "VPME216-3",
+      "status": "B — TecDoc alternative to Saleri PA1730"
+    },
+    {
+      "brand": "BAPMIC",
+      "part_number": "BF0426350016",
+      "status": "B — OE reference listing"
+    },
+    {
+      "brand": "EXTREME",
+      "part_number": "98980321",
+      "status": "C — alternative listing"
+    },
+    {
+      "brand": "4U AUTOPARTS",
+      "part_number": "13566MR",
+      "status": "C — alternative listing"
+    },
+    {
+      "brand": "RUVILLE",
+      "part_number": "561730",
+      "status": "C — alternative listing"
+    },
+    {
+      "brand": "BTAP",
+      "part_number": "BME901-161",
+      "status": "C — alternative listing"
+    },
+    {
+      "brand": "MAGNETI MARELLI",
+      "part_number": "352316171555",
+      "status": "C — alternative listing"
+    },
+    {
+      "brand": "MAGNETI MARELLI",
+      "part_number": "352316171465 / 352316171494",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "GK",
+      "part_number": "980565",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "URO PARTS",
+      "part_number": "2782001201",
+      "status": "B — aftermarket product code"
+    },
+    {
+      "brand": "US MOTOR WORKS",
+      "part_number": "US8217",
+      "status": "C — alternative listing"
+    },
+    {
+      "brand": "FREY",
+      "part_number": "723023201",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "FREY",
+      "part_number": "723015801",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "FREY",
+      "part_number": "724551901",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "OSSCA",
+      "part_number": "41378",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "VIKA",
+      "part_number": "19624801",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "PATRON",
+      "part_number": "PWP1379",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "PATRON",
+      "part_number": "PWP1754",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "MATRIX PRO",
+      "part_number": "MX02200120",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "TIBAO",
+      "part_number": "TM22C0133",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "BORG & BECK",
+      "part_number": "BWP3086",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "ANDEL",
+      "part_number": "ANB0902",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "ALBRO",
+      "part_number": "BM2782012001 / BM2787012000",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "AUTOSTAR GERMANY",
+      "part_number": "374792",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "DR!VE+",
+      "part_number": "DP2310.11.116",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "BAPMIC",
+      "part_number": "BF0426350149 / BF0426350165 / BF0426350169 / BF0426350190 / BF0426350198",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "HEPU",
+      "part_number": "P1583",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "GNS",
+      "part_number": "YH-ME216-2 / YH-ME216-3",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "GMB OCEANIA",
+      "part_number": "GWBE-09A",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "OPTIMAL",
+      "part_number": "AQ-2600",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "OSSCA",
+      "part_number": "57882 / 88648",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "SCHNIEDER AUTOTECH",
+      "part_number": "BZS15.00213",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "WILMINK GROUP",
+      "part_number": "WG2010816 / WG2355216 / WG2359631",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "ZEKKERT",
+      "part_number": "WP-1476",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "ZENTPARTS",
+      "part_number": "Z14747",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "YOUPARTS",
+      "part_number": "Z02354",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "WXQP",
+      "part_number": "121947",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "SPICER SELECT",
+      "part_number": "10460035",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "RACEORLY",
+      "part_number": "I03010007",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "RECOFICIAL",
+      "part_number": "ROM283",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "SYNCRONIX",
+      "part_number": "SYNC 40469",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "HANA",
+      "part_number": "77-7523",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "KABIS",
+      "part_number": "WPK10258 / WPK10259 / WPK10260",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "NANFENG",
+      "part_number": "NF0170180 / NF0170181",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "BMTSR",
+      "part_number": "B1204 12489 / B1204 18073-02",
+      "status": "B — cross-reference listed in FEBI 172281 alternatives"
+    },
+    {
+      "brand": "MERCEDES-BENZ",
+      "part_number": "A2782001301",
+      "status": "B — secondary OE reference in FEBI 172281 listing"
+    }
+  ],
+  "fitment": {
+    "primary_m278_exact_rows": [
+      {
+        "make": "Mercedes-Benz",
+        "model": "CLS",
+        "body": "coupe",
+        "years": "2011-2017",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "CLS",
+        "body": "coupe",
+        "years": "2011-2017",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "CLS",
+        "body": "Shooting Brake / estate",
+        "years": "2012-2017",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "CLS",
+        "body": "Shooting Brake / estate",
+        "years": "2012-2017",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "E-Class",
+        "body": "sedan",
+        "years": "2011-2015",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "E-Class",
+        "body": "sedan",
+        "years": "2011-2015",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "E-Class",
+        "body": "cabriolet",
+        "years": "2011-2016",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "E-Class",
+        "body": "coupe",
+        "years": "2011-2016",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "E-Class",
+        "body": "estate / T-Model",
+        "years": "2011-2016",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "E-Class",
+        "body": "estate / T-Model",
+        "years": "2011-2016",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "GL-Class",
+        "body": "SUV X166",
+        "years": "2012-2015",
+        "engine": "M278.928",
+        "displacement_l": "4.7",
+        "power_hp": "435",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "GLE",
+        "body": "SUV W166",
+        "years": "2015-2018",
+        "engine": "M278.928",
+        "displacement_l": "4.7",
+        "power_hp": "456 / 435",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row; power depends on variant"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "GLE",
+        "body": "SUV W166",
+        "years": "2015-2019",
+        "engine": "M278.928",
+        "displacement_l": "4.7",
+        "power_hp": "456",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "GLS",
+        "body": "SUV X166",
+        "years": "2015-2019",
+        "engine": "M278.928",
+        "displacement_l": "4.7",
+        "power_hp": "456",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "M-Class",
+        "body": "SUV W166",
+        "years": "2012-2015",
+        "engine": "M278.928",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "sedan W221",
+        "years": "2011-2013",
+        "engine": "M278.932",
+        "displacement_l": "4.7",
+        "power_hp": "435",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "sedan W221",
+        "years": "2011-2013",
+        "engine": "M278.932",
+        "displacement_l": "4.7",
+        "power_hp": "435",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "sedan W222",
+        "years": "2013-2017",
+        "engine": "M278.929",
+        "displacement_l": "4.7",
+        "power_hp": "455",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "sedan W222",
+        "years": "2013-2017",
+        "engine": "M278.929",
+        "displacement_l": "4.7",
+        "power_hp": "455",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "sedan W222",
+        "years": "2014-2017",
+        "engine": "M278.929",
+        "displacement_l": "4.7",
+        "power_hp": "455",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "sedan W222",
+        "years": "2015-2017",
+        "engine": "M278.929",
+        "displacement_l": "4.7",
+        "power_hp": "455",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "coupe C216",
+        "years": "2011-2013",
+        "engine": "M278.920",
+        "displacement_l": "4.7",
+        "power_hp": "435",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row; EPC example is CL500 C216"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "coupe C216",
+        "years": "2011-2013",
+        "engine": "M278.920",
+        "displacement_l": "4.7",
+        "power_hp": "435",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row; EPC example is CL500 C216"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class Coupe",
+        "body": "C217",
+        "years": "2014-2017",
+        "engine": "M278.929",
+        "displacement_l": "4.7",
+        "power_hp": "455",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class Coupe",
+        "body": "C217",
+        "years": "2014-2017",
+        "engine": "M278.929",
+        "displacement_l": "4.7",
+        "power_hp": "455",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "sedan W222",
+        "years": "2013-2017",
+        "engine": "M278.929",
+        "displacement_l": "4.7",
+        "power_hp": "435",
+        "fuel": "petrol",
+        "drive": "all-wheel drive",
+        "status": "separate LUZAR catalogue row"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "SL",
+        "body": "roadster R231",
+        "years": "2012-2020",
+        "engine": "M278.927",
+        "displacement_l": "4.7",
+        "power_hp": "435 / 455",
+        "fuel": "petrol",
+        "drive": "rear-wheel drive",
+        "status": "LUZAR catalogue row; power depends on variant"
+      }
+    ],
+    "primary_m278_summary": [
+      {
+        "make": "Mercedes-Benz",
+        "model": "CLS",
+        "body": "C218 coupe",
+        "years": "2011-2017",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "RWD / AWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "CLS Shooting Brake",
+        "body": "X218 estate",
+        "years": "2012-2017",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "RWD / AWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "E-Class",
+        "body": "W212 sedan",
+        "years": "2011-2015",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "RWD / AWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "E-Class",
+        "body": "A207 cabriolet / C207 coupe",
+        "years": "2011-2016",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "RWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "E-Class T-Model",
+        "body": "S212 estate",
+        "years": "2011-2016",
+        "engine": "M278.922",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "RWD / AWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "GL-Class",
+        "body": "X166",
+        "years": "2012-2015",
+        "engine": "M278.928",
+        "displacement_l": "4.7",
+        "power_hp": "435",
+        "fuel": "petrol",
+        "drive": "AWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "GLE",
+        "body": "W166 / C292",
+        "years": "2015-2019",
+        "engine": "M278.928",
+        "displacement_l": "4.7",
+        "power_hp": "435 / 456",
+        "fuel": "petrol",
+        "drive": "AWD",
+        "status": "manufacturer catalogue fitment; sub-variant year/power to VIN"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "GLS",
+        "body": "X166",
+        "years": "2015-2019",
+        "engine": "M278.928",
+        "displacement_l": "4.7",
+        "power_hp": "456",
+        "fuel": "petrol",
+        "drive": "AWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "M-Class / ML",
+        "body": "W166",
+        "years": "2012-2015",
+        "engine": "M278.928",
+        "displacement_l": "4.7",
+        "power_hp": "408",
+        "fuel": "petrol",
+        "drive": "AWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "W221 / V221 sedan",
+        "years": "2011-2013",
+        "engine": "M278.932",
+        "displacement_l": "4.7",
+        "power_hp": "435",
+        "fuel": "petrol",
+        "drive": "RWD / AWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class / CL-Class",
+        "body": "C216 coupe",
+        "years": "2011-2013",
+        "engine": "M278.920",
+        "displacement_l": "4.7",
+        "power_hp": "435",
+        "fuel": "petrol",
+        "drive": "RWD / AWD",
+        "status": "manufacturer catalogue fitment; VIN EPC example WDD2163731A029823"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class",
+        "body": "W222 / V222 sedan",
+        "years": "2013-2017",
+        "engine": "M278.929",
+        "displacement_l": "4.7",
+        "power_hp": "435 / 455",
+        "fuel": "petrol",
+        "drive": "RWD / AWD",
+        "status": "manufacturer catalogue fitment; sub-variant year/power to VIN"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "S-Class Coupe",
+        "body": "C217 / A217",
+        "years": "2014-2017",
+        "engine": "M278.929",
+        "displacement_l": "4.7",
+        "power_hp": "455",
+        "fuel": "petrol",
+        "drive": "RWD / AWD",
+        "status": "manufacturer catalogue fitment"
+      },
+      {
+        "make": "Mercedes-Benz",
+        "model": "SL",
+        "body": "R231 roadster",
+        "years": "2012-2020",
+        "engine": "M278.927",
+        "displacement_l": "4.7",
+        "power_hp": "435 / 455",
+        "fuel": "petrol",
+        "drive": "RWD",
+        "status": "manufacturer catalogue fitment; exact power/production date to VIN"
+      }
+    ],
+    "conditional_m157_exact_rows": [
+      {
+        "model": "CL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.980",
+        "year": "2014",
+        "chassis": "216.374",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "CLS63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L 157.981",
+        "year": "2014",
+        "chassis": "218.392",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "CLS63 AMG",
+        "submodel": "4Matic S-Model",
+        "engine": "V8 5.5L 157.981",
+        "year": "2014",
+        "chassis": "218.376",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "CLS63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2015",
+        "chassis": "218.376",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "CLS63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "218.376",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "CLS63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2017",
+        "chassis": "218.376",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "CLS63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2018",
+        "chassis": "218.376",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "E63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2015",
+        "chassis": "212.092",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "E63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L 157.981",
+        "year": "2014",
+        "chassis": "212.092",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "E63 AMG",
+        "submodel": "4Matic S-Model",
+        "engine": "V8 5.5L 157.981",
+        "year": "2014",
+        "chassis": "212.076",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "E63 AMG",
+        "submodel": "4Matic S-Model",
+        "engine": "V8 5.5L 157.981",
+        "year": "2014",
+        "chassis": "212.276",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "E63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2015",
+        "chassis": "212.076",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "E63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2015",
+        "chassis": "212.276",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "E63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "212.076",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "E63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "212.276",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "G63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2017",
+        "chassis": "463.273",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "G63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2015",
+        "chassis": "463.273",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "G63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "463.273",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "G63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2018",
+        "chassis": "463.273",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "G63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.984",
+        "year": "2014",
+        "chassis": "463.273",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2015",
+        "chassis": "166.874",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "166.874",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.982",
+        "year": "2014",
+        "chassis": "166.874",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "166.074",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2017",
+        "chassis": "166.074",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2018",
+        "chassis": "166.074",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.982",
+        "year": "2019",
+        "chassis": "166.074",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "166.075",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "292.375",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2017",
+        "chassis": "166.075",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2017",
+        "chassis": "292.375",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2018",
+        "chassis": "166.075",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG S",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2018",
+        "chassis": "166.375",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG S",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.982",
+        "year": "2019",
+        "chassis": "166.075",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLE63 AMG S",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.982",
+        "year": "2019",
+        "chassis": "292.375",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLS63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2017",
+        "chassis": "166.875",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLS63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2018",
+        "chassis": "166.875",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "GLS63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.982",
+        "year": "2019",
+        "chassis": "166.875",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "ML63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2015",
+        "chassis": "166.074",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "ML63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.982",
+        "year": "2014",
+        "chassis": "166.074",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "S63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2015",
+        "chassis": "217.378",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "S63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "217.378",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "S63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "222.178",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "S63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2017",
+        "chassis": "217.378",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "S63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L",
+        "year": "2017",
+        "chassis": "222.178",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "S63 AMG",
+        "submodel": "4Matic",
+        "engine": "V8 5.5L 157.985",
+        "year": "2014",
+        "chassis": "222.178",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "S63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.985",
+        "year": "2015",
+        "chassis": "222.178",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "SL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2015",
+        "chassis": "231.474",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "SL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2016",
+        "chassis": "231.474",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "SL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2017",
+        "chassis": "231.474",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "SL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L",
+        "year": "2018",
+        "chassis": "231.474",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "SL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.983",
+        "year": "2014",
+        "chassis": "231.474",
+        "restriction": "from engine # 60 060809 from 08/09/14 (source notation; date format unspecified)",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      },
+      {
+        "model": "SL63 AMG",
+        "submodel": "Base",
+        "engine": "V8 5.5L 157.983",
+        "year": "2019",
+        "chassis": "231.474",
+        "restriction": "Use vehicle selector to confirm fitment",
+        "status": "conditional aftermarket fitment; VIN/engine number required"
+      }
+    ]
+  },
+  "assembly_components": [
+    {
+      "category": "EPC water pump group",
+      "part_number": "A2782001201",
+      "description": "Water pump",
+      "quantity": "1 (group item)",
+      "status": "pump itself",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "EPC water pump group",
+      "part_number": "A2782000501",
+      "description": "Water pump; alternative/earlier item shown in same EPC group",
+      "quantity": "alternative item",
+      "status": "OEM family; separately confirm VIN and supersession",
+      "source": "SRC_EPC_01; SRC_MB_OEM_01"
+    },
+    {
+      "category": "EPC water pump group",
+      "part_number": "A0009931202",
+      "description": "Catch spring SCB36 46.4 mm",
+      "quantity": "catalogue item; count not explicit in extracted row",
+      "status": "associated component",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "EPC water pump group",
+      "part_number": "A2782010280",
+      "description": "Elastomer molded seal",
+      "quantity": "catalogue item",
+      "status": "separate seal, not pump",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "EPC water pump group",
+      "part_number": "A2782010180",
+      "description": "Metal seal, single layer, water pump to timing case cover / crankcase",
+      "quantity": "catalogue item",
+      "status": "separate seal, not pump",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "EPC water pump group",
+      "part_number": "A2782010380",
+      "description": "Metal seal, single layer, water pump to timing case cover / crankcase",
+      "quantity": "catalogue item",
+      "status": "separate seal, not pump",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "EPC water pump group",
+      "part_number": "N000000001433",
+      "description": "Hexalobular bolt M8x80",
+      "quantity": "4",
+      "status": "fastener",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "EPC water pump group",
+      "part_number": "N000000006376",
+      "description": "Hexalobular bolt M7x25",
+      "quantity": "11",
+      "status": "fastener",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "Adjacent cooling group",
+      "part_number": "A2782000415 / A2782000515 / A2782000715 / A2782000815",
+      "description": "Coolant thermostat with housing variants",
+      "quantity": "alternative variants",
+      "status": "separate assembly; not part of pump kit",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "Adjacent cooling group",
+      "part_number": "A0229976445",
+      "description": "Thermostat O-ring",
+      "quantity": "catalogue item",
+      "status": "separate seal",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "Adjacent cooling group",
+      "part_number": "A0239974445",
+      "description": "O-ring on cover / coolant line, 11.2x2",
+      "quantity": "4 shown in EPC for cover group",
+      "status": "associated cooling-circuit seal",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "Adjacent drive group",
+      "part_number": "A2782000470 / A2782000570",
+      "description": "Belt tensioner variants",
+      "quantity": "alternative variants",
+      "status": "separate drive component",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "Adjacent drive group",
+      "part_number": "A2782020519",
+      "description": "Guide pulley at water pump housing",
+      "quantity": "1 catalogue item",
+      "status": "separate drive component",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "Water pump cover",
+      "part_number": "A2782010103",
+      "description": "Water pump cover / pulley bolt cover",
+      "quantity": "2 reported for several model applications",
+      "status": "separate cover, not pump",
+      "source": "SRC_TRADECLUB_01; SRC_FCPEURO_01"
+    },
+    {
+      "category": "Turbo coolant circuit",
+      "part_number": "A2782000800 / A2782001051 / A2782001951",
+      "description": "Right turbocharger coolant feed line variants",
+      "quantity": "variants",
+      "status": "adjacent service parts; not included in pump kit",
+      "source": "SRC_EPC_01"
+    },
+    {
+      "category": "Aftermarket kit composition",
+      "part_number": "LUZAR LWP 1510",
+      "description": "Pump with pulley; gasket x1; O-rings x5; rubber bushings x2; clips x2; product passport x1",
+      "quantity": "as listed by manufacturer",
+      "status": "manufacturer-stated aftermarket package",
+      "source": "SRC_LUZAR_01"
+    },
+    {
+      "category": "Aftermarket kit composition",
+      "part_number": "FEBI 172281",
+      "description": "Water pump; gasket; sealing ring; metal impeller, 6 blades; cast iron body; 2.103 kg",
+      "quantity": "as listed by manufacturer/catalogue",
+      "status": "aftermarket package data",
+      "source": "SRC_FEBI_01"
+    },
+    {
+      "category": "Aftermarket kit composition",
+      "part_number": "HEPU P1573",
+      "description": "Mechanical pump; gaskets/seals; accessories; sealing plug",
+      "quantity": "as listed by catalogue",
+      "status": "aftermarket package data",
+      "source": "SRC_HEPU_01"
+    },
+    {
+      "category": "Aftermarket kit composition",
+      "part_number": "TruckTec 02.19.369",
+      "description": "Water pump; supplier ABCP describes metal kit with gasket, OE quality",
+      "quantity": "1 pump set",
+      "status": "supplier/catalogue description; confirm contents on box",
+      "source": "SRC_USER_01; SRC_TRUCKTEC_01"
+    },
+    {
+      "category": "Aftermarket kit composition",
+      "part_number": "GMB 147-3090",
+      "description": "GMB says required hardware included; reseller lists 1 metal gasket and pulley",
+      "quantity": "1",
+      "status": "aftermarket package data; verify exact package by region",
+      "source": "SRC_GMB_01; SRC_GMB_RESELLER_01"
+    },
+    {
+      "category": "Aftermarket technical construction",
+      "part_number": "URO 2782001201",
+      "description": "Pulley included; aluminum housing; PPS impeller; 17 mounting holes; two outlets; mounting hardware not included",
+      "quantity": "1 pump assembly",
+      "status": "aftermarket construction data; not OEM material specification",
+      "source": "SRC_URO_01"
+    }
+  ],
+  "market_snapshot": [
+    {
+      "source": "ABCP",
+      "segment": "OEM replacement",
+      "min_rub": "77300",
+      "max_rub": "77700",
+      "offers_visible": "2",
+      "condition": "new/original catalogue lines; exact condition not explicit",
+      "notes": "A278200050180: 77,300 ₽, stock 10; A2782000501: 77,700 ₽, stock 1."
+    },
+    {
+      "source": "ABCP",
+      "segment": "aftermarket analogs",
+      "min_rub": "4000",
+      "max_rub": "24100",
+      "offers_visible": "24",
+      "condition": "supplier offers",
+      "notes": "Price range across 24 visible rows; supplier delivery probability 95–99%, not fitment accuracy."
+    },
+    {
+      "source": "Exist",
+      "segment": "requested OEM / manufacturer replacement",
+      "min_rub": "15348",
+      "max_rub": "26452",
+      "offers_visible": "3",
+      "condition": "one remanufactured factory item; other OEM lines",
+      "notes": "Current OEM from 26,452 ₽; remanufactured from 15,348 ₽; masked earlier OEM from 21,024 ₽."
+    },
+    {
+      "source": "Exist",
+      "segment": "aftermarket replacements",
+      "min_rub": "8268",
+      "max_rub": "57010",
+      "offers_visible": "26",
+      "condition": "mixed catalogue offers",
+      "notes": "29 total groups on page including 3 OEM lines; FREY description conflict retained."
+    },
+    {
+      "source": "ZZap",
+      "segment": "in stock statistic",
+      "min_rub": "2100",
+      "max_rub": "150000",
+      "offers_visible": "142",
+      "condition": "mixed used/new/unknown",
+      "notes": "Platform summary: average 11,500 ₽; 41 substitutions; 47 seller cards visible in uploaded first-page extract."
+    },
+    {
+      "source": "ZZap",
+      "segment": "on order statistic",
+      "min_rub": "7000",
+      "max_rub": "112610",
+      "offers_visible": "247",
+      "condition": "order offers",
+      "notes": "Platform summary: average 50,531 ₽; 1,060 substitutions."
+    },
+    {
+      "source": "Drom",
+      "segment": "marketplace exact OEM search",
+      "min_rub": "2100",
+      "max_rub": "59610",
+      "offers_visible": "857 listings reported",
+      "condition": "mixed used/new",
+      "notes": "Search result reports 857 listings; visible samples include used parts and new original; not a recommended selling price."
+    },
+    {
+      "source": "LUZAR",
+      "segment": "aftermarket LWP 1510 retail snapshot",
+      "min_rub": "12300",
+      "max_rub": "12300",
+      "offers_visible": "1 manufacturer page",
+      "condition": "new",
+      "notes": "Manufacturer page shows 12,300 ₽ and 24 months / 120,000 km warranty at capture time; prices can change."
+    }
+  ],
+  "exclusions_and_flags": [
+    {
+      "code": "Exist FREY 72......01 (masked)",
+      "decision": "HOLD / do not map to full code",
+      "reason": "The masked Exist row description says “стеклоподъемник”; the uploaded ABCP full code FREY 723023201 is separately listed as a water pump and external FEBI cross-reference. The masked Exist row cannot be proven to be the same code."
+    },
+    {
+      "code": "H108WK",
+      "decision": "EXCLUDE",
+      "reason": "PartSouq result contains contradictory category labels (fuel filter and water pump). Not a valid pump cross-reference without independent confirmation."
+    },
+    {
+      "code": "A2782010103",
+      "decision": "RELATED COMPONENT ONLY",
+      "reason": "Water pump cover / pulley bolt cover, not the water pump."
+    },
+    {
+      "code": "A2782010000 / A2782010380 / A2782010180 / A2782010280",
+      "decision": "RELATED COMPONENT ONLY",
+      "reason": "Seals/gaskets, not complete water pump assemblies."
+    },
+    {
+      "code": "A2782000415 / A2782000515 / A2782000715 / A2782000815",
+      "decision": "RELATED COMPONENT ONLY",
+      "reason": "Thermostat-with-housing variants, not water pump."
+    },
+    {
+      "code": "Auxiliary electric coolant pump references",
+      "decision": "EXCLUDE FROM THIS SKU",
+      "reason": "A2782001201 is the mechanical engine water pump. Auxiliary circulation pumps are separate components; do not mix search results."
+    },
+    {
+      "code": "A2782000701 / A2782000007 / A2782000601 / A1572000107 / A1572000201",
+      "decision": "CONDITIONAL CROSS-REFERENCE",
+      "reason": "Appear in aftermarket shared-equivalence families; not all are listed in the official MB supersession chain for A2782001201. VIN/engine-number check required."
+    },
+    {
+      "code": "ZZap visible seller cards",
+      "decision": "PRESERVE, DO NOT DEDUPLICATE",
+      "reason": "Repeated seller cards may be separate offers/locations/stock records. Keep all 47 rows and raw excerpts."
+    }
+  ],
+  "listing_structures": {
+    "paid": "LISTING_PAID.json",
+    "fixed": "LISTING_FIXED.json"
+  },
+  "source_register": "SOURCE_REGISTER.csv",
+  "raw_source": "RAW_SOURCE_01.txt",
+  "raw_source_is_authoritative_for_uploaded_marketplace_snapshot": true,
+  "image_policy": "Only external image references supplied; no binary product photos embedded. LUZAR images depict LWP 1510 aftermarket pump, not the exact OEM item. Do not publish without rights/actual-lot verification."
+}

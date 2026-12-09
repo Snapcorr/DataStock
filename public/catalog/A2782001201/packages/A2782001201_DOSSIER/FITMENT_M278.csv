@@ -1,0 +1,28 @@
+﻿make,model,body,years,engine,displacement_l,power_hp,fuel,drive,status
+Mercedes-Benz,CLS,coupe,2011-2017,M278.922,4.7,408,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,CLS,coupe,2011-2017,M278.922,4.7,408,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,CLS,Shooting Brake / estate,2012-2017,M278.922,4.7,408,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,CLS,Shooting Brake / estate,2012-2017,M278.922,4.7,408,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,E-Class,sedan,2011-2015,M278.922,4.7,408,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,E-Class,sedan,2011-2015,M278.922,4.7,408,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,E-Class,cabriolet,2011-2016,M278.922,4.7,408,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,E-Class,coupe,2011-2016,M278.922,4.7,408,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,E-Class,estate / T-Model,2011-2016,M278.922,4.7,408,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,E-Class,estate / T-Model,2011-2016,M278.922,4.7,408,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,GL-Class,SUV X166,2012-2015,M278.928,4.7,435,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,GLE,SUV W166,2015-2018,M278.928,4.7,456 / 435,petrol,all-wheel drive,LUZAR catalogue row; power depends on variant
+Mercedes-Benz,GLE,SUV W166,2015-2019,M278.928,4.7,456,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,GLS,SUV X166,2015-2019,M278.928,4.7,456,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,M-Class,SUV W166,2012-2015,M278.928,4.7,408,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,S-Class,sedan W221,2011-2013,M278.932,4.7,435,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,S-Class,sedan W221,2011-2013,M278.932,4.7,435,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,S-Class,sedan W222,2013-2017,M278.929,4.7,455,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,S-Class,sedan W222,2013-2017,M278.929,4.7,455,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,S-Class,sedan W222,2014-2017,M278.929,4.7,455,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,S-Class,sedan W222,2015-2017,M278.929,4.7,455,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,S-Class,coupe C216,2011-2013,M278.920,4.7,435,petrol,rear-wheel drive,LUZAR catalogue row; EPC example is CL500 C216
+Mercedes-Benz,S-Class,coupe C216,2011-2013,M278.920,4.7,435,petrol,all-wheel drive,LUZAR catalogue row; EPC example is CL500 C216
+Mercedes-Benz,S-Class Coupe,C217,2014-2017,M278.929,4.7,455,petrol,rear-wheel drive,LUZAR catalogue row
+Mercedes-Benz,S-Class Coupe,C217,2014-2017,M278.929,4.7,455,petrol,all-wheel drive,LUZAR catalogue row
+Mercedes-Benz,S-Class,sedan W222,2013-2017,M278.929,4.7,435,petrol,all-wheel drive,separate LUZAR catalogue row
+Mercedes-Benz,SL,roadster R231,2012-2020,M278.927,4.7,435 / 455,petrol,rear-wheel drive,LUZAR catalogue row; power depends on variant

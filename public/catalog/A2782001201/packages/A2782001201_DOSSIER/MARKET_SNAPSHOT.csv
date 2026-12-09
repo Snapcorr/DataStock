@@ -1,0 +1,9 @@
+﻿source,segment,min_rub,max_rub,offers_visible,condition,notes
+ABCP,OEM replacement,77300,77700,2,new/original catalogue lines; exact condition not explicit,"A278200050180: 77,300 ₽, stock 10; A2782000501: 77,700 ₽, stock 1."
+ABCP,aftermarket analogs,4000,24100,24,supplier offers,"Price range across 24 visible rows; supplier delivery probability 95–99%, not fitment accuracy."
+Exist,requested OEM / manufacturer replacement,15348,26452,3,one remanufactured factory item; other OEM lines,"Current OEM from 26,452 ₽; remanufactured from 15,348 ₽; masked earlier OEM from 21,024 ₽."
+Exist,aftermarket replacements,8268,57010,26,mixed catalogue offers,29 total groups on page including 3 OEM lines; FREY description conflict retained.
+ZZap,in stock statistic,2100,150000,142,mixed used/new/unknown,"Platform summary: average 11,500 ₽; 41 substitutions; 47 seller cards visible in uploaded first-page extract."
+ZZap,on order statistic,7000,112610,247,order offers,"Platform summary: average 50,531 ₽; 1,060 substitutions."
+Drom,marketplace exact OEM search,2100,59610,857 listings reported,mixed used/new,Search result reports 857 listings; visible samples include used parts and new original; not a recommended selling price.
+LUZAR,aftermarket LWP 1510 retail snapshot,12300,12300,1 manufacturer page,new,"Manufacturer page shows 12,300 ₽ and 24 months / 120,000 km warranty at capture time; prices can change."
