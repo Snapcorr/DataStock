@@ -1,0 +1,12 @@
+﻿make;model_body;engine;power;period_as_displayed;source;status
+CHEVROLET;Aveo/Kalos Hatchback T200;1.2 LY4;72 hp / 53 kW;2004–2008;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+CHEVROLET;Aveo/Kalos Sedan T250/T255;1.2 B12S1/F12S3/LY4;72 hp / 53 kW;2005–2007 / catalogue-dependent;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+CHEVROLET;Aveo/Kalos Hatchback T250/T255;1.2 F12S3/LY4;72 hp / 53 kW;2006–2012 / catalogue-dependent;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+CHEVROLET;Matiz M200/M250;1.0 B10S/LQ4/B10S1/LA2;62–67 hp;2005–2015 / engine-specific;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+CHEVROLET;Spark/Spark II M200;1.0 SX LA2/B10S/LQ4/B10S1;60–67 hp;2005–2010 in source rows;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+CHEVROLET;Spark M150;1.0 G10CV;64 hp;2002–2004;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+DAEWOO;Kalos KLAS Hatchback;1.2 B12S1/F12S3;72 hp / 53 kW;2003–2005 / catalogue-dependent;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+DAEWOO;Matiz M100/M150;1.0 B10S;63–64 hp;2003–2004 / VIN boundary;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+DAEWOO;Matiz M200/M250;1.0 B10S/LQ4/B10S1/LA2;62–67 hp;2005–2011 / engine-specific;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+FSO;Matiz;1.0 B10S;64 hp;2000–2005;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"
+UZ-DAEWOO;Matiz;1.0 B10S;63 hp;catalogue range varies;plenty.parts / Cars245 / cross-reference catalogues;"External catalogue candidate; VIN check required"

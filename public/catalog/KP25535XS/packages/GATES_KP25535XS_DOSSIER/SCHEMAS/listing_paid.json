@@ -1,0 +1,28 @@
+{
+  "schema_name": "LISTING_PAID",
+  "schema_status": "DRAFT_STRUCTURE_ONLY",
+  "product_master_ref": "GATES-KP25535XS",
+  "fields": {
+    "platform": null,
+    "placement_type": "paid",
+    "paid_package": null,
+    "budget": null,
+    "start_at": null,
+    "end_at": null,
+    "status": null,
+    "sale_price_rub": null,
+    "condition": null,
+    "seller_stock": null,
+    "delivery_terms": null,
+    "title": null,
+    "description": null,
+    "images": [],
+    "publication_id": null,
+    "performance_metrics": {}
+  },
+  "rules": [
+    "Не использовать цену поставщика как цену продавца.",
+    "Не считать склад поставщика остатком продавца.",
+    "Совместимость заявлять только по VIN и подтверждённым модификациям."
+  ]
+}

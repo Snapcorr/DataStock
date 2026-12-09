@@ -1,0 +1,141 @@
+{
+  "version": "1.0",
+  "record_id": "GATES-KP25535XS",
+  "generated_date": "2026-12-09",
+  "source_filename": "Новый текстовый документ(20261208-230148).TXT",
+  "source_line_count": 2994,
+  "hash_algorithm": "SHA-256",
+  "file_count_excluding_manifest": 26,
+  "files": [
+    {
+      "path": "DATA/abcp_all_visible_offers.csv",
+      "size_bytes": 138140,
+      "sha256": "e621c5a90c3358c265fe829973b4dd6c6727f7b0adb8824cc6cd1bae037258d4"
+    },
+    {
+      "path": "DATA/abcp_unique_brand_part_numbers.csv",
+      "size_bytes": 10706,
+      "sha256": "a523ba1ad8645c2daef348091babd4441a9c6f52fb1913fe942c0964af5c8254"
+    },
+    {
+      "path": "DATA/cars245_all_related_codes.csv",
+      "size_bytes": 19329,
+      "sha256": "11864ca7b3396f68afbcc3f07a642d4559086cc856520de0522cd160da038cad"
+    },
+    {
+      "path": "DATA/cars245_fitment_rows.csv",
+      "size_bytes": 3440,
+      "sha256": "0dc142bf80f73a810eb981c2517e159f9c0a52ef8ca5489e39b15bc6b2842ab0"
+    },
+    {
+      "path": "DATA/complete_kit_cross_references.csv",
+      "size_bytes": 8568,
+      "sha256": "8889bf2f415bb957c83abd0e563141f437329b96707554e153f3f622ed987fb2"
+    },
+    {
+      "path": "DATA/component_level_oem_crossrefs.csv",
+      "size_bytes": 5379,
+      "sha256": "704a50a2ce8eebc4b788a931858e5d242b8f356ab19a3613d7f467c6ea591101"
+    },
+    {
+      "path": "DATA/exclusions_deviations_register.csv",
+      "size_bytes": 2900,
+      "sha256": "10ba18c3d97c58ffdda8ad081b12c04f50523aeb097f997ba65037d202c6c033"
+    },
+    {
+      "path": "DATA/exist_fitment_deduplicated_view.csv",
+      "size_bytes": 4002,
+      "sha256": "576c89e375e88840b2db1aa3ce29efd279c90105a3ebfae47d0191e38025edc2"
+    },
+    {
+      "path": "DATA/exist_fitment_rows_as_displayed.csv",
+      "size_bytes": 5260,
+      "sha256": "c31a8bf58a8947b01241079076f626a515b337d6014f2cf2e0f2c34ef761b3a8"
+    },
+    {
+      "path": "DATA/exist_group_summaries.csv",
+      "size_bytes": 480,
+      "sha256": "73463bb83c85fe14f2f45a79fa2cbe7affc821d54753a62d075ed917b3c92472"
+    },
+    {
+      "path": "DATA/exist_visible_quotes.csv",
+      "size_bytes": 1023,
+      "sha256": "e48eb19e0b23287398708547bb8d92f9e796d1d7c8c8223124f14a6f84dd92ad"
+    },
+    {
+      "path": "DATA/external_fitment_candidates.csv",
+      "size_bytes": 2062,
+      "sha256": "471e6b3f08c8449cbaacc56bd7f87252a0c7ee38a43a0be45209c30f585ab707"
+    },
+    {
+      "path": "DATA/kit_bill_of_materials.csv",
+      "size_bytes": 379,
+      "sha256": "5e20cac50a78b7e7dc2ac9984653e94a11c12c9f62d614c96cec51eb1ac523f3"
+    },
+    {
+      "path": "DATA/market_snapshot.csv",
+      "size_bytes": 677,
+      "sha256": "c071cd6f3d5485b764d7f32fbe96eaf77a0da22c389aef5d9527afd696bc4b18"
+    },
+    {
+      "path": "DATA/product_master.json",
+      "size_bytes": 1327,
+      "sha256": "e4eb69f862c7821efddf9128d5ce464e97dde343549226e8d5687bd3d7366c37"
+    },
+    {
+      "path": "DATA/source_register.csv",
+      "size_bytes": 4394,
+      "sha256": "def6e3bf52043918bff1280af75ad87bb097680a90265ae8a853b53798ef1c30"
+    },
+    {
+      "path": "DATA/zzap_summary_as_displayed.csv",
+      "size_bytes": 774,
+      "sha256": "65c23a750aabb3052c8f232f95ae0c7ce994330567f94c49554d7107a6ac4be8"
+    },
+    {
+      "path": "DATA/zzap_visible_supplier_offers.csv",
+      "size_bytes": 59307,
+      "sha256": "a0d4a6badadc425b7f9cd3a13809d1f5da4ff09974f4ca6dc8ef3338ce220747"
+    },
+    {
+      "path": "Gates_KP25535XS_Dossier.pdf",
+      "size_bytes": 65024,
+      "sha256": "3c939bb22478c84c221bde2181c07c1dfc051cc7a3445d7b71b86c383bca533f"
+    },
+    {
+      "path": "RAW_SOURCES/Новый текстовый документ(20261208-230148).TXT",
+      "size_bytes": 91495,
+      "sha256": "a384fca2b2389d3e06e5da3458d5b2a8720a14409d64e7e8c2e2d2dae1246868"
+    },
+    {
+      "path": "README.txt",
+      "size_bytes": 2829,
+      "sha256": "7805517de3c39d2887e0622a83f722160144a75dd46408cf151dcefb5406a86e"
+    },
+    {
+      "path": "REFERENCES/photo_reference_links.txt",
+      "size_bytes": 1203,
+      "sha256": "156f11a86a9dab4d61c9e15a06634b79c40f6a7ca0106de3b3cfa6f2d56473db"
+    },
+    {
+      "path": "SCHEMAS/listing_fixed.json",
+      "size_bytes": 872,
+      "sha256": "c1711e83af7db9143e600eb91413da46129a77d398e989c602a7cbd15eed51d6"
+    },
+    {
+      "path": "SCHEMAS/listing_paid.json",
+      "size_bytes": 868,
+      "sha256": "9983c3abeff23a107d2a353ec885c1f3d319ded8eda4094c5631ce494df4a51b"
+    },
+    {
+      "path": "listing_common_draft.md",
+      "size_bytes": 1156,
+      "sha256": "0cfbcfae587b4397863ed7edaef1d3c7fb2f4b949a5fe3477fe33a927150070a"
+    },
+    {
+      "path": "research_dossier.md",
+      "size_bytes": 5917,
+      "sha256": "c37408681087e47a1d892ac92f58d57e974667cb881f7af36dc2573a5cf93b4d"
+    }
+  ]
+}

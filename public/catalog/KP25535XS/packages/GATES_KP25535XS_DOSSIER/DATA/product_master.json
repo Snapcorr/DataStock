@@ -1,0 +1,46 @@
+{
+  "record_id": "GATES-KP25535XS",
+  "manufacturer": "Gates",
+  "part_number": "KP25535XS",
+  "product_line": "PowerGrip",
+  "product_type": "Комплект ремня ГРМ с водяным насосом",
+  "ean": "5414465981678",
+  "kit_contents": [
+    {
+      "number": "5535XS",
+      "role": "Зубчатый ремень ГРМ",
+      "qty": 1
+    },
+    {
+      "number": "T41267",
+      "role": "Натяжной ролик",
+      "qty": 1
+    },
+    {
+      "number": "WP0058",
+      "role": "Водяной насос",
+      "qty": 1
+    }
+  ],
+  "belt_specs": {
+    "teeth": 109,
+    "length_mm": 872,
+    "width_mm": 25,
+    "pitch_mm": 8
+  },
+  "tensioner_specs": {
+    "outer_diameter_mm": 42,
+    "width_mm": 28,
+    "surface": "гладкая",
+    "material": "металл"
+  },
+  "fitment_rule": "VIN-проверка обязательна; не заявлять 0.8 F8CV без отдельного подтверждения.",
+  "source_inventory": {
+    "source_lines": 2994,
+    "ABCP_visible_rows": 331,
+    "ZZap_visible_cards": 47,
+    "Exist_visible_quotes": 10,
+    "Exist_fitment_rows_with_duplicates": 21
+  },
+  "preservation_policy": "RAW source retained; every visible supplier offer, duplicate, number, price, stock, lead time, probability, seller data and exclusion is stored."
+}

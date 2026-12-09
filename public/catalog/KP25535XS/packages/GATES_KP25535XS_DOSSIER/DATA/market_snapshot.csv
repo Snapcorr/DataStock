@@ -1,0 +1,7 @@
+﻿source;scope;price_min_rub;price_max_rub;price_avg_rub;quantity_sum_displayed;notes
+ABCP;Gates KP25535XS — 6 visible rows;6550;6600;6567;60;"SKL014; delivery 1–3 days; probability 96–98%; snapshot only."
+EXIST;Gates KP25535XS — 4 visible quotes;7963;10330;9217;;Date/time without year in source.
+EXIST;SKF / Blue Print / INA — 6 visible quotes;5721;9058;7710;;Part numbers partly masked by source.
+ZZap;47 visible supplier cards;5443;6240;5974;;47 cards, not all 168 special offers.
+ZZap;Platform summary: stock;5443;12120;5952;5 offers;As displayed in source summary.
+ZZap;Platform summary: order;5527;14970;7443;462 offers;As displayed in source summary.

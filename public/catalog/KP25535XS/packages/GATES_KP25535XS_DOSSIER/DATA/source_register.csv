@@ -1,0 +1,23 @@
+﻿source_id;type;title;url_or_file;supports;status
+SRC-USER-01;User source;ABCP + Exist + ZZap uploaded TXT;Новый текстовый документ(20261208-230148).TXT;All original source data, listings, prices, stock, fitment, kit contents;Primary user evidence
+SRC-01;Manufacturer;Gates Master Products Catalog;https://www.gates.com/content/dam/documents-library/catalogs/masterproductscatalog.pdf#page=22;General PowerGrip kit-with-water-pump concept;Family-level, not exact part BOM
+SRC-02;Exact product;Parts in Motion — KP25535XS;https://www.partsinmotion.co.uk/gates-kp25535xs-timing-belt-water-pump-kit;Exact kit and components 5535XS/T41267/WP0058;Exact part-level cross-check
+SRC-03;Exact product;Trodo — KP25535XS;https://www.trodo.com/water-pump-timing-belt-kit-gates-kp25535xs;Trade numbers and full kit cross-references;Exact part-level cross-check
+SRC-04;Exact product;plenty.parts — KP25535XS;https://plenty.parts/parts/gates/engine/gates-kp25535xs-water-pump-timing-belt-kit-powergrip-t7808114;BOM, full kit alternatives, vehicle fitment;Catalogue cross-check
+SRC-05;Component;Niparts — Gates 5535XS;https://www.niparts.com/Fac/4F5799/GATES/5535XS.html;109 teeth, 25 mm, OEM 96610029/1145A051 etc.;Belt component
+SRC-06;Component;FocusOnEngine — 109YU25;https://www.focusonengine.com/products/109YU25/;Cross-reference 5535XS and BYD 471Q-1000016;Belt component
+SRC-07;Component;FocusOnEngine — T41267;https://www.focusonengine.com/products/T41267/;OEM 94580139 and Daewoo/Suzuki numbers;Tensioner component
+SRC-08;Component;Spareto — T41267;https://spareto.com/products/gates-tensioner-pulley-timing-belt/t41267;"42 mm x 28 mm; metal; OEM numbers";Tensioner component
+SRC-09;Component;Zexcar — WP0058;https://zexcar.com/avtochasti/article/gates/WP0058;Pump OE numbers 25194440/96518977/96666219;Water pump component
+SRC-10;Component;Spareto — Metelli 24-0738;https://spareto.com/products/metelli-water-pump/24-0738;WP0058 cross-reference and pump OEMs;Water pump component
+SRC-11;Fitment boundary;CarLab — Daewoo Matiz timing belts;https://carlab.rs/en/parts/daewoo/matiz/timing-belts/;1.0 B10S 109 teeth vs 0.8 F8CV 107 teeth;Critical fitment exclusion
+SRC-12;Kit crossrefs;Cars245 — KP25535XS;https://cars245.com/en/item/gates-KP25535XS-water-pump-timing-belt-set/;Extended full kit cross references;Catalogue expansion
+SRC-13;OEM catalogue;BYD F3 Russian parts catalogue;https://download.chinamobil.ru/bydf3/f3-catalog-rus.pdf#page=14;471Q-1000016 is a timing belt;OEM component identification
+SRC-14;Forum;Aveo Forum — Which Timing Belt Kit?;https://www.aveoforum.com/forum/f82/timing-belt-kit-16159/;"General owner discussion; not exact KP25535XS review";Context only
+SRC-15;Forum;Aveo Forum — 2006 Aveo timing belt change;https://www.aveoforum.com/forum/f94/timing-belt-change-2006-aveo-ls-my-new-detailed-write-up-10284/index21.html;Pump gasket and installation experience;Context only
+SRC-16;Service manual;Daewoo Matiz service manual;https://s3cf792cad773e861.jimcontent.com/download/version/1508395484/module/12666607922/name/Daewoo%20Matiz%20Service%20Manual.pdf#page=29;Timing belt drives camshaft/crankshaft/pump;Technical background
+SRC-17;Service manual;Chevrolet Aveo 1.2 SOHC water pump procedure;https://www.aveo.ricor.cl/EN/documents_2008/Kalos-NB/sm-t/7T2_1D0.en.html;Renew pump seal and service procedure;Technical background
+SRC-18;Application catalogue;Nipparts distribution catalogue;https://www.eraspares.com/wp-content/uploads/2018/06/Catalogo_istituzionale_Nipparts_Distribuzione_20180622_EN.pdf#page=253;N1160901 and SKF VKMC90008, 109 teeth;Fitment / kit crossref
+SRC-19;Component crossref;Tatsumi TFC1008;https://tmitatsumi.com/catalogue/tfc1008/;OE 96610029, cross Gates 5535XS;Belt component
+SRC-20;Exact product fitment;Partservice — Gates KP25535XS for Matiz 1.0;https://www.partservice.co.uk/chevrolet-matiz-1.0-petrol-2005/product/btchi-en-belts-chains/timing-belt-water-pump-kit/GATKP25535XS;BOM and B10S/B10S1 Matiz 1.0 fitment;Exact part-level cross-check
+SRC-21;Exact product / alternatives and fitment;Cars245 — Gates KP25535XS product page;https://cars245.com/en/item/gates-KP25535XS-water-pump-timing-belt-set/;Full visible alternative code list and detailed 23-row vehicle/engine fitment list;"Exact part-specific catalogue; alternative type not explicit for every code"
