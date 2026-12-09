@@ -1,0 +1,54 @@
+РЕЕСТР ИСТОЧНИКОВ И ОГРАНИЧЕНИЙ
+Дата сборки досье: 09.12.2026
+
+1. Файл пользователя: ABCP, запрос TYC 11-5995-01-9B
+2. TYC Lighting Catalogue 2018, BMW E46 Coupé
+   https://images.carid.com/tyc/info/pdf/2018-lighting-catalog.pdf#page=61
+3. TYC Lighting Catalogue 2016, BMW E46 Coupé
+   https://images.carid.com/tyc/info/pdf/lighting-2016-catalog.pdf#page=48
+4. TYC 2019 catalogue extract, BMW E46 Coupé
+   https://www.reformauto.ru/published/publicdata/REFORMAUSTORE/attachments/SC/tyc_2019/bmw_036-062.pdf#page=5
+5. Spareto — TYC 11-5995-01-2, OE and cross references including 11-5995-01-9B
+   https://spareto.com/products/tyc-combination-rearlight/11-5995-01-2
+6. AUTODOC — TYC 11-5995-01-2, right, orange indicator, without bulb holder, OE 63218364726
+   https://www.autodoc.co.uk/tyc/1500080
+7. VM Yedek Parça — exact TYC 11-5995-01-9B, right amber E46 Coupé
+   https://vmyedekparca.com/e-ticaret/parca/tyc-11-5995-01-9b/bmw-stop-e46-coupe-sag-sari-99-03
+8. BMW UK Shop — genuine right rear side-panel lamp 63218364726
+   https://shop.bmw.co.uk/product/genuine-rear-side-panel-light-lamp-right-63-21-8-364-726
+9. RealOEM — BMW 325Ci E46 rear light in side panel diagram
+   https://www.realoem.com/bmw/enUS/showparts?diagId=63_0555&id=BD32-EUR-10_2002_E46_BMW_325Ci
+10. RealOEM — BMW 63218364726 right rear side-panel lamp
+   https://www.realoem.com/bmw/enUS/part?diagId=63_0555&id=BN31-EUR---E46-BMW-325Ci&mg=63&q=63218364726&sg=20
+11. BMWPartsDeal — 2002 BMW 325Ci Coupe rear light diagram
+   https://www.bmwpartsdeal.com/parts-list/2002-bmw-325ci-coupe_e46/lighting/rear_light.html
+12. ECS Tuning — BMW 63218364726 right outer tail light
+   https://www.ecstuning.com/b-genuine-bmw-parts/outer-tail-light-right/63218364726/
+13. FCP Euro — BMW 63218364726
+   https://www.fcpeuro.com/products/bmw-rear-light-in-the-side-panel-right-63218364726
+14. BimmerWorld — BMW 63218364726 right tail light
+   https://www.bimmerworld.com/Lighting/Lenses-Assemblies/BMW-Rear-Taillight-63218364726.html
+15. ULO 6852-02, Russian listing / OEM cross 63218364726
+   https://tachka.ru/fonar-zadniy/bmw/m3/3/ulo-6852-02-2173
+16. Motorland — used 63218364726
+   https://motorlandby.ru/auto-parts/bmw/3/e46-1998-2006/fonar-zadnij/sku-22260939/
+17. АвтоСклад31 — used 63218364726
+   https://autosklad31.ru/marka/bmw/page/11/
+18. NA M3 Forum — tail-light trim and seals discussion
+   https://nam3forum.com/forums/forum/main-forum/e46-2001-2006/366334-refreshing-tail-light-trim-and-seals
+19. Bimmerforums — E46 tail-light water leak / gasket discussion
+   https://www.bimmerforums.com/forum/archive/index.php/t-1616499.html
+20. BMW E46 repair manual — removal, gasket and water-tightness check
+   https://www.bmwman.ru/en/3er/E46/electrics/light/snyatie-i-ustanovka-zadnego-fonarya
+21. BMW TIS / workshop manual — bulb replacement on Coupé / Convertible
+   https://workshop-manuals.com/bmw/3_series_e46/323ci_m52tu_coupe/2_repair_instructions/63__lights/99__light_bulbs/15_ra__replacing_bulb%28s%29_for_left_or_right_rear_light_%28coup_convertible%29/
+
+КЛЮЧЕВЫЕ ВЫВОДЫ ПО ИСТОЧНИКАМ
+- Цепочка идентификации: TYC 11-5995-01-9B → кросс TYC 11-5995-01-2 → OEM BMW 63218364726.
+- TYC 11-5995-01-2 в карточке AUTODOC указан как правый, с оранжевым указателем, без держателя ламп; OEM 63218364726.
+- TYC 2016/2018 catalog показывает правый 11-5995-01-2 и левый 11-5996-01-2, связывая их соответственно с 63218364726 и 63218364725.
+- В источниках расходится временная применимость: TYC catalog указывает «до 08/2001»; BMW parts data — до 28.02/03.2003; отдельный продавец TYC 9B — 1999–2003. Для карточки не обещать более широкий период без VIN.
+- Исходный ABCP-файл показывает в «оригинальных заменах» главным образом 63218364725 (левый) и 63216920693 (левый LED). Эти номера исключены из прямых замен правого фонаря.
+- 63218364726 — наружный фонарь в боковой панели; 63218364728 — внутренний фонарь крышки багажника, другая позиция.
+- TYC package: bulb holder не включён по карточке аналога 11-5995-01-2. Наличие прокладки и ламп в конкретной упаковке не подтверждено.
+- Форумные материалы обсуждают герметизацию и уплотнения E46 в целом, не дефект конкретно TYC 11-5995-01-9B.
